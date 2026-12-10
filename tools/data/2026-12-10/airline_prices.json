@@ -1,0 +1,69 @@
+{
+ "_checked": "2026-12-10",
+ "cz": {
+  "note": {"en": "Flight prices are from 19 Nov 2026 (Google Flights, total for 2 adults + 2 children, cheapest fare, bags not included). On 10 Dec 2026 Google Flights could not be searched automatically, and Smartwings' own site stopped the search at a human check, so they could not be re-checked – look at them again before booking.",
+           "he": "מחירי הטיסות הם מ-19.11.2026 (Google Flights, סה\"כ ל-2 מבוגרים + 2 ילדים, התעריף הזול ביותר, ללא כבודה). ב-10.12.2026 לא היה אפשר לחפש ב-Google Flights באופן אוטומטי, והאתר של סמארטווינגס עצר את החיפוש בבדיקת אנושיות, ולכן לא נבדקו מחדש – כדאי לבדוק אותם שוב לפני ההזמנה."},
+  "change_en": "The flights are the ones priced on 19 Nov 2026: on 10 Dec 2026 neither Google Flights nor Smartwings' own site could be searched, so their prices could not be re-checked.",
+  "change_he": "הטיסות הן אלה שתומחרו ב-19.11.2026: ב-10.12.2026 לא היה אפשר לחפש לא ב-Google Flights ולא באתר של סמארטווינגס, ולכן המחירים שלהן לא נבדקו מחדש.",
+  "prices_of": {"en": "prices of 19 Nov 2026", "he": "מחירים מ-19.11.2026"},
+  "eyebrow_from": {"en": "flights 19 Nov 2026", "he": "טיסות 19.11.2026"},
+  "eyebrow_to": {"en": "flights 19 Nov 2026", "he": "טיסות 19.11.2026"}
+ },
+ "hu": {
+  "legs": {"0": {"flight": "W6 2306", "eur": 594}, "1": {"flight": "6H 728", "eur": 1118}},
+  "note": {"en": "Flight prices are totals for 2 adults + 2 children, cheapest fare, bags not included. Outbound Wizz Air W6 2306: €594, re-checked on 10 Dec 2026 on Kayak (Wizz Air's own site does not sell August 2027 yet). Return Israir 6H 728: $1,216 (about €1,118), re-checked on 10 Dec 2026 on Israir's own site at $304 per person; it was €946 on Google Flights on 19 Nov. Look at them again before booking.",
+           "he": "מחירי הטיסות הם סה\"כ ל-2 מבוגרים + 2 ילדים, התעריף הזול ביותר, ללא כבודה. הלוך וויז אייר W6 2306: 594 €, נבדק מחדש ב-10.12.2026 ב-Kayak (האתר של וויז אייר עוד לא מוכר את אוגוסט 2027). חזור ישראייר 6H 728: 1,216$ (כ-1,118 €), נבדק מחדש ב-10.12.2026 באתר של ישראייר, 304$ לנוסע; ב-19.11 הוא עלה 946 € ב-Google Flights. כדאי לבדוק אותם שוב לפני ההזמנה."},
+  "change_en": "Flights re-checked on 10 Dec 2026: outbound Wizz Air W6 2306 now €594 (was €600, on Kayak); return Israir 6H 728 now about €1,118 for the four of you on Israir's own site (was €946 on Google Flights on 19 Nov).",
+  "change_he": "הטיסות נבדקו מחדש ב-10.12.2026: הלוך וויז אייר W6 2306 עכשיו 594 € (היה 600 €, ב-Kayak); חזור ישראייר 6H 728 עכשיו כ-1,118 € לארבעתכם באתר של ישראייר (היה 946 € ב-Google Flights ב-19.11).",
+  "prices_of": {"en": "prices of 10 Dec 2026", "he": "מחירים מ-10.12.2026"},
+  "eyebrow_from": {"en": "flights 19 Nov 2026", "he": "טיסות 19.11.2026"},
+  "eyebrow_to": {"en": "flights 10 Dec 2026", "he": "טיסות 10.12.2026"}
+ },
+ "pl": {
+  "note": {"en": "Flight prices are from 19 Nov 2026 (Google Flights, total for 2 adults + 2 children, cheapest fare, bags not included). On 10 Dec 2026 Lufthansa's own site still sold both flights but showed only a price per adult: outbound LH 681 + LH 1626 $288.78 (about €265), return LH 1363 + LH 690 PLN 1,374.10 (about €310). Four adult fares would be about €1,062 and €1,240, and children usually pay less, so the totals were left as they were – look at them again before booking.",
+           "he": "מחירי הטיסות הם מ-19.11.2026 (Google Flights, סה\"כ ל-2 מבוגרים + 2 ילדים, התעריף הזול ביותר, ללא כבודה). ב-10.12.2026 האתר של לופטהנזה עוד מכר את שתי הטיסות, אבל הראה רק מחיר למבוגר: הלוך LH 681 + LH 1626 288.78$ (כ-265 €), חזור LH 1363 + LH 690 1,374.10 זלוטי (כ-310 €). ארבעה תעריפי מבוגר יהיו כ-1,062 € וכ-1,240 €, וילדים בדרך כלל משלמים פחות, ולכן הסכומים נשארו כמו שהיו – כדאי לבדוק אותם שוב לפני ההזמנה."},
+  "change_en": "The flights are the ones priced on 19 Nov 2026: on 10 Dec 2026 Lufthansa's own site still sold both flights, but it shows only a price per adult, so the totals for the four of you could not be re-checked.",
+  "change_he": "הטיסות הן אלה שתומחרו ב-19.11.2026: ב-10.12.2026 האתר של לופטהנזה עוד מכר את שתי הטיסות, אבל הוא מראה רק מחיר למבוגר, ולכן לא היה אפשר לבדוק מחדש את הסכום לארבעתכם.",
+  "prices_of": {"en": "prices of 19 Nov 2026", "he": "מחירים מ-19.11.2026"},
+  "eyebrow_from": {"en": "flights 19 Nov 2026", "he": "טיסות 19.11.2026"},
+  "eyebrow_to": {"en": "flights 19 Nov 2026", "he": "טיסות 19.11.2026"}
+ },
+ "ro": {
+  "legs": {"1": {"flight": "RO 155", "eur": 1174}},
+  "note": {"en": "Flight prices are totals for 2 adults + 2 children, cheapest fare, bags not included. Outbound Wizz Air W4 3254: €720 from 19 Nov 2026 (Wizz Air's own site does not sell August 2027 yet, so it could not be re-checked). Return TAROM RO 155: €1,174, re-checked on 10 Dec 2026 on TAROM's own site; it was €798 on 19 Nov. The same TAROM flight a day earlier, Fri 27 Aug, cost €626, but that would shorten the trip by a night. Look at them again before booking.",
+           "he": "מחירי הטיסות הם סה\"כ ל-2 מבוגרים + 2 ילדים, התעריף הזול ביותר, ללא כבודה. הלוך וויז אייר W4 3254: 720 € מ-19.11.2026 (האתר של וויז אייר עוד לא מוכר את אוגוסט 2027, ולכן לא נבדק מחדש). חזור טארום RO 155: 1,174 €, נבדק מחדש ב-10.12.2026 באתר של טארום; ב-19.11 הוא עלה 798 €. אותה טיסה של טארום יום קודם, ו' 27 באוגוסט, עלתה 626 €, אבל זה מקצר את הטיול בלילה. כדאי לבדוק אותם שוב לפני ההזמנה."},
+  "change_en": "Flights: the return TAROM RO 155 was re-checked on 10 Dec 2026 on TAROM's own site and now costs €1,174 for the four of you (was €798 on 19 Nov); the outbound Wizz Air W4 3254 keeps its 19 Nov price (€720), because Wizz Air does not sell August 2027 yet.",
+  "change_he": "טיסות: החזור בטארום RO 155 נבדק מחדש ב-10.12.2026 באתר של טארום ועולה עכשיו 1,174 € לארבעתכם (היה 798 € ב-19.11); ההלוך בוויז אייר W4 3254 נשאר במחיר של 19.11 (720 €), כי וויז אייר עוד לא מוכרת את אוגוסט 2027.",
+  "prices_of": {"en": "out 19 Nov 2026, back 10 Dec 2026", "he": "הלוך 19.11.2026, חזור 10.12.2026"},
+  "eyebrow_from": {"en": "flights 19 Nov 2026", "he": "טיסות 19.11.2026"},
+  "eyebrow_to": {"en": "flights 19 Nov / 10 Dec 2026", "he": "טיסות 19.11 / 10.12.2026"}
+ },
+ "si": {
+  "note": {"en": "Flight prices are from 9 Nov 2026 (Google Flights, total for 2 adults + 2 children, cheapest fare, bags not included). On 10 Dec 2026 Lufthansa's own site no longer offered the 08:00 outbound via Munich on Sun 15 Aug. The cheapest that day was 08:00 via Frankfurt with an 8h 50m wait, landing 21:50, at $381.68 per adult (about €351); 06:30 via Brussels (Brussels Airlines), landing 14:10, was $418.68 per adult (about €385). Lufthansa shows only a price per adult. Aegean's site turned the search away, so the return could not be re-checked. Look at both again before booking.",
+           "he": "מחירי הטיסות הם מ-9.11.2026 (Google Flights, סה\"כ ל-2 מבוגרים + 2 ילדים, התעריף הזול ביותר, ללא כבודה). ב-10.12.2026 האתר של לופטהנזה כבר לא הציע את טיסת ההלוך של 08:00 דרך מינכן ביום א' 15 באוגוסט. הזולה ביותר באותו יום הייתה 08:00 דרך פרנקפורט עם המתנה של 8:50 שעות ונחיתה ב-21:50, 381.68$ למבוגר (כ-351 €); 06:30 דרך בריסל (בריסל איירליינס), נחיתה ב-14:10, עלתה 418.68$ למבוגר (כ-385 €). לופטהנזה מראה רק מחיר למבוגר. האתר של אגיאן חסם את החיפוש, ולכן החזור לא נבדק מחדש. כדאי לבדוק את שתיהן שוב לפני ההזמנה."},
+  "change_en": "The flights are the ones priced on 9 Nov 2026: on 10 Dec 2026 Lufthansa no longer offered the 08:00 outbound via Munich, and Aegean's site turned the return search away, so their prices could not be re-checked.",
+  "change_he": "הטיסות הן אלה שתומחרו ב-9.11.2026: ב-10.12.2026 לופטהנזה כבר לא הציעה את טיסת ההלוך של 08:00 דרך מינכן, והאתר של אגיאן חסם את חיפוש החזור, ולכן המחירים שלהן לא נבדקו מחדש.",
+  "prices_of": {"en": "prices of 9 Nov 2026", "he": "מחירים מ-9.11.2026"},
+  "eyebrow_from": {"en": "flights 9 Nov 2026", "he": "טיסות 9.11.2026"},
+  "eyebrow_to": {"en": "flights 9 Nov 2026", "he": "טיסות 9.11.2026"}
+ },
+ "ge": {
+  "legs": {"0": {"flight": "6H 891", "eur": 908}},
+  "note": {"en": "Flight prices are totals for 2 adults + 2 children, cheapest fare, bags not included. Outbound Israir 6H 891: $988 (about €908), re-checked on 10 Dec 2026 on Israir's own site at $247 per person; it was €925 on 19 Nov. Israir 6H 895 at 21:30 was $228 per person (about €838), but it lands at 01:05. Return Aegean A3 897 + A3 924: €795 from 19 Nov 2026, because Aegean's site turned the search away on 10 Dec. Look at them again before booking.",
+           "he": "מחירי הטיסות הם סה\"כ ל-2 מבוגרים + 2 ילדים, התעריף הזול ביותר, ללא כבודה. הלוך ישראייר 6H 891: 988$ (כ-908 €), נבדק מחדש ב-10.12.2026 באתר של ישראייר, 247$ לנוסע; ב-19.11 הוא עלה 925 €. ישראייר 6H 895 ב-21:30 עלתה 228$ לנוסע (כ-838 €), אבל היא נוחתת ב-01:05. חזור אגיאן A3 897 + A3 924: 795 € מ-19.11.2026, כי האתר של אגיאן חסם את החיפוש ב-10.12. כדאי לבדוק אותם שוב לפני ההזמנה."},
+  "change_en": "Flights: the outbound Israir 6H 891 was re-checked on 10 Dec 2026 on Israir's own site and now costs about €908 for the four of you (was €925 on 19 Nov); the return Aegean A3 897 + A3 924 keeps its 19 Nov price (€795), because Aegean's site turned the search away.",
+  "change_he": "טיסות: ההלוך בישראייר 6H 891 נבדק מחדש ב-10.12.2026 באתר של ישראייר ועולה עכשיו כ-908 € לארבעתכם (היה 925 € ב-19.11); החזור באגיאן A3 897 + A3 924 נשאר במחיר של 19.11 (795 €), כי האתר של אגיאן חסם את החיפוש.",
+  "prices_of": {"en": "out 10 Dec 2026, back 19 Nov 2026", "he": "הלוך 10.12.2026, חזור 19.11.2026"},
+  "eyebrow_from": {"en": "flights 19 Nov 2026", "he": "טיסות 19.11.2026"},
+  "eyebrow_to": {"en": "flights 19 Nov / 10 Dec 2026", "he": "טיסות 19.11 / 10.12.2026"}
+ },
+ "de": {
+  "note": {"en": "Flight prices are from 19 Nov 2026 (Google Flights, total for 2 adults + 2 children, cheapest fare, bags not included). On 10 Dec 2026 Google Flights could not be searched automatically, Aegean's site turned the search away and Iberia's site showed an error, so they could not be re-checked – look at them again before booking.",
+           "he": "מחירי הטיסות הם מ-19.11.2026 (Google Flights, סה\"כ ל-2 מבוגרים + 2 ילדים, התעריף הזול ביותר, ללא כבודה). ב-10.12.2026 לא היה אפשר לחפש ב-Google Flights באופן אוטומטי, האתר של אגיאן חסם את החיפוש והאתר של איבריה הראה שגיאה, ולכן לא נבדקו מחדש – כדאי לבדוק אותם שוב לפני ההזמנה."},
+  "change_en": "The flights are the ones priced on 19 Nov 2026: on 10 Dec 2026 neither Google Flights nor the Aegean and Iberia sites could be searched, so their prices could not be re-checked.",
+  "change_he": "הטיסות הן אלה שתומחרו ב-19.11.2026: ב-10.12.2026 לא היה אפשר לחפש לא ב-Google Flights ולא באתרים של אגיאן ואיבריה, ולכן המחירים שלהן לא נבדקו מחדש.",
+  "prices_of": {"en": "prices of 19 Nov 2026", "he": "מחירים מ-19.11.2026"},
+  "eyebrow_from": {"en": "flights 19 Nov 2026", "he": "טיסות 19.11.2026"},
+  "eyebrow_to": {"en": "flights 19 Nov 2026", "he": "טיסות 19.11.2026"}
+ }
+}

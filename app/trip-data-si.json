@@ -38,8 +38,8 @@
  "car_km": 367.6,
  "changes": [
   {
-   "en": "What changed in v5: the hotels were re-priced on 10 Dec 2026 on Booking.com (the same ones, free cancellation, air-conditioned): €1,739 → €1,991 (Absolutum Apartments €709 → €961). The flights are the ones priced on 9 Nov 2026: Google Flights could not be searched automatically on 10 Dec 2026, so their prices could not be re-checked. The estimated total is now about €5,538 (it was €5,286). The plan itself – dates, places and days – is the same.",
-   "he": "מה השתנה בגרסה 5: המלונות תומחרו מחדש ב-10.12.2026 ב-Booking.com (אותם מלונות, ביטול חינם, ממוזגים): 1,739 € ← 1,991 € (Absolutum Apartments 709 € ← 961 €). הטיסות הן אלה שתומחרו ב-9.11.2026: ב-10.12.2026 לא היה אפשר לחפש ב-Google Flights באופן אוטומטי, ולכן המחירים שלהן לא נבדקו מחדש. הסכום המשוער הוא עכשיו כ-5,538 € (היה 5,286 €). התוכנית עצמה – תאריכים, מקומות וימים – לא השתנתה."
+   "en": "What changed in v5: the hotels were re-priced on 10 Dec 2026 on Booking.com (the same ones, free cancellation, air-conditioned): €1,739 → €1,991 (Absolutum Apartments €709 → €961). The flights are the ones priced on 9 Nov 2026: on 10 Dec 2026 Lufthansa no longer offered the 08:00 outbound via Munich, and Aegean's site turned the return search away, so their prices could not be re-checked. The estimated total is now about €5,538 (it was €5,286). The plan itself – dates, places and days – is the same.",
+   "he": "מה השתנה בגרסה 5: המלונות תומחרו מחדש ב-10.12.2026 ב-Booking.com (אותם מלונות, ביטול חינם, ממוזגים): 1,739 € ← 1,991 € (Absolutum Apartments 709 € ← 961 €). הטיסות הן אלה שתומחרו ב-9.11.2026: ב-10.12.2026 לופטהנזה כבר לא הציעה את טיסת ההלוך של 08:00 דרך מינכן, והאתר של אגיאן חסם את חיפוש החזור, ולכן המחירים שלהן לא נבדקו מחדש. הסכום המשוער הוא עכשיו כ-5,538 € (היה 5,286 €). התוכנית עצמה – תאריכים, מקומות וימים – לא השתנתה."
   },
   {
    "en": "Dates Sun 15 – Tue 24 Aug 2027 (evening arrival, late drive to the base) are kept. Hotels were re-priced for every start date 14–22 Aug, but flights could not be priced for other dates, so the dates were not compared again. For the hotels alone, Sun 22 – Tue 31 Aug would be the cheapest start (€1,861, €130 less), but its flights have not been priced, and the return day can change the flight price by more than that.",
@@ -699,8 +699,8 @@
    "he": "כללי הכבודה משתנים לפי תעריף וחברה; ל-2 המזוודות ו-2 הטרולים אני מניח כ-160 € לכיוון (הערכה – לבדוק בתנאי התעריף בזמן ההזמנה). סה\"כ כ-320 €."
   },
   "note": {
-   "en": "Flight prices are from 9 Nov 2026 (Google Flights, total for 2 adults + 2 children, cheapest fare, bags not included). On 10 Dec 2026 Google Flights could not be searched automatically, so they could not be re-checked – look at them again before booking.",
-   "he": "מחירי הטיסות הם מ-9.11.2026 (Google Flights, סה\"כ ל-2 מבוגרים + 2 ילדים, התעריף הזול ביותר, ללא כבודה). ב-10.12.2026 לא היה אפשר לחפש ב-Google Flights באופן אוטומטי, ולכן לא נבדקו מחדש – כדאי לבדוק אותם שוב לפני ההזמנה."
+   "en": "Flight prices are from 9 Nov 2026 (Google Flights, total for 2 adults + 2 children, cheapest fare, bags not included). On 10 Dec 2026 Lufthansa's own site no longer offered the 08:00 outbound via Munich on Sun 15 Aug. The cheapest that day was 08:00 via Frankfurt with an 8h 50m wait, landing 21:50, at $381.68 per adult (about €351); 06:30 via Brussels (Brussels Airlines), landing 14:10, was $418.68 per adult (about €385). Lufthansa shows only a price per adult. Aegean's site turned the search away, so the return could not be re-checked. Look at both again before booking.",
+   "he": "מחירי הטיסות הם מ-9.11.2026 (Google Flights, סה\"כ ל-2 מבוגרים + 2 ילדים, התעריף הזול ביותר, ללא כבודה). ב-10.12.2026 האתר של לופטהנזה כבר לא הציע את טיסת ההלוך של 08:00 דרך מינכן ביום א' 15 באוגוסט. הזולה ביותר באותו יום הייתה 08:00 דרך פרנקפורט עם המתנה של 8:50 שעות ונחיתה ב-21:50, 381.68$ למבוגר (כ-351 €); 06:30 דרך בריסל (בריסל איירליינס), נחיתה ב-14:10, עלתה 418.68$ למבוגר (כ-385 €). לופטהנזה מראה רק מחיר למבוגר. האתר של אגיאן חסם את החיפוש, ולכן החזור לא נבדק מחדש. כדאי לבדוק את שתיהן שוב לפני ההזמנה."
   }
  },
  "date_options": [],

@@ -7,7 +7,9 @@ new Claude session) continues the work. Read this first, then `VERSIONS.md` (his
 > **Update 10 Dec 2026.** Hotels and hotel alternatives were re-priced (snapshot `tools/data/2026-12-10/`) and new
 > versions built: cz v10, hu v5, pl v7, ro v6, si v5, ge v5, de v4 (see `VERSIONS.md`). Flights were **not** re-priced:
 > `www.google.com` is refused by the network policy of the environment used that day (HTTP 403 from the proxy), so
-> section 4.1 and 4.2 are still open and every plan keeps its 19 Nov flight prices (Slovenia 9 Nov). The Expedia
+> section 4.1 and 4.2 are still open. Flights were then checked by hand on the airlines' own sites: four legs got new
+> totals (hu both ways, ro back, ge out); the rest keep their 19 Nov prices (Slovenia 9 Nov) – see `VERSIONS.md` and
+> `tools/data/2026-12-10/airline_prices.json`. The Expedia
 > connector was tried once more (TLV→PRG 21 Aug): it again lacked Smartwings and its cheapest evening flight that fits
 > was about $1,120, so it is still not a substitute. Known issues (a) and (b) are fixed. `verify.js` could not run there
 > (Playwright browsers not installed and downloads disabled); the pages were checked statically instead (inline

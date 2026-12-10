@@ -38,16 +38,16 @@
  "car_km": 344.5,
  "changes": [
   {
-   "en": "What changed in v5: the hotels were re-priced on 10 Dec 2026 on Booking.com (the same ones, free cancellation, air-conditioned): €1,243 → €1,461 (Ramada by Wyndham Tbilisi Old City (night 1) €117 → €161; Ramada by Wyndham Tbilisi Old City (nights 6–9) €454 → €622). The flights are the ones priced on 19 Nov 2026: Google Flights could not be searched automatically on 10 Dec 2026, so their prices could not be re-checked. The estimated total is now about €4,253 (it was €4,035). The plan itself – dates, places and days – is the same.",
-   "he": "מה השתנה בגרסה 5: המלונות תומחרו מחדש ב-10.12.2026 ב-Booking.com (אותם מלונות, ביטול חינם, ממוזגים): 1,243 € ← 1,461 € (Ramada by Wyndham Tbilisi Old City (night 1) 117 € ← 161 €; Ramada by Wyndham Tbilisi Old City (nights 6–9) 454 € ← 622 €). הטיסות הן אלה שתומחרו ב-19.11.2026: ב-10.12.2026 לא היה אפשר לחפש ב-Google Flights באופן אוטומטי, ולכן המחירים שלהן לא נבדקו מחדש. הסכום המשוער הוא עכשיו כ-4,253 € (היה 4,035 €). התוכנית עצמה – תאריכים, מקומות וימים – לא השתנתה."
+   "en": "What changed in v5: the hotels were re-priced on 10 Dec 2026 on Booking.com (the same ones, free cancellation, air-conditioned): €1,243 → €1,461 (Ramada by Wyndham Tbilisi Old City (night 1) €117 → €161; Ramada by Wyndham Tbilisi Old City (nights 6–9) €454 → €622). Flights: the outbound Israir 6H 891 was re-checked on 10 Dec 2026 on Israir's own site and now costs about €908 for the four of you (was €925 on 19 Nov); the return Aegean A3 897 + A3 924 keeps its 19 Nov price (€795), because Aegean's site turned the search away. The estimated total is now about €4,236 (it was €4,035). The plan itself – dates, places and days – is the same.",
+   "he": "מה השתנה בגרסה 5: המלונות תומחרו מחדש ב-10.12.2026 ב-Booking.com (אותם מלונות, ביטול חינם, ממוזגים): 1,243 € ← 1,461 € (Ramada by Wyndham Tbilisi Old City (night 1) 117 € ← 161 €; Ramada by Wyndham Tbilisi Old City (nights 6–9) 454 € ← 622 €). טיסות: ההלוך בישראייר 6H 891 נבדק מחדש ב-10.12.2026 באתר של ישראייר ועולה עכשיו כ-908 € לארבעתכם (היה 925 € ב-19.11); החזור באגיאן A3 897 + A3 924 נשאר במחיר של 19.11 (795 €), כי האתר של אגיאן חסם את החיפוש. הסכום המשוער הוא עכשיו כ-4,236 € (היה 4,035 €). התוכנית עצמה – תאריכים, מקומות וימים – לא השתנתה."
   },
   {
    "en": "Dates Sun 15 – Tue 24 Aug 2027 (evening arrival, late drive to the base) are kept. Hotels were re-priced for every start date 14–22 Aug, but flights could not be priced for other dates, so the dates were not compared again.",
    "he": "התאריכים א' 15 – ג' 24 באוגוסט 2027 (נחיתה בערב, נסיעה מאוחרת לבסיס) נשארים. המלונות תומחרו מחדש לכל תאריך התחלה 14–22 באוגוסט, אבל לא היה אפשר לתמחר טיסות לתאריכים אחרים, ולכן התאריכים לא הושוו מחדש."
   },
   {
-   "en": "Flights (prices of 19 Nov 2026): out Israir Airlines 6H 891 19:40→23:15; back Aegean A3 897 + A3 924 04:35→12:50.",
-   "he": "טיסות (מחירים מ-19.11.2026): הלוך ישראייר 6H 891 19:40←23:15; חזור אגיאן A3 897 + A3 924 04:35←12:50."
+   "en": "Flights (out 10 Dec 2026, back 19 Nov 2026): out Israir Airlines 6H 891 19:40→23:15; back Aegean A3 897 + A3 924 04:35→12:50.",
+   "he": "טיסות (הלוך 10.12.2026, חזור 19.11.2026): הלוך ישראייר 6H 891 19:40←23:15; חזור אגיאן A3 897 + A3 924 04:35←12:50."
   },
   {
    "en": "Hotel prices moved, worth a look: the Ramada in Tbilisi went up (night 1 €117 → €161, the last four nights €454 → €622), and Kindli Boutique Hotel (Booking 9.0, no pool) now costs €130 and €513, €139 less than the Ramada in total (on 19 Nov the gap was €189). I kept the Ramada for its two pools; tell me if you prefer the cheaper hotel.",
@@ -107,7 +107,7 @@
      "stops": 0,
      "via": "",
      "next_day": false,
-     "price_eur": 925,
+     "price_eur": 908,
      "bags_eur": 160,
      "fit": true,
      "default": true
@@ -443,7 +443,7 @@
     "dep": "19:40",
     "arr": "23:15",
     "duration": "2h 35m",
-    "price_eur": 925
+    "price_eur": 908
    },
    {
     "dir": {
@@ -475,7 +475,7 @@
      "en": "Sun 15 Aug",
      "he": "א' 15 באוגוסט"
     },
-    "price_eur": 925,
+    "price_eur": 908,
     "note": {
      "en": "Chosen: the cheapest flight that fits the plan (flight + estimated bags).",
      "he": "נבחרה: הזולה ביותר שמתאימה לתוכנית (טיסה + הערכת כבודה)."
@@ -493,8 +493,8 @@
     },
     "price_eur": 1205,
     "note": {
-     "en": "€280 more; 6 hr with a connection.",
-     "he": "יקרה ב-280 €; 6 שע׳ עם קונקשן."
+     "en": "€297 more; 6 hr with a connection.",
+     "he": "יקרה ב-297 €; 6 שע׳ עם קונקשן."
     },
     "best": false
    },
@@ -509,8 +509,8 @@
     },
     "price_eur": 830,
     "note": {
-     "en": "€95 cheaper; arrives the next day.",
-     "he": "זולה ב-95 €; נוחתת למחרת."
+     "en": "€78 cheaper; arrives the next day.",
+     "he": "זולה ב-78 €; נוחתת למחרת."
     },
     "best": false
    },
@@ -525,8 +525,8 @@
     },
     "price_eur": 985,
     "note": {
-     "en": "€60 more; 8 hr 15 min with a connection; arrives the next day.",
-     "he": "יקרה ב-60 €; 8 שע׳ 15 דק׳ עם קונקשן; נוחתת למחרת."
+     "en": "€77 more; 8 hr 15 min with a connection; arrives the next day.",
+     "he": "יקרה ב-77 €; 8 שע׳ 15 דק׳ עם קונקשן; נוחתת למחרת."
     },
     "best": false
    },
@@ -541,8 +541,8 @@
     },
     "price_eur": 1021,
     "note": {
-     "en": "€96 more; 6 hr 50 min with a connection; arrives the next day.",
-     "he": "יקרה ב-96 €; 6 שע׳ 50 דק׳ עם קונקשן; נוחתת למחרת."
+     "en": "€113 more; 6 hr 50 min with a connection; arrives the next day.",
+     "he": "יקרה ב-113 €; 6 שע׳ 50 דק׳ עם קונקשן; נוחתת למחרת."
     },
     "best": false
    },
@@ -557,8 +557,8 @@
     },
     "price_eur": 1170,
     "note": {
-     "en": "€245 more; arrives the next day.",
-     "he": "יקרה ב-245 €; נוחתת למחרת."
+     "en": "€262 more; arrives the next day.",
+     "he": "יקרה ב-262 €; נוחתת למחרת."
     },
     "best": false
    },
@@ -573,8 +573,8 @@
     },
     "price_eur": 1205,
     "note": {
-     "en": "€280 more; 22 hr with a connection; arrives the next day.",
-     "he": "יקרה ב-280 €; 22 שע׳ עם קונקשן; נוחתת למחרת."
+     "en": "€297 more; 22 hr with a connection; arrives the next day.",
+     "he": "יקרה ב-297 €; 22 שע׳ עם קונקשן; נוחתת למחרת."
     },
     "best": false
    }
@@ -699,8 +699,8 @@
    "he": "כללי הכבודה משתנים לפי תעריף וחברה; ל-2 המזוודות ו-2 הטרולים אני מניח כ-160 € לכיוון (הערכה – לבדוק בתנאי התעריף בזמן ההזמנה). סה\"כ כ-320 €."
   },
   "note": {
-   "en": "Flight prices are from 19 Nov 2026 (Google Flights, total for 2 adults + 2 children, cheapest fare, bags not included). On 10 Dec 2026 Google Flights could not be searched automatically, so they could not be re-checked – look at them again before booking.",
-   "he": "מחירי הטיסות הם מ-19.11.2026 (Google Flights, סה\"כ ל-2 מבוגרים + 2 ילדים, התעריף הזול ביותר, ללא כבודה). ב-10.12.2026 לא היה אפשר לחפש ב-Google Flights באופן אוטומטי, ולכן לא נבדקו מחדש – כדאי לבדוק אותם שוב לפני ההזמנה."
+   "en": "Flight prices are totals for 2 adults + 2 children, cheapest fare, bags not included. Outbound Israir 6H 891: $988 (about €908), re-checked on 10 Dec 2026 on Israir's own site at $247 per person; it was €925 on 19 Nov. Israir 6H 895 at 21:30 was $228 per person (about €838), but it lands at 01:05. Return Aegean A3 897 + A3 924: €795 from 19 Nov 2026, because Aegean's site turned the search away on 10 Dec. Look at them again before booking.",
+   "he": "מחירי הטיסות הם סה\"כ ל-2 מבוגרים + 2 ילדים, התעריף הזול ביותר, ללא כבודה. הלוך ישראייר 6H 891: 988$ (כ-908 €), נבדק מחדש ב-10.12.2026 באתר של ישראייר, 247$ לנוסע; ב-19.11 הוא עלה 925 €. ישראייר 6H 895 ב-21:30 עלתה 228$ לנוסע (כ-838 €), אבל היא נוחתת ב-01:05. חזור אגיאן A3 897 + A3 924: 795 € מ-19.11.2026, כי האתר של אגיאן חסם את החיפוש ב-10.12. כדאי לבדוק אותם שוב לפני ההזמנה."
   }
  },
  "date_options": [],
@@ -4502,7 +4502,7 @@
   "lines": [
    {
     "key": "flights",
-    "eur": 1720,
+    "eur": 1703,
     "status": "live",
     "label": {
      "en": "Flights – Israir Airlines 6H 891 + Aegean A3 897 + A3 924, 4 passengers",
@@ -4600,8 +4600,8 @@
     }
    }
   ],
-  "total_eur": 4252.84,
-  "live_part_eur": 3180.84,
+  "total_eur": 4235.84,
+  "live_part_eur": 3163.84,
   "attractions_local": 835,
   "fuel_km": 372
  }

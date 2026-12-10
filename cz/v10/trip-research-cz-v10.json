@@ -39,8 +39,8 @@
  "car_km": 561.6,
  "changes": [
   {
-   "en": "What changed in v10: the hotels were re-priced on 10 Dec 2026 on Booking.com (the same ones, free cancellation, air-conditioned): €1,440 → €1,463 (The Nova Apart Hotel €756 → €779). The flights are the ones priced on 19 Nov 2026: Google Flights could not be searched automatically on 10 Dec 2026, so their prices could not be re-checked. The estimated total is now about €4,458 (it was €4,435). The plan itself – dates, places and days – is the same.",
-   "he": "מה השתנה בגרסה 10: המלונות תומחרו מחדש ב-10.12.2026 ב-Booking.com (אותם מלונות, ביטול חינם, ממוזגים): 1,440 € ← 1,463 € (The Nova Apart Hotel 756 € ← 779 €). הטיסות הן אלה שתומחרו ב-19.11.2026: ב-10.12.2026 לא היה אפשר לחפש ב-Google Flights באופן אוטומטי, ולכן המחירים שלהן לא נבדקו מחדש. הסכום המשוער הוא עכשיו כ-4,458 € (היה 4,435 €). התוכנית עצמה – תאריכים, מקומות וימים – לא השתנתה."
+   "en": "What changed in v10: the hotels were re-priced on 10 Dec 2026 on Booking.com (the same ones, free cancellation, air-conditioned): €1,440 → €1,463 (The Nova Apart Hotel €756 → €779). The flights are the ones priced on 19 Nov 2026: on 10 Dec 2026 neither Google Flights nor Smartwings' own site could be searched, so their prices could not be re-checked. The estimated total is now about €4,458 (it was €4,435). The plan itself – dates, places and days – is the same.",
+   "he": "מה השתנה בגרסה 10: המלונות תומחרו מחדש ב-10.12.2026 ב-Booking.com (אותם מלונות, ביטול חינם, ממוזגים): 1,440 € ← 1,463 € (The Nova Apart Hotel 756 € ← 779 €). הטיסות הן אלה שתומחרו ב-19.11.2026: ב-10.12.2026 לא היה אפשר לחפש לא ב-Google Flights ולא באתר של סמארטווינגס, ולכן המחירים שלהן לא נבדקו מחדש. הסכום המשוער הוא עכשיו כ-4,458 € (היה 4,435 €). התוכנית עצמה – תאריכים, מקומות וימים – לא השתנתה."
   },
   {
    "en": "Dates Sat 21 – Mon 30 Aug 2027 (evening arrival + airport night) are kept. Hotels were re-priced for every start date 14–22 Aug, but flights could not be priced for other dates, so the dates were not compared again. For the hotels alone, Sun 22 – Tue 31 Aug would be the cheapest start (€1,335, €128 less), but its flights have not been priced, and the return day can change the flight price by more than that.",
@@ -668,8 +668,8 @@
    "he": "כללי הכבודה משתנים לפי תעריף וחברה; ל-2 המזוודות ו-2 הטרולים אני מניח כ-160 € לכיוון (הערכה – לבדוק בתנאי התעריף בזמן ההזמנה). סה\"כ כ-320 €."
   },
   "note": {
-   "en": "Flight prices are from 19 Nov 2026 (Google Flights, total for 2 adults + 2 children, cheapest fare, bags not included). On 10 Dec 2026 Google Flights could not be searched automatically, so they could not be re-checked – look at them again before booking.",
-   "he": "מחירי הטיסות הם מ-19.11.2026 (Google Flights, סה\"כ ל-2 מבוגרים + 2 ילדים, התעריף הזול ביותר, ללא כבודה). ב-10.12.2026 לא היה אפשר לחפש ב-Google Flights באופן אוטומטי, ולכן לא נבדקו מחדש – כדאי לבדוק אותם שוב לפני ההזמנה."
+   "en": "Flight prices are from 19 Nov 2026 (Google Flights, total for 2 adults + 2 children, cheapest fare, bags not included). On 10 Dec 2026 Google Flights could not be searched automatically, and Smartwings' own site stopped the search at a human check, so they could not be re-checked – look at them again before booking.",
+   "he": "מחירי הטיסות הם מ-19.11.2026 (Google Flights, סה\"כ ל-2 מבוגרים + 2 ילדים, התעריף הזול ביותר, ללא כבודה). ב-10.12.2026 לא היה אפשר לחפש ב-Google Flights באופן אוטומטי, והאתר של סמארטווינגס עצר את החיפוש בבדיקת אנושיות, ולכן לא נבדקו מחדש – כדאי לבדוק אותם שוב לפני ההזמנה."
   }
  },
  "date_options": [],

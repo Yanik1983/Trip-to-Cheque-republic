@@ -38,16 +38,16 @@
  "car_km": 446.7,
  "changes": [
   {
-   "en": "What changed in v5: the hotels were re-priced on 10 Dec 2026 on Booking.com (the same ones, free cancellation, air-conditioned): €1,750 → €1,750 – practically unchanged. The flights are the ones priced on 19 Nov 2026: Google Flights could not be searched automatically on 10 Dec 2026, so their prices could not be re-checked. The estimated total is now about €4,584 (it was €4,584). The plan itself – dates, places and days – is the same.",
-   "he": "מה השתנה בגרסה 5: המלונות תומחרו מחדש ב-10.12.2026 ב-Booking.com (אותם מלונות, ביטול חינם, ממוזגים): 1,750 € ← 1,750 € – כמעט בלי שינוי. הטיסות הן אלה שתומחרו ב-19.11.2026: ב-10.12.2026 לא היה אפשר לחפש ב-Google Flights באופן אוטומטי, ולכן המחירים שלהן לא נבדקו מחדש. הסכום המשוער הוא עכשיו כ-4,584 € (היה 4,584 €). התוכנית עצמה – תאריכים, מקומות וימים – לא השתנתה."
+   "en": "What changed in v5: the hotels were re-priced on 10 Dec 2026 on Booking.com (the same ones, free cancellation, air-conditioned): €1,750 → €1,750 – practically unchanged. Flights re-checked on 10 Dec 2026: outbound Wizz Air W6 2306 now €594 (was €600, on Kayak); return Israir 6H 728 now about €1,118 for the four of you on Israir's own site (was €946 on Google Flights on 19 Nov). The estimated total is now about €4,750 (it was €4,584). The plan itself – dates, places and days – is the same.",
+   "he": "מה השתנה בגרסה 5: המלונות תומחרו מחדש ב-10.12.2026 ב-Booking.com (אותם מלונות, ביטול חינם, ממוזגים): 1,750 € ← 1,750 € – כמעט בלי שינוי. הטיסות נבדקו מחדש ב-10.12.2026: הלוך וויז אייר W6 2306 עכשיו 594 € (היה 600 €, ב-Kayak); חזור ישראייר 6H 728 עכשיו כ-1,118 € לארבעתכם באתר של ישראייר (היה 946 € ב-Google Flights ב-19.11). הסכום המשוער הוא עכשיו כ-4,750 € (היה 4,584 €). התוכנית עצמה – תאריכים, מקומות וימים – לא השתנתה."
   },
   {
    "en": "Dates Tue 17 – Thu 26 Aug 2027 (evening arrival + airport night) are kept. Hotels were re-priced for every start date 14–22 Aug, but flights could not be priced for other dates, so the dates were not compared again.",
    "he": "התאריכים ג' 17 – ה' 26 באוגוסט 2027 (נחיתה בערב + לילה בשדה) נשארים. המלונות תומחרו מחדש לכל תאריך התחלה 14–22 באוגוסט, אבל לא היה אפשר לתמחר טיסות לתאריכים אחרים, ולכן התאריכים לא הושוו מחדש."
   },
   {
-   "en": "Flights (prices of 19 Nov 2026): out Wizz Air W6 2306 20:55→23:25; back Israir Airlines 6H 728 11:40→15:50.",
-   "he": "טיסות (מחירים מ-19.11.2026): הלוך וויז אייר W6 2306 20:55←23:25; חזור ישראייר 6H 728 11:40←15:50."
+   "en": "Flights (prices of 10 Dec 2026): out Wizz Air W6 2306 20:55→23:25; back Israir Airlines 6H 728 11:40→15:50.",
+   "he": "טיסות (מחירים מ-10.12.2026): הלוך וויז אייר W6 2306 20:55←23:25; חזור ישראייר 6H 728 11:40←15:50."
   },
   {
    "en": "Same rules as the Czech plan: no border crossings, max 3 hotels, all with free cancellation, lots of kids' attractions, little hiking, short days, no car in the city.",
@@ -87,7 +87,7 @@
      "stops": 0,
      "via": "",
      "next_day": false,
-     "price_eur": 600,
+     "price_eur": 594,
      "bags_eur": 200,
      "fit": true,
      "default": true
@@ -233,7 +233,7 @@
      "stops": 0,
      "via": "",
      "next_day": false,
-     "price_eur": 946,
+     "price_eur": 1118,
      "bags_eur": 160,
      "fit": true,
      "default": true
@@ -375,7 +375,7 @@
     "dep": "20:55",
     "arr": "23:25",
     "duration": "3h 30m",
-    "price_eur": 600
+    "price_eur": 594
    },
    {
     "dir": {
@@ -394,7 +394,7 @@
     "dep": "11:40",
     "arr": "15:50",
     "duration": "3h 10m",
-    "price_eur": 946
+    "price_eur": 1118
    }
   ],
   "evening_outbound_options": [
@@ -407,7 +407,7 @@
      "en": "Tue 17 Aug",
      "he": "ג' 17 באוגוסט"
     },
-    "price_eur": 600,
+    "price_eur": 594,
     "note": {
      "en": "Chosen: the cheapest flight that fits the plan (flight + estimated bags).",
      "he": "נבחרה: הזולה ביותר שמתאימה לתוכנית (טיסה + הערכת כבודה)."
@@ -425,8 +425,8 @@
     },
     "price_eur": 720,
     "note": {
-     "en": "€120 more.",
-     "he": "יקרה ב-120 €."
+     "en": "€126 more.",
+     "he": "יקרה ב-126 €."
     },
     "best": false
    },
@@ -441,8 +441,8 @@
     },
     "price_eur": 858,
     "note": {
-     "en": "€258 more; 5 hr 30 min with a connection.",
-     "he": "יקרה ב-258 €; 5 שע׳ 30 דק׳ עם קונקשן."
+     "en": "€264 more; 5 hr 30 min with a connection.",
+     "he": "יקרה ב-264 €; 5 שע׳ 30 דק׳ עם קונקשן."
     },
     "best": false
    },
@@ -457,8 +457,8 @@
     },
     "price_eur": 1095,
     "note": {
-     "en": "€495 more.",
-     "he": "יקרה ב-495 €."
+     "en": "€501 more.",
+     "he": "יקרה ב-501 €."
     },
     "best": false
    },
@@ -473,8 +473,8 @@
     },
     "price_eur": 720,
     "note": {
-     "en": "€120 more; lands too early for this plan (it is built on an evening arrival).",
-     "he": "יקרה ב-120 €; נוחתת מוקדם מדי לתוכנית (שבנויה על נחיתה בערב)."
+     "en": "€126 more; lands too early for this plan (it is built on an evening arrival).",
+     "he": "יקרה ב-126 €; נוחתת מוקדם מדי לתוכנית (שבנויה על נחיתה בערב)."
     },
     "best": false
    },
@@ -489,8 +489,8 @@
     },
     "price_eur": 978,
     "note": {
-     "en": "€378 more; lands too early for this plan (it is built on an evening arrival).",
-     "he": "יקרה ב-378 €; נוחתת מוקדם מדי לתוכנית (שבנויה על נחיתה בערב)."
+     "en": "€384 more; lands too early for this plan (it is built on an evening arrival).",
+     "he": "יקרה ב-384 €; נוחתת מוקדם מדי לתוכנית (שבנויה על נחיתה בערב)."
     },
     "best": false
    },
@@ -505,8 +505,8 @@
     },
     "price_eur": 990,
     "note": {
-     "en": "€390 more; lands too early for this plan (it is built on an evening arrival).",
-     "he": "יקרה ב-390 €; נוחתת מוקדם מדי לתוכנית (שבנויה על נחיתה בערב)."
+     "en": "€396 more; lands too early for this plan (it is built on an evening arrival).",
+     "he": "יקרה ב-396 €; נוחתת מוקדם מדי לתוכנית (שבנויה על נחיתה בערב)."
     },
     "best": false
    }
@@ -521,7 +521,7 @@
      "en": "Thu 26 Aug",
      "he": "ה' 26 באוגוסט"
     },
-    "price_eur": 946,
+    "price_eur": 1118,
     "note": {
      "en": "Chosen: the cheapest flight that fits the plan (flight + estimated bags).",
      "he": "נבחרה: הזולה ביותר שמתאימה לתוכנית (טיסה + הערכת כבודה)."
@@ -539,8 +539,8 @@
     },
     "price_eur": 1138,
     "note": {
-     "en": "€192 more.",
-     "he": "יקרה ב-192 €."
+     "en": "€20 more.",
+     "he": "יקרה ב-20 €."
     },
     "best": false
    },
@@ -555,8 +555,8 @@
     },
     "price_eur": 1238,
     "note": {
-     "en": "€292 more.",
-     "he": "יקרה ב-292 €."
+     "en": "€120 more.",
+     "he": "יקרה ב-120 €."
     },
     "best": false
    },
@@ -571,8 +571,8 @@
     },
     "price_eur": 1254,
     "note": {
-     "en": "€308 more.",
-     "he": "יקרה ב-308 €."
+     "en": "€136 more.",
+     "he": "יקרה ב-136 €."
     },
     "best": false
    },
@@ -587,8 +587,8 @@
     },
     "price_eur": 1672,
     "note": {
-     "en": "€726 more.",
-     "he": "יקרה ב-726 €."
+     "en": "€554 more.",
+     "he": "יקרה ב-554 €."
     },
     "best": false
    },
@@ -603,8 +603,8 @@
     },
     "price_eur": 1880,
     "note": {
-     "en": "€934 more.",
-     "he": "יקרה ב-934 €."
+     "en": "€762 more.",
+     "he": "יקרה ב-762 €."
     },
     "best": false
    },
@@ -619,8 +619,8 @@
     },
     "price_eur": 870,
     "note": {
-     "en": "€76 cheaper; 6 hr 5 min with a connection; arrives the next day.",
-     "he": "זולה ב-76 €; 6 שע׳ 5 דק׳ עם קונקשן; נוחתת למחרת."
+     "en": "€248 cheaper; 6 hr 5 min with a connection; arrives the next day.",
+     "he": "זולה ב-248 €; 6 שע׳ 5 דק׳ עם קונקשן; נוחתת למחרת."
     },
     "best": false
    }
@@ -631,8 +631,8 @@
    "he": "במחיר של וויז אייר כלול רק תיק קטן מתחת למושב. 2 הטרולים שלכם צריכים WIZZ Priority (כ-10–59 € כל אחד) ו-2 המזוודות מזוודה רשומה של 20 ק\"ג כל אחת (כ-13–87 €), לכל כיוון; באוגוסט המחירים בקצה העליון, אז כ-200 € לכיוון (הערכה). כללי הכבודה משתנים לפי תעריף וחברה; ל-2 המזוודות ו-2 הטרולים אני מניח כ-160 € לכיוון (הערכה – לבדוק בתנאי התעריף בזמן ההזמנה). סה\"כ כ-360 €."
   },
   "note": {
-   "en": "Flight prices are from 19 Nov 2026 (Google Flights, total for 2 adults + 2 children, cheapest fare, bags not included). On 10 Dec 2026 Google Flights could not be searched automatically, so they could not be re-checked – look at them again before booking.",
-   "he": "מחירי הטיסות הם מ-19.11.2026 (Google Flights, סה\"כ ל-2 מבוגרים + 2 ילדים, התעריף הזול ביותר, ללא כבודה). ב-10.12.2026 לא היה אפשר לחפש ב-Google Flights באופן אוטומטי, ולכן לא נבדקו מחדש – כדאי לבדוק אותם שוב לפני ההזמנה."
+   "en": "Flight prices are totals for 2 adults + 2 children, cheapest fare, bags not included. Outbound Wizz Air W6 2306: €594, re-checked on 10 Dec 2026 on Kayak (Wizz Air's own site does not sell August 2027 yet). Return Israir 6H 728: $1,216 (about €1,118), re-checked on 10 Dec 2026 on Israir's own site at $304 per person; it was €946 on Google Flights on 19 Nov. Look at them again before booking.",
+   "he": "מחירי הטיסות הם סה\"כ ל-2 מבוגרים + 2 ילדים, התעריף הזול ביותר, ללא כבודה. הלוך וויז אייר W6 2306: 594 €, נבדק מחדש ב-10.12.2026 ב-Kayak (האתר של וויז אייר עוד לא מוכר את אוגוסט 2027). חזור ישראייר 6H 728: 1,216$ (כ-1,118 €), נבדק מחדש ב-10.12.2026 באתר של ישראייר, 304$ לנוסע; ב-19.11 הוא עלה 946 € ב-Google Flights. כדאי לבדוק אותם שוב לפני ההזמנה."
   }
  },
  "date_options": [],
@@ -3795,7 +3795,7 @@
   "lines": [
    {
     "key": "flights",
-    "eur": 1546,
+    "eur": 1712,
     "status": "live",
     "label": {
      "en": "Flights – Wizz Air W6 2306 + Israir Airlines 6H 728, 4 passengers",
@@ -3893,8 +3893,8 @@
     }
    }
   ],
-  "total_eur": 4584.5,
-  "live_part_eur": 3296.5,
+  "total_eur": 4750.5,
+  "live_part_eur": 3462.5,
   "attractions_local": 174650,
   "fuel_km": 482
  },
@@ -3902,7 +3902,7 @@
   "en": {
    "dir": "ltr",
    "lang": "en",
-   "eyebrow": "Hungary v5 research · hotels checked 10 Dec 2026, flights 19 Nov 2026 · awaiting your approval",
+   "eyebrow": "Hungary v5 research · hotels checked 10 Dec 2026, flights 10 Dec 2026 · awaiting your approval",
    "total": "Estimated total",
    "live_of": "of which {x} live prices",
    "flights": "Flights",
@@ -3962,7 +3962,7 @@
    "checked": "CHECKED",
    "mixed": "MIXED",
    "photo_by": "Photo",
-   "legend": "LIVE = live price (hotels 10 Dec 2026, flights 19 Nov 2026; ratings Oct–Dec 2026) · EST = estimate · CHECKED = official or 2026 ticket price. EUR; 1 € ≈ 363 HUF.",
+   "legend": "LIVE = live price (hotels 10 Dec 2026, flights 10 Dec 2026; ratings Oct–Dec 2026) · EST = estimate · CHECKED = official or 2026 ticket price. EUR; 1 € ≈ 363 HUF.",
    "version": "Version",
    "book": "Book on Booking.com",
    "routes_note": "OSRM (OpenStreetMap) times without traffic; allow 10–20% extra.",
@@ -3995,7 +3995,7 @@
   "he": {
    "dir": "rtl",
    "lang": "he",
-   "eyebrow": "הונגריה גרסה 5 · מלונות נבדקו 10.12.2026, טיסות 19.11.2026 · ממתין לאישורך",
+   "eyebrow": "הונגריה גרסה 5 · מלונות נבדקו 10.12.2026, טיסות 10.12.2026 · ממתין לאישורך",
    "total": "סה\"כ משוער",
    "live_of": "מתוכם {x} מחירים חיים",
    "flights": "טיסות",
@@ -4055,7 +4055,7 @@
    "checked": "נבדק",
    "mixed": "משולב",
    "photo_by": "צילום",
-   "legend": "חי = מחיר חי (מלונות 10.12.2026, טיסות 19.11.2026; דירוגים אוקטובר–דצמבר 2026) · הערכה = הערכה · נבדק = מחיר כרטיס רשמי או מ-2026. אירו; 1 € ≈ 363 פורינט.",
+   "legend": "חי = מחיר חי (מלונות 10.12.2026, טיסות 10.12.2026; דירוגים אוקטובר–דצמבר 2026) · הערכה = הערכה · נבדק = מחיר כרטיס רשמי או מ-2026. אירו; 1 € ≈ 363 פורינט.",
    "version": "גרסה",
    "book": "הזמנה ב-Booking.com",
    "routes_note": "זמני OSRM (OpenStreetMap) בלי פקקים; כדאי להוסיף 10–20%.",

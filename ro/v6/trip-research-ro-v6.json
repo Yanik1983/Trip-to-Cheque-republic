@@ -38,16 +38,16 @@
  "car_km": 461.0,
  "changes": [
   {
-   "en": "What changed in v6: the hotels were re-priced on 10 Dec 2026 on Booking.com (the same ones, free cancellation, air-conditioned): €1,429 → €1,402 (Maison Bucarest Apartments by Olala Homes €648 → €622). The flights are the ones priced on 19 Nov 2026: Google Flights could not be searched automatically on 10 Dec 2026, so their prices could not be re-checked. The estimated total is now about €4,398 (it was €4,424). The plan itself – dates, places and days – is the same.",
-   "he": "מה השתנה בגרסה 6: המלונות תומחרו מחדש ב-10.12.2026 ב-Booking.com (אותם מלונות, ביטול חינם, ממוזגים): 1,429 € ← 1,402 € (Maison Bucarest Apartments by Olala Homes 648 € ← 622 €). הטיסות הן אלה שתומחרו ב-19.11.2026: ב-10.12.2026 לא היה אפשר לחפש ב-Google Flights באופן אוטומטי, ולכן המחירים שלהן לא נבדקו מחדש. הסכום המשוער הוא עכשיו כ-4,398 € (היה 4,424 €). התוכנית עצמה – תאריכים, מקומות וימים – לא השתנתה."
+   "en": "What changed in v6: the hotels were re-priced on 10 Dec 2026 on Booking.com (the same ones, free cancellation, air-conditioned): €1,429 → €1,402 (Maison Bucarest Apartments by Olala Homes €648 → €622). Flights: the return TAROM RO 155 was re-checked on 10 Dec 2026 on TAROM's own site and now costs €1,174 for the four of you (was €798 on 19 Nov); the outbound Wizz Air W4 3254 keeps its 19 Nov price (€720), because Wizz Air does not sell August 2027 yet. The estimated total is now about €4,774 (it was €4,424). The plan itself – dates, places and days – is the same.",
+   "he": "מה השתנה בגרסה 6: המלונות תומחרו מחדש ב-10.12.2026 ב-Booking.com (אותם מלונות, ביטול חינם, ממוזגים): 1,429 € ← 1,402 € (Maison Bucarest Apartments by Olala Homes 648 € ← 622 €). טיסות: החזור בטארום RO 155 נבדק מחדש ב-10.12.2026 באתר של טארום ועולה עכשיו 1,174 € לארבעתכם (היה 798 € ב-19.11); ההלוך בוויז אייר W4 3254 נשאר במחיר של 19.11 (720 €), כי וויז אייר עוד לא מוכרת את אוגוסט 2027. הסכום המשוער הוא עכשיו כ-4,774 € (היה 4,424 €). התוכנית עצמה – תאריכים, מקומות וימים – לא השתנתה."
   },
   {
    "en": "Dates Thu 19 – Sat 28 Aug 2027 (evening arrival, late drive to the base) are kept. Hotels were re-priced for every start date 14–22 Aug, but flights could not be priced for other dates, so the dates were not compared again.",
    "he": "התאריכים ה' 19 – ש' 28 באוגוסט 2027 (נחיתה בערב, נסיעה מאוחרת לבסיס) נשארים. המלונות תומחרו מחדש לכל תאריך התחלה 14–22 באוגוסט, אבל לא היה אפשר לתמחר טיסות לתאריכים אחרים, ולכן התאריכים לא הושוו מחדש."
   },
   {
-   "en": "Flights (prices of 19 Nov 2026): out Wizz Air W4 3254 16:45→19:35; back TAROM RO 155 20:45→23:20.",
-   "he": "טיסות (מחירים מ-19.11.2026): הלוך וויז אייר W4 3254 16:45←19:35; חזור טארום RO 155 20:45←23:20."
+   "en": "Flights (out 19 Nov 2026, back 10 Dec 2026): out Wizz Air W4 3254 16:45→19:35; back TAROM RO 155 20:45→23:20.",
+   "he": "טיסות (הלוך 19.11.2026, חזור 10.12.2026): הלוך וויז אייר W4 3254 16:45←19:35; חזור טארום RO 155 20:45←23:20."
   },
   {
    "en": "Hotel prices moved, worth a look: Maison Bucarest now costs €622 for the four nights (was €648). Bucur Accommodation (aparthotel, Booking 9.0, no kitchen listed) costs €542 for the same nights, €80 less (on 19 Nov the gap was €181); Mercure Bucharest City Center rose to €892 and is no longer cheaper. I kept Maison Bucarest (two bedrooms and a full kitchen); tell me if you want to switch.",
@@ -237,7 +237,7 @@
      "stops": 0,
      "via": "",
      "next_day": false,
-     "price_eur": 798,
+     "price_eur": 1174,
      "bags_eur": 160,
      "fit": true,
      "default": true
@@ -366,7 +366,7 @@
     "dep": "20:45",
     "arr": "23:20",
     "duration": "2h 35m",
-    "price_eur": 798
+    "price_eur": 1174
    }
   ],
   "evening_outbound_options": [
@@ -493,7 +493,7 @@
      "en": "Sat 28 Aug",
      "he": "ש' 28 באוגוסט"
     },
-    "price_eur": 798,
+    "price_eur": 1174,
     "note": {
      "en": "Chosen: the cheapest flight that fits the plan (flight + estimated bags).",
      "he": "נבחרה: הזולה ביותר שמתאימה לתוכנית (טיסה + הערכת כבודה)."
@@ -511,8 +511,8 @@
     },
     "price_eur": 1302,
     "note": {
-     "en": "€504 more; 9 hr 20 min with a connection.",
-     "he": "יקרה ב-504 €; 9 שע׳ 20 דק׳ עם קונקשן."
+     "en": "€128 more; 9 hr 20 min with a connection.",
+     "he": "יקרה ב-128 €; 9 שע׳ 20 דק׳ עם קונקשן."
     },
     "best": false
    },
@@ -527,8 +527,8 @@
     },
     "price_eur": 1302,
     "note": {
-     "en": "€504 more; 9 hr 40 min with a connection.",
-     "he": "יקרה ב-504 €; 9 שע׳ 40 דק׳ עם קונקשן."
+     "en": "€128 more; 9 hr 40 min with a connection.",
+     "he": "יקרה ב-128 €; 9 שע׳ 40 דק׳ עם קונקשן."
     },
     "best": false
    },
@@ -543,8 +543,8 @@
     },
     "price_eur": 1468,
     "note": {
-     "en": "€670 more; 10 hr 40 min with a connection.",
-     "he": "יקרה ב-670 €; 10 שע׳ 40 דק׳ עם קונקשן."
+     "en": "€294 more; 10 hr 40 min with a connection.",
+     "he": "יקרה ב-294 €; 10 שע׳ 40 דק׳ עם קונקשן."
     },
     "best": false
    },
@@ -559,8 +559,8 @@
     },
     "price_eur": 1548,
     "note": {
-     "en": "€750 more.",
-     "he": "יקרה ב-750 €."
+     "en": "€374 more.",
+     "he": "יקרה ב-374 €."
     },
     "best": false
    },
@@ -575,8 +575,8 @@
     },
     "price_eur": 1885,
     "note": {
-     "en": "€1087 more.",
-     "he": "יקרה ב-1087 €."
+     "en": "€711 more.",
+     "he": "יקרה ב-711 €."
     },
     "best": false
    },
@@ -591,8 +591,8 @@
     },
     "price_eur": 783,
     "note": {
-     "en": "€15 cheaper; 11 hr 25 min with a connection; arrives the next day.",
-     "he": "זולה ב-15 €; 11 שע׳ 25 דק׳ עם קונקשן; נוחתת למחרת."
+     "en": "€391 cheaper; 11 hr 25 min with a connection; arrives the next day.",
+     "he": "זולה ב-391 €; 11 שע׳ 25 דק׳ עם קונקשן; נוחתת למחרת."
     },
     "best": false
    }
@@ -603,8 +603,8 @@
    "he": "במחיר של וויז אייר כלול רק תיק קטן מתחת למושב. 2 הטרולים שלכם צריכים WIZZ Priority (כ-10–59 € כל אחד) ו-2 המזוודות מזוודה רשומה של 20 ק\"ג כל אחת (כ-13–87 €), לכל כיוון; באוגוסט המחירים בקצה העליון, אז כ-200 € לכיוון (הערכה). כללי הכבודה משתנים לפי תעריף וחברה; ל-2 המזוודות ו-2 הטרולים אני מניח כ-160 € לכיוון (הערכה – לבדוק בתנאי התעריף בזמן ההזמנה). סה\"כ כ-360 €."
   },
   "note": {
-   "en": "Flight prices are from 19 Nov 2026 (Google Flights, total for 2 adults + 2 children, cheapest fare, bags not included). On 10 Dec 2026 Google Flights could not be searched automatically, so they could not be re-checked – look at them again before booking.",
-   "he": "מחירי הטיסות הם מ-19.11.2026 (Google Flights, סה\"כ ל-2 מבוגרים + 2 ילדים, התעריף הזול ביותר, ללא כבודה). ב-10.12.2026 לא היה אפשר לחפש ב-Google Flights באופן אוטומטי, ולכן לא נבדקו מחדש – כדאי לבדוק אותם שוב לפני ההזמנה."
+   "en": "Flight prices are totals for 2 adults + 2 children, cheapest fare, bags not included. Outbound Wizz Air W4 3254: €720 from 19 Nov 2026 (Wizz Air's own site does not sell August 2027 yet, so it could not be re-checked). Return TAROM RO 155: €1,174, re-checked on 10 Dec 2026 on TAROM's own site; it was €798 on 19 Nov. The same TAROM flight a day earlier, Fri 27 Aug, cost €626, but that would shorten the trip by a night. Look at them again before booking.",
+   "he": "מחירי הטיסות הם סה\"כ ל-2 מבוגרים + 2 ילדים, התעריף הזול ביותר, ללא כבודה. הלוך וויז אייר W4 3254: 720 € מ-19.11.2026 (האתר של וויז אייר עוד לא מוכר את אוגוסט 2027, ולכן לא נבדק מחדש). חזור טארום RO 155: 1,174 €, נבדק מחדש ב-10.12.2026 באתר של טארום; ב-19.11 הוא עלה 798 €. אותה טיסה של טארום יום קודם, ו' 27 באוגוסט, עלתה 626 €, אבל זה מקצר את הטיול בלילה. כדאי לבדוק אותם שוב לפני ההזמנה."
   }
  },
  "date_options": [],
@@ -4255,7 +4255,7 @@
   "lines": [
    {
     "key": "flights",
-    "eur": 1518,
+    "eur": 1894,
     "status": "live",
     "label": {
      "en": "Flights – Wizz Air W4 3254 + TAROM RO 155, 4 passengers",
@@ -4353,8 +4353,8 @@
     }
    }
   ],
-  "total_eur": 4397.5,
-  "live_part_eur": 2920.5,
+  "total_eur": 4773.5,
+  "live_part_eur": 3296.5,
   "attractions_local": 3613,
   "fuel_km": 498
  }
