@@ -1,0 +1,9 @@
+{"cc": "ge", "id": "hotel_tb1", "name": "Iris Hotel", "booking_id": 12140747, "checkin": "2027-08-15", "checkout": "2027-08-16", "nights": 1, "price": 204.63, "score": 9.1, "reviews": 1225, "note": ""}
+{"cc": "ge", "id": "hotel_tb1", "name": "Kindli Boutique Hotel", "booking_id": 3119394, "checkin": "2027-08-15", "checkout": "2027-08-16", "nights": 1, "price": 130.33, "score": 9.0, "reviews": 1001, "note": ""}
+{"cc": "ge", "id": "hotel_tb1", "name": "ibis Styles Tbilisi Center", "booking_id": 2241076, "checkin": "2027-08-15", "checkout": "2027-08-16", "nights": 1, "price": 171.86, "score": 8.8, "reviews": 1470, "note": ""}
+{"cc": "ge", "id": "hotel_bj", "name": "Polifonia Inn Borjomi", "booking_id": 8645920, "checkin": "2027-08-16", "checkout": "2027-08-20", "nights": 4, "price": 497.35, "score": 9.5, "reviews": 1140, "note": ""}
+{"cc": "ge", "id": "hotel_bj", "name": "Borjomi Bridge Hotel", "booking_id": 7390946, "checkin": "2027-08-16", "checkout": "2027-08-20", "nights": 4, "price": 597.89, "score": 9.2, "reviews": 1398, "note": ""}
+{"cc": "ge", "id": "hotel_bj", "name": "Borjomi Palace Health & Spa Center", "booking_id": 589124, "checkin": "2027-08-16", "checkout": "2027-08-20", "nights": 4, "price": 946.34, "score": 8.1, "reviews": 333, "note": ""}
+{"cc": "ge", "id": "hotel_tb2", "name": "Iris Hotel", "booking_id": 12140747, "checkin": "2027-08-20", "checkout": "2027-08-24", "nights": 4, "price": 818.54, "score": 9.1, "reviews": 1225, "note": ""}
+{"cc": "ge", "id": "hotel_tb2", "name": "Kindli Boutique Hotel", "booking_id": 3119394, "checkin": "2027-08-20", "checkout": "2027-08-24", "nights": 4, "price": 513.34, "score": 9.0, "reviews": 1001, "note": ""}
+{"cc": "ge", "id": "hotel_tb2", "name": "ibis Styles Tbilisi Center", "booking_id": 2241076, "checkin": "2027-08-20", "checkout": "2027-08-24", "nights": 4, "price": 687.44, "score": 8.8, "reviews": 1470, "note": ""}

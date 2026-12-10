@@ -25,11 +25,11 @@
  },
  "variant": "eve",
  "version": {
-  "id": "v9",
-  "date": "2026-11-19",
+  "id": "v10",
+  "date": "2026-12-10",
   "label": {
-   "en": "Czechia v9",
-   "he": "צ'כיה גרסה 9"
+   "en": "Czechia v10",
+   "he": "צ'כיה גרסה 10"
   }
  },
  "taxi_days": [
@@ -39,20 +39,20 @@
  "car_km": 561.6,
  "changes": [
   {
-   "en": "What changed in v9: every price was re-checked on 19 Nov 2026 – flights on Google Flights, hotels on Booking.com. Outbound: the same Smartwings QS 1285 18:25→21:35, now €711 (€7 more than on 9 Nov). Return: the TAROM RO 226 + RO 155 of the previous version now costs €1,111 (was €719), so the cheapest flight that fits is now Smartwings QS 1284 12:45→17:35 for €916 – a nonstop. Hotels (the same ones, free cancellation, air-conditioned): €1,425 → €1,440 (The Nova Apart Hotel €741 → €756). The estimated total is now about €4,435 (it was €4,216). The plan itself – dates, places and days – is the same.",
-   "he": "מה השתנה בגרסה 9: כל המחירים נבדקו מחדש ב-19.11.2026 – טיסות ב-Google Flights, מלונות ב-Booking.com. הלוך: אותה טיסה, סמארטווינגס QS 1285 18:25←21:35, עכשיו 711 € (7 € יותר מאשר ב-9.11). חזור: הטיסה מהגרסה הקודמת, טארום RO 226 + RO 155, עולה עכשיו 1,111 € (הייתה 719 €), ולכן הזולה ביותר שמתאימה היא עכשיו סמארטווינגס QS 1284 12:45←17:35 ב-916 € – טיסה ישירה. מלונות (אותם מלונות, ביטול חינם, ממוזגים): 1,425 € ← 1,440 € (The Nova Apart Hotel 741 € ← 756 €). הסכום המשוער הוא עכשיו כ-4,435 € (היה 4,216 €). התוכנית עצמה – תאריכים, מקומות וימים – לא השתנתה."
+   "en": "What changed in v10: the hotels were re-priced on 10 Dec 2026 on Booking.com (the same ones, free cancellation, air-conditioned): €1,440 → €1,463 (The Nova Apart Hotel €756 → €779). The flights are the ones priced on 19 Nov 2026: Google Flights could not be searched automatically on 10 Dec 2026, so their prices could not be re-checked. The estimated total is now about €4,458 (it was €4,435). The plan itself – dates, places and days – is the same.",
+   "he": "מה השתנה בגרסה 10: המלונות תומחרו מחדש ב-10.12.2026 ב-Booking.com (אותם מלונות, ביטול חינם, ממוזגים): 1,440 € ← 1,463 € (The Nova Apart Hotel 756 € ← 779 €). הטיסות הן אלה שתומחרו ב-19.11.2026: ב-10.12.2026 לא היה אפשר לחפש ב-Google Flights באופן אוטומטי, ולכן המחירים שלהן לא נבדקו מחדש. הסכום המשוער הוא עכשיו כ-4,458 € (היה 4,435 €). התוכנית עצמה – תאריכים, מקומות וימים – לא השתנתה."
   },
   {
-   "en": "Dates Sat 21 – Mon 30 Aug 2027 (evening arrival + airport night) are kept: the flights that fit the plan, estimated bags, hotels with free cancellation and the car together ≈ €3,699. Hotels were re-priced for every start date 14–22 Aug, but Google limited automated flight searches on 19 Nov 2026, so flights could be re-priced only for these dates and the date comparison of 9 Nov was not repeated. A morning arrival on the same day would cost €274 more for the flight (Austrian OS 84 + OS 643 06:00→10:25, €985).",
-   "he": "התאריכים ש' 21 – ב' 30 באוגוסט 2027 (נחיתה בערב + לילה בשדה) נשארים: הטיסות שמתאימות לתוכנית, הערכת כבודה, מלונות עם ביטול חינם והרכב יחד כ-3,699 €. המלונות תומחרו מחדש לכל תאריך התחלה 14–22 באוגוסט, אבל גוגל הגבילה חיפושי טיסות אוטומטיים ב-19.11.2026, ולכן טיסות תומחרו רק לתאריכים האלה והשוואת התאריכים מ-9.11 לא חזרה על עצמה. נחיתה בבוקר באותו יום הייתה מייקרת את הטיסה ב-274 € (אוסטריאן OS 84 + OS 643 06:00←10:25, 985 €)."
+   "en": "Dates Sat 21 – Mon 30 Aug 2027 (evening arrival + airport night) are kept. Hotels were re-priced for every start date 14–22 Aug, but flights could not be priced for other dates, so the dates were not compared again. For the hotels alone, Sun 22 – Tue 31 Aug would be the cheapest start (€1,335, €128 less), but its flights have not been priced, and the return day can change the flight price by more than that.",
+   "he": "התאריכים ש' 21 – ב' 30 באוגוסט 2027 (נחיתה בערב + לילה בשדה) נשארים. המלונות תומחרו מחדש לכל תאריך התחלה 14–22 באוגוסט, אבל לא היה אפשר לתמחר טיסות לתאריכים אחרים, ולכן התאריכים לא הושוו מחדש. לפי המלונות בלבד, א' 22 – ג' 31 באוגוסט הוא תאריך ההתחלה הזול ביותר (1,335 €, 128 € פחות), אבל הטיסות שלו לא תומחרו, ויום החזרה יכול לשנות את מחיר הטיסה ביותר מזה."
   },
   {
-   "en": "Cheapest flights at any time of day, as you asked (at most one stop, no overnight connections). Out: Smartwings QS 1285 18:25→21:35; back: Smartwings QS 1284 12:45→17:35.",
-   "he": "הטיסות הזולות בכל שעה, כמו שביקשת (עד עצירה אחת, בלי קונקשן לילי). הלוך: סמארטווינגס QS 1285 18:25←21:35; חזור: סמארטווינגס QS 1284 12:45←17:35."
+   "en": "Flights (prices of 19 Nov 2026): out Smartwings QS 1285 18:25→21:35; back Smartwings QS 1284 12:45→17:35.",
+   "he": "טיסות (מחירים מ-19.11.2026): הלוך סמארטווינגס QS 1285 18:25←21:35; חזור סמארטווינגס QS 1284 12:45←17:35."
   },
   {
-   "en": "Hotel prices moved, worth a look: Louren Apartments in Holešovice (2 bedrooms, Booking 9.2, metro 700 m) now costs €618 for the same four nights, €138 less than The Nova (€756, Booking 9.4, Prague 2). I kept The Nova; tell me if you prefer the cheaper one.",
-   "he": "מחירי המלונות זזו, שווה בדיקה: Louren Apartments בהולשוביצה (2 חדרי שינה, Booking 9.2, מטרו 700 מ') עולה עכשיו 618 € לאותם ארבעה לילות, 138 € פחות מ-The Nova (756 €, Booking 9.4, פראג 2). השארתי את The Nova; כתבו לי אם אתם מעדיפים את הזול יותר."
+   "en": "The hotel question of 19 Nov has changed: Louren Apartments in Holešovice was then €138 cheaper than The Nova, but on 10 Dec 2026 it costs €929 for the same four nights, more than The Nova (€779). The Nova stays.",
+   "he": "שאלת המלון מ-19.11 השתנתה: Louren Apartments בהולשוביצה הייתה אז זולה ב-138 € מ-The Nova, אבל ב-10.12.2026 היא עולה 929 € לאותם ארבעה לילות, יותר מ-The Nova (779 €). The Nova נשארת."
   },
   {
    "en": "Same rules as the Czech plan: no border crossings, max 3 hotels, all with free cancellation, lots of kids' attractions, little hiking, short days, no car in the city.",
@@ -668,37 +668,11 @@
    "he": "כללי הכבודה משתנים לפי תעריף וחברה; ל-2 המזוודות ו-2 הטרולים אני מניח כ-160 € לכיוון (הערכה – לבדוק בתנאי התעריף בזמן ההזמנה). סה\"כ כ-320 €."
   },
   "note": {
-   "en": "Live Google Flights prices found 19 Nov 2026, total for 2 adults + 2 children, cheapest fare, bags not included. The options are the ones on Google's first results page for each date; flights with more than one stop are left out.",
-   "he": "מחירים חיים מ-Google Flights מ-19.11.2026, סה\"כ ל-2 מבוגרים + 2 ילדים, התעריף הזול ביותר, ללא כבודה. האפשרויות הן אלה שמופיעות בעמוד התוצאות הראשון של גוגל לכל תאריך; טיסות עם יותר מעצירה אחת לא נכללו."
+   "en": "Flight prices are from 19 Nov 2026 (Google Flights, total for 2 adults + 2 children, cheapest fare, bags not included). On 10 Dec 2026 Google Flights could not be searched automatically, so they could not be re-checked – look at them again before booking.",
+   "he": "מחירי הטיסות הם מ-19.11.2026 (Google Flights, סה\"כ ל-2 מבוגרים + 2 ילדים, התעריף הזול ביותר, ללא כבודה). ב-10.12.2026 לא היה אפשר לחפש ב-Google Flights באופן אוטומטי, ולכן לא נבדקו מחדש – כדאי לבדוק אותם שוב לפני ההזמנה."
   }
  },
- "date_options": [
-  {
-   "total_eur": 3698.93,
-   "plan": "eve",
-   "start": "2027-08-21",
-   "end": "2027-08-30",
-   "out": {
-    "eur": 711,
-    "bags_eur": 160,
-    "airline": "Smartwings",
-    "flight": "QS 1285",
-    "dep": "18:25",
-    "arr": "21:35"
-   },
-   "back": {
-    "eur": 916,
-    "bags_eur": 160,
-    "airline": "Smartwings",
-    "flight": "QS 1284",
-    "dep": "12:45",
-    "arr": "17:35"
-   },
-   "hotels_eur": 1439.93,
-   "car_eur": 312,
-   "chosen": true
-  }
- ],
+ "date_options": [],
  "airports": {
   "PRG": {
    "name": "Václav Havel Airport Prague",
@@ -807,15 +781,15 @@
    "nights": 1,
    "total_eur": 206.93,
    "booking_score": 8.8,
-   "booking_reviews": 3327,
+   "booking_reviews": 3315,
    "booking_url": "https://www.booking.com/hotel/cz/hoteltranzitpraha.html?checkin=2027-08-21&checkout=2027-08-22&no_rooms=1&group_adults=2&group_children=2&age=5&age=7&selected_currency=EUR",
    "room": {
     "en": "Family room, free cancellation. 24-hour reception, so the late arrival is fine; airport shuttle available (may cost extra) or a short walk. Breakfast not included (about €15 per person). Per Booking.com Q&A an extra bed costs €25 – confirm beds for 4 when booking.",
     "he": "חדר משפחה, ביטול חינם. קבלה 24 שעות, כך שההגעה המאוחרת אינה בעיה; שאטל לשדה (ייתכן בתשלום) או הליכה קצרה. בלי ארוחת בוקר (כ-15 € לאדם). לפי Booking.com מיטה נוספת עולה 25 € – לוודא בהזמנה שיש מיטות ל-4."
    },
    "alt": {
-    "en": "Re-checked 19 Nov 2026 for 21–22 Aug (free cancellation, A/C): Ramada Airport Hotel €218 (Booking 7.7, 3,349 reviews). Courtyard by Marriott Prague Airport €490.47 (Booking 8.8, 3,943 reviews).",
-    "he": "נבדק שוב ב-19.11.2026 ל-21–22 באוגוסט (ביטול חינם, מיזוג): Ramada Airport Hotel ב-218 € (Booking 7.7, 3,349 ביקורות). Courtyard by Marriott Prague Airport ב-490.47 € (Booking 8.8, 3,943 ביקורות)."
+    "en": "Re-checked 10 Dec 2026 for 21–22 Aug (free cancellation, A/C): Ramada Airport Hotel €218 (Booking 7.7, 3,371 reviews). Courtyard by Marriott Prague Airport €462.03 (Booking 8.8, 3,936 reviews).",
+    "he": "נבדק שוב ב-10.12.2026 ל-21–22 באוגוסט (ביטול חינם, מיזוג): Ramada Airport Hotel ב-218 € (Booking 7.7, 3,371 ביקורות). Courtyard by Marriott Prague Airport ב-462.03 € (Booking 8.8, 3,936 ביקורות)."
    },
    "ac": {
     "en": "Yes – the family room is air-conditioned, free of charge (Booking.com, 21 Oct 2026).",
@@ -855,7 +829,7 @@
      "source": "Booking.com",
      "score": 8.8,
      "out_of": 10,
-     "reviews": 3327,
+     "reviews": 3315,
      "url": "https://www.booking.com/hotel/cz/hoteltranzitpraha.html?checkin=2027-08-21&checkout=2027-08-22&no_rooms=1&group_adults=2&group_children=2&age=5&age=7&selected_currency=EUR"
     },
     {
@@ -879,7 +853,7 @@
    "checkout": "2027-08-26",
    "nights": 4,
    "total_eur": 477.0,
-   "booking_score": 9.3,
+   "booking_score": 9.4,
    "booking_reviews": 8,
    "booking_url": "https://www.booking.com/hotel/cz/lipno-na-pohodu.html?checkin=2027-08-22&checkout=2027-08-26&no_rooms=1&group_adults=2&group_children=2&age=5&age=7&selected_currency=EUR",
    "room": {
@@ -891,8 +865,8 @@
     "he": "יש – מיזוג אוויר בדירה (Booking.com, 21.10.2026)."
    },
    "alt": {
-    "en": "Re-checked 19 Nov 2026 for 22–26 Aug (free cancellation, A/C): Molo Lipno apartment by Míra Hejda (beachfront) – not available with free cancellation on these dates (19 Nov 2026). Molo Lipno Residence (24-hour desk, water park) – not available with free cancellation on these dates (19 Nov 2026). Not beachfront: Apartmán PŘÍRODNÍ in Slupečná €522 (Booking 9.1, 21 reviews; A/C listed, about 1.5 km north of the centre by map; A/C not checked in the Q&A).",
-    "he": "נבדק שוב ב-19.11.2026 ל-22–26 באוגוסט (ביטול חינם, מיזוג): דירת Molo Lipno של Míra Hejda (על החוף) – לא זמין עם ביטול חינם בתאריכים האלה (19.11.2026). Molo Lipno Residence (קבלה 24 שעות, פארק מים) – לא זמין עם ביטול חינם בתאריכים האלה (19.11.2026). לא על החוף: Apartmán PŘÍRODNÍ בסלופצ'נה ב-522 € (Booking 9.1, 21 ביקורות; מיזוג מופיע ברשימה, כ-1.5 ק\"מ צפונית למרכז לפי המפה; המיזוג לא נבדק בשאלות ותשובות)."
+    "en": "Re-checked 10 Dec 2026 for 22–26 Aug (free cancellation, A/C): Molo Lipno apartment by Míra Hejda (beachfront) – not available with free cancellation on these dates (10 Dec 2026). Molo Lipno Residence (24-hour desk, water park) – not available with free cancellation on these dates (10 Dec 2026). Not beachfront: Apartmán PŘÍRODNÍ in Slupečná €522 (Booking 9.1, 21 reviews; A/C listed, about 1.5 km north of the centre by map; A/C not checked in the Q&A).",
+    "he": "נבדק שוב ב-10.12.2026 ל-22–26 באוגוסט (ביטול חינם, מיזוג): דירת Molo Lipno של Míra Hejda (על החוף) – לא זמין עם ביטול חינם בתאריכים האלה (10.12.2026). Molo Lipno Residence (קבלה 24 שעות, פארק מים) – לא זמין עם ביטול חינם בתאריכים האלה (10.12.2026). לא על החוף: Apartmán PŘÍRODNÍ בסלופצ'נה ב-522 € (Booking 9.1, 21 ביקורות; מיזוג מופיע ברשימה, כ-1.5 ק\"מ צפונית למרכז לפי המפה; המיזוג לא נבדק בשאלות ותשובות)."
    },
    "google_note": {
     "en": "Google shows only 8 reviews for this apartment.",
@@ -930,7 +904,7 @@
    "ratings": [
     {
      "source": "Booking.com",
-     "score": 9.3,
+     "score": 9.4,
      "out_of": 10,
      "reviews": 8,
      "url": "https://www.booking.com/hotel/cz/lipno-na-pohodu.html?checkin=2027-08-22&checkout=2027-08-26&no_rooms=1&group_adults=2&group_children=2&age=5&age=7&selected_currency=EUR"
@@ -955,9 +929,9 @@
    "checkin": "2027-08-26",
    "checkout": "2027-08-30",
    "nights": 4,
-   "total_eur": 756.0,
+   "total_eur": 779.0,
    "booking_score": 9.4,
-   "booking_reviews": 560,
+   "booking_reviews": 602,
    "booking_url": "https://www.booking.com/hotel/cz/the-nova.html?checkin=2027-08-26&checkout=2027-08-30&no_rooms=1&group_adults=2&group_children=2&age=5&age=7&selected_currency=EUR",
    "room": {
     "en": "One-bedroom apartment with a sofa bed in the living room (sleeps 4), kitchenette, free cancellation. Self check-in; you arrive around midday on Thu 26 Aug from the airport, so ask about an early luggage drop. No breakfast. Departure Mon 30 Aug is at about 09:30 for the 12:45 flight: self check-out (leave the key as instructed).",
@@ -968,8 +942,8 @@
     "he": "יש – המזגן בסלון מקרר את כל הדירה (Booking.com, 21.10.2026)."
    },
    "alt": {
-    "en": "Re-checked 19 Nov 2026 for 26–30 Aug (free cancellation, A/C): MOOo by the Castle, Malá Strana, €772.20 (Booking 9.7, 1,518 reviews). Louren Apartments, Holešovice, €618 (Booking 9.2, 943 reviews; 2 bedrooms, metro 700 m). With a staffed 24-hour desk: Hotel Suite Home Prague €897.60 (Booking 9.0, 1,302 reviews; kitchen, metro 5 min). Louren Apartments is cheaper than The Nova (€756) on these dates; the other two cost more.",
-    "he": "נבדק שוב ב-19.11.2026 ל-26–30 באוגוסט (ביטול חינם, מיזוג): MOOo by the Castle במלה סטרנה ב-772.20 € (Booking 9.7, 1,518 ביקורות). Louren Apartments בהולשוביצה ב-618 € (Booking 9.2, 943 ביקורות; 2 חדרי שינה, מטרו 700 מ'). עם קבלה 24 שעות: Hotel Suite Home Prague ב-897.60 € (Booking 9.0, 1,302 ביקורות; מטבח, מטרו 5 דקות). Louren Apartments זול מ-The Nova (756 €) בתאריכים האלה; שני האחרים יקרים יותר."
+    "en": "Re-checked 10 Dec 2026 for 26–30 Aug (free cancellation, A/C): MOOo by the Castle, Malá Strana, €858.00 (Booking 9.7, 1,508 reviews). Louren Apartments, Holešovice, €928.58 (Booking 9.1, 958 reviews; 2 bedrooms, metro 700 m). With a staffed 24-hour desk: Hotel Suite Home Prague €906.60 (Booking 9.0, 1,268 reviews; kitchen, metro 5 min). All three cost more than The Nova (€779) on these dates.",
+    "he": "נבדק שוב ב-10.12.2026 ל-26–30 באוגוסט (ביטול חינם, מיזוג): MOOo by the Castle במלה סטרנה ב-858.00 € (Booking 9.7, 1,508 ביקורות). Louren Apartments בהולשוביצה ב-928.58 € (Booking 9.1, 958 ביקורות; 2 חדרי שינה, מטרו 700 מ'). עם קבלה 24 שעות: Hotel Suite Home Prague ב-906.60 € (Booking 9.0, 1,268 ביקורות; מטבח, מטרו 5 דקות). שלושתם יקרים מ-The Nova (779 €) בתאריכים האלה."
    },
    "google": {
     "name": "The Nova Apart Hotel",
@@ -999,13 +973,13 @@
      "credit": "Google Maps listing photo"
     }
    ],
-   "price_per_night_eur": 189.0,
+   "price_per_night_eur": 194.75,
    "ratings": [
     {
      "source": "Booking.com",
      "score": 9.4,
      "out_of": 10,
-     "reviews": 560,
+     "reviews": 602,
      "url": "https://www.booking.com/hotel/cz/the-nova.html?checkin=2027-08-26&checkout=2027-08-30&no_rooms=1&group_adults=2&group_children=2&age=5&age=7&selected_currency=EUR"
     },
     {
@@ -4238,7 +4212,7 @@
    },
    {
     "key": "hotels",
-    "eur": 1439.93,
+    "eur": 1462.93,
     "status": "live",
     "label": {
      "en": "Hotels – 3 stays, 9 nights, free cancellation",
@@ -4255,8 +4229,8 @@
     }
    }
   ],
-  "total_eur": 4434.93,
-  "live_part_eur": 3066.93,
+  "total_eur": 4457.93,
+  "live_part_eur": 3089.93,
   "attractions_local": 12699,
   "fuel_km": 607
  },
@@ -4264,7 +4238,7 @@
   "en": {
    "dir": "ltr",
    "lang": "en",
-   "eyebrow": "Czechia v9 research · prices checked 19 Nov 2026 · awaiting your approval",
+   "eyebrow": "Czechia v10 research · hotels checked 10 Dec 2026, flights 19 Nov 2026 · awaiting your approval",
    "total": "Estimated total",
    "live_of": "of which {x} live prices",
    "flights": "Flights",
@@ -4324,13 +4298,13 @@
    "checked": "CHECKED",
    "mixed": "MIXED",
    "photo_by": "Photo",
-   "legend": "LIVE = live price found 19 Nov 2026 (ratings: Oct–Nov 2026) · EST = estimate · CHECKED = official or 2026 ticket price. EUR; 1 € ≈ 24.5 CZK.",
+   "legend": "LIVE = live price (hotels 10 Dec 2026, flights 19 Nov 2026; ratings Oct–Dec 2026) · EST = estimate · CHECKED = official or 2026 ticket price. EUR; 1 € ≈ 24.5 CZK.",
    "version": "Version",
    "book": "Book on Booking.com",
    "routes_note": "OSRM (OpenStreetMap) times without traffic; allow 10–20% extra.",
    "excluded": "Not included: food, souvenirs, insurance, home-airport parking, optional attractions.",
    "next": "Next step",
-   "next_t": "Czechia v9 is in the mobile web app next to the Czech trip (choose it at the top). Tell me what to change and I'll make the next version.",
+   "next_t": "Czechia v10 is in the mobile web app next to the Czech trip (choose it at the top). Tell me what to change and I'll make the next version.",
    "trails": {
     "red": "",
     "blue": "Lipno nad Vltavou",
@@ -4357,7 +4331,7 @@
   "he": {
    "dir": "rtl",
    "lang": "he",
-   "eyebrow": "צ'כיה גרסה 9 · מחירים נבדקו 19.11.2026 · ממתין לאישורך",
+   "eyebrow": "צ'כיה גרסה 10 · מלונות נבדקו 10.12.2026, טיסות 19.11.2026 · ממתין לאישורך",
    "total": "סה\"כ משוער",
    "live_of": "מתוכם {x} מחירים חיים",
    "flights": "טיסות",
@@ -4417,13 +4391,13 @@
    "checked": "נבדק",
    "mixed": "משולב",
    "photo_by": "צילום",
-   "legend": "חי = מחיר חי מ-19.11.2026 (דירוגים: אוקטובר–נובמבר 2026) · הערכה = הערכה · נבדק = מחיר כרטיס רשמי או מ-2026. אירו; 1 € ≈ 24.5 CZK.",
+   "legend": "חי = מחיר חי (מלונות 10.12.2026, טיסות 19.11.2026; דירוגים אוקטובר–דצמבר 2026) · הערכה = הערכה · נבדק = מחיר כרטיס רשמי או מ-2026. אירו; 1 € ≈ 24.5 CZK.",
    "version": "גרסה",
    "book": "הזמנה ב-Booking.com",
    "routes_note": "זמני OSRM (OpenStreetMap) בלי פקקים; כדאי להוסיף 10–20%.",
    "excluded": "לא כלול: אוכל, מזכרות, ביטוח, חניה בנתב\"ג, אטרקציות אופציונליות.",
    "next": "השלב הבא",
-   "next_t": "צ'כיה גרסה 9 נמצאת באפליקציית הטלפון ליד הטיול לצ'כיה (בוחרים למעלה). כתבו לי מה לשנות ואכין את הגרסה הבאה.",
+   "next_t": "צ'כיה גרסה 10 נמצאת באפליקציית הטלפון ליד הטיול לצ'כיה (בוחרים למעלה). כתבו לי מה לשנות ואכין את הגרסה הבאה.",
    "trails": {
     "red": "",
     "blue": "ליפנו",
@@ -4449,8 +4423,8 @@
   }
  },
  "approved": {
-  "version": "cz v9",
-  "approved_on": "2026-11-19",
+  "version": "cz v10",
+  "approved_on": "2026-12-10",
   "by": "traveller"
  },
  "map": {

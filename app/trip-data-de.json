@@ -29,27 +29,27 @@
  },
  "variant": "eve",
  "version": {
-  "id": "v3",
-  "date": "2026-11-19",
+  "id": "v4",
+  "date": "2026-12-10",
   "label": {
-   "en": "Germany – Black Forest v3",
-   "he": "גרמניה – היער השחור גרסה 3"
+   "en": "Germany – Black Forest v4",
+   "he": "גרמניה – היער השחור גרסה 4"
   }
  },
  "taxi_days": [],
  "car_km": 690.2,
  "changes": [
   {
-   "en": "What changed in v3: every price was re-checked on 19 Nov 2026 – flights on Google Flights, hotels on Booking.com. Outbound: the Aegean A3 457 + A3 448 of the previous version (€805) is no longer on Google's first results page, so the cheapest flight that fits is now Aegean A3 459 + A3 448 07:15→19:45 for €818. Return: the same Iberia IB 628 + IB 1873 11:55→23:20, now €796 (€4 less than on 9 Nov). Hotels (the same ones, free cancellation, air-conditioned): €2,057 → €2,057 – practically unchanged. The estimated total is now about €5,706 (it was €5,697). The plan itself – dates, places and days – is the same.",
-   "he": "מה השתנה בגרסה 3: כל המחירים נבדקו מחדש ב-19.11.2026 – טיסות ב-Google Flights, מלונות ב-Booking.com. הלוך: הטיסה מהגרסה הקודמת, אגיאן A3 457 + A3 448 (805 €), כבר לא מופיעה בעמוד התוצאות הראשון של גוגל, ולכן הזולה ביותר שמתאימה היא עכשיו אגיאן A3 459 + A3 448 07:15←19:45 ב-818 €. חזור: אותה טיסה, איבריה IB 628 + IB 1873 11:55←23:20, עכשיו 796 € (4 € פחות מאשר ב-9.11). מלונות (אותם מלונות, ביטול חינם, ממוזגים): 2,057 € ← 2,057 € – כמעט בלי שינוי. הסכום המשוער הוא עכשיו כ-5,706 € (היה 5,697 €). התוכנית עצמה – תאריכים, מקומות וימים – לא השתנתה."
+   "en": "What changed in v4: the hotels were re-priced on 10 Dec 2026 on Booking.com (the same ones, free cancellation, air-conditioned): €2,057 → €2,057 – practically unchanged. The flights are the ones priced on 19 Nov 2026: Google Flights could not be searched automatically on 10 Dec 2026, so their prices could not be re-checked. The estimated total is now about €5,706 (it was €5,706). The plan itself – dates, places and days – is the same.",
+   "he": "מה השתנה בגרסה 4: המלונות תומחרו מחדש ב-10.12.2026 ב-Booking.com (אותם מלונות, ביטול חינם, ממוזגים): 2,057 € ← 2,057 € – כמעט בלי שינוי. הטיסות הן אלה שתומחרו ב-19.11.2026: ב-10.12.2026 לא היה אפשר לחפש ב-Google Flights באופן אוטומטי, ולכן המחירים שלהן לא נבדקו מחדש. הסכום המשוער הוא עכשיו כ-5,706 € (היה 5,706 €). התוכנית עצמה – תאריכים, מקומות וימים – לא השתנתה."
   },
   {
-   "en": "Dates Sun 15 – Tue 24 Aug 2027 (evening arrival, late drive to the base) are kept: the flights that fit the plan, estimated bags, hotels with free cancellation and the car together ≈ €4,719. Hotels were re-priced for every start date 14–22 Aug, but Google limited automated flight searches on 19 Nov 2026, so flights could be re-priced only for these dates and the date comparison of 9 Nov was not repeated. A morning arrival on the same day would cost €71 more for the flight (Iberia IB 1874 + IB 629 05:30→14:00, €889).",
-   "he": "התאריכים א' 15 – ג' 24 באוגוסט 2027 (נחיתה בערב, נסיעה מאוחרת לבסיס) נשארים: הטיסות שמתאימות לתוכנית, הערכת כבודה, מלונות עם ביטול חינם והרכב יחד כ-4,719 €. המלונות תומחרו מחדש לכל תאריך התחלה 14–22 באוגוסט, אבל גוגל הגבילה חיפושי טיסות אוטומטיים ב-19.11.2026, ולכן טיסות תומחרו רק לתאריכים האלה והשוואת התאריכים מ-9.11 לא חזרה על עצמה. נחיתה בבוקר באותו יום הייתה מייקרת את הטיסה ב-71 € (איבריה IB 1874 + IB 629 05:30←14:00, 889 €)."
+   "en": "Dates Sun 15 – Tue 24 Aug 2027 (evening arrival, late drive to the base) are kept. Hotels were re-priced for every start date 14–22 Aug, but flights could not be priced for other dates, so the dates were not compared again.",
+   "he": "התאריכים א' 15 – ג' 24 באוגוסט 2027 (נחיתה בערב, נסיעה מאוחרת לבסיס) נשארים. המלונות תומחרו מחדש לכל תאריך התחלה 14–22 באוגוסט, אבל לא היה אפשר לתמחר טיסות לתאריכים אחרים, ולכן התאריכים לא הושוו מחדש."
   },
   {
-   "en": "Cheapest flights at any time of day, as you asked (at most one stop, no overnight connections). Out: Aegean A3 459 + A3 448 07:15→19:45; back: Iberia IB 628 + IB 1873 11:55→23:20.",
-   "he": "הטיסות הזולות בכל שעה, כמו שביקשת (עד עצירה אחת, בלי קונקשן לילי). הלוך: אגיאן A3 459 + A3 448 07:15←19:45; חזור: איבריה IB 628 + IB 1873 11:55←23:20."
+   "en": "Flights (prices of 19 Nov 2026): out Aegean A3 459 + A3 448 07:15→19:45; back Iberia IB 628 + IB 1873 11:55→23:20.",
+   "he": "טיסות (מחירים מ-19.11.2026): הלוך אגיאן A3 459 + A3 448 07:15←19:45; חזור איבריה IB 628 + IB 1873 11:55←23:20."
   },
   {
    "en": "Same rules as the Czech plan: no border crossings, max 3 hotels, all with free cancellation, lots of kids' attractions, little hiking, short days, no car in the city.",
@@ -713,37 +713,11 @@
    "he": "כללי הכבודה משתנים לפי תעריף וחברה; ל-2 המזוודות ו-2 הטרולים אני מניח כ-160 € לכיוון (הערכה – לבדוק בתנאי התעריף בזמן ההזמנה). סה\"כ כ-320 €."
   },
   "note": {
-   "en": "Live Google Flights prices found 19 Nov 2026, total for 2 adults + 2 children, cheapest fare, bags not included. The options are the ones on Google's first results page for each date; flights with more than one stop are left out.",
-   "he": "מחירים חיים מ-Google Flights מ-19.11.2026, סה\"כ ל-2 מבוגרים + 2 ילדים, התעריף הזול ביותר, ללא כבודה. האפשרויות הן אלה שמופיעות בעמוד התוצאות הראשון של גוגל לכל תאריך; טיסות עם יותר מעצירה אחת לא נכללו."
+   "en": "Flight prices are from 19 Nov 2026 (Google Flights, total for 2 adults + 2 children, cheapest fare, bags not included). On 10 Dec 2026 Google Flights could not be searched automatically, so they could not be re-checked – look at them again before booking.",
+   "he": "מחירי הטיסות הם מ-19.11.2026 (Google Flights, סה\"כ ל-2 מבוגרים + 2 ילדים, התעריף הזול ביותר, ללא כבודה). ב-10.12.2026 לא היה אפשר לחפש ב-Google Flights באופן אוטומטי, ולכן לא נבדקו מחדש – כדאי לבדוק אותם שוב לפני ההזמנה."
   }
  },
- "date_options": [
-  {
-   "total_eur": 4719.35,
-   "plan": "eve",
-   "start": "2027-08-15",
-   "end": "2027-08-24",
-   "out": {
-    "eur": 818,
-    "bags_eur": 160,
-    "airline": "Aegean",
-    "flight": "A3 459 + A3 448",
-    "dep": "07:15",
-    "arr": "19:45"
-   },
-   "back": {
-    "eur": 796,
-    "bags_eur": 160,
-    "airline": "Iberia",
-    "flight": "IB 628 + IB 1873",
-    "dep": "11:55",
-    "arr": "23:20"
-   },
-   "hotels_eur": 2057.35,
-   "car_eur": 728,
-   "chosen": true
-  }
- ],
+ "date_options": [],
  "airports": {
   "ZRH": {
    "name": "Zurich Airport",
@@ -979,8 +953,8 @@
     "he": "מיזוג אוויר מאושר (סינון המתקנים של Booking ושאלות ותשובות על הנכס, 25.10.2026): דירת חדר השינה ל-4 ממוזגת והמיזוג בלי תוספת תשלום."
    },
    "alt": {
-    "en": "Re-checked 19 Nov 2026 for 15–20 Aug (free cancellation, A/C): Ferienhaus Haus Herzog, Titisee-Neustadt (price for 15–20 Aug €2,385; Booking 8.0, 8 reviews; three-bedroom apartment for up to 6 with kitchen, A/C free of charge per Booking Q&A, about 7 km from Lake Titisee). Das Waldhotel – Spa & Wellness Resort, Notschrei pass (Todtnau) (price for 15–20 Aug €1,883.35; Booking 9.1, 40 reviews; family room with balcony for up to 6, A/C free per Booking Q&A, indoor and outdoor pool, playground; no kitchen). Checked and rejected: Schwarzwald-Hotel Kraeutle, Feldberg (price for 15–20 Aug €1,603; Booking 9.3, 636 reviews) – A/C appears in the facility list but Booking Q&A could not confirm it in the apartments.",
-    "he": "נבדק שוב ב-19.11.2026 ל-15–20 באוגוסט (ביטול חינם, מיזוג): Ferienhaus Haus Herzog, טיטיזה-נוישטאדט (מחיר ל-15–20 באוגוסט 2,385 €; Booking 8.0, 8 ביקורות; דירת 3 חדרי שינה עד 6 אנשים עם מטבח, מיזוג חינם לפי שאלות ותשובות ב-Booking, כ-7 ק״מ מאגם טיטיזה). Das Waldhotel – Spa & Wellness Resort, מעבר נוטשריי (טודטנאו) (מחיר ל-15–20 באוגוסט 1,883.35 €; Booking 9.1, 40 ביקורות; חדר משפחה עם מרפסת עד 6, מיזוג חינם לפי שאלות ותשובות, בריכה פנימית וחיצונית, מגרש משחקים; בלי מטבח). נבדק ונפסל: Schwarzwald-Hotel Kraeutle, פלדברג (מחיר ל-15–20 באוגוסט 1,603 €; Booking 9.3, 636 ביקורות) – מיזוג מופיע ברשימת המתקנים, אבל שאלות ותשובות של Booking לא אישרו מיזוג בדירות."
+    "en": "Re-checked 10 Dec 2026 for 15–20 Aug (free cancellation, A/C): Ferienhaus Haus Herzog, Titisee-Neustadt (price for 15–20 Aug €2,167.50; Booking 8.0, 8 reviews; three-bedroom apartment for up to 6 with kitchen, A/C free of charge per Booking Q&A, about 7 km from Lake Titisee). Das Waldhotel – Spa & Wellness Resort, Notschrei pass (Todtnau) (price for 15–20 Aug €1,883.35; Booking 9.0, 45 reviews; family room with balcony for up to 6, A/C free per Booking Q&A, indoor and outdoor pool, playground; no kitchen). Checked and rejected: Schwarzwald-Hotel Kraeutle, Feldberg (price for 15–20 Aug €1,603; Booking 9.4, 632 reviews) – A/C appears in the facility list but Booking Q&A could not confirm it in the apartments.",
+    "he": "נבדק שוב ב-10.12.2026 ל-15–20 באוגוסט (ביטול חינם, מיזוג): Ferienhaus Haus Herzog, טיטיזה-נוישטאדט (מחיר ל-15–20 באוגוסט 2,167.50 €; Booking 8.0, 8 ביקורות; דירת 3 חדרי שינה עד 6 אנשים עם מטבח, מיזוג חינם לפי שאלות ותשובות ב-Booking, כ-7 ק״מ מאגם טיטיזה). Das Waldhotel – Spa & Wellness Resort, מעבר נוטשריי (טודטנאו) (מחיר ל-15–20 באוגוסט 1,883.35 €; Booking 9.0, 45 ביקורות; חדר משפחה עם מרפסת עד 6, מיזוג חינם לפי שאלות ותשובות, בריכה פנימית וחיצונית, מגרש משחקים; בלי מטבח). נבדק ונפסל: Schwarzwald-Hotel Kraeutle, פלדברג (מחיר ל-15–20 באוגוסט 1,603 €; Booking 9.4, 632 ביקורות) – מיזוג מופיע ברשימת המתקנים, אבל שאלות ותשובות של Booking לא אישרו מיזוג בדירות."
    },
    "google_note": {
     "en": "Google: 4.3 from only 5 reviews; Booking.com 8.6 from 5 reviews.",
@@ -1044,8 +1018,8 @@
    "checkout": "2027-08-24",
    "nights": 4,
    "total_eur": 759.6,
-   "booking_score": 8.9,
-   "booking_reviews": 153,
+   "booking_score": 8.7,
+   "booking_reviews": 154,
    "booking_url": "https://www.booking.com/hotel/de/ferienwohnung-busch-rust1.html?checkin=2027-08-20&checkout=2027-08-24&no_rooms=1&group_adults=2&group_children=2&age=5&age=7&selected_currency=EUR",
    "room": {
     "en": "One-bedroom apartment for up to 4 (bedroom + sofa bed) with a kitchenette (stove and fridge), outdoor furniture and free parking; free cancellation. Check-in from 16:00 on Fri 20 Aug (self check-in available). Check-out is by 10:00, but you leave at about 07:30 on Tue 24 Aug: Booking's Q&A says private check-out exists but does not describe a key drop – tell the host in advance and agree where to leave the key. No pool – Rulantica and Europa-Park are next door.",
@@ -1056,8 +1030,8 @@
     "he": "מיזוג אוויר מאושר (סינון המתקנים של Booking ושאלות ותשובות על הנכס, 25.10.2026): דירת חדר השינה ממוזגת והמיזוג חינם; בתמונת חדר השינה בגוגל נראה מזגן תלוי על הקיר."
    },
    "alt": {
-    "en": "Re-checked 19 Nov 2026 for 20–24 Aug (free cancellation, A/C): Casaina, Weisweil €596 (price for 20–24 Aug; Booking 9.5, 231 reviews; one-bedroom for 4, kitchenette, A/C free per Booking Q&A, about 9 km from Europa-Park). Ferienwohnung Paula, Lahr €652 (Booking 9.7, 52 reviews; one-bedroom for 4, full kitchen, A/C free, about 18 km from Europa-Park). AVALON (between Europa-Park and Rulantica), Rust €1,111.60 (Booking 9.1, 1,107 reviews; family room/studio with kitchenette, A/C free, seasonal outdoor pool, about 18 min walk to Europa-Park).",
-    "he": "נבדק שוב ב-19.11.2026 ל-20–24 באוגוסט (ביטול חינם, מיזוג): Casaina, וייסוויל ב-596 € (מחיר ל-20–24 באוגוסט; Booking 9.5, 231 ביקורות; חדר שינה ל-4, מטבחון, מיזוג חינם לפי שאלות ותשובות, כ-9 ק״מ מאירופה-פארק). Ferienwohnung Paula, לאהר ב-652 € (Booking 9.7, 52 ביקורות; חדר שינה ל-4, מטבח מלא, מיזוג חינם, כ-18 ק״מ מאירופה-פארק). AVALON (בין אירופה-פארק לרולנטיקה), רוסט ב-1,111.60 € (Booking 9.1, 1,107 ביקורות; חדר משפחה/סטודיו עם מטבחון, מיזוג חינם, בריכה חיצונית עונתית, כ-18 דקות הליכה לאירופה-פארק)."
+    "en": "Re-checked 10 Dec 2026 for 20–24 Aug (free cancellation, A/C): Casaina, Weisweil €596 (price for 20–24 Aug; Booking 9.5, 229 reviews; one-bedroom for 4, kitchenette, A/C free per Booking Q&A, about 9 km from Europa-Park). Ferienwohnung Paula, Lahr €652 (Booking 9.7, 52 reviews; one-bedroom for 4, full kitchen, A/C free, about 18 km from Europa-Park). AVALON (between Europa-Park and Rulantica), Rust €1,111.60 (Booking 9.1, 1,106 reviews; family room/studio with kitchenette, A/C free, seasonal outdoor pool, about 18 min walk to Europa-Park).",
+    "he": "נבדק שוב ב-10.12.2026 ל-20–24 באוגוסט (ביטול חינם, מיזוג): Casaina, וייסוויל ב-596 € (מחיר ל-20–24 באוגוסט; Booking 9.5, 229 ביקורות; חדר שינה ל-4, מטבחון, מיזוג חינם לפי שאלות ותשובות, כ-9 ק״מ מאירופה-פארק). Ferienwohnung Paula, לאהר ב-652 € (Booking 9.7, 52 ביקורות; חדר שינה ל-4, מטבח מלא, מיזוג חינם, כ-18 ק״מ מאירופה-פארק). AVALON (בין אירופה-פארק לרולנטיקה), רוסט ב-1,111.60 € (Booking 9.1, 1,106 ביקורות; חדר משפחה/סטודיו עם מטבחון, מיזוג חינם, בריכה חיצונית עונתית, כ-18 דקות הליכה לאירופה-פארק)."
    },
    "google_note": {
     "en": "Google: 4.9 from 32 reviews (listed as 'Ferienwohnung Busch'); Booking.com 8.9 from 156 reviews.",
@@ -1095,9 +1069,9 @@
    "ratings": [
     {
      "source": "Booking.com",
-     "score": 8.9,
+     "score": 8.7,
      "out_of": 10,
-     "reviews": 153,
+     "reviews": 154,
      "url": "https://www.booking.com/hotel/de/ferienwohnung-busch-rust1.html?checkin=2027-08-20&checkout=2027-08-24&no_rooms=1&group_adults=2&group_children=2&age=5&age=7&selected_currency=EUR"
     },
     {
@@ -5700,7 +5674,7 @@
   "en": {
    "dir": "ltr",
    "lang": "en",
-   "eyebrow": "Germany – Black Forest v3 research · prices checked 19 Nov 2026 · awaiting your approval",
+   "eyebrow": "Germany – Black Forest v4 research · hotels checked 10 Dec 2026, flights 19 Nov 2026 · awaiting your approval",
    "total": "Estimated total",
    "live_of": "of which {x} live prices",
    "flights": "Flights",
@@ -5760,13 +5734,13 @@
    "checked": "CHECKED",
    "mixed": "MIXED",
    "photo_by": "Photo",
-   "legend": "LIVE = live price found 19 Nov 2026 (ratings: Oct–Nov 2026) · EST = estimate · CHECKED = official or 2026 ticket price. EUR.",
+   "legend": "LIVE = live price (hotels 10 Dec 2026, flights 19 Nov 2026; ratings Oct–Dec 2026) · EST = estimate · CHECKED = official or 2026 ticket price. EUR.",
    "version": "Version",
    "book": "Book on Booking.com",
    "routes_note": "OSRM (OpenStreetMap) times without traffic; allow 10–20% extra.",
    "excluded": "Not included: food, souvenirs, insurance, home-airport parking, optional attractions.",
    "next": "Next step",
-   "next_t": "Germany – Black Forest v3 is in the mobile web app next to the Czech trip (choose it at the top). Tell me what to change and I'll make the next version.",
+   "next_t": "Germany – Black Forest v4 is in the mobile web app next to the Czech trip (choose it at the top). Tell me what to change and I'll make the next version.",
    "trails": {
     "red": "",
     "blue": "Lake Schluchsee",
@@ -5793,7 +5767,7 @@
   "he": {
    "dir": "rtl",
    "lang": "he",
-   "eyebrow": "גרמניה – היער השחור גרסה 3 · מחירים נבדקו 19.11.2026 · ממתין לאישורך",
+   "eyebrow": "גרמניה – היער השחור גרסה 4 · מלונות נבדקו 10.12.2026, טיסות 19.11.2026 · ממתין לאישורך",
    "total": "סה\"כ משוער",
    "live_of": "מתוכם {x} מחירים חיים",
    "flights": "טיסות",
@@ -5853,13 +5827,13 @@
    "checked": "נבדק",
    "mixed": "משולב",
    "photo_by": "צילום",
-   "legend": "חי = מחיר חי מ-19.11.2026 (דירוגים: אוקטובר–נובמבר 2026) · הערכה = הערכה · נבדק = מחיר כרטיס רשמי או מ-2026. אירו.",
+   "legend": "חי = מחיר חי (מלונות 10.12.2026, טיסות 19.11.2026; דירוגים אוקטובר–דצמבר 2026) · הערכה = הערכה · נבדק = מחיר כרטיס רשמי או מ-2026. אירו.",
    "version": "גרסה",
    "book": "הזמנה ב-Booking.com",
    "routes_note": "זמני OSRM (OpenStreetMap) בלי פקקים; כדאי להוסיף 10–20%.",
    "excluded": "לא כלול: אוכל, מזכרות, ביטוח, חניה בנתב\"ג, אטרקציות אופציונליות.",
    "next": "השלב הבא",
-   "next_t": "גרמניה – היער השחור גרסה 3 נמצאת באפליקציית הטלפון ליד הטיול לצ'כיה (בוחרים למעלה). כתבו לי מה לשנות ואכין את הגרסה הבאה.",
+   "next_t": "גרמניה – היער השחור גרסה 4 נמצאת באפליקציית הטלפון ליד הטיול לצ'כיה (בוחרים למעלה). כתבו לי מה לשנות ואכין את הגרסה הבאה.",
    "trails": {
     "red": "",
     "blue": "אגם שלוכזה",
@@ -5885,8 +5859,8 @@
   }
  },
  "approved": {
-  "version": "de v3",
-  "approved_on": "2026-11-19",
+  "version": "de v4",
+  "approved_on": "2026-12-10",
   "by": "traveller"
  },
  "map": {

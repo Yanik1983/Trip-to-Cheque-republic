@@ -2,6 +2,8 @@
 """Apply a fresh price snapshot to a trip: new flights, flight choices, hotel prices, budget, date table and notes.
 
 usage: update.py <snapshot-dir> <checked YYYY-MM-DD> <cc> <new version id> [--start YYYY-MM-DD] [--out file.json]
+                 [--prev-checked YYYY-MM-DD]     date the base prices were checked (default: the base version's date)
+                 [--flights-checked YYYY-MM-DD]  hotels-only update: date the kept flight prices were found (default: the same)
   e.g. update.py tools/data/2026-11-19 2026-11-19 hu v4
 Reads <snapshot-dir>/base/trip-data-<cc>.json (the plan as published before the update) and writes app/trip-data-<cc>.json.
 Optional files in the snapshot folder are applied on top: alt_<cc>.json (re-priced hotel alternatives, {hotel id: {en, he}})
@@ -25,6 +27,12 @@ HE_AIR = dict(AIRLINE_HE, **{"KLM": "KLM", "Iberia": "איבריה", "SKY expres
                              "Air Baltic": "אייר בלטיק", "Turkish Airlines": "טורקיש", "ITA": "ITA", "Eurowings": "יורווינגס",
                              "British Airways": "בריטיש איירווייז", "Air France": "אייר פראנס", "Tap Air Portugal": "TAP", "Arkia": "ארקיע"})
 MAX_CHOICES = 14
+
+
+# legend wording of every version so far: "LIVE = live price/rating found …", "LIVE = live price found …", "LIVE = live price (hotels …)"
+LEGEND_EN = r"LIVE = live price[^·]*·"
+LEGEND_HE = r"חי = מחיר[^·]*·"
+RATINGS = {"en": "Oct–Dec 2026", "he": "אוקטובר–דצמבר 2026"}        # Booking scores re-read with every price update
 
 
 def he_air(name):
@@ -152,9 +160,9 @@ def find(flights, fn):
 def shape_text(D0):
     """The plan shape as the published notes call it, e.g. ('evening arrival + airport night', 'נחיתה בערב + לילה בשדה')."""
     out = {}
-    for L, lead in (("en", "Dates "), ("he", "תאריכים ")):
-        item = next((c[L] for c in D0["changes"] if c[L].startswith(lead)), "")
-        m = re.search(r"\(([^)]*)\):", item)
+    for L, leads in (("en", ("Dates ",)), ("he", ("תאריכים ", "התאריכים "))):
+        item = next((c[L] for c in D0["changes"] if c[L].startswith(leads)), "")
+        m = re.search(r"\(([^)]*)\)", item)              # "(evening arrival + airport night):" or "(…) are kept"
         out[L] = m.group(1) if m else ""
     return out
 
@@ -257,7 +265,7 @@ def flight_lines(D, o, b):
                 p["he"] = f"{he_air(b['airline'])} {b['fn']} ממריאה ב-{b['dep']} ונוחתת בנתב\"ג ב-{b['arr']}."
 
 
-def apply(t, checked, ver, start=None):
+def apply(t, checked, ver, start=None, prev_checked=None):
     """Return (new data, report lines) for trip t (an engine.Trip) with today's prices on the given start date."""
     D0, D = t.D, copy.deepcopy(t.D)
     start = start or t.start0
@@ -332,7 +340,7 @@ def apply(t, checked, ver, start=None):
         "back": {"eur": r["back"]["price"], "bags_eur": engine.bags(r["back"]), "airline": r["back"]["airline"], "flight": r["back"]["fn"], "dep": r["back"]["dep"], "arr": r["back"]["arr"]},
         "hotels_eur": r["hotels"], "car_eur": r["car"], "chosen": r["start"] == start} for r in rows]
 
-    D["changes"] = change_notes(t, D0, D, opt, rows, checked, ver, start)
+    D["changes"] = change_notes(t, D0, D, opt, rows, checked, ver, start, prev_checked or D0["version"]["date"])
 
     # ---- texts that follow from the numbers
     for L in ("en", "he"):
@@ -340,8 +348,8 @@ def apply(t, checked, ver, start=None):
         U["home"] = f"Home: TLV {b['arr']}" if L == "en" else f"בבית: נתב\"ג {b['arr']}"
         U["eyebrow"] = (f"{name['en']} {ver} research · prices checked {c_en} · awaiting your approval" if L == "en"
                         else f"{name['he']} גרסה {n} · מחירים נבדקו {c_he} · ממתין לאישורך")
-        U["legend"] = re.sub(r"LIVE = live price/rating found [^·]*·", f"LIVE = live price found {c_en} (ratings: Oct–Nov 2026) ·", U["legend"]) if L == "en" \
-            else re.sub(r"חי = מחיר/דירוג חי מ-[^·]*·", f"חי = מחיר חי מ-{c_he} (דירוגים: אוקטובר–נובמבר 2026) ·", U["legend"])
+        U["legend"] = re.sub(LEGEND_EN, f"LIVE = live price found {c_en} (ratings: {RATINGS['en']}) ·", U["legend"]) if L == "en" \
+            else re.sub(LEGEND_HE, f"חי = מחיר חי מ-{c_he} (דירוגים: {RATINGS['he']}) ·", U["legend"])
         U["next_t"] = re.sub(r" v\d+ is in the mobile", f" {ver} is in the mobile", U["next_t"]) if L == "en" \
             else re.sub(r" גרסה \d+ נמצאת", f" גרסה {n} נמצאת", U["next_t"])
         U["dates2"] = (f"Dates compared on {c_en} (flights that fit the plan + estimated bags, hotels with free cancellation, car)" if L == "en"
@@ -361,13 +369,13 @@ def apply(t, checked, ver, start=None):
     return D, rep, opt
 
 
-def apply_hotels_only(t, checked, ver):
+def apply_hotels_only(t, checked, ver, flights_checked=None):
     """No flight lists for this trip in the snapshot: refresh the hotels and the budget, keep the published flights and say so."""
     D0, D = t.D, copy.deepcopy(t.D)
     start = t.start0
     end = start + datetime.timedelta(days=engine.NIGHTS)
     name, n = D["country"]["name"], int(ver.lstrip("v"))
-    c, pc = dmy(checked), dmy(D0["version"]["date"])
+    c, pc = dmy(checked), dmy(flights_checked or D0["version"]["date"])      # pc = the date the kept flight prices were found
     D["version"] = {"id": ver, "date": checked, "label": {"en": f"{name['en']} {ver}", "he": f"{name['he']} גרסה {n}"}}
     D["approved"] = {"version": f"{t.cc} {ver}", "approved_on": checked, "by": "traveller"}
     by_id = {h["id"]: h for h in D["hotels"]}
@@ -389,25 +397,28 @@ def apply_hotels_only(t, checked, ver):
     o, b = D["flights"]["chosen"]
     flight_lines(D, dict(o, fn=o["flight"]), dict(b, fn=b["flight"]))
     D["flights"]["note"] = {
-        "en": f"Flight prices are from {pc['en']} (Google Flights, total for 2 adults + 2 children, cheapest fare, bags not included). On {c['en']} Google did not "
-              f"answer automated searches for this route, so they could not be re-checked – look at them again before booking.",
-        "he": f"מחירי הטיסות הם מ-{pc['he']} (Google Flights, סה\"כ ל-2 מבוגרים + 2 ילדים, התעריף הזול ביותר, ללא כבודה). ב-{c['he']} גוגל לא ענתה לחיפושים "
-              f"אוטומטיים בקו הזה, ולכן לא נבדקו מחדש – כדאי לבדוק אותם שוב לפני ההזמנה."}
+        "en": f"Flight prices are from {pc['en']} (Google Flights, total for 2 adults + 2 children, cheapest fare, bags not included). On {c['en']} Google Flights "
+              f"could not be searched automatically, so they could not be re-checked – look at them again before booking.",
+        "he": f"מחירי הטיסות הם מ-{pc['he']} (Google Flights, סה\"כ ל-2 מבוגרים + 2 ילדים, התעריף הזול ביותר, ללא כבודה). ב-{c['he']} לא היה אפשר לחפש "
+              f"ב-Google Flights באופן אוטומטי, ולכן לא נבדקו מחדש – כדאי לבדוק אותם שוב לפני ההזמנה."}
     moved = [(h0, h) for h0, h in zip(D0["hotels"], D["hotels"]) if abs(h["total_eur"] - h0["total_eur"]) >= 15]
     det_en = "; ".join(f"{h['name']} {money(h0['total_eur'])} → {money(h['total_eur'])}" for h0, h in moved)
     det_he = "; ".join(f"{h['name']} {h0['total_eur']:,.0f} € ← {h['total_eur']:,.0f} €" for h0, h in moved)
     sh, sp = shape_text(D0), span(start, end, True)
     tot_old, tot_new = D0["budget"]["total_eur"], D["budget"]["total_eur"]
+    hint = hotel_date_hint(t, start, h_new)
     D["changes"] = [
         {"en": f"What changed in {ver}: the hotels were re-priced on {c['en']} on Booking.com (the same ones, free cancellation, air-conditioned): {money(h_old)} → {money(h_new)}"
-               + (f" ({det_en})." if moved else " – practically unchanged.") + f" The flights are the ones priced on {pc['en']}: Google did not answer automated searches "
-               f"for this route on {c['en']}, so their prices could not be re-checked. The estimated total is now about {money(tot_new)} (it was {money(tot_old)}). "
+               + (f" ({det_en})." if moved else " – practically unchanged.") + f" The flights are the ones priced on {pc['en']}: Google Flights could not be searched "
+               f"automatically on {c['en']}, so their prices could not be re-checked. The estimated total is now about {money(tot_new)} (it was {money(tot_old)}). "
                f"The plan itself – dates, places and days – is the same.",
          "he": f"מה השתנה בגרסה {n}: המלונות תומחרו מחדש ב-{c['he']} ב-Booking.com (אותם מלונות, ביטול חינם, ממוזגים): {h_old:,.0f} € ← {h_new:,.0f} €"
-               + (f" ({det_he})." if moved else " – כמעט בלי שינוי.") + f" הטיסות הן אלה שתומחרו ב-{pc['he']}: גוגל לא ענתה לחיפושים אוטומטיים בקו הזה ב-{c['he']}, "
+               + (f" ({det_he})." if moved else " – כמעט בלי שינוי.") + f" הטיסות הן אלה שתומחרו ב-{pc['he']}: ב-{c['he']} לא היה אפשר לחפש ב-Google Flights באופן אוטומטי, "
                f"ולכן המחירים שלהן לא נבדקו מחדש. הסכום המשוער הוא עכשיו כ-{tot_new:,.0f} € (היה {tot_old:,.0f} €). התוכנית עצמה – תאריכים, מקומות וימים – לא השתנתה."},
-        {"en": f"Dates {sp['en']} ({sh['en']}) are kept. Hotels were re-priced for every start date 14–22 Aug; the date comparison for flights is the one of {pc['en']}.",
-         "he": f"התאריכים {sp['he']} ({sh['he']}) נשארים. המלונות תומחרו מחדש לכל תאריך התחלה 14–22 באוגוסט; השוואת התאריכים לטיסות היא זו מ-{pc['he']}."},
+        {"en": f"Dates {sp['en']} ({sh['en']}) are kept. Hotels were re-priced for every start date 14–22 Aug, but flights could not be priced for other dates, "
+               f"so the dates were not compared again.{hint['en']}",
+         "he": f"התאריכים {sp['he']} ({sh['he']}) נשארים. המלונות תומחרו מחדש לכל תאריך התחלה 14–22 באוגוסט, אבל לא היה אפשר לתמחר טיסות לתאריכים אחרים, "
+               f"ולכן התאריכים לא הושוו מחדש.{hint['he']}"},
         {"en": f"Flights (prices of {pc['en']}): out {o['airline']} {o['flight']} {o['dep']}→{o['arr']}; back {b['airline']} {b['flight']} {b['dep']}→{b['arr']}.",
          "he": f"טיסות (מחירים מ-{pc['he']}): הלוך {he_air(o['airline'])} {o['flight']} {o['dep']}←{o['arr']}; חזור {he_air(b['airline'])} {b['flight']} {b['dep']}←{b['arr']}."},
     ] + [x for x in D0["changes"] if x["en"].startswith("Same rules")]
@@ -415,15 +426,37 @@ def apply_hotels_only(t, checked, ver):
         U = D["ui"][L]
         if L == "en":
             U["eyebrow"] = f"{name['en']} {ver} research · hotels checked {c['en']}, flights {pc['en']} · awaiting your approval"
-            U["legend"] = re.sub(r"LIVE = live price/rating found [^·]*·", f"LIVE = live price (hotels {c['en']}, flights {pc['en']}; ratings Oct–Nov 2026) ·", U["legend"])
+            U["legend"] = re.sub(LEGEND_EN, f"LIVE = live price (hotels {c['en']}, flights {pc['en']}; ratings {RATINGS['en']}) ·", U["legend"])
             U["next_t"] = re.sub(r" v\d+ is in the mobile", f" {ver} is in the mobile", U["next_t"])
         else:
             U["eyebrow"] = f"{name['he']} גרסה {n} · מלונות נבדקו {c['he']}, טיסות {pc['he']} · ממתין לאישורך"
-            U["legend"] = re.sub(r"חי = מחיר/דירוג חי מ-[^·]*·", f"חי = מחיר חי (מלונות {c['he']}, טיסות {pc['he']}; דירוגים אוקטובר–נובמבר 2026) ·", U["legend"])
+            U["legend"] = re.sub(LEGEND_HE, f"חי = מחיר חי (מלונות {c['he']}, טיסות {pc['he']}; דירוגים {RATINGS['he']}) ·", U["legend"])
             U["next_t"] = re.sub(r" גרסה \d+ נמצאת", f" גרסה {n} נמצאת", U["next_t"])
     return D, [f"{t.cc} {ver}: {start} → {end}  (HOTELS ONLY – no flight lists in the snapshot)"] + \
         [f"  hotel {h['name'][:40]:40} €{h0['total_eur']:.2f} → €{h['total_eur']:.2f}" for h0, h in zip(D0["hotels"], D["hotels"])] + \
         [f"  total €{tot_old:.2f} → €{tot_new:.2f}"], None
+
+
+def hotel_date_hint(t, start, h_now, min_saving=50):
+    """One sentence on the start date that is cheapest for the hotels alone, when it saves at least min_saving EUR."""
+    best = None
+    for n in engine.START_DAYS:
+        s = engine.day(n)
+        st = t.stays(s)
+        if s == start or any(x[3] is None or x[3]["price"] is None for x in st):
+            continue
+        tot = round(sum(x[3]["price"] for x in st), 2)
+        if best is None or tot < best[1]:
+            best = (s, tot)
+    if not best or h_now - best[1] < min_saving:
+        return {"en": "", "he": ""}
+    s, tot = best
+    sp = span(s, s + datetime.timedelta(days=engine.NIGHTS))
+    d = h_now - tot
+    return {"en": f" For the hotels alone, {sp['en']} would be the cheapest start ({money(tot)}, {money(d)} less), but its flights have not been priced, "
+                  f"and the return day can change the flight price by more than that.",
+            "he": f" לפי המלונות בלבד, {sp['he']} הוא תאריך ההתחלה הזול ביותר ({tot:,.0f} €, {d:,.0f} € פחות), אבל הטיסות שלו לא תומחרו, "
+                  f"ויום החזרה יכול לשנות את מחיר הטיסה ביותר מזה."}
 
 
 def time_mentions(D0, D):
@@ -484,10 +517,11 @@ def main(argv):
     start = datetime.date.fromisoformat(argv[argv.index("--start") + 1]) if "--start" in argv else None
     out = argv[argv.index("--out") + 1] if "--out" in argv else os.path.join(engine.ROOT, "app", f"trip-data-{cc}.json")
     t = engine.Trip(cc, snapdir)
+    opt = lambda k: argv[argv.index(k) + 1] if k in argv else None
     if all(t.lists(start or t.start0)):
-        D, rep, _ = apply(t, checked, ver, start)
+        D, rep, _ = apply(t, checked, ver, start, opt("--prev-checked"))
     else:
-        D, rep, _ = apply_hotels_only(t, checked, ver)
+        D, rep, _ = apply_hotels_only(t, checked, ver, opt("--flights-checked"))
     for name in (f"alt_{cc}.json", f"patch_{cc}.json"):                 # re-priced hotel alternatives, hand-written texts
         f = os.path.join(snapdir, name)
         if os.path.exists(f):

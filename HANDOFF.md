@@ -4,6 +4,16 @@ State on **25 Nov 2026**, branch `ccr-7acfb66a-ovk7zf`, commit `32391d1` plus th
 new Claude session) continues the work. Read this first, then `VERSIONS.md` (history of every version) and
 `tools/README.md` (how the pages are produced).
 
+> **Update 10 Dec 2026.** Hotels and hotel alternatives were re-priced (snapshot `tools/data/2026-12-10/`) and new
+> versions built: cz v10, hu v5, pl v7, ro v6, si v5, ge v5, de v4 (see `VERSIONS.md`). Flights were **not** re-priced:
+> `www.google.com` is refused by the network policy of the environment used that day (HTTP 403 from the proxy), so
+> section 4.1 and 4.2 are still open and every plan keeps its 19 Nov flight prices (Slovenia 9 Nov). The Expedia
+> connector was tried once more (TLV→PRG 21 Aug): it again lacked Smartwings and its cheapest evening flight that fits
+> was about $1,120, so it is still not a substitute. Known issues (a) and (b) are fixed. `verify.js` could not run there
+> (Playwright browsers not installed and downloads disabled); the pages were checked statically instead (inline
+> scripts parse, every local link and photo exists, totals shown, app totals and links updated). Sections 3 and 4.3
+> below describe the state of 25 Nov; the current prices are in the data files and `VERSIONS.md`.
+
 ---
 
 ## 1. What this project is

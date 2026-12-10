@@ -25,11 +25,11 @@
  },
  "variant": "eve",
  "version": {
-  "id": "v4",
-  "date": "2026-11-19",
+  "id": "v5",
+  "date": "2026-12-10",
   "label": {
-   "en": "Slovenia v4",
-   "he": "סלובניה גרסה 4"
+   "en": "Slovenia v5",
+   "he": "סלובניה גרסה 5"
   }
  },
  "taxi_days": [
@@ -38,20 +38,20 @@
  "car_km": 367.6,
  "changes": [
   {
-   "en": "What changed in v4: the hotels were re-priced on 19 Nov 2026 on Booking.com (the same ones, free cancellation, air-conditioned): €1,609 → €1,739 (Apartment Muznik €900 → €1,030). The flights are the ones priced on 9 Nov 2026: Google did not answer automated searches for this route on 19 Nov 2026, so their prices could not be re-checked. The estimated total is now about €5,286 (it was €5,156). The plan itself – dates, places and days – is the same.",
-   "he": "מה השתנה בגרסה 4: המלונות תומחרו מחדש ב-19.11.2026 ב-Booking.com (אותם מלונות, ביטול חינם, ממוזגים): 1,609 € ← 1,739 € (Apartment Muznik 900 € ← 1,030 €). הטיסות הן אלה שתומחרו ב-9.11.2026: גוגל לא ענתה לחיפושים אוטומטיים בקו הזה ב-19.11.2026, ולכן המחירים שלהן לא נבדקו מחדש. הסכום המשוער הוא עכשיו כ-5,286 € (היה 5,156 €). התוכנית עצמה – תאריכים, מקומות וימים – לא השתנתה."
+   "en": "What changed in v5: the hotels were re-priced on 10 Dec 2026 on Booking.com (the same ones, free cancellation, air-conditioned): €1,739 → €1,991 (Absolutum Apartments €709 → €961). The flights are the ones priced on 9 Nov 2026: Google Flights could not be searched automatically on 10 Dec 2026, so their prices could not be re-checked. The estimated total is now about €5,538 (it was €5,286). The plan itself – dates, places and days – is the same.",
+   "he": "מה השתנה בגרסה 5: המלונות תומחרו מחדש ב-10.12.2026 ב-Booking.com (אותם מלונות, ביטול חינם, ממוזגים): 1,739 € ← 1,991 € (Absolutum Apartments 709 € ← 961 €). הטיסות הן אלה שתומחרו ב-9.11.2026: ב-10.12.2026 לא היה אפשר לחפש ב-Google Flights באופן אוטומטי, ולכן המחירים שלהן לא נבדקו מחדש. הסכום המשוער הוא עכשיו כ-5,538 € (היה 5,286 €). התוכנית עצמה – תאריכים, מקומות וימים – לא השתנתה."
   },
   {
-   "en": "Dates Sun 15 – Tue 24 Aug 2027 (evening arrival, late drive to the base) are kept. Hotels were re-priced for every start date 14–22 Aug; the date comparison for flights is the one of 9 Nov 2026.",
-   "he": "התאריכים א' 15 – ג' 24 באוגוסט 2027 (נחיתה בערב, נסיעה מאוחרת לבסיס) נשארים. המלונות תומחרו מחדש לכל תאריך התחלה 14–22 באוגוסט; השוואת התאריכים לטיסות היא זו מ-9.11.2026."
+   "en": "Dates Sun 15 – Tue 24 Aug 2027 (evening arrival, late drive to the base) are kept. Hotels were re-priced for every start date 14–22 Aug, but flights could not be priced for other dates, so the dates were not compared again. For the hotels alone, Sun 22 – Tue 31 Aug would be the cheapest start (€1,861, €130 less), but its flights have not been priced, and the return day can change the flight price by more than that.",
+   "he": "התאריכים א' 15 – ג' 24 באוגוסט 2027 (נחיתה בערב, נסיעה מאוחרת לבסיס) נשארים. המלונות תומחרו מחדש לכל תאריך התחלה 14–22 באוגוסט, אבל לא היה אפשר לתמחר טיסות לתאריכים אחרים, ולכן התאריכים לא הושוו מחדש. לפי המלונות בלבד, א' 22 – ג' 31 באוגוסט הוא תאריך ההתחלה הזול ביותר (1,861 €, 130 € פחות), אבל הטיסות שלו לא תומחרו, ויום החזרה יכול לשנות את מחיר הטיסה ביותר מזה."
   },
   {
    "en": "Flights (prices of 9 Nov 2026): out Lufthansa LH 695 + LH 1462 08:00→21:50; back Aegean A3 791 + A3 926 09:20→19:00.",
    "he": "טיסות (מחירים מ-9.11.2026): הלוך לופטהנזה LH 695 + LH 1462 08:00←21:50; חזור אגיאן A3 791 + A3 926 09:20←19:00."
   },
   {
-   "en": "Hotel prices moved, worth a look: Apartment Muznik in Bled rose from €900 to €1,030 for 15–20 Aug. Two ways to get that back: start one day later (from Mon 16 Aug the same five nights still cost €900 – but I could not re-price the flights for that date today), or take Apartmaji Sparakel (Booking 8.9, air-conditioned, 1.1 km from the lake) for €889 on the current dates. I kept the plan as it is; tell me which you prefer.",
-   "he": "מחירי המלונות זזו, שווה בדיקה: Apartment Muznik בבלד התייקרה מ-900 € ל-1,030 € ל-15–20 באוגוסט. שתי דרכים לחסוך את זה: להתחיל יום אחד מאוחר יותר (מיום ב' 16 באוגוסט אותם חמישה לילות עדיין עולים 900 € – אבל היום לא הצלחתי לתמחר טיסות לתאריך הזה), או לקחת את Apartmaji Sparakel (Booking 8.9, ממוזג, 1.1 ק\"מ מהאגם) ב-889 € בתאריכים הנוכחיים. השארתי את התוכנית כמו שהיא; כתבו לי מה אתם מעדיפים."
+   "en": "Hotel prices, worth a look: Apartment Muznik in Bled still costs €1,030 for 15–20 Aug, and starting one day later no longer helps (on 10 Dec 2026 the same five nights cost €1,030 from 16 Aug too). Apartmaji Sparakel (Booking 8.9, air-conditioned, 1.1 km from the lake) costs €889 on the current dates, €141 less. Absolutum Apartments in Ljubljana rose from €709 to €961. I kept the plan as it is; tell me which you prefer.",
+   "he": "מחירי המלונות, שווה בדיקה: Apartment Muznik בבלד עדיין עולה 1,030 € ל-15–20 באוגוסט, והתחלה יום אחד מאוחר יותר כבר לא עוזרת (ב-10.12.2026 אותם חמישה לילות עולים 1,030 € גם מ-16 באוגוסט). Apartmaji Sparakel (Booking 8.9, ממוזג, 1.1 ק\"מ מהאגם) עולה 889 € בתאריכים הנוכחיים, 141 € פחות. Absolutum Apartments בלובליאנה התייקרה מ-709 € ל-961 €. השארתי את התוכנית כמו שהיא; כתבו לי מה אתם מעדיפים."
   },
   {
    "en": "Same rules as the Czech plan: no border crossings, max 3 hotels, all with free cancellation, lots of kids' attractions, little hiking, short days, no car in the city.",
@@ -699,8 +699,8 @@
    "he": "כללי הכבודה משתנים לפי תעריף וחברה; ל-2 המזוודות ו-2 הטרולים אני מניח כ-160 € לכיוון (הערכה – לבדוק בתנאי התעריף בזמן ההזמנה). סה\"כ כ-320 €."
   },
   "note": {
-   "en": "Flight prices are from 9 Nov 2026 (Google Flights, total for 2 adults + 2 children, cheapest fare, bags not included). On 19 Nov 2026 Google did not answer automated searches for this route, so they could not be re-checked – look at them again before booking.",
-   "he": "מחירי הטיסות הם מ-9.11.2026 (Google Flights, סה\"כ ל-2 מבוגרים + 2 ילדים, התעריף הזול ביותר, ללא כבודה). ב-19.11.2026 גוגל לא ענתה לחיפושים אוטומטיים בקו הזה, ולכן לא נבדקו מחדש – כדאי לבדוק אותם שוב לפני ההזמנה."
+   "en": "Flight prices are from 9 Nov 2026 (Google Flights, total for 2 adults + 2 children, cheapest fare, bags not included). On 10 Dec 2026 Google Flights could not be searched automatically, so they could not be re-checked – look at them again before booking.",
+   "he": "מחירי הטיסות הם מ-9.11.2026 (Google Flights, סה\"כ ל-2 מבוגרים + 2 ילדים, התעריף הזול ביותר, ללא כבודה). ב-10.12.2026 לא היה אפשר לחפש ב-Google Flights באופן אוטומטי, ולכן לא נבדקו מחדש – כדאי לבדוק אותם שוב לפני ההזמנה."
   }
  },
  "date_options": [],
@@ -880,7 +880,7 @@
    "nights": 5,
    "total_eur": 1030.0,
    "booking_score": 8.9,
-   "booking_reviews": 658,
+   "booking_reviews": 652,
    "booking_url": "https://www.booking.com/hotel/si/apartment-muznik.html?checkin=2027-08-15&checkout=2027-08-20&no_rooms=1&group_adults=2&group_children=2&age=5&age=7&selected_currency=EUR",
    "room": {
     "en": "Apartment for up to 5 with a fully equipped kitchen, free parking, terrace/garden and BBQ; free cancellation. Check-in from 15:00 (check-out until 10:00), private (key) check-in with no reception. You land at 21:50 and arrive after about 23:00: Booking's Q&A says to tell the property your arrival time in advance and to ask about any late-arrival fee, but it does not say whether a key box or code is used – get the late self check-in instructions in writing before you fly. No pool: the lake is the pool (swimming spots 300 m away).",
@@ -891,8 +891,8 @@
     "he": "מיזוג אוויר מאושר (רשימת המתקנים של Booking ושאלות ותשובות על הנכס, 21.10.2026): הדירה ממוזגת והמיזוג חינם. בתמונת החדר נראית יחידה תלויה על הקיר."
    },
    "alt": {
-    "en": "Re-checked 19 Nov 2026 for 15–20 Aug (free cancellation, A/C): Apartmaji Sparakel €889.13 (Booking 8.9, 108 reviews; A/C free, kitchenette, sleeps 4, 1.1 km from the lake). ININ Apartments and Pr Anzl (the earlier alternatives) are not available with free cancellation on these dates (19 Nov 2026).",
-    "he": "נבדק שוב ב-19.11.2026 ל-15–20 באוגוסט (ביטול חינם, מיזוג): Apartmaji Sparakel ב-889.13 € (Booking 8.9, 108 ביקורות; מיזוג חינם, מטבחון, 4 אנשים, 1.1 ק\"מ מהאגם). ININ Apartments ו-Pr Anzl (החלופות הקודמות) לא זמינים עם ביטול חינם בתאריכים האלה (19.11.2026)."
+    "en": "Re-checked 10 Dec 2026 for 15–20 Aug (free cancellation, A/C): Apartmaji Sparakel €889.13 (Booking 8.9, 108 reviews; A/C free, kitchenette, sleeps 4, 1.1 km from the lake). ININ Apartments (an earlier alternative) is not available with free cancellation on these dates (10 Dec 2026). Pr Anzl (an earlier alternative) is available again with free cancellation: €1,839.13 (Booking 9.6, 1,043 reviews).",
+    "he": "נבדק שוב ב-10.12.2026 ל-15–20 באוגוסט (ביטול חינם, מיזוג): Apartmaji Sparakel ב-889.13 € (Booking 8.9, 108 ביקורות; מיזוג חינם, מטבחון, 4 אנשים, 1.1 ק\"מ מהאגם). ININ Apartments (חלופה קודמת) לא זמין עם ביטול חינם בתאריכים האלה (10.12.2026). Pr Anzl (חלופה קודמת) זמין שוב עם ביטול חינם: 1,839.13 € (Booking 9.6, 1,043 ביקורות)."
    },
    "google_note": {
     "en": "Google: 4.9 from 45 reviews; Booking.com 8.9 from 665 reviews.",
@@ -932,7 +932,7 @@
      "source": "Booking.com",
      "score": 8.9,
      "out_of": 10,
-     "reviews": 658,
+     "reviews": 652,
      "url": "https://www.booking.com/hotel/si/apartment-muznik.html?checkin=2027-08-15&checkout=2027-08-20&no_rooms=1&group_adults=2&group_children=2&age=5&age=7&selected_currency=EUR"
     },
     {
@@ -955,9 +955,9 @@
    "checkin": "2027-08-20",
    "checkout": "2027-08-24",
    "nights": 4,
-   "total_eur": 709.3,
+   "total_eur": 961.3,
    "booking_score": 8.9,
-   "booking_reviews": 133,
+   "booking_reviews": 130,
    "booking_url": "https://www.booking.com/hotel/si/absolutum-apartments.html?checkin=2027-08-20&checkout=2027-08-24&no_rooms=1&group_adults=2&group_children=2&age=5&age=7&selected_currency=EUR",
    "room": {
     "en": "Family apartment with one bedroom, sleeps up to 4, with a kitchenette and a garden; free cancellation. Check-in from 15:00, check-out until 11:00; you arrive around 13:00 from the airport on Fri 20 Aug, so ask the host for early check-in or bag storage. Lift not listed. Parking is not needed (no car in the city). Departure Tue 24 Aug is at about 06:15 for the 09:20 flight: agree a self check-out (leave the key as instructed).",
@@ -968,8 +968,8 @@
     "he": "מיזוג אוויר מאושר (רשימת המתקנים של Booking ושאלות ותשובות על הנכס, 21.10.2026): הדירה המשפחתית ממוזגת והמיזוג כלול בלי תוספת תשלום."
    },
    "alt": {
-    "en": "Re-checked 19 Nov 2026 for 20–24 Aug (free cancellation, A/C): MCS Metro Residence (two-bedroom for 6, kitchen, A/C, 5 min walk from the centre, check-in 16:00) – not available with free cancellation on these dates (19 Nov 2026). Apartment Center II – Kersnikova €690.30 (Booking 8.9, 43 reviews; one bedroom for 4, kitchen, A/C free, under 1 km from the Old Town). Barbo Palace Apartments €1,043.30 (Booking 9.2, 1,315 reviews; two-bedroom, kitchenette, A/C in all apartments, 5 min walk to the sights).",
-    "he": "נבדק שוב ב-19.11.2026 ל-20–24 באוגוסט (ביטול חינם, מיזוג): MCS Metro Residence (2 חדרי שינה ל-6, מטבח, מיזוג, 5 דקות הליכה מהמרכז, צ'ק-אין 16:00) – לא זמין עם ביטול חינם בתאריכים האלה (19.11.2026). Apartment Center II – Kersnikova ב-690.30 € (Booking 8.9, 43 ביקורות; חדר שינה ל-4, מטבח, מיזוג חינם, פחות מ-1 ק\"מ מהעיר העתיקה). Barbo Palace Apartments ב-1,043.30 € (Booking 9.2, 1,315 ביקורות; 2 חדרי שינה, מטבחון, מיזוג בכל הדירות, 5 דקות הליכה לאתרים)."
+    "en": "Re-checked 10 Dec 2026 for 20–24 Aug (free cancellation, A/C): MCS Metro Residence (two-bedroom for 6, kitchen, A/C, 5 min walk from the centre, check-in 16:00) – not available with free cancellation on these dates (10 Dec 2026). Apartment Center II – Kersnikova €690.30 (Booking 8.9, 43 reviews; one bedroom for 4, kitchen, A/C free, under 1 km from the Old Town). Barbo Palace Apartments €1,043.30 (Booking 9.2, 1,319 reviews; two-bedroom, kitchenette, A/C in all apartments, 5 min walk to the sights).",
+    "he": "נבדק שוב ב-10.12.2026 ל-20–24 באוגוסט (ביטול חינם, מיזוג): MCS Metro Residence (2 חדרי שינה ל-6, מטבח, מיזוג, 5 דקות הליכה מהמרכז, צ'ק-אין 16:00) – לא זמין עם ביטול חינם בתאריכים האלה (10.12.2026). Apartment Center II – Kersnikova ב-690.30 € (Booking 8.9, 43 ביקורות; חדר שינה ל-4, מטבח, מיזוג חינם, פחות מ-1 ק\"מ מהעיר העתיקה). Barbo Palace Apartments ב-1,043.30 € (Booking 9.2, 1,319 ביקורות; 2 חדרי שינה, מטבחון, מיזוג בכל הדירות, 5 דקות הליכה לאתרים)."
    },
    "google_note": {
     "en": "Google: 4.9 from only 10 reviews; Booking.com 9.0 from 140 reviews.",
@@ -1003,13 +1003,13 @@
      "credit": "Google Maps listing photo"
     }
    ],
-   "price_per_night_eur": 177.32,
+   "price_per_night_eur": 240.32,
    "ratings": [
     {
      "source": "Booking.com",
      "score": 8.9,
      "out_of": 10,
-     "reviews": 133,
+     "reviews": 130,
      "url": "https://www.booking.com/hotel/si/absolutum-apartments.html?checkin=2027-08-20&checkout=2027-08-24&no_rooms=1&group_adults=2&group_children=2&age=5&age=7&selected_currency=EUR"
     },
     {
@@ -4194,7 +4194,7 @@
    },
    {
     "key": "hotels",
-    "eur": 1739.3,
+    "eur": 1991.3,
     "status": "live",
     "label": {
      "en": "Hotels – 2 stays, 9 nights, free cancellation",
@@ -4211,8 +4211,8 @@
     }
    }
   ],
-  "total_eur": 5286.3,
-  "live_part_eur": 3738.3,
+  "total_eur": 5538.3,
+  "live_part_eur": 3990.3,
   "attractions_local": 634.5,
   "fuel_km": 397
  },
@@ -4220,7 +4220,7 @@
   "en": {
    "dir": "ltr",
    "lang": "en",
-   "eyebrow": "Slovenia v4 research · hotels checked 19 Nov 2026, flights 9 Nov 2026 · awaiting your approval",
+   "eyebrow": "Slovenia v5 research · hotels checked 10 Dec 2026, flights 9 Nov 2026 · awaiting your approval",
    "total": "Estimated total",
    "live_of": "of which {x} live prices",
    "flights": "Flights",
@@ -4280,13 +4280,13 @@
    "checked": "CHECKED",
    "mixed": "MIXED",
    "photo_by": "Photo",
-   "legend": "LIVE = live price (hotels 19 Nov 2026, flights 9 Nov 2026; ratings Oct–Nov 2026) · EST = estimate · CHECKED = official or 2026 ticket price. EUR.",
+   "legend": "LIVE = live price (hotels 10 Dec 2026, flights 9 Nov 2026; ratings Oct–Dec 2026) · EST = estimate · CHECKED = official or 2026 ticket price. EUR.",
    "version": "Version",
    "book": "Book on Booking.com",
    "routes_note": "OSRM (OpenStreetMap) times without traffic; allow 10–20% extra.",
    "excluded": "Not included: food, souvenirs, insurance, home-airport parking, optional attractions.",
    "next": "Next step",
-   "next_t": "Slovenia v4 is in the mobile web app next to the Czech trip (choose it at the top). Tell me what to change and I'll make the next version.",
+   "next_t": "Slovenia v5 is in the mobile web app next to the Czech trip (choose it at the top). Tell me what to change and I'll make the next version.",
    "trails": {
     "red": "",
     "blue": "Lake Bled",
@@ -4313,7 +4313,7 @@
   "he": {
    "dir": "rtl",
    "lang": "he",
-   "eyebrow": "סלובניה גרסה 4 · מלונות נבדקו 19.11.2026, טיסות 9.11.2026 · ממתין לאישורך",
+   "eyebrow": "סלובניה גרסה 5 · מלונות נבדקו 10.12.2026, טיסות 9.11.2026 · ממתין לאישורך",
    "total": "סה\"כ משוער",
    "live_of": "מתוכם {x} מחירים חיים",
    "flights": "טיסות",
@@ -4373,13 +4373,13 @@
    "checked": "נבדק",
    "mixed": "משולב",
    "photo_by": "צילום",
-   "legend": "חי = מחיר חי (מלונות 19.11.2026, טיסות 9.11.2026; דירוגים אוקטובר–נובמבר 2026) · הערכה = הערכה · נבדק = מחיר כרטיס רשמי או מ-2026. אירו.",
+   "legend": "חי = מחיר חי (מלונות 10.12.2026, טיסות 9.11.2026; דירוגים אוקטובר–דצמבר 2026) · הערכה = הערכה · נבדק = מחיר כרטיס רשמי או מ-2026. אירו.",
    "version": "גרסה",
    "book": "הזמנה ב-Booking.com",
    "routes_note": "זמני OSRM (OpenStreetMap) בלי פקקים; כדאי להוסיף 10–20%.",
    "excluded": "לא כלול: אוכל, מזכרות, ביטוח, חניה בנתב\"ג, אטרקציות אופציונליות.",
    "next": "השלב הבא",
-   "next_t": "סלובניה גרסה 4 נמצאת באפליקציית הטלפון ליד הטיול לצ'כיה (בוחרים למעלה). כתבו לי מה לשנות ואכין את הגרסה הבאה.",
+   "next_t": "סלובניה גרסה 5 נמצאת באפליקציית הטלפון ליד הטיול לצ'כיה (בוחרים למעלה). כתבו לי מה לשנות ואכין את הגרסה הבאה.",
    "trails": {
     "red": "",
     "blue": "אגם בלד",
@@ -4405,8 +4405,8 @@
   }
  },
  "approved": {
-  "version": "si v4",
-  "approved_on": "2026-11-19",
+  "version": "si v5",
+  "approved_on": "2026-12-10",
   "by": "traveller"
  },
  "map": {
