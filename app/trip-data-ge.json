@@ -25,18 +25,30 @@
  },
  "variant": "eve",
  "version": {
-  "id": "v5",
-  "date": "2026-12-10",
+  "id": "v6",
+  "date": "2026-12-11",
   "label": {
-   "en": "Georgia v5",
-   "he": "גאורגיה גרסה 5"
+   "en": "Georgia v6",
+   "he": "גאורגיה גרסה 6"
   }
  },
  "taxi_days": [
-  "D10"
+  "D1"
  ],
- "car_km": 344.5,
+ "car_km": 432.6,
  "changes": [
+  {
+   "en": "What changed in v6 (11 Dec 2026): at most 2 places to stay, as you decided. v5 had 3 stays (Tbilisi night 1 → Borjomi 4 nights → back to Tbilisi 4 nights) and two hotel moves; v6 has one move: the Ramada in Tbilisi for nights 1–4 (the Tbilisi days now come first), then Steel Tower Borjomi for nights 5–8, and on the last evening you drive from Borjomi to Tbilisi Airport (about 2h36), return the car and fly home. The return flight changes with it: Israir 6H 898 at 00:20, home in TLV at 02:00 on Tue 24 Aug, instead of a 01:30 taxi to the Aegean 04:35 flight with a connection in Athens landing at 12:50. The new flight costs €162 more (€957 against €795, both Google Flights prices of 19 Nov, not re-checked), but saves a hotel night: 8 hotel nights instead of 9 (the 9th night is the flight home). Hotels re-priced on 11 Dec on Booking.com (free cancellation, A/C confirmed): Ramada family room 4 nights €749.29 + Steel Tower 4 nights €683.95 (breakfast included) = €1,433.24 (v5: €1,460.84 for 9 nights). Car: now Thu 19 – Mon 23 Aug, picked up in town and returned at the airport in the evening – Carwiz Toyota RAV4 or similar on DiscoverCars €288.55 + full coverage €80.28 + 2 boosters €50.04 (v5: an estimate of €340 with seats and hotel delivery). The Tbilisi days were re-ordered for the late landing: the zoo (opens 11:00) and Gino (12:00) on Monday, Lisi Lake and Mushtaidi on Tuesday, Vake Park and Mtatsminda on Wednesday – all weekdays now, so shorter queues. The estimated total is now about €4,442 (it was €4,236).",
+   "he": "מה השתנה בגרסה 6 (11.12.2026): לכל היותר 2 מקומות לינה, כפי שהחלטתם. בגרסה 5 היו 3 מקומות (לילה 1 בטביליסי ← 4 לילות בבורג'ומי ← חזרה ל-4 לילות בטביליסי) ושתי החלפות מלון; בגרסה 6 יש החלפה אחת: הרמדה בטביליסי ללילות 1–4 (ימי טביליסי עכשיו בהתחלה), ואז Steel Tower Borjomi ללילות 5–8, ובערב האחרון נוסעים מבורג'ומי לשדה התעופה של טביליסי (כ-2:36 שעות), מחזירים את הרכב וטסים הביתה. גם טיסת החזור משתנה: ישראייר 6H 898 ב-00:20, בבית בנתב\"ג ב-02:00 ביום ג' 24 באוגוסט, במקום מונית ב-01:30 לטיסה של אגיאן ב-04:35 עם קונקשן באתונה ונחיתה ב-12:50. הטיסה החדשה יקרה ב-162 € (957 € לעומת 795 €, שני המחירים מ-Google Flights מ-19.11, לא נבדקו מחדש), אבל חוסכת לילה במלון: 8 לילות במלון במקום 9 (הלילה התשיעי הוא הטיסה הביתה). המלונות תומחרו מחדש ב-11.12 ב-Booking.com (ביטול חינם, מיזוג מאושר): חדר משפחה ברמדה 4 לילות 749.29 € + Steel Tower 4 לילות 683.95 € (כולל ארוחת בוקר) = 1,433.24 € (בגרסה 5: 1,460.84 € ל-9 לילות). רכב: עכשיו ה' 19 – ב' 23 באוגוסט, איסוף בעיר והחזרה בשדה בערב – Carwiz טויוטה RAV4 או דומה ב-DiscoverCars ב-288.55 € + כיסוי מלא 80.28 € + 2 בוסטרים 50.04 € (בגרסה 5: הערכה של 340 € עם מושבים ומשלוח למלון). ימי טביליסי סודרו מחדש בגלל הנחיתה המאוחרת: גן החיות (נפתח ב-11:00) וג'ינו (12:00) ביום שני, אגם ליסי ומושטאידי ביום שלישי, פארק ואקה ומצמינדה ביום רביעי – כולם עכשיו ימי חול, ולכן תורים קצרים יותר. הסכום המשוער הוא עכשיו כ-4,442 € (היה 4,236 €)."
+  },
+  {
+   "en": "Dates Sun 15 – Tue 24 Aug 2027 (evening arrival, Tbilisi first, Borjomi last) are kept. The date comparison table was removed: it priced the old 3-stay shape, and the new 2-stay shape was priced only for these dates.",
+   "he": "התאריכים א' 15 – ג' 24 באוגוסט 2027 (נחיתה בערב, קודם טביליסי, בורג'ומי בסוף) נשארים. טבלת השוואת התאריכים הוסרה: היא תמחרה את המבנה הישן עם 3 מקומות, והמבנה החדש עם 2 מקומות תומחר רק לתאריכים האלה."
+  },
+  {
+   "en": "Flights (out 10 Dec 2026, back 19 Nov 2026 – not re-checked): out Israir Airlines 6H 891 19:40→23:15; back Israir Airlines 6H 898 00:20→02:00.",
+   "he": "טיסות (הלוך 10.12.2026, חזור 19.11.2026 – לא נבדק מחדש): הלוך ישראייר 6H 891 19:40←23:15; חזור ישראייר 6H 898 00:20←02:00."
+  },
   {
    "en": "What changed in v5: the hotels were re-priced on 10 Dec 2026 on Booking.com (the same ones, free cancellation, air-conditioned): €1,243 → €1,461 (Ramada by Wyndham Tbilisi Old City (night 1) €117 → €161; Ramada by Wyndham Tbilisi Old City (nights 6–9) €454 → €622). Flights: the outbound Israir 6H 891 was re-checked on 10 Dec 2026 on Israir's own site and now costs about €908 for the four of you (was €925 on 19 Nov); the return Aegean A3 897 + A3 924 keeps its 19 Nov price (€795), because Aegean's site turned the search away. The estimated total is now about €4,236 (it was €4,035). The plan itself – dates, places and days – is the same.",
    "he": "מה השתנה בגרסה 5: המלונות תומחרו מחדש ב-10.12.2026 ב-Booking.com (אותם מלונות, ביטול חינם, ממוזגים): 1,243 € ← 1,461 € (Ramada by Wyndham Tbilisi Old City (night 1) 117 € ← 161 €; Ramada by Wyndham Tbilisi Old City (nights 6–9) 454 € ← 622 €). טיסות: ההלוך בישראייר 6H 891 נבדק מחדש ב-10.12.2026 באתר של ישראייר ועולה עכשיו כ-908 € לארבעתכם (היה 925 € ב-19.11); החזור באגיאן A3 897 + A3 924 נשאר במחיר של 19.11 (795 €), כי האתר של אגיאן חסם את החיפוש. הסכום המשוער הוא עכשיו כ-4,236 € (היה 4,035 €). התוכנית עצמה – תאריכים, מקומות וימים – לא השתנתה."
@@ -54,8 +66,8 @@
    "he": "מחירי המלונות זזו, שווה בדיקה: הרמדה בטביליסי התייקרה (לילה 1 מ-117 € ל-161 €, ארבעת הלילות האחרונים מ-454 € ל-622 €), ו-Kindli Boutique Hotel (Booking 9.0, בלי בריכה) עולה עכשיו 130 € ו-513 €, 139 € פחות מהרמדה בסך הכול (ב-19.11 ההפרש היה 189 €). השארתי את הרמדה בגלל שתי הבריכות; כתבו לי אם אתם מעדיפים את המלון הזול יותר."
   },
   {
-   "en": "Same rules as the Czech plan: no border crossings, max 3 hotels, all with free cancellation, lots of kids' attractions, little hiking, short days, no car in the city.",
-   "he": "אותם כללים כמו בתוכנית לצ'כיה: בלי מעבר גבולות, עד 3 מלונות, כולם עם ביטול חינם, הרבה אטרקציות לילדים, מעט הליכה, ימים קצרים, בלי רכב בעיר."
+   "en": "Same rules as the Czech plan: no border crossings, max 2 hotels (since v6), all with free cancellation, lots of kids' attractions, little hiking, short days, no car in the city.",
+   "he": "אותם כללים כמו בתוכנית לצ'כיה: בלי מעבר גבולות, עד 2 מלונות (מגרסה 6), כולם עם ביטול חינם, הרבה אטרקציות לילדים, מעט הליכה, ימים קצרים, בלי רכב בעיר."
   }
  ],
  "trip": {
@@ -66,12 +78,12 @@
    "nights": 9
   },
   "title": {
-   "en": "Georgia Family Trip for Kids: Borjomi Rides, Bakuriani Coaster, Tbilisi Zoo & Water Park",
-   "he": "טיול משפחתי לילדים בגאורגיה: מתקנים בבורג'ומי, מגלשת הרים בבקוריאני, גן חיות ופארק מים בטביליסי"
+   "en": "Georgia Family Trip for Kids: Tbilisi Zoo & Water Park, Borjomi Rides, Bakuriani Coaster",
+   "he": "טיול משפחתי לילדים בגאורגיה: גן חיות ופארק מים בטביליסי, מתקנים בבורג'ומי, מגלשת הרים בבקוריאני"
   },
   "lede": {
-   "en": "Sun 15 – Tue 24 August 2027 · 10 days / 9 nights · 2 adults + 2 children (5 & 7) · from Tel Aviv. Night 1 in an air-conditioned Tbilisi hotel, then a rental car for 4 days and 4 nights in cool, shady Borjomi (mineral-spring park with cable car, Ferris wheel, playground and rope course; Bakuriani gondola, alpine coaster and kids' park; forest trail, Likani pines and the sulfur pools), then 4 nights back in Tbilisi without a car (Rike Park playground and cable car, Lisi Lake boats, the Mushtaidi children's railway, Vake Park and Turtle Lake, Mtatsminda rides, the new Tbilisi Zoo and the Gino water park) (the flight home leaves at 04:35, so the last night is short: taxi at about 01:30) – every hotel has A/C and a pool or cool park nearby, because August in Tbilisi is hot (typically 33–36 °C). Israel's National Security Council currently advises against non-essential travel to Georgia – read the safety note before booking.",
-   "he": "ראשון 15 – שלישי 24 באוגוסט 2027 · 10 ימים / 9 לילות · 2 מבוגרים + 2 ילדים (5 ו-7) · מתל אביב. לילה ראשון במלון ממוזג בטביליסי, אחר כך רכב שכור ל-4 ימים ו-4 לילות בבורג'ומי הקרירה והמוצלת (פארק מעיינות עם רכבל, גלגל ענק, מגרש משחקים ופארק חבלים; גונדולה, מגלשת הרים וגן ילדים בבקוריאני; שביל יער, אורני ליקני ובריכות הגופרית), ואז 4 לילות חזרה בטביליסי בלי רכב (מגרש משחקים ורכבל בפארק ריקה, סירות באגם ליסי, רכבת הילדים במושטאידי, פארק ואקה ואגם הצבים, מתקני מצמינדה, גן החיות החדש של טביליסי ופארק המים ג'ינו) (הטיסה הביתה ב-04:35, ולכן הלילה האחרון קצר: מונית בסביבות 01:30) – בכל המלונות יש מיזוג ובריכה או פארק קריר בסביבה, כי אוגוסט בטביליסי חם (בדרך כלל 33–36 מעלות). המועצה לביטחון לאומי בישראל ממליצה כרגע להימנע מנסיעות לא חיוניות לגאורגיה – כדאי לקרוא את הערת הבטיחות לפני ההזמנה."
+   "en": "Sun 15 – Tue 24 August 2027 · 10 days / 8 hotel nights (the 9th night is the flight home) · 2 adults + 2 children (5 & 7) · from Tel Aviv. Only 2 places to stay: first 4 nights in an air-conditioned Tbilisi hotel with two pools, without a car (the New Tbilisi Zoo and the Gino water park, Lisi Lake boats, the Mushtaidi children's railway, Rike Park and its cable car, Vake Park and Turtle Lake, Mtatsminda rides), then a rental car via the Uplistsikhe cave town to 4 nights in cool, shady Borjomi (mineral-spring park with cable car, Ferris wheel, playground and rope course; Bakuriani gondola, alpine coaster and kids' park; forest trail, Likani pines and the sulfur pools). On the last evening you drive from Borjomi to Tbilisi Airport (about 2½–3 h; the kids can sleep in the car), return the car and fly at 00:20 – home at 02:00. August in Tbilisi is hot (typically 33–36 °C), so both hotels have A/C. Israel's National Security Council currently advises against non-essential travel to Georgia – read the safety note before booking.",
+   "he": "ראשון 15 – שלישי 24 באוגוסט 2027 · 10 ימים / 8 לילות במלון (הלילה התשיעי הוא הטיסה הביתה) · 2 מבוגרים + 2 ילדים (5 ו-7) · מתל אביב. רק 2 מקומות לינה: קודם 4 לילות במלון ממוזג בטביליסי עם שתי בריכות, בלי רכב (גן החיות החדש של טביליסי ופארק המים ג'ינו, סירות באגם ליסי, רכבת הילדים במושטאידי, פארק ריקה והרכבל, פארק ואקה ואגם הצבים, מתקני מצמינדה), ואז רכב שכור דרך עיר המערות אופליסציחה ל-4 לילות בבורג'ומי הקרירה והמוצלת (פארק מעיינות עם רכבל, גלגל ענק, מגרש משחקים ופארק חבלים; גונדולה, מגלשת הרים וגן ילדים בבקוריאני; שביל יער, אורני ליקני ובריכות הגופרית). בערב האחרון נוסעים מבורג'ומי לשדה התעופה של טביליסי (כ-2.5–3 שעות; הילדים יכולים לישון ברכב), מחזירים את הרכב וטסים ב-00:20 – בבית ב-02:00. אוגוסט בטביליסי חם (בדרך כלל 33–36 מעלות), ולכן בשני המלונות יש מיזוג. המועצה לביטחון לאומי בישראל ממליצה כרגע להימנע מנסיעות לא חיוניות לגאורגיה – כדאי לקרוא את הערת הבטיחות לפני ההזמנה."
   }
  },
  "currency": "EUR",
@@ -307,22 +319,6 @@
    ],
    "back": [
     {
-     "id": "A3 897 + A3 924@04:35",
-     "fn": "A3 897 + A3 924",
-     "airline": "Aegean",
-     "airline_he": "אגיאן",
-     "dep": "04:35",
-     "arr": "12:50",
-     "duration": "9h 15m",
-     "stops": 1,
-     "via": "ATH",
-     "next_day": false,
-     "price_eur": 795,
-     "bags_eur": 160,
-     "fit": true,
-     "default": true
-    },
-    {
      "id": "6H 898@00:20",
      "fn": "6H 898",
      "airline": "Israir Airlines",
@@ -336,6 +332,22 @@
      "price_eur": 957,
      "bags_eur": 160,
      "fit": true,
+     "default": true
+    },
+    {
+     "id": "A3 897 + A3 924@04:35",
+     "fn": "A3 897 + A3 924",
+     "airline": "Aegean",
+     "airline_he": "אגיאן",
+     "dep": "04:35",
+     "arr": "12:50",
+     "duration": "9h 15m",
+     "stops": 1,
+     "via": "ATH",
+     "next_day": false,
+     "price_eur": 795,
+     "bags_eur": 160,
+     "fit": false,
      "default": false
     },
     {
@@ -367,7 +379,7 @@
      "next_day": false,
      "price_eur": 1297,
      "bags_eur": 160,
-     "fit": true,
+     "fit": false,
      "default": false
     },
     {
@@ -455,14 +467,14 @@
      "en": "Tue",
      "he": "ג'"
     },
-    "flight": "A3 897 + A3 924",
-    "airline": "Aegean",
+    "flight": "6H 898",
+    "airline": "Israir Airlines",
     "from": "TBS",
     "to": "TLV",
-    "dep": "04:35",
-    "arr": "12:50",
-    "duration": "9h 15m",
-    "price_eur": 795
+    "dep": "00:20",
+    "arr": "02:00",
+    "duration": "2h 40m",
+    "price_eur": 957
    }
   ],
   "evening_outbound_options": [
@@ -582,22 +594,6 @@
   "return_options": [
    {
     "what": {
-     "en": "Aegean A3 897 + A3 924 · 04:35 → 12:50 · 1 stop in ATH",
-     "he": "אגיאן A3 897 + A3 924 · 04:35 → 12:50 · עצירה ב-ATH"
-    },
-    "when": {
-     "en": "Tue 24 Aug",
-     "he": "ג' 24 באוגוסט"
-    },
-    "price_eur": 795,
-    "note": {
-     "en": "Chosen: the cheapest flight that fits the plan (flight + estimated bags).",
-     "he": "נבחרה: הזולה ביותר שמתאימה לתוכנית (טיסה + הערכת כבודה)."
-    },
-    "best": true
-   },
-   {
-    "what": {
      "en": "Israir Airlines 6H 898 · 00:20 → 02:00 · nonstop",
      "he": "ישראייר 6H 898 · 00:20 → 02:00 · ישירה"
     },
@@ -607,8 +603,24 @@
     },
     "price_eur": 957,
     "note": {
-     "en": "€162 more.",
-     "he": "יקרה ב-162 €."
+     "en": "Chosen: nonstop at 00:20 on the night of Mon 23 → Tue 24, the latest flight that fits a last evening in Borjomi (price of 19 Nov 2026, not re-checked).",
+     "he": "נבחרה: ישירה ב-00:20 בלילה שבין יום ב' 23 ליום ג' 24, הטיסה המאוחרת ביותר שמתאימה לערב אחרון בבורג'ומי (מחיר מ-19.11.2026, לא נבדק מחדש)."
+    },
+    "best": true
+   },
+   {
+    "what": {
+     "en": "Aegean A3 897 + A3 924 · 04:35 → 12:50 · 1 stop in ATH",
+     "he": "אגיאן A3 897 + A3 924 · 04:35 → 12:50 · עצירה ב-ATH"
+    },
+    "when": {
+     "en": "Tue 24 Aug",
+     "he": "ג' 24 באוגוסט"
+    },
+    "price_eur": 795,
+    "note": {
+     "en": "€162 less, but it leaves at 04:35 via Athens: you would leave Borjomi at about 01:00 – no longer fits the plan.",
+     "he": "זולה ב-162 €, אבל ממריאה ב-04:35 דרך אתונה: הייתם צריכים לצאת מבורג'ומי בסביבות 01:00 – כבר לא מתאימה לתוכנית."
     },
     "best": false
    },
@@ -623,8 +635,8 @@
     },
     "price_eur": 1297,
     "note": {
-     "en": "€502 more.",
-     "he": "יקרה ב-502 €."
+     "en": "€340 more; leaves at 01:30, lands 03:10.",
+     "he": "יקרה ב-340 €; ממריאה ב-01:30, נוחתת ב-03:10."
     },
     "best": false
    },
@@ -639,8 +651,8 @@
     },
     "price_eur": 1297,
     "note": {
-     "en": "€502 more.",
-     "he": "יקרה ב-502 €."
+     "en": "€340 more; leaves at 10:10 – it would need one more hotel night near the airport, so it does not fit.",
+     "he": "יקרה ב-340 €; ממריאה ב-10:10 – הייתה דורשת עוד לילה במלון ליד השדה, ולכן לא מתאימה."
     },
     "best": false
    },
@@ -655,8 +667,8 @@
     },
     "price_eur": 1361,
     "note": {
-     "en": "€566 more; 24 hr with a connection; arrives the next day.",
-     "he": "יקרה ב-566 €; 24 שע׳ עם קונקשן; נוחתת למחרת."
+     "en": "€404 more; 24 hr with a connection; arrives the next day.",
+     "he": "יקרה ב-404 €; 24 שע׳ עם קונקשן; נוחתת למחרת."
     },
     "best": false
    },
@@ -671,8 +683,8 @@
     },
     "price_eur": 2362,
     "note": {
-     "en": "€1567 more; 15 hr 35 min with a connection; arrives the next day.",
-     "he": "יקרה ב-1567 €; 15 שע׳ 35 דק׳ עם קונקשן; נוחתת למחרת."
+     "en": "€1405 more; 15 hr 35 min with a connection; arrives the next day.",
+     "he": "יקרה ב-1405 €; 15 שע׳ 35 דק׳ עם קונקשן; נוחתת למחרת."
     },
     "best": false
    },
@@ -687,20 +699,20 @@
     },
     "price_eur": 2646,
     "note": {
-     "en": "€1851 more; 22 hr 45 min with a connection; arrives the next day.",
-     "he": "יקרה ב-1851 €; 22 שע׳ 45 דק׳ עם קונקשן; נוחתת למחרת."
+     "en": "€1689 more; 22 hr 45 min with a connection; arrives the next day.",
+     "he": "יקרה ב-1689 €; 22 שע׳ 45 דק׳ עם קונקשן; נוחתת למחרת."
     },
     "best": false
    }
   ],
   "baggage_eur": 320,
   "baggage_text": {
-   "en": "Checked-bag rules differ by fare and airline; for the 2 suitcases and 2 cabin trolleys I assume about €160 per direction (estimate – check the fare conditions when booking). Total ≈ €320.",
-   "he": "כללי הכבודה משתנים לפי תעריף וחברה; ל-2 המזוודות ו-2 הטרולים אני מניח כ-160 € לכיוון (הערכה – לבדוק בתנאי התעריף בזמן ההזמנה). סה\"כ כ-320 €."
+   "en": "Israir both ways. Checked-bag rules differ by fare; for the 2 suitcases and 2 cabin trolleys I assume about €160 per direction (estimate – check the fare conditions when booking). Total ≈ €320.",
+   "he": "ישראייר בשני הכיוונים. כללי הכבודה משתנים לפי תעריף; ל-2 המזוודות ו-2 הטרולים אני מניח כ-160 € לכיוון (הערכה – לבדוק בתנאי התעריף בזמן ההזמנה). סה\"כ כ-320 €."
   },
   "note": {
-   "en": "Flight prices are totals for 2 adults + 2 children, cheapest fare, bags not included. Outbound Israir 6H 891: $988 (about €908), re-checked on 10 Dec 2026 on Israir's own site at $247 per person; it was €925 on 19 Nov. Israir 6H 895 at 21:30 was $228 per person (about €838), but it lands at 01:05. Return Aegean A3 897 + A3 924: €795 from 19 Nov 2026, because Aegean's site turned the search away on 10 Dec. Look at them again before booking.",
-   "he": "מחירי הטיסות הם סה\"כ ל-2 מבוגרים + 2 ילדים, התעריף הזול ביותר, ללא כבודה. הלוך ישראייר 6H 891: 988$ (כ-908 €), נבדק מחדש ב-10.12.2026 באתר של ישראייר, 247$ לנוסע; ב-19.11 הוא עלה 925 €. ישראייר 6H 895 ב-21:30 עלתה 228$ לנוסע (כ-838 €), אבל היא נוחתת ב-01:05. חזור אגיאן A3 897 + A3 924: 795 € מ-19.11.2026, כי האתר של אגיאן חסם את החיפוש ב-10.12. כדאי לבדוק אותם שוב לפני ההזמנה."
+   "en": "Flight prices are totals for 2 adults + 2 children, cheapest fare, bags not included. Outbound Israir 6H 891: $988 (about €908), re-checked on 10 Dec 2026 on Israir's own site at $247 per person. Return Israir 6H 898 (TBS 00:20 → TLV 02:00, in the night of Mon 23 → Tue 24 Aug): €957 from Google Flights on 19 Nov 2026 – NOT re-checked: on 11 Dec 2026 Google Flights gave no result for this route and Israir's site could not be reached from here, so check this price before booking. The Aegean A3 897 + A3 924 of v5 (04:35 via Athens, €795 on 19 Nov) no longer fits: with Borjomi as the last base it would mean leaving Borjomi at about 01:00.",
+   "he": "מחירי הטיסות הם סה\"כ ל-2 מבוגרים + 2 ילדים, התעריף הזול ביותר, ללא כבודה. הלוך ישראייר 6H 891: 988$ (כ-908 €), נבדק מחדש ב-10.12.2026 באתר של ישראייר, 247$ לנוסע. חזור ישראייר 6H 898 (טביליסי 00:20 ← נתב\"ג 02:00, בלילה שבין יום ב' 23 ליום ג' 24 באוגוסט): 957 € מ-Google Flights מ-19.11.2026 – לא נבדק מחדש: ב-11.12.2026 גוגל לא החזירה תוצאה לקו הזה ולאתר של ישראייר לא היה אפשר להגיע מכאן, ולכן חובה לבדוק את המחיר לפני ההזמנה. אגיאן A3 897 + A3 924 מגרסה 5 (04:35 דרך אתונה, 795 € ב-19.11) כבר לא מתאימה: כשבורג'ומי היא הבסיס האחרון, היה צריך לצאת מבורג'ומי בסביבות 01:00."
   }
  },
  "date_options": [],
@@ -790,27 +802,27 @@
   "lines": [
    [
     {
-     "en": "Compact SUV/estate, automatic, full insurance (CDW), 4 days (≈ €70/day all-in), Mon 16 – Fri 20 Aug",
-     "he": "קרוסאובר/סטיישן קומפקטי אוטומטי, ביטוח מלא (CDW), 4 ימים (כ-70 € ליום הכול כלול), ב' 16 – ו' 20 באוגוסט"
+     "en": "Toyota RAV4 or similar (standard SUV, automatic), Carwiz via DiscoverCars, CDW (€400 excess) + theft protection, unlimited km, 5 rental days, Thu 19 – Mon 23 Aug",
+     "he": "טויוטה RAV4 או דומה (רכב שטח סטנדרטי, אוטומטי), Carwiz דרך DiscoverCars, כיסוי נזק (השתתפות עצמית 400 €) + גניבה, ק\"מ ללא הגבלה, 5 ימי השכרה, ה' 19 – ב' 23 באוגוסט"
     },
-    280,
-    true
+    288.55,
+    false
    ],
    [
     {
-     "en": "2 child seats / booster, 4 days (price not found; €0 if you bring your own)",
-     "he": "2 מושבי ילדים / בוסטר, 4 ימים (מחיר לא נמצא; 0 € אם מביאים משלכם)"
+     "en": "Full Coverage (DiscoverCars; refunds the €400 excess)",
+     "he": "כיסוי מלא (DiscoverCars; מחזיר את ההשתתפות העצמית של 400 €)"
     },
-    40,
-    true
+    80.28,
+    false
    ],
    [
     {
-     "en": "Delivery and return at the Tbilisi hotel (some companies charge ≈ €10–15 each way; others free)",
-     "he": "משלוח והחזרה במלון בטביליסי (חלק מהחברות גובות כ-10–15 € לכיוון; אחרות חינם)"
+     "en": "2 booster seats (Carwiz, €25.02 each for the rental, paid at the desk)",
+     "he": "2 בוסטרים (Carwiz, 25.02 € כל אחד לכל ההשכרה, תשלום בדלפק)"
     },
-    20,
-    true
+    50.04,
+    false
    ],
    [
     {
@@ -830,29 +842,29 @@
    ],
    [
     {
-     "en": "One-way fee (pick-up and return at the same Tbilisi hotel)",
-     "he": "עמלת החזרה במקום אחר (איסוף והחזרה באותו מלון בטביליסי)"
+     "en": "One-way fee (pick-up in town, return at the airport: none shown in the price – check the voucher)",
+     "he": "עמלת החזרה במקום אחר (איסוף בעיר, החזרה בשדה: לא הופיעה במחיר – לבדוק בשובר)"
     },
     0,
-    false
+    true
    ]
   ],
   "text": {
-   "en": "Pick-up at the Ramada Old City (delivery) on Mon 16 Aug about 09:30 and return there on Fri 20 Aug about 14:30 = 4 rental days. Rental or driver? A car is worth it for Borjomi (the park, Bakuriani, the visitor centre, Likani and the pools are 2–33 km apart, public transport is thin) – roughly €280 for 4 days against about €80–100 for a one-way private driver (estimate, unverified) plus local taxis; Georgian drivers can be fast and chaotic, so if you prefer not to drive, take a driver for Tbilisi–Borjomi and Borjomi–Tbilisi and use Bolt locally. PRICES ARE ESTIMATES: a 2026 Tbilisi guide quotes economy cars at ₾120–150 a day in June–August (₾80–100 off-season), SUVs for the mountains at ₾280–400, collision cover ₾30–60 a day on top and a deposit hold of ₾500–1,500; I assumed ≈ €70/day all-in for a compact SUV or estate (≈ ₾210). Child seats are an add-on at Localrent, Go Drive and Naniko (price not found). A Georgian rental quote for August 2027 was not available.",
-   "he": "איסוף ברמדה העיר העתיקה (משלוח) ביום ב' 16 באוגוסט בסביבות 09:30 והחזרה שם ביום ו' 20 באוגוסט בסביבות 14:30 = 4 ימי השכרה. רכב או נהג? רכב משתלם בבורג'ומי (הפארק, בקוריאני, מרכז המבקרים, ליקני והבריכות במרחק 2–33 ק\"מ, והתחבורה הציבורית דלילה) – בערך 280 € ל-4 ימים לעומת כ-80–100 € לנהג פרטי לכיוון אחד (הערכה, לא אומת) ועוד מוניות מקומיות; נהגים בגאורגיה יכולים להיות מהירים וכאוטיים, ולכן אם אתם מעדיפים לא לנהוג – נהג לנסיעות טביליסי–בורג'ומי ובחזרה, ו-Bolt מקומית. המחירים הם הערכה: מדריך טביליסי מ-2026 מציין מכוניות אקונומי ב-120–150 לארי ליום ביוני–אוגוסט (80–100 מחוץ לעונה), רכבי שטח להרים ב-280–400 לארי, כיסוי נזק של 30–60 לארי ליום בנוסף ותפיסת ערבון של 500–1,500 לארי; הנחתי כ-70 € ליום הכול כלול לקרוסאובר או סטיישן קומפקטי (כ-210 לארי). מושבי ילדים הם תוספת ב-Localrent, Go Drive ו-Naniko (מחיר לא נמצא). הצעת מחיר לאוגוסט 2027 מחברת השכרה בגאורגיה לא הייתה זמינה."
+   "en": "Pick-up on Thu 19 Aug at 09:30 at the Carwiz desk at Freedom Square (Courtyard by Marriott, 4 Freedom Square; a 4-minute taxi from the Ramada) and return on Mon 23 Aug at about 21:30–22:00 at Tbilisi Airport (TBS) = 5 rental days (the evening return goes past 4 × 24 h). Live DiscoverCars price on 11 Dec 2026 (driver living in Israel, age 35): Toyota RAV4 or similar (standard SUV, automatic, 5 seats) €288.55, including unlimited km, collision damage waiver with €400 excess, theft protection and third-party liability, free cancellation up to 48 h before pick-up, same-to-same fuel; DiscoverCars Full Coverage €80.28 on top; a €400 deposit hold on a credit card. The Carwiz desks at Freedom Square and at the airport are both open 08:00–23:00, so the 21:30–22:00 return is inside desk hours (no out-of-hours return needed); phone the desk if you run late. 2 booster seats €25.02 each (DiscoverCars extras list, paid at the desk). The search was one-way, town → airport, and showed no separate one-way fee: check that the voucher says drop-off at Tbilisi International Airport. Why in town: starting at Freedom Square keeps Thursday's driving to 2h30 (from the airport, Uplistsikhe and Borjomi would be 2h50) and saves a taxi out to the airport. The cheapest big-brand airport offer was Avis, Toyota RAV4 €241.27 (24-hour desk, but no child seats bookable online). Rental or driver? A car is worth it for Borjomi (the park, Bakuriani, the visitor centre, Likani and the pools are 2–33 km apart, public transport is thin) and for the evening ride to the airport; Georgian drivers can be fast and chaotic, so if you prefer not to drive, take a private driver for Tbilisi–Borjomi and Borjomi–airport (about €80–100 each way, estimate, unverified) and use Bolt locally.",
+   "he": "איסוף ביום ה' 19 באוגוסט ב-09:30 בדלפק של Carwiz בכיכר החירות (Courtyard by Marriott, כיכר החירות 4; מונית של 4 דקות מהרמדה) והחזרה ביום ב' 23 באוגוסט בסביבות 21:30–22:00 בשדה התעופה של טביליסי (TBS) = 5 ימי השכרה (ההחזרה בערב עוברת את 4 × 24 שעות). מחיר חי ב-DiscoverCars ב-11.12.2026 (נהג שגר בישראל, בן 35): טויוטה RAV4 או דומה (רכב שטח סטנדרטי, אוטומטי, 5 מושבים) ב-288.55 €, כולל ק\"מ ללא הגבלה, כיסוי נזק עם השתתפות עצמית של 400 €, כיסוי גניבה וביטוח צד ג', ביטול חינם עד 48 שעות לפני האיסוף, דלק 'אותה רמה'; כיסוי מלא של DiscoverCars ב-80.28 € נוספים; תפיסת ערבון של 400 € בכרטיס אשראי. הדלפקים של Carwiz בכיכר החירות ובשדה פתוחים שניהם 08:00–23:00, ולכן ההחזרה ב-21:30–22:00 בתוך שעות הדלפק (אין צורך בהחזרה מחוץ לשעות); להתקשר לדלפק אם מאחרים. 2 בוסטרים ב-25.02 € כל אחד (רשימת התוספות ב-DiscoverCars, תשלום בדלפק). החיפוש היה לכיוון אחד, עיר ← שדה, ולא הופיעה עמלת החזרה נפרדת: לבדוק שבשובר כתוב החזרה בשדה התעופה הבינלאומי של טביליסי. למה בעיר: יציאה מכיכר החירות שומרת על 2:30 שעות נהיגה ביום חמישי (מהשדה, אופליסציחה ובורג'ומי היו 2:50 שעות) וחוסכת מונית לשדה. ההצעה הזולה ביותר של חברה גדולה בשדה הייתה Avis, טויוטה RAV4 ב-241.27 € (דלפק 24 שעות, אבל אי אפשר להזמין מושבי ילדים באינטרנט). רכב או נהג? רכב משתלם בבורג'ומי (הפארק, בקוריאני, מרכז המבקרים, ליקני והבריכות במרחק 2–33 ק\"מ, והתחבורה הציבורית דלילה) ולנסיעת הערב לשדה; נהגים בגאורגיה יכולים להיות מהירים וכאוטיים, ולכן אם אתם מעדיפים לא לנהוג – נהג פרטי לטביליסי–בורג'ומי ולבורג'ומי–שדה (כ-80–100 € לכיוון, הערכה, לא אומת) ו-Bolt מקומית."
   },
   "pickup": {
-   "place": "Tbilisi Shota Rustaveli International Airport",
-   "lat": 41.6692,
-   "lng": 44.9547,
-   "when": "2027-08-16T10:00",
-   "nav_url": "https://www.google.com/maps/dir/?api=1&destination=41.669200,44.954700&travelmode=driving"
+   "place": "Carwiz, Tbilisi Freedom Square (Courtyard by Marriott)",
+   "lat": 41.6934,
+   "lng": 44.8009,
+   "when": "2027-08-19T09:30",
+   "nav_url": "https://www.google.com/maps/dir/?api=1&destination=41.693400,44.800900&travelmode=driving"
   },
   "dropoff": {
    "place": "Tbilisi Shota Rustaveli International Airport",
    "lat": 41.6692,
    "lng": 44.9547,
-   "when": "2027-08-20T12:00",
+   "when": "2027-08-23T21:45",
    "nav_url": "https://www.google.com/maps/dir/?api=1&destination=41.669200,44.954700&travelmode=driving"
   }
  },
@@ -870,12 +882,12 @@
    "he": "מסמכים: דרכון ישראלי (כניסה ללא ויזה לישראלים לפי אתרי מידע על ויזות; משך השהייה מדווח באי-עקביות, 30 לעומת 360 ימים, ולכן לאשר מול משרד החוץ / השגרירות של גאורגיה; דרכון בתוקף 6 חודשים), רישיון נהיגה ישראלי ורישיון נהיגה בינלאומי (מדריך השכרה מ-2026 קורא לו חובה לזרים: לשאול את חברת ההשכרה), וכרטיס אשראי לתפיסת הערבון."
   },
   {
-   "en": "Rules and road conditions: speed limits 60 km/h in towns, 90 km/h outside, 110 km/h on highways unless signed (secondary source; speeding fines are being raised, e.g. 50 to 100 GEL proposed). Drink-driving is punished severely (fines from ≈ 700 GEL for a first offence per a guide): do not drink if you drive. Expect aggressive overtaking, pedestrians and livestock on the Borjomi and Bakuriani roads, and unlit roads at night, so keep to daylight on the mountain road. Fuel: AI-95 about 3.6 GEL/l (≈ €1.20; June 2026 listing, prices rose in spring 2026).",
-   "he": "כללים ותנאי כביש: מגבלות מהירות 60 קמ\"ש בעיר, 90 קמ\"ש מחוץ לעיר, 110 קמ\"ש בכבישים מהירים אלא אם צוין אחרת (מקור משני; הקנסים על מהירות עולים, למשל הוצע מ-50 ל-100 לארי). נהיגה בשכרות נענשת בחומרה (קנסים מ-700 לארי בעבירה ראשונה לפי מדריך): לא שותים אם נוהגים. לצפות לעקיפות אגרסיביות, הולכי רגל ובעלי חיים בכבישי בורג'ומי ובקוריאני, וכבישים לא מוארים בלילה, ולכן בכביש ההר לנסוע באור יום. דלק: AI-95 כ-3.6 לארי לליטר (כ-1.20 €; רשימה מיוני 2026, המחירים עלו באביב 2026)."
+   "en": "Rules and road conditions: speed limits 60 km/h in towns, 90 km/h outside, 110 km/h on highways unless signed (secondary source; speeding fines are being raised, e.g. 50 to 100 GEL proposed). Drink-driving is punished severely (fines from ≈ 700 GEL for a first offence per a guide): do not drink if you drive. Expect aggressive overtaking, pedestrians and livestock on the Borjomi and Bakuriani roads, and unlit roads at night, so keep to daylight on the mountain roads (on Day 9 the Borjomi gorge is driven before sunset; only the motorway part is after dark). Fuel: AI-95 about 3.6 GEL/l (≈ €1.20; June 2026 listing, prices rose in spring 2026).",
+   "he": "כללים ותנאי כביש: מגבלות מהירות 60 קמ\"ש בעיר, 90 קמ\"ש מחוץ לעיר, 110 קמ\"ש בכבישים מהירים אלא אם צוין אחרת (מקור משני; הקנסים על מהירות עולים, למשל הוצע מ-50 ל-100 לארי). נהיגה בשכרות נענשת בחומרה (קנסים מ-700 לארי בעבירה ראשונה לפי מדריך): לא שותים אם נוהגים. לצפות לעקיפות אגרסיביות, הולכי רגל ובעלי חיים בכבישי בורג'ומי ובקוריאני, וכבישים לא מוארים בלילה, ולכן בכבישי ההרים לנסוע באור יום (ביום 9 עוברים את ערוץ בורג'ומי לפני השקיעה; רק קטע הכביש המהיר בחושך). דלק: AI-95 כ-3.6 לארי לליטר (כ-1.20 €; רשימה מיוני 2026, המחירים עלו באביב 2026)."
   },
   {
-   "en": "Parking and days: Borjomi, Rabati, Likani and Uplistsikhe have free or very cheap parking (estimate); Bakuriani lifts have a free lot. In Tbilisi there is no car (it is returned on Day 6); city taxis cost about 6–12 GEL per ride in the centre via Bolt/Yandex. Longest drives: Day 2 (2h14) and Day 6 (2h31 with Uplistsikhe); Day 5 (2h08) is optional (Rabati).",
-   "he": "חניה וימים: בבורג'ומי, רבאטי, ליקני ואופליסציחה החניה חינם או זולה מאוד (הערכה); למעליות בקוריאני יש חניון חינם. בטביליסי אין רכב (מוחזר ביום 6); מוניות בעיר כ-6–12 לארי לנסיעה במרכז דרך Bolt/Yandex. הנסיעות הארוכות: יום 2 (2:14 שעות) ויום 6 (2:31 שעות עם אופליסציחה); יום 5 (2:08 שעות) אופציונלי (רבאטי)."
+   "en": "Parking and days: Borjomi, Likani, Uplistsikhe and the sulfur pools have free or very cheap parking (estimate); Bakuriani lifts have a free lot. In Tbilisi there is no car (Days 1–4; it is picked up on Day 5); city taxis cost about 6–12 GEL per ride in the centre via Bolt/Yandex. Longest drives: Day 5 (2h30 with Uplistsikhe) and Day 9 (Borjomi → Tbilisi Airport, 174 km / 2h36 without traffic, plan about 3 h with a break; the mountain part before sunset, the last hour on the E60 motorway after dark). Day 8's Rabati option adds about 2 h.",
+   "he": "חניה וימים: בבורג'ומי, ליקני, אופליסציחה ובריכות הגופרית החניה חינם או זולה מאוד (הערכה); למעליות בקוריאני יש חניון חינם. בטביליסי אין רכב (ימים 1–4; אוספים אותו ביום 5); מוניות בעיר כ-6–12 לארי לנסיעה במרכז דרך Bolt/Yandex. הנסיעות הארוכות: יום 5 (2:30 שעות עם אופליסציחה) ויום 9 (בורג'ומי ← שדה התעופה של טביליסי, 174 ק\"מ / 2:36 שעות בלי תנועה, לתכנן כ-3 שעות עם הפסקה; קטע ההרים לפני השקיעה, השעה האחרונה בכביש המהיר E60 בחושך). האפשרות של רבאטי ביום 8 מוסיפה כשעתיים."
   },
   {
    "en": "Safety notes for Israelis (as reported by Haaretz, Ynet, OC Media and others, 21 Oct 2026; I could not open nsc.gov.il itself): Israel's National Security Council raised Georgia, Armenia and Azerbaijan to a travel advisory of level 3 on 8 March 2026 and recommended avoiding non-essential travel, citing Iranian efforts to attack Israeli targets; it advised not revealing an Israeli identity to strangers and not posting itineraries on social media, and avoiding events at Israeli/Jewish-identified venues. A holiday-season update (September 2026) stated Georgia remained at that level (medium threat). I found no easing. Check nsc.gov.il and the Foreign Ministry for the current status before booking; all bookings here are free-cancellation.",
@@ -886,33 +898,33 @@
   {
    "id": "hotel_tb1",
    "gkey": "hotel_tb",
-   "name": "Ramada by Wyndham Tbilisi Old City (night 1)",
+   "name": "Ramada by Wyndham Tbilisi Old City",
    "area": {
-    "en": "Tbilisi, Avlabari, 14 Aleksandre Tsurtsumia St (above the Old Town, ≈ 1.5 km / 4 min by taxi to Rike Park and the cable car; 15 km / 20 min from TBS)",
-    "he": "טביליסי, אבלבארי, רחוב אלכסנדר צורצומיה 14 (מעל העיר העתיקה, כ-1.5 ק\"מ / 4 דקות במונית לפארק ריקה ולרכבל; 15 ק\"מ / 20 דקות משדה התעופה TBS)"
+    "en": "Tbilisi, Avlabari, 14 Aleksandre Tsurtsumia St (above the Old Town, ≈ 1.5 km / 4 min by taxi to Rike Park and the cable car; 15 km / 20 min from TBS; 2.6 km / 4 min to the car desk at Freedom Square)",
+    "he": "טביליסי, אבלבארי, רחוב אלכסנדר צורצומיה 14 (מעל העיר העתיקה, כ-1.5 ק\"מ / 4 דקות במונית לפארק ריקה ולרכבל; 15 ק\"מ / 20 דקות משדה התעופה TBS; 2.6 ק\"מ / 4 דקות לדלפק הרכב בכיכר החירות)"
    },
    "checkin": "2027-08-15",
-   "checkout": "2027-08-16",
-   "nights": 1,
-   "total_eur": 160.83,
+   "checkout": "2027-08-19",
+   "nights": 4,
+   "total_eur": 749.29,
    "booking_score": 8.4,
-   "booking_reviews": 2087,
-   "booking_url": "https://www.booking.com/hotel/ge/ramada-by-wyndham-tbilisi-old-city.html?checkin=2027-08-15&checkout=2027-08-16&no_rooms=1&group_adults=2&group_children=2&age=5&age=7&selected_currency=EUR",
+   "booking_reviews": 2083,
+   "booking_url": "https://www.booking.com/hotel/ge/ramada-by-wyndham-tbilisi-old-city.html?checkin=2027-08-15&checkout=2027-08-19&no_rooms=1&group_adults=2&group_children=2&age=5&age=7&selected_currency=EUR",
    "room": {
-    "en": "Family room for 4 (king bed + two twin beds), fridge, free parking, 24-hour front desk, kid-friendly buffet; free cancellation. Arrival night only: tell the front desk your landing time (24-hour desk) and ask for a quiet room; next morning (Mon 16 Aug) the rental car is delivered here and you load all the bags for Borjomi. You land at 23:15 on Sun 15 Aug and reach the hotel about 00:15: tell the front desk (24-hour) your landing time.",
-    "he": "חדר משפחה ל-4 (מיטת קינג + שתי מיטות יחיד), מקרר, חניה חינם, דלפק קבלה 24 שעות, ארוחת בוקר ידידותית לילדים; ביטול חינם. לילה אחד אחרי הנחיתה בלבד: לעדכן את הקבלה (פתוחה 24 שעות) בשעת הנחיתה ולבקש חדר שקט; למחרת בבוקר (יום ב' 16 באוגוסט) הרכב השכור מגיע לכאן וטוענים את כל המזוודות לבורג'ומי. נוחתים ב-23:15 ביום א' 15 באוגוסט ומגיעים למלון בסביבות 00:15: לעדכן את הקבלה (פתוחה 24 שעות) בשעת הנחיתה."
+    "en": "Family room for 4 (king bed + two twin beds, 45 m²), fridge, indoor pool (all year) + outdoor pool (seasonal), sauna, free parking, 24-hour front desk, kid-friendly buffet; free cancellation until 13 Aug 2027. One stay of 4 nights, Sun 15 → Thu 19 Aug: you land at 23:15 and reach the hotel about 00:15 – tell the 24-hour front desk your landing time and ask for a quiet room. No kitchen; lots of cheap cafés nearby. Hotel pool for the hot afternoons (13:00–17:00). On Thu 19 Aug check out about 09:00 and take a 4-minute taxi to the car desk at Freedom Square. The price is the family room, room only, with free cancellation (Booking's headline price of €638.01 is for a room with a king bed and only one twin bed).",
+    "he": "חדר משפחה ל-4 (מיטת קינג + שתי מיטות יחיד, 45 מ\"ר), מקרר, בריכה מקורה (כל השנה) + בריכה חיצונית (עונתית), סאונה, חניה חינם, דלפק קבלה 24 שעות, ארוחת בוקר ידידותית לילדים; ביטול חינם עד 13 באוגוסט 2027. שהייה אחת של 4 לילות, א' 15 ← ה' 19 באוגוסט: נוחתים ב-23:15 ומגיעים למלון בסביבות 00:15 – לעדכן את הקבלה (פתוחה 24 שעות) בשעת הנחיתה ולבקש חדר שקט. אין מטבח; הרבה בתי קפה זולים בסביבה. בריכת המלון לשעות החמות אחר הצהריים (13:00–17:00). ביום ה' 19 באוגוסט צ'ק-אאוט בסביבות 09:00 ומונית של 4 דקות לדלפק הרכב בכיכר החירות. המחיר הוא של חדר המשפחה, בלי ארוחות, עם ביטול חינם (המחיר הראשי ב-Booking, 638.01 €, הוא לחדר עם מיטת קינג ומיטת יחיד אחת בלבד)."
    },
    "ac": {
-    "en": "Air conditioning confirmed (Booking facility list with the A/C filter, and Booking property Q&A, 21 Oct 2026): the family room (king bed + two twin beds) is air-conditioned and the A/C is free of charge; each room has a fridge. Indoor pool (all year) and outdoor pool (seasonal; Booking says open in August, children allowed with an adult) – the pools are the daytime heat relief.",
-    "he": "מיזוג אוויר מאושר (רשימת המתקנים של Booking עם מסנן המיזוג, ושאלות ותשובות על הנכס, 21.10.2026): חדר המשפחה (מיטת קינג + שתי מיטות יחיד) ממוזג והמיזוג חינם; בכל חדר מקרר. בריכה מקורה (כל השנה) ובריכה חיצונית (עונתית; לפי Booking פתוחה באוגוסט, ילדים מותרים עם מבוגר) – הבריכות הן ההקלה מהחום ביום."
+    "en": "Air conditioning confirmed (Booking facility list with the A/C filter, and Booking property Q&A, 21 Oct 2026; re-confirmed 11 Dec 2026 in the family room's facility list): the family room (king bed + two twin beds) is air-conditioned and the A/C is free of charge; each room has a fridge. Indoor pool (all year) and outdoor pool (seasonal; Booking says open in August, children allowed with an adult) – the pools are the daytime heat relief.",
+    "he": "מיזוג אוויר מאושר (רשימת המתקנים של Booking עם מסנן המיזוג, ושאלות ותשובות על הנכס, 21.10.2026; אושר שוב ב-11.12.2026 ברשימת המתקנים של חדר המשפחה): חדר המשפחה (מיטת קינג + שתי מיטות יחיד) ממוזג והמיזוג חינם; בכל חדר מקרר. בריכה מקורה (כל השנה) ובריכה חיצונית (עונתית; לפי Booking פתוחה באוגוסט, ילדים מותרים עם מבוגר) – הבריכות הן ההקלה מהחום ביום."
    },
    "alt": {
-    "en": "Re-checked 10 Dec 2026 for 15–16 Aug (free cancellation, A/C): Kindli Boutique Hotel €130.33 (9.0, 1,001 reviews; 3★, shared kitchen, no pool). ibis Styles Tbilisi Center €171.86 (8.8, 1,470 reviews; Sololaki, indoor play area, no pool). Iris Hotel €204.63 (9.1, 1,225 reviews; Avlabari, indoor pool). Booking Q&A confirmed free family-room A/C for all three.",
-    "he": "נבדק שוב ב-10.12.2026 ל-15–16 באוגוסט (ביטול חינם, מיזוג): Kindli Boutique Hotel ב-130.33 € (9.0, 1,001 ביקורות; 3 כוכבים, מטבח משותף, בלי בריכה). ibis Styles Tbilisi Center ב-171.86 € (8.8, 1,470 ביקורות; סולולאקי, פינת משחקים מקורה, בלי בריכה). Iris Hotel ב-204.63 € (9.1, 1,225 ביקורות; אבלאבארי, בריכה מקורה). שאלות ותשובות ב-Booking אישרו מיזוג חינם בחדר משפחה בשלושתם."
+    "en": "Re-checked 11 Dec 2026 for 15–19 Aug, 4 nights (free cancellation, A/C): Kindli Boutique Hotel €517.98 (9.0, 1,001 reviews; 3★, shared kitchen, no pool). Iris Hotel €828.55 (9.1, 1,225 reviews; Avlabari, indoor pool). ibis Styles Tbilisi Center €1,335.37 (8.8, 1,470 reviews; Sololaki, indoor play area, no pool; the price looks like two rooms). Booking Q&A confirmed free family-room A/C for all three (Dec 2026).",
+    "he": "נבדק שוב ב-11.12.2026 ל-15–19 באוגוסט, 4 לילות (ביטול חינם, מיזוג): Kindli Boutique Hotel ב-517.98 € (9.0, 1,001 ביקורות; 3 כוכבים, מטבח משותף, בלי בריכה). Iris Hotel ב-828.55 € (9.1, 1,225 ביקורות; אבלבארי, בריכה מקורה). ibis Styles Tbilisi Center ב-1,335.37 € (8.8, 1,470 ביקורות; סולולאקי, פינת משחקים מקורה, בלי בריכה; המחיר נראה כמו שני חדרים). שאלות ותשובות ב-Booking אישרו מיזוג חינם בחדר משפחה בשלושתם (דצמבר 2026)."
    },
    "google_note": {
-    "en": "Google: 4.0 from 1,057 reviews; Booking.com 8.4 from 2,105 reviews (the lowest score of the options, chosen for the two pools and the walking distance to the Old Town).",
-    "he": "בגוגל: 4.0 מתוך 1,057 ביקורות; ב-Booking.com 8.4 מתוך 2,105 ביקורות (הציון הנמוך מבין האפשרויות, נבחר בגלל שתי הבריכות והקרבה לעיר העתיקה)."
+    "en": "Google: 4.0 from 1,057 reviews; Booking.com 8.4 from 2,083 reviews (the lowest score of the options, chosen for the two pools and the walking distance to the Old Town).",
+    "he": "בגוגל: 4.0 מתוך 1,057 ביקורות; ב-Booking.com 8.4 מתוך 2,083 ביקורות (הציון הנמוך מבין האפשרויות, נבחר בגלל שתי הבריכות והקרבה לעיר העתיקה)."
    },
    "google": {
     "name": "Ramada by Wyndham Tbilisi Old City",
@@ -942,14 +954,14 @@
      "credit": "Google Maps listing photo"
     }
    ],
-   "price_per_night_eur": 160.83,
+   "price_per_night_eur": 187.32,
    "ratings": [
     {
      "source": "Booking.com",
      "score": 8.4,
      "out_of": 10,
-     "reviews": 2087,
-     "url": "https://www.booking.com/hotel/ge/ramada-by-wyndham-tbilisi-old-city.html?checkin=2027-08-15&checkout=2027-08-16&no_rooms=1&group_adults=2&group_children=2&age=5&age=7&selected_currency=EUR"
+     "reviews": 2083,
+     "url": "https://www.booking.com/hotel/ge/ramada-by-wyndham-tbilisi-old-city.html?checkin=2027-08-15&checkout=2027-08-19&no_rooms=1&group_adults=2&group_children=2&age=5&age=7&selected_currency=EUR"
     },
     {
      "source": "Google Maps",
@@ -965,31 +977,31 @@
    "gkey": "hotel_bj",
    "name": "Steel Tower Borjomi",
    "area": {
-    "en": "Borjomi, Rustaveli St 107 E (town centre, short walk / 2.6 km by car to Borjomi Central Park; 159 km / 2h14 from Tbilisi)",
-    "he": "בורג'ומי, רחוב רוסתאווילי 107 E (מרכז העיירה, הליכה קצרה / 2.6 ק\"מ ברכב לפארק המרכזי של בורג'ומי; 159 ק\"מ / 2:14 שעות מטביליסי)"
+    "en": "Borjomi, Rustaveli St 107 E (town centre, short walk / 2.6 km by car to Borjomi Central Park; about 170 km / 2h30 from Tbilisi via Uplistsikhe; 174 km / 2h36 to Tbilisi Airport)",
+    "he": "בורג'ומי, רחוב רוסתאווילי 107 E (מרכז העיירה, הליכה קצרה / 2.6 ק\"מ ברכב לפארק המרכזי של בורג'ומי; כ-170 ק\"מ / 2:30 שעות מטביליסי דרך אופליסציחה; 174 ק\"מ / 2:36 שעות לשדה התעופה של טביליסי)"
    },
-   "checkin": "2027-08-16",
-   "checkout": "2027-08-20",
+   "checkin": "2027-08-19",
+   "checkout": "2027-08-23",
    "nights": 4,
-   "total_eur": 677.82,
+   "total_eur": 683.95,
    "booking_score": 9.7,
    "booking_reviews": 604,
-   "booking_url": "https://www.booking.com/hotel/ge/steeltower-borjomi.html?checkin=2027-08-16&checkout=2027-08-20&no_rooms=1&group_adults=2&group_children=2&age=5&age=7&selected_currency=EUR",
+   "booking_url": "https://www.booking.com/hotel/ge/steeltower-borjomi.html?checkin=2027-08-19&checkout=2027-08-23&no_rooms=1&group_adults=2&group_children=2&age=5&age=7&selected_currency=EUR",
    "room": {
-    "en": "Quadruple room (one king bed + two sofa beds; mountain view or balcony), fridge in the room, free private parking, lift, kid-friendly buffet and kids' meals, board games and badminton equipment; free cancellation. No pool: the cool forest air and the mineral-spring park are the heat answer; for a pool see the Borjomi Palace alternative.",
-    "he": "חדר ל-4 (מיטת קינג + שתי ספות נפתחות; נוף להרים או מרפסת), מקרר בחדר, חניה פרטית חינם, מעלית, ארוחת בוקר ותפריט ילדים, משחקי קופסה וציוד בדמינטון; ביטול חינם. אין בריכה: האוויר הקריר של היער ופארק המעיינות הם התשובה לחום; לבריכה – החלופה Borjomi Palace."
+    "en": "Quadruple room (one king bed + two sofa beds, 29 m²; mountain view or balcony), breakfast included in this rate, fridge, free private parking, lift, kids' meals, board games and badminton equipment; free cancellation until the day of arrival (19 Aug 2027, 14:00 UTC). Four nights, Thu 19 → Mon 23 Aug. On Mon 23 you leave for the airport at about 18:30: ask for a late check-out when you book and again at check-in. If the hotel cannot give one, the night of the 23rd can be added (19→24 Aug costs €854.93, about €171 more) so the room stays yours until the evening. No pool: the cool forest air and the mineral-spring park are the heat answer; for a pool see the Borjomi Palace alternative.",
+    "he": "חדר ל-4 (מיטת קינג + שתי ספות נפתחות, 29 מ\"ר; נוף להרים או מרפסת), ארוחת בוקר כלולה בתעריף, מקרר, חניה פרטית חינם, מעלית, תפריט ילדים, משחקי קופסה וציוד בדמינטון; ביטול חינם עד יום ההגעה (19 באוגוסט 2027, 14:00 UTC). ארבעה לילות, ה' 19 ← ב' 23 באוגוסט. ביום ב' 23 יוצאים לשדה בסביבות 18:30: לבקש צ'ק-אאוט מאוחר בהזמנה ושוב בצ'ק-אין. אם המלון לא יכול, אפשר להוסיף את הלילה של ה-23 (19←24 באוגוסט עולה 854.93 €, כ-171 € יותר), וכך החדר נשאר שלכם עד הערב. אין בריכה: האוויר הקריר של היער ופארק המעיינות הם התשובה לחום; לבריכה – החלופה Borjomi Palace."
    },
    "ac": {
-    "en": "Air conditioning confirmed (Booking facility list with the A/C filter, and Booking property Q&A, 21 Oct 2026): the family/quadruple room is air-conditioned and the A/C is included at no extra charge. Borjomi is cooler than Tbilisi, so the A/C is mostly for the afternoon rest.",
-    "he": "מיזוג אוויר מאושר (רשימת המתקנים של Booking עם מסנן המיזוג, ושאלות ותשובות על הנכס, 21.10.2026): חדר המשפחה / החדר ל-4 ממוזג והמיזוג כלול בלי תוספת. בבורג'ומי קריר יותר מבטביליסי, ולכן המיזוג בעיקר למנוחת אחר הצהריים."
+    "en": "Air conditioning confirmed (Booking facility list with the A/C filter, and Booking property Q&A, 21 Oct 2026; re-confirmed 11 Dec 2026 in the quadruple room's facility list): the family/quadruple room is air-conditioned and the A/C is included at no extra charge. Borjomi is cooler than Tbilisi, so the A/C is mostly for the afternoon rest.",
+    "he": "מיזוג אוויר מאושר (רשימת המתקנים של Booking עם מסנן המיזוג, ושאלות ותשובות על הנכס, 21.10.2026; אושר שוב ב-11.12.2026 ברשימת המתקנים של החדר ל-4): חדר המשפחה / החדר ל-4 ממוזג והמיזוג כלול בלי תוספת. בבורג'ומי קריר יותר מבטביליסי, ולכן המיזוג בעיקר למנוחת אחר הצהריים."
    },
    "alt": {
-    "en": "Re-checked 10 Dec 2026 for 16–20 Aug (free cancellation, A/C): Polifonia Inn Borjomi €497.35 (9.5, 1,140 reviews; guest house, family room with king + bunk bed, A/C confirmed, shared kitchen, no pool). Borjomi Bridge Hotel €597.89 (9.2, 1,398 reviews; family room A/C confirmed, no pool). Borjomi Palace Health & Spa €946.34 (8.1, 333 reviews; A/C confirmed free, outdoor pool (open in August) + indoor pool, kids' outdoor play equipment – the pool option).",
-    "he": "נבדק שוב ב-10.12.2026 ל-16–20 באוגוסט (ביטול חינם, מיזוג): Polifonia Inn Borjomi ב-497.35 € (9.5, 1,140 ביקורות; בית הארחה, חדר משפחה עם מיטת קינג + מיטת קומותיים, מיזוג מאושר, מטבח משותף, בלי בריכה). Borjomi Bridge Hotel ב-597.89 € (9.2, 1,398 ביקורות; מיזוג בחדר משפחה מאושר, בלי בריכה). Borjomi Palace Health & Spa ב-946.34 € (8.1, 333 ביקורות; מיזוג מאושר וחינם, בריכה חיצונית (פתוחה באוגוסט) + בריכה מקורה, ציוד משחקים חיצוני לילדים – אפשרות הבריכה)."
+    "en": "Re-checked 11 Dec 2026 for 19–23 Aug (free cancellation, A/C): Polifonia Inn Borjomi €501.85 (9.5, 1,141 reviews; guest house, family room with king + bunk bed, A/C confirmed, shared kitchen, no pool). Borjomi Bridge Hotel €603.29 (9.2, 1,398 reviews; family room A/C confirmed, no pool). Borjomi Palace Health & Spa €954.89 (8.1, 333 reviews; A/C confirmed free, outdoor pool (open in August) + indoor pool, kids' outdoor play equipment – the pool option).",
+    "he": "נבדק שוב ב-11.12.2026 ל-19–23 באוגוסט (ביטול חינם, מיזוג): Polifonia Inn Borjomi ב-501.85 € (9.5, 1,141 ביקורות; בית הארחה, חדר משפחה עם מיטת קינג + מיטת קומותיים, מיזוג מאושר, מטבח משותף, בלי בריכה). Borjomi Bridge Hotel ב-603.29 € (9.2, 1,398 ביקורות; מיזוג בחדר משפחה מאושר, בלי בריכה). Borjomi Palace Health & Spa ב-954.89 € (8.1, 333 ביקורות; מיזוג מאושר וחינם, בריכה חיצונית (פתוחה באוגוסט) + בריכה מקורה, ציוד משחקים חיצוני לילדים – אפשרות הבריכה)."
    },
    "google_note": {
-    "en": "Google: 5.0 from 187 reviews; Booking.com 9.7 from 533 reviews.",
-    "he": "בגוגל: 5.0 מתוך 187 ביקורות; ב-Booking.com 9.7 מתוך 533 ביקורות."
+    "en": "Google: 5.0 from 187 reviews; Booking.com 9.7 from 604 reviews.",
+    "he": "בגוגל: 5.0 מתוך 187 ביקורות; ב-Booking.com 9.7 מתוך 604 ביקורות."
    },
    "google": {
     "name": "Steel Tower Borjomi",
@@ -1019,14 +1031,14 @@
      "credit": "Google Maps listing photo"
     }
    ],
-   "price_per_night_eur": 169.46,
+   "price_per_night_eur": 170.99,
    "ratings": [
     {
      "source": "Booking.com",
      "score": 9.7,
      "out_of": 10,
      "reviews": 604,
-     "url": "https://www.booking.com/hotel/ge/steeltower-borjomi.html?checkin=2027-08-16&checkout=2027-08-20&no_rooms=1&group_adults=2&group_children=2&age=5&age=7&selected_currency=EUR"
+     "url": "https://www.booking.com/hotel/ge/steeltower-borjomi.html?checkin=2027-08-19&checkout=2027-08-23&no_rooms=1&group_adults=2&group_children=2&age=5&age=7&selected_currency=EUR"
     },
     {
      "source": "Google Maps",
@@ -1034,83 +1046,6 @@
      "out_of": 5,
      "reviews": 187,
      "url": "https://www.google.com/maps/search/?api=1&query=Steel%20Tower%20Borjomi&query_place_id=ChIJw-wpjTU5Q0AR4XowWXEji28"
-    }
-   ]
-  },
-  {
-   "id": "hotel_tb2",
-   "gkey": "hotel_tb",
-   "name": "Ramada by Wyndham Tbilisi Old City (nights 6–9)",
-   "area": {
-    "en": "Tbilisi, Avlabari, 14 Aleksandre Tsurtsumia St (same hotel as night 1; ≈ 1.5 km / 4 min by taxi to Rike Park and the cable car)",
-    "he": "טביליסי, אבלבארי, רחוב אלכסנדר צורצומיה 14 (אותו מלון כמו בלילה הראשון; כ-1.5 ק\"מ / 4 דקות במונית לפארק ריקה ולרכבל)"
-   },
-   "checkin": "2027-08-20",
-   "checkout": "2027-08-24",
-   "nights": 4,
-   "total_eur": 622.19,
-   "booking_score": 8.4,
-   "booking_reviews": 2087,
-   "booking_url": "https://www.booking.com/hotel/ge/ramada-by-wyndham-tbilisi-old-city.html?checkin=2027-08-20&checkout=2027-08-24&no_rooms=1&group_adults=2&group_children=2&age=5&age=7&selected_currency=EUR",
-   "room": {
-    "en": "Family room for 4 (king bed + two twin beds), fridge, indoor pool (all year) + outdoor pool (seasonal), sauna, free parking, 24-hour front desk, kid-friendly buffet; free cancellation. No kitchen (my A/C-filtered, free-cancellation search of central Tbilisi returned only hotels, no apartments); lots of cheap cafés nearby. Hotel pool for the hot afternoons (13:00–17:00). You leave about 01:30 on Tue 24 Aug for a 04:35 flight: tell the front desk, settle the bill the evening before and ask for a packed breakfast; check-out is formally on the 24th.",
-    "he": "חדר משפחה ל-4 (מיטת קינג + שתי מיטות יחיד), מקרר, בריכה מקורה (כל השנה) + בריכה חיצונית (עונתית), סאונה, חניה חינם, דלפק קבלה 24 שעות, ארוחת בוקר ידידותית לילדים; ביטול חינם. אין מטבח (בחיפוש שלי במרכז טביליסי עם מסנן מיזוג וביטול חינם הוחזרו רק מלונות, בלי דירות); הרבה בתי קפה זולים בסביבה. בריכת המלון לשעות החמות אחר הצהריים (13:00–17:00). יוצאים בסביבות 01:30 ביום ג' 24 באוגוסט לטיסה ב-04:35: לעדכן את הקבלה, להסדיר את החשבון בערב הקודם ולבקש ארוחת בוקר ארוזה; הצ'ק-אאוט הרשמי ב-24."
-   },
-   "ac": {
-    "en": "Air conditioning confirmed (Booking facility list with the A/C filter, and Booking property Q&A, 21 Oct 2026): the family room (king bed + two twin beds) is air-conditioned and the A/C is free of charge; each room has a fridge. Indoor pool (all year) and outdoor pool (seasonal; Booking says open in August, children allowed with an adult) – the pools are the daytime heat relief.",
-    "he": "מיזוג אוויר מאושר (רשימת המתקנים של Booking עם מסנן המיזוג, ושאלות ותשובות על הנכס, 21.10.2026): חדר המשפחה (מיטת קינג + שתי מיטות יחיד) ממוזג והמיזוג חינם; בכל חדר מקרר. בריכה מקורה (כל השנה) ובריכה חיצונית (עונתית; לפי Booking פתוחה באוגוסט, ילדים מותרים עם מבוגר) – הבריכות הן ההקלה מהחום ביום."
-   },
-   "alt": {
-    "en": "Re-checked 10 Dec 2026 for 20–24 Aug (free cancellation, A/C): Kindli Boutique Hotel €513.34 (9.0, 1,001 reviews; 3★, shared kitchen, no pool). ibis Styles Tbilisi Center €687.44 (8.8, 1,470 reviews; Sololaki, indoor play area, no pool). Iris Hotel €818.54 (9.1, 1,225 reviews; Avlabari, indoor pool open to children).",
-    "he": "נבדק שוב ב-10.12.2026 ל-20–24 באוגוסט (ביטול חינם, מיזוג): Kindli Boutique Hotel ב-513.34 € (9.0, 1,001 ביקורות; 3 כוכבים, מטבח משותף, בלי בריכה). ibis Styles Tbilisi Center ב-687.44 € (8.8, 1,470 ביקורות; סולולאקי, פינת משחקים מקורה, בלי בריכה). Iris Hotel ב-818.54 € (9.1, 1,225 ביקורות; אבלבארי, בריכה מקורה פתוחה לילדים)."
-   },
-   "google_note": {
-    "en": "Google: 4.0 from 1,057 reviews; Booking.com 8.4 from 2,105 reviews.",
-    "he": "בגוגל: 4.0 מתוך 1,057 ביקורות; ב-Booking.com 8.4 מתוך 2,105 ביקורות."
-   },
-   "google": {
-    "name": "Ramada by Wyndham Tbilisi Old City",
-    "rating": 4,
-    "reviews": 1057,
-    "lat": 41.692396,
-    "lng": 44.822963,
-    "address": "14 Aleksandre Tsurtsumia St, Tbilisi 0103, Georgia",
-    "website": "https://www.wyndhamhotels.com/en-uk/ramada/tbilisi-georgia/ramada-tbilisi-old-city/overview?CID=LC:wmcic5n98gs1g0r:56351&iata=00093796",
-    "place_id": "ChIJuT_DnMANREARSvYnR_DwKOs",
-    "maps_url": "https://www.google.com/maps/search/?api=1&query=Ramada%20by%20Wyndham%20Tbilisi%20Old%20City&query_place_id=ChIJuT_DnMANREARSvYnR_DwKOs",
-    "nav_url": "https://www.google.com/maps/dir/?api=1&destination=41.692396,44.822963&travelmode=driving"
-   },
-   "photos": [
-    {
-     "file": "img/ge/hotel_tb1-1.jpg",
-     "w": 1000,
-     "h": 667,
-     "source_page": "https://www.google.com/maps/search/?api=1&query=Ramada%20by%20Wyndham%20Tbilisi%20Old%20City&query_place_id=ChIJuT_DnMANREARSvYnR_DwKOs",
-     "credit": "Google Maps listing photo"
-    },
-    {
-     "file": "img/ge/hotel_tb1-2.jpg",
-     "w": 1000,
-     "h": 667,
-     "source_page": "https://www.google.com/maps/search/?api=1&query=Ramada%20by%20Wyndham%20Tbilisi%20Old%20City&query_place_id=ChIJuT_DnMANREARSvYnR_DwKOs",
-     "credit": "Google Maps listing photo"
-    }
-   ],
-   "price_per_night_eur": 155.55,
-   "ratings": [
-    {
-     "source": "Booking.com",
-     "score": 8.4,
-     "out_of": 10,
-     "reviews": 2087,
-     "url": "https://www.booking.com/hotel/ge/ramada-by-wyndham-tbilisi-old-city.html?checkin=2027-08-20&checkout=2027-08-24&no_rooms=1&group_adults=2&group_children=2&age=5&age=7&selected_currency=EUR"
-    },
-    {
-     "source": "Google Maps",
-     "score": 4,
-     "out_of": 5,
-     "reviews": 1057,
-     "url": "https://www.google.com/maps/search/?api=1&query=Ramada%20by%20Wyndham%20Tbilisi%20Old%20City&query_place_id=ChIJuT_DnMANREARSvYnR_DwKOs"
     }
    ]
   }
@@ -1123,8 +1058,8 @@
     "he": "פארק ריקה: מגרש משחקים, גשר השלום והרכבל לנריקלה"
    },
    "hours": {
-    "en": "Cable car: about 10:00/11:00 to 22:00–23:00 daily (guides disagree; closes in strong wind or storms). Rike Park and Narikala Fortress: open all day (Google: Rike Park open 24 h). Fri 20 Aug, from about 18:00 (evening light and cooler air, open daily).",
-    "he": "רכבל: בערך 10:00/11:00 עד 22:00–23:00 מדי יום (המדריכים לא מסכימים; נסגר ברוח חזקה או סערה). פארק ריקה ומבצר נריקלה: פתוחים כל היום (בגוגל: פארק ריקה פתוח 24 שעות). יום ו' 20 באוגוסט, מכ-18:00 (אור ערב ואוויר קריר יותר, פתוח מדי יום)."
+    "en": "Cable car: about 10:00/11:00 to 22:00–23:00 daily (guides disagree; closes in strong wind or storms). Rike Park and Narikala Fortress: open all day (Google: Rike Park open 24 h). Tue 17 Aug, about 19:00–20:30 after Mushtaidi (sunset light and cooler air, open daily).",
+    "he": "רכבל: בערך 10:00/11:00 עד 22:00–23:00 מדי יום (המדריכים לא מסכימים; נסגר ברוח חזקה או סערה). פארק ריקה ומבצר נריקלה: פתוחים כל היום (בגוגל: פארק ריקה פתוח 24 שעות). יום ג' 17 באוגוסט, בסביבות 19:00–20:30 אחרי מושטאידי (אור שקיעה ואוויר קריר יותר, פתוח מדי יום)."
    },
    "price_text": {
     "en": "≈ 25 GEL (≈ €8): cable car 2.5 GEL per person one way = 4 × 2 × 2.5 = 20 GEL, plus a 2 GEL Metromoney card (estimate: guides disagree on whether bank cards or children's fares apply). Narikala, the Mother of Georgia statue and Rike Park are free.",
@@ -1134,8 +1069,8 @@
    "price_eur": 8.25,
    "estimate": true,
    "time": {
-    "en": "3 h (cable car 3 min; 1 km easy walk on the hill; playground at Rike Park)",
-    "he": "3 שעות (רכבל 3 דקות; ק\"מ הליכה קל על הגבעה; מגרש משחקים בפארק ריקה)"
+    "en": "1.5–2 h in the evening (cable car 3 min; 1 km easy walk on the hill; playground at Rike Park)",
+    "he": "1.5–2 שעות בערב (רכבל 3 דקות; ק\"מ הליכה קל על הגבעה; מגרש משחקים בפארק ריקה)"
    },
    "kids": {
     "en": "Rike Park (Google 4.7 from 15,943 reviews, open 24 h) has a playground and the glass Bridge of Peace; then the 3-minute glass cable car over the old town that kids love and a short flat walk along the fortress walls to the Mother of Georgia statue. Evening is the right time: the hilltop has almost no shade at noon. Ride the cabin back down.",
@@ -1186,8 +1121,8 @@
     "he": "פארק מצמינדה: פוניקולר ומתקני שעשועים"
    },
    "hours": {
-    "en": "Google: daily 11:30–23:00 (park.ge; other listings say 10:00–24:00; hours vary by season). Funicular daily to about midnight. Sun 22 Aug evening (weekend: expect longer queues, so arrive by about 18:00, before the evening crowd).",
-    "he": "גוגל: מדי יום 11:30–23:00 (park.ge; רשימות אחרות מציינות 10:00–24:00; השעות משתנות לפי עונה). הפוניקולר פועל מדי יום עד כחצות. יום א' 22 באוגוסט, בערב (סוף שבוע: צפויים תורים ארוכים יותר, ולכן להגיע עד כ-18:00, לפני קהל הערב)."
+    "en": "Google: daily 11:30–23:00 (park.ge; other listings say 10:00–24:00; hours vary by season). Funicular daily to about midnight. Wed 18 Aug evening (a weekday: shorter queues than at the weekend; arrive by about 18:00, before the evening crowd).",
+    "he": "גוגל: מדי יום 11:30–23:00 (park.ge; רשימות אחרות מציינות 10:00–24:00; השעות משתנות לפי עונה). הפוניקולר פועל מדי יום עד כחצות. יום ד' 18 באוגוסט, בערב (יום חול: תורים קצרים יותר מאשר בסוף השבוע; להגיע עד כ-18:00, לפני קהל הערב)."
    },
    "price_text": {
     "en": "≈ 120 GEL (≈ €40), estimate: park entry is free; a 2 GEL park card (shareable) plus funicular ≈ 10–12 GEL one way per person (guide price check 3 Oct 2026; children's fare not found) ≈ 80 GEL return for four if you ride both ways (a taxi up and the funicular down is cheaper), plus single rides at about 1–5 GEL each (older listing) ≈ 40 GEL. Ride prices are not published officially.",
@@ -1201,8 +1136,8 @@
     "he": "2.5–3 שעות (להתחיל בסביבות 18:00)"
    },
    "kids": {
-    "en": "A hilltop amusement park with a Ferris wheel, carousels and a small roller coaster, with separate kids' and family zones (an 'extreme' zone for older children only: pick rides by height limits). Cooler up there in the evening (typically 4–6 °C less than the city) and the city lights at dusk; funicular ride is part of the fun. Sunday: arrive by about 18:00 before the evening crowd; height limits and the price of each ride are not published, so check at the ticket booth.",
-    "he": "לונה פארק על הגבעה עם גלגל ענק, קרוסלות ורכבת הרים קטנה, ואזורים נפרדים לילדים ולמשפחות (אזור 'אקסטרים' רק לגדולים: לבחור מתקנים לפי מגבלות גובה). למעלה קריר יותר בערב (בדרך כלל 4–6 מעלות פחות מהעיר) ואורות העיר בשקיעה; גם הנסיעה בפוניקולר היא חלק מהכיף. יום ראשון: להגיע עד כ-18:00 לפני קהל הערב; מגבלות גובה ומחיר כל מתקן לא פורסמו, ולכן לבדוק בקופה."
+    "en": "A hilltop amusement park with a Ferris wheel, carousels and a small roller coaster, with separate kids' and family zones (an 'extreme' zone for older children only: pick rides by height limits). Cooler up there in the evening (typically 4–6 °C less than the city) and the city lights at dusk; funicular ride is part of the fun. Arrive by about 18:00 before the evening crowd; height limits and the price of each ride are not published, so check at the ticket booth.",
+    "he": "לונה פארק על הגבעה עם גלגל ענק, קרוסלות ורכבת הרים קטנה, ואזורים נפרדים לילדים ולמשפחות (אזור 'אקסטרים' רק לגדולים: לבחור מתקנים לפי מגבלות גובה). למעלה קריר יותר בערב (בדרך כלל 4–6 מעלות פחות מהעיר) ואורות העיר בשקיעה; גם הנסיעה בפוניקולר היא חלק מהכיף. להגיע עד כ-18:00 לפני קהל הערב; מגבלות גובה ומחיר כל מתקן לא פורסמו, ולכן לבדוק בקופה."
    },
    "optional": false,
    "google": {
@@ -1253,8 +1188,8 @@
     "he": "מצחטה: חצר קתדרלת סבטיצחובלי (עצירה של 30–40 דקות בלבד)"
    },
    "hours": {
-    "en": "Google: Svetitskhoveli Mon 9:00–19:00, Tue–Fri and Sun 8:00–19:00 (Sat 8:00–16:45). Fri 20 Aug: open; optional 30–40 minute stop on the way into Tbilisi (adds about 13 min of driving; covered shoulders and knees; services may restrict tourists for a short time).",
-    "he": "גוגל: סבטיצחובלי ב' 9:00–19:00, ג'–ו' וא' 8:00–19:00 (ש' 8:00–16:45). יום ו' 20 באוגוסט: פתוח; עצירה אופציונלית של 30–40 דקות בדרך לטביליסי (מוסיפה כ-13 דקות נסיעה; כתפיים וברכיים מכוסות; בזמן תפילות ייתכן שהכניסה לתיירים מוגבלת לזמן קצר)."
+    "en": "Google: Svetitskhoveli Mon 9:00–19:00, Tue–Fri and Sun 8:00–19:00 (Sat 8:00–16:45). Thu 19 Aug: open; optional 30–40 minute stop on the way out of Tbilisi (adds about 13 min of driving; covered shoulders and knees; services may restrict tourists for a short time).",
+    "he": "גוגל: סבטיצחובלי ב' 9:00–19:00, ג'–ו' וא' 8:00–19:00 (ש' 8:00–16:45). יום ה' 19 באוגוסט: פתוח; עצירה אופציונלית של 30–40 דקות ביציאה מטביליסי (מוסיפה כ-13 דקות נסיעה; כתפיים וברכיים מכוסות; בזמן תפילות ייתכן שהכניסה לתיירים מוגבלת לזמן קצר)."
    },
    "price_text": {
     "en": "Free (cathedral courtyard and cafés; lunch not included).",
@@ -1268,8 +1203,8 @@
     "he": "עצירה של 30–40 דקות"
    },
    "kids": {
-    "en": "Only as a short lunch stop: a cobbled lane of cafés and the cathedral courtyard (no queues for the interior needed). Skip it if the kids are tired after Uplistsikhe: the kid highlights of the day are the Rike Park playground and the cable car in the evening.",
-    "he": "רק כעצירת צהריים קצרה: סמטה מרוצפת של בתי קפה וחצר הקתדרלה (אין צורך לעמוד בתור לפנים). לדלג אם הילדים עייפים אחרי אופליסציחה: הכוכבים של היום לילדים הם מגרש המשחקים בפארק ריקה והרכבל בערב."
+    "en": "Only as a short lunch stop: a cobbled lane of cafés and the cathedral courtyard (no queues for the interior needed). Skip it if the kids are tired after Uplistsikhe: the kid highlights of the day are the Uplistsikhe tunnels and the first evening walk in Borjomi Central Park.",
+    "he": "רק כעצירת צהריים קצרה: סמטה מרוצפת של בתי קפה וחצר הקתדרלה (אין צורך לעמוד בתור לפנים). לדלג אם הילדים עייפים אחרי אופליסציחה: הכוכבים של היום לילדים הם המנהרות באופליסציחה וההליכה הראשונה בערב בפארק המרכזי של בורג'ומי."
    },
    "optional": true,
    "google": {
@@ -1316,8 +1251,8 @@
     "he": "פארק ואקה ואגם הצבים: מגרשי משחקים, רכבל וסירות חתירה"
    },
    "hours": {
-    "en": "Parks and lake open all day; the Vake–Turtle Lake cable car runs daily in the warm months (hours not found). Sun 22 Aug, 09:30–12:30 (a Sunday: arrive early, the cable car queue grows from late morning). Boats are rented in season (about 10–15 GEL per 30 minutes per a 2026 price list).",
-    "he": "הפארקים והאגם פתוחים כל היום; רכבל ואקה–אגם הצבים פועל מדי יום בחודשים החמים (שעות לא נמצאו). יום א' 22 באוגוסט, 09:30–12:30 (יום ראשון: להגיע מוקדם, התור לרכבל גדל מסוף הבוקר). סירות מושכרות בעונה (כ-10–15 לארי ל-30 דקות לפי מחירון 2026)."
+    "en": "Parks and lake open all day; the Vake–Turtle Lake cable car runs daily in the warm months (hours not found). Wed 18 Aug, 09:30–12:30 (a weekday: calmer than the weekend; the cable car queue grows from late morning). Boats are rented in season (about 10–15 GEL per 30 minutes per a 2026 price list).",
+    "he": "הפארקים והאגם פתוחים כל היום; רכבל ואקה–אגם הצבים פועל מדי יום בחודשים החמים (שעות לא נמצאו). יום ד' 18 באוגוסט, 09:30–12:30 (יום חול: רגוע יותר מסוף השבוע; התור לרכבל גדל מסוף הבוקר). סירות מושכרות בעונה (כ-10–15 לארי ל-30 דקות לפי מחירון 2026)."
    },
    "price_text": {
     "en": "≈ 35 GEL (≈ €12), estimate: cable car 2 GEL one way per person (2026 price list) = 16 GEL for four both ways, a rowing boat ≈ 15 GEL for 30 minutes, paid playgrounds extra; the parks and the lake are free.",
@@ -1387,8 +1322,8 @@
     "he": "פארק המים Gino Paradise (בריכות מקורות ופתוחות, מגלשות)"
    },
    "hours": {
-    "en": "Google: daily 12:00–22:00 (tour-operator pages say 10:00–22:00; the official site is www.ginoaquapark.ge, confirm before going). Mon 23 Aug, afternoon (a weekday: tickets cost less and it is far less crowded than at weekends; book online in advance, tickets are non-refundable).",
-    "he": "גוגל: מדי יום 12:00–22:00 (אתרי מפעילי תיירות כותבים 10:00–22:00; האתר הרשמי www.ginoaquapark.ge, לאשר לפני ההגעה). יום ב' 23 באוגוסט, אחר הצהריים (יום חול: הכרטיסים זולים יותר והפארק פחות עמוס מאשר בסוף שבוע; להזמין אונליין מראש, הכרטיסים לא ניתנים להחזר)."
+    "en": "Daily 12:00–22:00, 365 days a year (Google and a Madloba guide of Oct 2026 citing the official site www.ginoaquapark.ge; confirm before going). Mon 16 Aug, afternoon (a weekday: tickets cost less and it is far less crowded than at weekends; book online in advance, tickets are non-refundable).",
+    "he": "מדי יום 12:00–22:00, 365 ימים בשנה (גוגל ומדריך Madloba מאוקטובר 2026 שמצטט את האתר הרשמי www.ginoaquapark.ge; לאשר לפני ההגעה). יום ב' 16 באוגוסט, אחר הצהריים (יום חול: הכרטיסים זולים יותר והפארק פחות עמוס מאשר בסוף שבוע; להזמין אונליין מראש, הכרטיסים לא ניתנים להחזר)."
    },
    "price_text": {
     "en": "≈ 200 GEL (≈ €66): ESTIMATE – the official price list was not found; a 2026 guide says children up to and including 5 enter free (birth certificate), prices depend on weekday and entry time (weekends cost more). I assumed ≈ 80 GEL per adult and ≈ 40 GEL for the 7-year-old.",
@@ -1450,8 +1385,8 @@
     "he": "הפארק המרכזי של בורג'ומי: רכבל, גלגל ענק, מגרש משחקים ופארק חבלים"
    },
    "hours": {
-    "en": "Google: daily 9:00–20:00. Cafés, funfair, cable car and Ferris wheel mostly run late June to early September (cable car about 10:00–20:00; one 2025 visitor found the cable car closed, so confirm it is running). Tue 17 Aug (a quiet weekday); a short first walk there on Mon 16 Aug.",
-    "he": "גוגל: מדי יום 9:00–20:00. בתי הקפה, לונה פארק, הרכבל והגלגל הענק פועלים בעיקר מסוף יוני עד תחילת ספטמבר (רכבל בערך 10:00–20:00; מבקר אחד ב-2025 מצא את הרכבל סגור, לכן לוודא שהוא פועל). יום ג' 17 באוגוסט (יום חול שקט); הליכה ראשונה קצרה שם ביום ב' 16 באוגוסט."
+    "en": "Google: daily 9:00–20:00. Cafés, funfair, cable car and Ferris wheel mostly run late June to early September (cable car about 10:00–20:00; one 2025 visitor found the cable car closed, so confirm it is running). Fri 20 Aug (a weekday morning, calmer than the weekend); a short first walk there on Thu 19 Aug.",
+    "he": "גוגל: מדי יום 9:00–20:00. בתי הקפה, לונה פארק, הרכבל והגלגל הענק פועלים בעיקר מסוף יוני עד תחילת ספטמבר (רכבל בערך 10:00–20:00; מבקר אחד ב-2025 מצא את הרכבל סגור, לכן לוודא שהוא פועל). יום ו' 20 באוגוסט (בוקר של יום חול, רגוע יותר מסוף השבוע); הליכה ראשונה קצרה שם ביום ה' 19 באוגוסט."
    },
    "price_text": {
     "en": "≈ 140 GEL (≈ €46), estimate: entry about 5 GEL per person = 20 GEL, cable car 15 GEL one way per person (walk down for free) = 60 GEL, Ferris wheel ≈ 20 GEL (price not found), plus ≈ 40 GEL for a rope-course or zipline try (paid separately, no price found). The mineral-water spring and the playground are free.",
@@ -1525,8 +1460,8 @@
     "he": "בריכות הגופרית של בורג'ומי (בריכות חיצוניות ביער, בריכת ילדים)"
    },
    "hours": {
-    "en": "Google: daily 6:00–20:00 (one guide: 7:00–20:00). Thu 19 Aug, about 17:00 (a weekday; the cooler end of the day).",
-    "he": "גוגל: מדי יום 6:00–20:00 (מדריך אחד: 7:00–20:00). יום ה' 19 באוגוסט, בסביבות 17:00 (יום חול; החלק הקריר של היום)."
+    "en": "Google: daily 6:00–20:00 (one guide: 7:00–20:00). Sun 22 Aug, about 17:00 (a Sunday, so busier; the late afternoon is the cooler and calmer time).",
+    "he": "גוגל: מדי יום 6:00–20:00 (מדריך אחד: 7:00–20:00). יום א' 22 באוגוסט, בסביבות 17:00 (יום ראשון ולכן עמוס יותר; סוף אחר הצהריים קריר ורגוע יותר)."
    },
    "price_text": {
     "en": "≈ 20 GEL (≈ €7), estimate: 5 GEL per person per a guide (a Wanderlog reviewer mentions an extra 15 GEL access fee: confirm on site).",
@@ -1588,8 +1523,8 @@
     "he": "בקוריאני דידוולי: גונדולה ומגלשת הרים על מסילה כל השנה (1,700–2,100 מ')"
    },
    "hours": {
-    "en": "Summer lifts: about 28 June–31 Aug (guide, unconfirmed; older reports 11:00–17:00/18:00 daily). The alpine coaster is described as running year-round (not confirmed for Aug 2027). Wed 18 Aug, about 11:30–14:00 (a weekday: shorter queues). Check Status.MTA.Ski or call the base station; the 8-seat cabins go from 1,780 m to the 2,100 m mid-station in 8 minutes.",
-    "he": "מעליות קיץ: כ-28 ביוני–31 באוגוסט (מדריך, לא מאושר; דיווחים ישנים 11:00–17:00/18:00 מדי יום). מגלשת ההרים על מסילה מתוארת כפועלת כל השנה (לא אושר לאוגוסט 2027). יום ד' 18 באוגוסט, בערך 11:30–14:00 (יום חול: תורים קצרים יותר). לבדוק ב-Status.MTA.Ski או להתקשר לתחנה התחתונה; קרונות ל-8 נוסעים עולים מ-1,780 מ' לתחנת הביניים ב-2,100 מ' תוך 8 דקות."
+    "en": "Summer lifts: about 28 June–31 Aug (guide, unconfirmed; older reports 11:00–17:00/18:00 daily). The alpine coaster is described as running year-round (not confirmed for Aug 2027). Sat 21 Aug, about 11:00–13:30 (a Saturday: expect queues, so be there when the lifts open). Check Status.MTA.Ski or call the base station; the 8-seat cabins go from 1,780 m to the 2,100 m mid-station in 8 minutes.",
+    "he": "מעליות קיץ: כ-28 ביוני–31 באוגוסט (מדריך, לא מאושר; דיווחים ישנים 11:00–17:00/18:00 מדי יום). מגלשת ההרים על מסילה מתוארת כפועלת כל השנה (לא אושר לאוגוסט 2027). יום ש' 21 באוגוסט, בערך 11:00–13:30 (שבת: צפויים תורים, ולכן להגיע כשהמעליות נפתחות). לבדוק ב-Status.MTA.Ski או להתקשר לתחנה התחתונה; קרונות ל-8 נוסעים עולים מ-1,780 מ' לתחנת הביניים ב-2,100 מ' תוך 8 דקות."
    },
    "price_text": {
     "en": "≈ 100 GEL (≈ €33): ESTIMATE – no summer price list or coaster price found (winter day pass for reference: 55 GEL adult, 28 GEL child 6–12, under 6 free). Budget a gondola ride for 2 adults + the 7-year-old and a coaster ride (a parent can ride with a child; age/height rules not found).",
@@ -1663,8 +1598,8 @@
     "he": "מבצר רבאטי באחלציחה (מבצר משוחזר עם מסגד ומגדל)"
    },
    "hours": {
-    "en": "Google: daily 9:00–20:00 (a guide says 9:00–18:00 with longer summer evenings); the history museum inside is Tue–Sun 10:00–18:00 (closed Monday). Optional swap for the Thursday morning (19 Aug): castle and museum both open (the museum is closed only on Monday); a weekday, so quieter than the weekend; still arrive at 9:00 for the cool hours.",
-    "he": "גוגל: מדי יום 9:00–20:00 (מדריך אומר 9:00–18:00 עם ערבי קיץ ארוכים יותר); מוזיאון ההיסטוריה בפנים ג'–א' 10:00–18:00 (סגור ביום שני). חלופה אופציונלית לבוקר יום חמישי (19 באוגוסט): המבצר והמוזיאון פתוחים (המוזיאון סגור רק בימי שני); יום חול ולכן שקט יותר מסוף השבוע; בכל זאת להגיע ב-9:00 בשעות הקרירות."
+    "en": "Google: daily 9:00–20:00 (a guide says 9:00–18:00 with longer summer evenings); the history museum inside is Tue–Sun 10:00–18:00 (closed Monday). Optional swap for the Sunday morning (22 Aug): castle and museum both open (the museum is closed only on Monday); a weekend day, so busier: arrive at 9:00 for the cool, quiet hours.",
+    "he": "גוגל: מדי יום 9:00–20:00 (מדריך אומר 9:00–18:00 עם ערבי קיץ ארוכים יותר); מוזיאון ההיסטוריה בפנים ג'–א' 10:00–18:00 (סגור ביום שני). חלופה אופציונלית לבוקר יום ראשון (22 באוגוסט): המבצר והמוזיאון פתוחים (המוזיאון סגור רק בימי שני); סוף שבוע ולכן עמוס יותר: להגיע ב-9:00 בשעות הקרירות והשקטות."
    },
    "price_text": {
     "en": "≈ 50 GEL (≈ €17), estimate: a guide says 20 GEL per adult, children under 6 free (= 40 GEL; I added about 10 GEL for the 7-year-old). Lower terraces, restaurant grounds and the viewing tower are free; the museum costs 15 GEL extra.",
@@ -1730,8 +1665,8 @@
     "he": "פארק ליקני וארמון הרומנובים (הליכה ביער אורנים)"
    },
    "hours": {
-    "en": "The park is open all day; the palace is a museum with visits by prior arrangement (Google lists no hours). Thu 19 Aug, late morning after the visitor centre (3.3 km / 12 min on).",
-    "he": "הפארק פתוח כל היום; הארמון הוא מוזיאון עם ביקורים בתיאום מראש (בגוגל אין שעות). יום ה' 19 באוגוסט, בסוף הבוקר אחרי מרכז המבקרים (3.3 ק\"מ / 12 דקות הלאה)."
+    "en": "The park is open all day; the palace is a museum with visits by prior arrangement (Google lists no hours). Sun 22 Aug, late morning after the visitor centre (3.3 km / 12 min on).",
+    "he": "הפארק פתוח כל היום; הארמון הוא מוזיאון עם ביקורים בתיאום מראש (בגוגל אין שעות). יום א' 22 באוגוסט, בסוף הבוקר אחרי מרכז המבקרים (3.3 ק\"מ / 12 דקות הלאה)."
    },
    "price_text": {
     "en": "Park free (palace interior not priced here: ask at the gate; Google rating 3.8 from 303 reviews, so the exterior and the park are the point).",
@@ -1793,8 +1728,8 @@
     "he": "הפארק הלאומי בורג'ומי-חרגאולי: מרכז המבקרים וחלקו הראשון של שביל המידע"
    },
    "hours": {
-    "en": "Visitor centre at 23 Meskheti St, Borjomi (park open March–November per one source; registration at the centre is required). Thu 19 Aug, 09:30 (a weekday; opening hours not found: call ahead).",
-    "he": "מרכז המבקרים ברחוב מסחתי 23, בורג'ומי (הפארק פתוח מרץ–נובמבר לפי מקור אחד; חובה להירשם במרכז). יום ה' 19 באוגוסט, 09:30 (יום חול; שעות הפתיחה לא נמצאו: להתקשר מראש)."
+    "en": "Visitor centre at 23 Meskheti St, Borjomi (park open March–November per one source; registration at the centre is required). Agency of Protected Areas: visitor centres 09:00–18:00 Mon–Fri, 09:00–16:00 Sat–Sun (other listings differ; call +995 599 747 919). Sun 22 Aug, 09:30: open.",
+    "he": "מרכז המבקרים ברחוב מסחתי 23, בורג'ומי (הפארק פתוח מרץ–נובמבר לפי מקור אחד; חובה להירשם במרכז). הסוכנות לשטחים מוגנים: מרכזי המבקרים 09:00–18:00 בימים ב'–ו', 09:00–16:00 בשבת וראשון (רשימות אחרות שונות; להתקשר ל-+995 599 747 919). יום א' 22 באוגוסט, 09:30: פתוח."
    },
    "price_text": {
     "en": "≈ 12 GEL (≈ €4), estimate: one guide lists 5 GEL per adult and 2 GEL per child 6–15; another says entry is free (registration mandatory). Fee not verified for 2027.",
@@ -1840,6 +1775,10 @@
    },
    "sources": [
     [
+     "Agency of Protected Areas – Borjomi-Kharagauli services (visitor-centre hours)",
+     "https://www.apa.gov.ge/en/eco-tourism/servisebi-da-tarifebi/borjom-xaragaulis-daculi-teritoriebi"
+    ],
+    [
      "Borjomi-Kharagauli NP – APA visitor centre",
      "https://apa.gov.ge/en/media/News/vizitorTa-centrebi/borjom-xaragaulis-erovnuli-parki/eleqtronuli-auqcioni-axmeta"
     ],
@@ -1860,8 +1799,8 @@
     "he": "אופליסציחה: עיר מערות בת 3,000 שנה חצובה בסלע"
    },
    "hours": {
-    "en": "Summer (16 April–30 Sept) 10:00–19:00 daily per one source (other sources say closed on Monday or 10:00–17:00: confirm). Fri 20 Aug, 10:00–11:00 (a Friday: open), on the way from Borjomi to Tbilisi.",
-    "he": "קיץ (16 באפריל–30 בספטמבר) 10:00–19:00 מדי יום לפי מקור אחד (מקורות אחרים: סגור ביום שני או 10:00–17:00: לאשר). יום ו' 20 באוגוסט, 10:00–11:00 (יום שישי: פתוח), בדרך מבורג'ומי לטביליסי."
+    "en": "Summer (16 April–30 Sept) 10:00–19:00 daily per one source (other sources say closed on Monday or 10:00–17:00: confirm). Thu 19 Aug, about 11:00–12:00 (a Thursday: open), on the way from Tbilisi to Borjomi.",
+    "he": "קיץ (16 באפריל–30 בספטמבר) 10:00–19:00 מדי יום לפי מקור אחד (מקורות אחרים: סגור ביום שני או 10:00–17:00: לאשר). יום ה' 19 באוגוסט, בסביבות 11:00–12:00 (יום חמישי: פתוח), בדרך מטביליסי לבורג'ומי."
    },
    "price_text": {
     "en": "≈ 31 GEL (≈ €10): adult 15 GEL, schoolchildren 1 GEL, under 6 free (consistent across guides, no 2027 price); audio guide 15 GEL extra.",
@@ -1871,12 +1810,12 @@
    "price_eur": 10.23,
    "estimate": true,
    "time": {
-    "en": "1 h on site + 78 km / 1h18 from Borjomi; then 87 km / 1h13 to Tbilisi (2h31 driving in all)",
-    "he": "שעה במקום + 78 ק\"מ / 1:18 שעות מבורג'ומי; אחר כך 87 ק\"מ / 1:13 שעות לטביליסי (2:31 שעות נהיגה בסך הכול)"
+    "en": "1 h on site + 87 km / 1h13 from Tbilisi (Freedom Square); then 82 km / 1h17 to Borjomi (2h30 driving in all)",
+    "he": "שעה במקום + 87 ק\"מ / 1:13 שעות מטביליסי (כיכר החירות); אחר כך 82 ק\"מ / 1:17 שעות לבורג'ומי (2:30 שעות נהיגה בסך הכול)"
    },
    "kids": {
-    "en": "A one-hour adventure, not a history lesson: kids run through carved streets, a hall and a dark tunnel down to the river and climb rock steps (about 1 km on uneven rock; hold the 5-year-old's hand at the edges). Sun-baked at noon: the 10:00 opening slot is best. Skip it if the kids are tired: the direct drive is 2h14 and the afternoon pool and cable car are waiting.",
-    "he": "הרפתקה של שעה ולא שיעור היסטוריה: הילדים רצים ברחובות חצובים, באולם ובמנהרה חשוכה לכיוון הנהר ומטפסים על מדרגות סלע (כק\"מ על סלע לא אחיד; להחזיק את בן ה-5 ביד ליד הקצוות). חם בצהריים: שעת הפתיחה 10:00 הכי טובה. אפשר לדלג אם הילדים עייפים: הנסיעה הישירה היא 2:14 שעות, ובריכה ורכבל מחכים אחר הצהריים."
+    "en": "A one-hour adventure, not a history lesson: kids run through carved streets, a hall and a dark tunnel down to the river and climb rock steps (about 1 km on uneven rock; hold the 5-year-old's hand at the edges). Sun-baked at noon: arrive by about 11:00 (the earliest from Tbilisi with a 09:30 car pick-up). Skip it if the kids are tired: drive straight on to Borjomi, where the cool room and the park are waiting.",
+    "he": "הרפתקה של שעה ולא שיעור היסטוריה: הילדים רצים ברחובות חצובים, באולם ובמנהרה חשוכה לכיוון הנהר ומטפסים על מדרגות סלע (כק\"מ על סלע לא אחיד; להחזיק את בן ה-5 ביד ליד הקצוות). חם בצהריים: להגיע בסביבות 11:00 (המוקדם ביותר מטביליסי עם איסוף רכב ב-09:30). אפשר לדלג אם הילדים עייפים: להמשיך ישר לבורג'ומי, שם מחכים החדר הקריר והפארק."
    },
    "optional": false,
    "google": {
@@ -1927,8 +1866,8 @@
     "he": "גן החיות החדש של טביליסי (תערוכת הקווקז: דובים וחיות מקומיות אחרות)"
    },
    "hours": {
-    "en": "Official entrance sign (Google listing photo, 2026): open EVERY day including weekends and holidays, 11:00–19:00, ticket sales stop 1 hour before closing (18:00). Mon 23 Aug: open; arrive at 11:00 when the animals are active. Status: the Caucasus exhibition opened in test mode on 9 Aug 2026, the official opening of the new site was announced for autumn 2026; the entrance is at the end of Khudadov St, near the Tbilisi Sea. Check zoo.ge or call the week before; fallback: a full afternoon at Gino.",
-    "he": "שלט הכניסה הרשמי (תמונת רישום בגוגל, 2026): פתוח בכל יום כולל סופי שבוע וחגים, 11:00–19:00, מכירת כרטיסים נפסקת שעה לפני הסגירה (18:00). יום ב' 23 באוגוסט: פתוח; להגיע ב-11:00 כשהחיות פעילות. מצב: תערוכת הקווקז נפתחה במצב ניסיון ב-9 באוגוסט 2026, והפתיחה הרשמית של האתר החדש הוכרזה לסתיו 2026; הכניסה בסוף רחוב חודדוב, ליד ים טביליסי. לבדוק ב-zoo.ge או להתקשר שבוע לפני; חלופה: אחר צהריים שלם בג'ינו."
+    "en": "Official entrance sign (Google listing photo, 2026): open EVERY day including weekends and holidays, 11:00–19:00, ticket sales stop 1 hour before closing (18:00). Mon 16 Aug: open; arrive about 11:30, after a slow morning following the late landing. Status: the Caucasus exhibition opened in test mode on 9 Aug 2026, the official opening of the new site was announced for autumn 2026; the entrance is at the end of Khudadov St, near the Tbilisi Sea. Check zoo.ge or call the week before; fallback: a full afternoon at Gino.",
+    "he": "שלט הכניסה הרשמי (תמונת רישום בגוגל, 2026): פתוח בכל יום כולל סופי שבוע וחגים, 11:00–19:00, מכירת כרטיסים נפסקת שעה לפני הסגירה (18:00). יום ב' 16 באוגוסט: פתוח; להגיע בסביבות 11:30, אחרי בוקר איטי בעקבות הנחיתה המאוחרת. מצב: תערוכת הקווקז נפתחה במצב ניסיון ב-9 באוגוסט 2026, והפתיחה הרשמית של האתר החדש הוכרזה לסתיו 2026; הכניסה בסוף רחוב חודדוב, ליד ים טביליסי. לבדוק ב-zoo.ge או להתקשר שבוע לפני; חלופה: אחר צהריים שלם בג'ינו."
    },
    "price_text": {
     "en": "≈ 12 GEL (≈ €4): official sign: under 3 free, 3–12 years 2 GEL, 12 and over 4 GEL = 4 + 4 + 2 + 2 (the 5- and 7-year-olds pay 2 GEL each). Online tickets by QR code at the entrance. Prices could change when the site officially opens.",
@@ -1942,8 +1881,8 @@
     "he": "2–2.5 שעות (מונית כ-20 דקות מהמלון; ג'ינו במרחק כ-1 ק\"מ)"
    },
    "kids": {
-    "en": "Real animals for a 5- and 7-year-old: a group of brown bears roaming a grassy hillside enclosure is on the listing photo, with other Caucasian fauna around it. Paths are open and sunny, so go at 11:00, take hats and water, and keep it to about 2 h before the water park. Walking distance is not published: plan on frequent shade stops and a taxi from the gate.",
-    "he": "חיות אמיתיות לילדים בני 5 ו-7: בתמונת הרישום נראית קבוצת דובים חומים על מדרון דשא במתחם פתוח, ועוד חיות מהקווקז סביבם. השבילים פתוחים ושמשיים, ולכן להגיע ב-11:00, להביא כובעים ומים ולהסתפק בכ-שעתיים לפני פארק המים. מרחק ההליכה לא פורסם: לתכנן עצירות צל תכופות ומונית מהשער."
+    "en": "Real animals for a 5- and 7-year-old: a group of brown bears roaming a grassy hillside enclosure is on the listing photo, with other Caucasian fauna around it. Paths are open and sunny, so go in the late morning, take hats and water, and keep it to about 2 h before the water park. Walking distance is not published: plan on frequent shade stops and a taxi from the gate.",
+    "he": "חיות אמיתיות לילדים בני 5 ו-7: בתמונת הרישום נראית קבוצת דובים חומים על מדרון דשא במתחם פתוח, ועוד חיות מהקווקז סביבם. השבילים פתוחים ושמשיים, ולכן להגיע בסוף הבוקר, להביא כובעים ומים ולהסתפק בכ-שעתיים לפני פארק המים. מרחק ההליכה לא פורסם: לתכנן עצירות צל תכופות ומונית מהשער."
    },
    "optional": false,
    "google": {
@@ -1998,8 +1937,8 @@
     "he": "אגם ליסי: חוף חלוקים, סירות פדאלים ומגרש משחקים"
    },
    "hours": {
-    "en": "Open lakeshore, no gate (Google listing: Lisi Beach). Beach season, pedal and rowing boats and the paid playground run in summer; hours not published: go in the morning, before the weekend crowd. Sat 21 Aug, 09:00–11:30 (a Saturday: arrive early; it fills from about 11:00).",
-    "he": "חוף פתוח בלי שער (רישום בגוגל: Lisi Beach). עונת הרחצה, סירות פדאלים וחתירה והמגרש בתשלום פועלים בקיץ; שעות לא פורסמו: לבוא בבוקר לפני קהל סוף השבוע. יום ש' 21 באוגוסט, 09:00–11:30 (שבת: להגיע מוקדם; מתמלא מכ-11:00)."
+    "en": "Open lakeshore, no gate (Google listing: Lisi Beach). Beach season, pedal and rowing boats and the paid playground run in summer; hours not published: go in the morning, before the weekend crowd. Tue 17 Aug, 09:30–12:00 (a weekday: calmer than the weekend; still go in the cool morning).",
+    "he": "חוף פתוח בלי שער (רישום בגוגל: Lisi Beach). עונת הרחצה, סירות פדאלים וחתירה והמגרש בתשלום פועלים בקיץ; שעות לא פורסמו: לבוא בבוקר לפני קהל סוף השבוע. יום ג' 17 באוגוסט, 09:30–12:00 (יום חול: רגוע יותר מסוף השבוע; בכל זאת ללכת בבוקר הקריר)."
    },
    "price_text": {
     "en": "≈ 45 GEL (≈ €15), ESTIMATE: swimming and the beach are free; a pedal or rowing boat is about 10–15 GEL per 30 minutes (2026 price list for the similar boats at Turtle Lake, Lisi price not found) and the paid kids' playground (trampolines, swings, sandbox) was described without a price: I assumed ≈ 30 GEL for four.",
@@ -2013,8 +1952,8 @@
     "he": "2.5 שעות (מונית כ-20 דקות מהמלון; קו חוף שטוח, לא ללכת את הסיבוב של 3 ק\"מ)"
    },
    "kids": {
-    "en": "Shallow pebble-beach swimming, pedal boats, a sandbox playground and ice cream by the water: the kids' own 'sea' in Tbilisi, with a mountain backdrop (the listing photo was taken in winter). Little shade at the lake: be gone by 11:30 and cool down in the hotel pools. Water quality and lifeguards are not published: kids in the water only with a parent.",
-    "he": "שחייה רדודה בחוף חלוקים, סירות פדאלים, מגרש משחקים עם ארגז חול וגלידה ליד המים: ה'ים' של הילדים בטביליסי, עם הרים ברקע (תמונת הרישום צולמה בחורף). אין הרבה צל באגם: לסיים עד 11:30 ולהתקרר בבריכות המלון. איכות המים ומציל לא פורסמו: ילדים במים רק עם הורה."
+    "en": "Shallow pebble-beach swimming, pedal boats, a sandbox playground and ice cream by the water: the kids' own 'sea' in Tbilisi, with a mountain backdrop (the listing photo was taken in winter). Little shade at the lake: be gone by noon and cool down in the hotel pools. Water quality and lifeguards are not published: kids in the water only with a parent.",
+    "he": "שחייה רדודה בחוף חלוקים, סירות פדאלים, מגרש משחקים עם ארגז חול וגלידה ליד המים: ה'ים' של הילדים בטביליסי, עם הרים ברקע (תמונת הרישום צולמה בחורף). אין הרבה צל באגם: לסיים עד הצהריים ולהתקרר בבריכות המלון. איכות המים ומציל לא פורסמו: ילדים במים רק עם הורה."
    },
    "optional": false,
    "google": {
@@ -2065,8 +2004,8 @@
     "he": "גן מושטאידי: רכבת הילדים ופארק השעשועים הקטן"
    },
    "hours": {
-    "en": "A city garden: open all day (Google: 4.5 from 4,661 reviews). The children's railway and the rides are paid; their opening hours and days were NOT found: ask on the spot or go in the early evening (Sat 21 Aug, about 17:00, when the heat eases; a Saturday, so expect a queue at the train). Georgia.travel lists the garden under family attractions.",
-    "he": "גן עירוני: פתוח כל היום (גוגל: 4.5 מתוך 4,661 ביקורות). רכבת הילדים והמתקנים בתשלום; שעות ופעילות לא נמצאו: לשאול במקום או לבוא בשעות הערב המוקדמות (שבת 21 באוגוסט, בסביבות 17:00, כשהחום יורד; ביום שבת צפוי תור לרכבת). Georgia.travel מציג את הגן בין אטרקציות המשפחה."
+    "en": "A city garden: open all day (Google: 4.5 from 4,661 reviews). The children's railway and the rides are paid; their opening hours and days were NOT found: ask on the spot or go in the early evening (Tue 17 Aug, about 17:00, when the heat eases; a weekday, so a shorter queue at the train). Georgia.travel lists the garden under family attractions.",
+    "he": "גן עירוני: פתוח כל היום (גוגל: 4.5 מתוך 4,661 ביקורות). רכבת הילדים והמתקנים בתשלום; שעות ופעילות לא נמצאו: לשאול במקום או לבוא בשעות הערב המוקדמות (יום ג' 17 באוגוסט, בסביבות 17:00, כשהחום יורד; יום חול, ולכן תור קצר יותר לרכבת). Georgia.travel מציג את הגן בין אטרקציות המשפחה."
    },
    "price_text": {
     "en": "≈ 25 GEL (≈ €8), ESTIMATE: an undated guide gives 2–3 GEL per child for the park's attractions; I assumed a train ticket for each of us (4 × 3 GEL) plus three small rides at about 4 GEL each.",
@@ -2132,8 +2071,8 @@
     "he": "הפארק המרכזי של בקוריאני ו-JoyLand (קרוסלה, מגרש משחקים, מגלשות גלגלים)"
    },
    "hours": {
-    "en": "City park, open all day (Google: Bakuriani Recreational Park 4.5 from 1,020 reviews; JoyLand amusement park 4.2 from 60 reviews, Rustaveli St, hours not found). Wed 18 Aug, 10:00–11:30, before the lifts; a weekday, so quieter than the weekend.",
-    "he": "פארק עירוני, פתוח כל היום (גוגל: Bakuriani Recreational Park 4.5 מתוך 1,020 ביקורות; פארק השעשועים JoyLand 4.2 מתוך 60 ביקורות, רחוב רוסתאווילי, שעות לא נמצאו). יום ד' 18 באוגוסט, 10:00–11:30, לפני המעליות; יום חול ולכן שקט יותר מסוף השבוע."
+    "en": "City park, open all day (Google: Bakuriani Recreational Park 4.5 from 1,020 reviews; JoyLand amusement park 4.2 from 60 reviews, Rustaveli St, hours not found). Sat 21 Aug, 09:30–10:45, before the lifts; a Saturday, so busier than on a weekday.",
+    "he": "פארק עירוני, פתוח כל היום (גוגל: Bakuriani Recreational Park 4.5 מתוך 1,020 ביקורות; פארק השעשועים JoyLand 4.2 מתוך 60 ביקורות, רחוב רוסתאווילי, שעות לא נמצאו). יום ש' 21 באוגוסט, 09:30–10:45, לפני המעליות; שבת ולכן עמוס יותר מיום חול."
    },
    "price_text": {
     "en": "≈ 30 GEL (≈ €10), ESTIMATE: the park and playground are free; a few carousel and tube-slide rides at about 5–8 GEL each (ride prices not found).",
@@ -2218,8 +2157,8 @@
      "he": "בשדה להזמין מונית Bolt/Yandex או להשתמש בהסעה שהוזמנה מראש במלון (15 ק\"מ / 20 דקות; כ-35–45 לארי / 12–15 €, הערכה; מונית מאפליקציה לא תמיד מספקת מושב ילדים, ולכן הילדים חגורים במושב האחורי). לעדכן את המלון בשעת הנחיתה: הקבלה פתוחה 24 שעות."
     },
     {
-     "en": "Night 1 in the air-conditioned family room at the Ramada Old City (even at night Tbilisi can stay at 25–28 °C in August). Straight to bed; tomorrow the rental car arrives.",
-     "he": "לילה ראשון בחדר המשפחה הממוזג ב-Ramada העיר העתיקה (גם בלילה בטביליסי יכול להישאר 25–28 מעלות באוגוסט). ישר למיטה; מחר מגיע הרכב השכור."
+     "en": "Night 1 of 4 in the air-conditioned family room at the Ramada Old City (even at night Tbilisi can stay at 25–28 °C in August). Straight to bed; tomorrow starts slowly.",
+     "he": "לילה ראשון מתוך 4 בחדר המשפחה הממוזג ב-Ramada העיר העתיקה (גם בלילה בטביליסי יכול להישאר 25–28 מעלות באוגוסט). ישר למיטה; מחר מתחילים לאט."
     }
    ],
    "attractions": [],
@@ -2354,62 +2293,196 @@
     "he": "ב'"
    },
    "title": {
-    "en": "Rental car, drive to Borjomi (2h14) and the first walk with the playground",
-    "he": "רכב שכור, נסיעה לבורג'ומי (2:14 שעות) והליכה ראשונה עם מגרש המשחקים"
+    "en": "New Tbilisi Zoo after a slow morning, Gino water park in the afternoon",
+    "he": "גן החיות החדש של טביליסי אחרי בוקר איטי, פארק המים ג'ינו אחר הצהריים"
+   },
+   "trail": "yellow",
+   "overnight": "hotel_tb1",
+   "plan": [
+    {
+     "en": "Sleep in after the late arrival: breakfast at the hotel and a swim in the indoor pool.",
+     "he": "לישון עד מאוחר אחרי הנחיתה המאוחרת: ארוחת בוקר במלון ושחייה בבריכה המקורה."
+    },
+    {
+     "en": "About 11:00 taxi (about 20 min) to the New Tbilisi Zoo, entrance at the end of Khudadov St near the Tbilisi Sea (open 11:00–19:00 every day, so a Monday is fine; 2 GEL for kids 3–12, 4 GEL for adults): the bears and the Caucasus animals, about 2 hours with hats and water. Check zoo.ge or call before: in Aug 2026 the new site was still in test mode.",
+     "he": "בסביבות 11:00 מונית (כ-20 דקות) לגן החיות החדש של טביליסי, הכניסה בסוף רחוב חודדוב ליד ים טביליסי (פתוח 11:00–19:00 בכל יום, ולכן יום שני בסדר; 2 לארי לילדים 3–12, 4 לארי למבוגרים): הדובים וחיות הקווקז, כשעתיים עם כובעים ומים. לבדוק ב-zoo.ge או להתקשר לפני: באוגוסט 2026 האתר החדש עוד היה במצב ניסיון."
+    },
+    {
+     "en": "13:15 lunch near the zoo, then a short taxi (about 1 km) to Gino Paradise Aquapark (open daily 12:00–22:00; a weekday: tickets cost less and it is less crowded; book online in advance): slides, pools and a kids' water area from about 14:30 for about 3 hours; taxi back to the hotel by about 18:30.",
+     "he": "13:15 ארוחת צהריים ליד גן החיות, ואז מונית קצרה (כק\"מ) לפארק המים Gino Paradise (פתוח בכל יום 12:00–22:00; יום חול: הכרטיסים זולים יותר והפארק פחות עמוס; להזמין אונליין מראש): מגלשות, בריכות ואזור מים לילדים מכ-14:30 לכ-3 שעות; מונית חזרה למלון עד כ-18:30."
+    },
+    {
+     "en": "Early dinner near the hotel and an early night: the first night was short.",
+     "he": "ארוחת ערב מוקדמת ליד המלון ולישון מוקדם: הלילה הראשון היה קצר."
+    }
+   ],
+   "attractions": [
+    "nzoo",
+    "gino"
+   ],
+   "no_drive_key": "no_drive_city"
+  },
+  {
+   "day": 3,
+   "date": "2027-08-17",
+   "weekday": {
+    "en": "Tue",
+    "he": "ג'"
+   },
+   "title": {
+    "en": "Lisi Lake boats and beach, the children's railway in Mushtaidi Garden, the Rike Park cable car at sunset",
+    "he": "סירות וחוף באגם ליסי, רכבת הילדים בגן מושטאידי, רכבל פארק ריקה בשקיעה"
+   },
+   "trail": "yellow",
+   "overnight": "hotel_tb1",
+   "plan": [
+    {
+     "en": "09:30 taxi (about 9 km / 20 min) to Lisi Lake: shallow pebble-beach swimming (parents in the water with the kids), pedal or rowing boats and the sandbox playground. A Tuesday, so calmer than the weekend; stay on the flat shore (no 3 km loop).",
+     "he": "09:30 מונית (כ-9 ק\"מ / 20 דקות) לאגם ליסי: שחייה רדודה בחוף חלוקים (ההורים במים עם הילדים), סירות פדאלים או חתירה ומגרש משחקים עם ארגז חול. יום שלישי ולכן רגוע יותר מסוף השבוע; להישאר על החוף השטוח (בלי הסיבוב של 3 ק\"מ)."
+    },
+    {
+     "en": "12:00 taxi back, lunch, then 13:00–16:30 off the heat: hotel pools and the air-conditioned room (Tbilisi typically 33–36 °C in the afternoon).",
+     "he": "12:00 מונית חזרה, ארוחת צהריים, ואז 13:00–16:30 הרחק מהחום: בריכות המלון והחדר הממוזג (בטביליסי בדרך כלל 33–36 מעלות אחר הצהריים)."
+    },
+    {
+     "en": "About 17:00 a taxi (about 15 min) to Mushtaidi Garden: the historic children's railway, the Ferris wheel and kids' rides under shady trees (ask on the spot when the train runs).",
+     "he": "בסביבות 17:00 מונית (כ-15 דקות) לגן מושטאידי: רכבת הילדים ההיסטורית, הגלגל הענק ומתקני הילדים מתחת לעצים מוצלים (לשאול במקום מתי הרכבת פועלת)."
+    },
+    {
+     "en": "About 18:45 a taxi (about 10 min) to Rike Park, 4 minutes from the hotel: the playground, the Bridge of Peace and the glass cable car up to Narikala at sunset (about 20:00; a short flat walk to the Mother of Georgia statue); dinner in the Old Town and back by 21:00. If the kids are tired after Mushtaidi, go straight back to the hotel and skip Rike Park.",
+     "he": "בסביבות 18:45 מונית (כ-10 דקות) לפארק ריקה, 4 דקות מהמלון: מגרש המשחקים, גשר השלום והרכבל מזכוכית לנריקלה בשקיעה (בסביבות 20:00; הליכה קצרה ושטוחה לפסל 'אם גאורגיה'); ארוחת ערב בעיר העתיקה וחזרה עד 21:00. אם הילדים עייפים אחרי מושטאידי – לחזור ישר למלון ולוותר על פארק ריקה."
+    }
+   ],
+   "attractions": [
+    "lisi",
+    "mushtaidi",
+    "cable"
+   ],
+   "no_drive_key": "no_drive_city"
+  },
+  {
+   "day": 4,
+   "date": "2027-08-18",
+   "weekday": {
+    "en": "Wed",
+    "he": "ד'"
+   },
+   "title": {
+    "en": "Vake Park and Turtle Lake with rowing boats, Mtatsminda rides at dusk",
+    "he": "פארק ואקה ואגם הצבים עם סירות חתירה, מתקני מצמינדה בשקיעה"
+   },
+   "trail": "yellow",
+   "overnight": "hotel_tb1",
+   "plan": [
+    {
+     "en": "09:30 taxi (about 20 min) to Vake Park: the playgrounds first, then the Vake cable car (about 6 min) up to Turtle Lake. A Wednesday, so the cable car queue is shorter than at the weekend.",
+     "he": "09:30 מונית (כ-20 דקות) לפארק ואקה: קודם מגרשי המשחקים, ואז רכבל ואקה (כ-6 דקות) לאגם הצבים. יום רביעי, ולכן התור לרכבל קצר יותר מאשר בסוף השבוע."
+    },
+    {
+     "en": "11:00 Turtle Lake: a rowing boat for 30 minutes, the ducks and turtles and a flat 1 km shore path; taxi back by 12:30 for lunch.",
+     "he": "11:00 אגם הצבים: סירת חתירה ל-30 דקות, ברווזים וצבים ושביל חוף שטוח של ק\"מ; מונית חזרה עד 12:30 לארוחת צהריים."
+    },
+    {
+     "en": "13:30–17:00 off the heat: hotel pool and the air-conditioned room (Tbilisi typically 33–36 °C in the afternoon).",
+     "he": "13:30–17:00 הרחק מהחום: בריכת המלון והחדר הממוזג (בטביליסי בדרך כלל 33–36 מעלות אחר הצהריים)."
+    },
+    {
+     "en": "About 17:45 a taxi (22 min) to Mtatsminda Park: funicular, Ferris wheel and kids' rides in the cooler evening (a weekday: shorter queues than at the weekend), dinner with a view, taxi back by 21:30. Pack tonight: tomorrow morning you pick up the car and move to Borjomi.",
+     "he": "בסביבות 17:45 מונית (22 דקות) לפארק מצמינדה: פוניקולר, גלגל ענק ומתקני ילדים בערב הקריר יותר (יום חול: תורים קצרים יותר מאשר בסוף השבוע), ארוחת ערב עם נוף, מונית חזרה עד 21:30. לארוז הערב: מחר בבוקר אוספים את הרכב ועוברים לבורג'ומי."
+    }
+   ],
+   "attractions": [
+    "turtle",
+    "mtatsminda"
+   ],
+   "no_drive_key": "no_drive_city"
+  },
+  {
+   "day": 5,
+   "date": "2027-08-19",
+   "weekday": {
+    "en": "Thu",
+    "he": "ה'"
+   },
+   "title": {
+    "en": "Car pick-up in town, the Uplistsikhe cave tunnels, on to Borjomi",
+    "he": "איסוף הרכב בעיר, מנהרות המערות באופליסציחה, והמשך לבורג'ומי"
    },
    "trail": "green",
    "overnight": "hotel_bj",
    "plan": [
     {
-     "en": "Breakfast at the hotel. About 09:30 (Monday morning) the rental company delivers the pre-booked car to the hotel (ask for delivery at booking; 2 child seats, an automatic compact SUV/estate, full insurance); check the car, the deposit hold and your international driving permit.",
-     "he": "ארוחת בוקר במלון. בסביבות 09:30 (בוקר יום שני) חברת ההשכרה מביאה למלון את הרכב שהוזמן מראש (לבקש משלוח בהזמנה; 2 מושבי ילדים, קרוסאובר/סטיישן קומפקטי אוטומטי, ביטוח מלא); לבדוק את הרכב, את תפיסת הערבון ואת רישיון הנהיגה הבינלאומי."
+     "en": "Breakfast, check out about 09:00 and a 4-minute taxi with the bags to the Carwiz desk at Freedom Square (Courtyard by Marriott). 09:30 pick-up of the pre-booked car (automatic Toyota RAV4 or similar, 2 booster seats, full coverage): check the car, the deposit hold and your international driving permit.",
+     "he": "ארוחת בוקר, צ'ק-אאוט בסביבות 09:00 ומונית של 4 דקות עם המזוודות לדלפק של Carwiz בכיכר החירות (Courtyard by Marriott). 09:30 איסוף הרכב שהוזמן מראש (טויוטה RAV4 אוטומטית או דומה, 2 בוסטרים, כיסוי מלא): לבדוק את הרכב, את תפיסת הערבון ואת רישיון הנהיגה הבינלאומי."
     },
     {
-     "en": "Drive 159 km / 2h14 on the E60: Tbilisi – Gori – Khashuri – Borjomi (take a 20–30 min kids' break at a roadside café near Gori or Khashuri). Stay on the E60 and do not follow a navigation app onto side roads towards Tskhinvali / South Ossetia (administrative boundary line near Gori).",
-     "he": "נסיעה של 159 ק\"מ / 2:14 שעות בכביש E60: טביליסי – גורי – חשורי – בורג'ומי (הפסקת ילדים של 20–30 דקות בבית קפה על הכביש ליד גורי או חשורי). להישאר על ה-E60 ולא לעקוב אחרי אפליקציית ניווט לכבישים צדדיים לכיוון צחינבאלי / אוסטיה הדרומית (קו הגבול המנהלי ליד גורי)."
+     "en": "Drive 87 km / 1h13 on the E60 to Uplistsikhe near Gori (stay on the main roads and do not follow a navigation app onto side roads towards Tskhinvali / South Ossetia: the administrative boundary line is near Gori).",
+     "he": "נסיעה של 87 ק\"מ / 1:13 שעות בכביש E60 לאופליסציחה ליד גורי (להישאר בכבישים הראשיים ולא לעקוב אחרי אפליקציית ניווט לכבישים צדדיים לכיוון צחינבאלי / אוסטיה הדרומית: קו הגבול המנהלי קרוב לגורי)."
     },
     {
-     "en": "Check in at Steel Tower Borjomi (usually from 14:00; ask for an early arrival), lunch, and rest in the air-conditioned room.",
-     "he": "צ'ק-אין ב-Steel Tower Borjomi (בדרך כלל מ-14:00; לבקש הגעה מוקדמת), ארוחת צהריים ומנוחה בחדר הממוזג."
+     "en": "About 11:00–12:00 Uplistsikhe, one hour only: carved streets, the hall and the dark tunnel down to the river to explore (about 1 km on rock; hold the 5-year-old's hand at the edges). If the kids are tired, skip it and drive straight on to Borjomi.",
+     "he": "בסביבות 11:00–12:00 אופליסציחה, שעה בלבד: רחובות חצובים, האולם והמנהרה החשוכה לנהר לחקור (כק\"מ על סלע; להחזיק את בן ה-5 ביד ליד הקצוות). אם הילדים עייפים – לדלג ולהמשיך ישר לבורג'ומי."
     },
     {
-     "en": "About 17:30 a first short walk (2.6 km / 6 min by car) to Borjomi Central Park: taste the warm mineral water at the pavilion at the entrance, then the playground and the shaded river path.",
-     "he": "בסביבות 17:30 הליכה קצרה ראשונה (2.6 ק\"מ / 6 דקות ברכב) לפארק המרכזי של בורג'ומי: טעימה של המים המינרליים החמימים בביתן בכניסה, ואז מגרש המשחקים ושביל הנהר המוצל."
+     "en": "Lunch at a roadside café near Gori or Khashuri, then 82 km / 1h17 to Borjomi (2h30 at the wheel in all).",
+     "he": "ארוחת צהריים בבית קפה על הכביש ליד גורי או חשורי, ואז 82 ק\"מ / 1:17 שעות לבורג'ומי (2:30 שעות נהיגה בסך הכול)."
+    },
+    {
+     "en": "About 15:00 check in at Steel Tower Borjomi (usually from 14:00) and rest in the air-conditioned room. About 17:30 a short first walk to Borjomi Central Park: taste the warm mineral water at the pavilion at the entrance, then the playground and the shaded river path.",
+     "he": "בסביבות 15:00 צ'ק-אין ב-Steel Tower Borjomi (בדרך כלל מ-14:00) ומנוחה בחדר הממוזג. בסביבות 17:30 הליכה קצרה ראשונה לפארק המרכזי של בורג'ומי: טעימה של המים המינרליים החמימים בביתן בכניסה, ואז מגרש המשחקים ושביל הנהר המוצל."
+    },
+    {
+     "en": "Optional only if nobody is tired: a 30–40 minute stop in Mtskheta for the cathedral courtyard on the way out of Tbilisi (about 13 minutes extra driving, which takes the day just over 2.5 h at the wheel).",
+     "he": "אופציונלי רק אם אף אחד לא עייף: עצירה של 30–40 דקות במצחטה לחצר הקתדרלה ביציאה מטביליסי (כ-13 דקות נסיעה נוספות, שמעבירות את היום מעט מעבר ל-2.5 שעות נהיגה)."
     }
    ],
-   "attractions": [],
+   "attractions": [
+    "uplis",
+    "mtskheta"
+   ],
    "route": {
-    "km": 161.8,
-    "minutes": 140,
+    "km": 171.8,
+    "minutes": 154,
     "legs": [
      {
-      "from": "Ramada by Wyndham Tbilisi Old City – car pick-up",
-      "to": "Steel Tower Borjomi",
-      "km": 159.2,
-      "min": 134
+      "from": "Ramada by Wyndham Tbilisi Old City – taxi",
+      "to": "Carwiz desk, Freedom Square – car pick-up",
+      "km": 2.6,
+      "min": 4
      },
      {
-      "from": "Steel Tower Borjomi",
-      "to": "Borjomi Central Park",
-      "km": 2.6,
-      "min": 6
+      "from": "Carwiz desk, Freedom Square – car pick-up",
+      "to": "Uplistsikhe cave town",
+      "km": 87.2,
+      "min": 73
+     },
+     {
+      "from": "Uplistsikhe cave town",
+      "to": "Steel Tower Borjomi",
+      "km": 82.0,
+      "min": 77
      }
     ],
     "points": [
      {
-      "name": "Ramada by Wyndham Tbilisi Old City – car pick-up",
+      "name": "Ramada by Wyndham Tbilisi Old City – taxi",
       "lat": 41.6923964,
       "lng": 44.8229628
+     },
+     {
+      "name": "Carwiz desk, Freedom Square – car pick-up",
+      "lat": 41.6934,
+      "lng": 44.8009
+     },
+     {
+      "name": "Uplistsikhe cave town",
+      "lat": 41.9719059,
+      "lng": 44.1080477
      },
      {
       "name": "Steel Tower Borjomi",
       "lat": 41.8425438,
       "lng": 43.3870919
-     },
-     {
-      "name": "Borjomi Central Park",
-      "lat": 41.8359528,
-      "lng": 43.3916016
      }
     ],
     "geometry": {
@@ -2419,12 +2492,12 @@
        41.692391
       ],
       [
-       44.791723,
-       41.707491
+       44.800885,
+       41.69321
       ],
       [
-       44.773798,
-       41.732471
+       44.769447,
+       41.742452
       ],
       [
        44.771741,
@@ -2439,44 +2512,56 @@
        41.867161
       ],
       [
-       44.715385,
-       41.892804
+       44.714488,
+       41.893237
       ],
       [
-       44.587803,
-       41.899559
+       44.586506,
+       41.89996
       ],
       [
        44.413955,
        41.995475
       ],
       [
-       44.281567,
-       42.023193
+       44.308498,
+       42.02014
       ],
       [
-       44.175959,
-       42.02681
+       44.167682,
+       42.025101
       ],
       [
-       44.141138,
-       42.016415
+       44.12564,
+       42.00603
       ],
       [
-       44.043489,
-       42.010012
+       44.108052,
+       41.971903
       ],
       [
-       43.986779,
-       42.018272
+       44.114485,
+       41.987354
+      ],
+      [
+       44.105595,
+       42.019454
+      ],
+      [
+       44.044195,
+       42.009984
+      ],
+      [
+       43.989835,
+       42.017478
       ],
       [
        43.897659,
        42.056309
       ],
       [
-       43.873532,
-       42.058376
+       43.874806,
+       42.058605
       ],
       [
        43.836562,
@@ -2517,27 +2602,19 @@
       [
        43.387076,
        41.842544
-      ],
-      [
-       43.379008,
-       41.840548
-      ],
-      [
-       43.391551,
-       41.836087
       ]
      ],
      "type": "LineString"
     },
-    "google_maps_url": "https://www.google.com/maps/dir/?api=1&origin=41.6923964,44.8229628&destination=41.8359528,43.3916016&travelmode=driving&waypoints=41.8425438%2C43.3870919"
+    "google_maps_url": "https://www.google.com/maps/dir/?api=1&origin=41.6923964,44.8229628&destination=41.8425438,43.3870919&travelmode=driving&waypoints=41.6934%2C44.8009%7C41.9719059%2C44.1080477"
    }
   },
   {
-   "day": 3,
-   "date": "2027-08-17",
+   "day": 6,
+   "date": "2027-08-20",
    "weekday": {
-    "en": "Tue",
-    "he": "ג'"
+    "en": "Fri",
+    "he": "ו'"
    },
    "title": {
     "en": "Borjomi Central Park: cable car, Ferris wheel, playground and rope course",
@@ -2547,8 +2624,8 @@
    "overnight": "hotel_bj",
    "plan": [
     {
-     "en": "Breakfast, then Borjomi Central Park from 09:30 (flat shaded paths; a Tuesday, so calm): the big playground and the mineral-water pavilion first, then the cable car up to the Ferris wheel (check at the ticket window that it runs; walk back down for free).",
-     "he": "ארוחת בוקר, ואז הפארק המרכזי של בורג'ומי מ-09:30 (שבילים שטוחים ומוצלים; יום שלישי ולכן רגוע): קודם מגרש המשחקים הגדול וביתן המים המינרליים, ואז הרכבל לגלגל הענק (לבדוק בקופה שהוא פועל; יורדים ברגל בחינם)."
+     "en": "Breakfast, then Borjomi Central Park from 09:30 (flat shaded paths; a Friday morning, calmer than the weekend): the big playground and the mineral-water pavilion first, then the cable car up to the Ferris wheel (check at the ticket window that it runs; walk back down for free).",
+     "he": "ארוחת בוקר, ואז הפארק המרכזי של בורג'ומי מ-09:30 (שבילים שטוחים ומוצלים; בוקר יום שישי, רגוע יותר מסוף השבוע): קודם מגרש המשחקים הגדול וביתן המים המינרליים, ואז הרכבל לגלגל הענק (לבדוק בקופה שהוא פועל; יורדים ברגל בחינם)."
     },
     {
      "en": "Kids' extras in the same park, all paid separately: the rope course and zipline (ask at the ticket window about the age and height limits for the 5- and 7-year-old) and the children's rides. Keep to 3 hours.",
@@ -2559,8 +2636,8 @@
      "he": "ארוחת צהריים בבית קפה ליד הנהר, ואז מנוחה בחדר הממוזג 13:30–16:30 (בבורג'ומי קריר יותר מבטביליסי, בדרך כלל 26–29 מעלות)."
     },
     {
-     "en": "Easy evening: ice cream and the park's riverside path again if the kids still have energy (2.4 km / 5 min by car), early dinner; tomorrow is the mountain day.",
-     "he": "ערב קל: גלידה ושוב שביל הנהר בפארק אם נשארה לילדים אנרגיה (2.4 ק\"מ / 5 דקות ברכב), ארוחת ערב מוקדמת; מחר יום ההר."
+     "en": "Easy evening: ice cream and the park's riverside path again if the kids still have energy (2.4 km / 5 min by car), early dinner; tomorrow is the mountain day (a Saturday, so leave early).",
+     "he": "ערב קל: גלידה ושוב שביל הנהר בפארק אם נשארה לילדים אנרגיה (2.4 ק\"מ / 5 דקות ברכב), ארוחת ערב מוקדמת; מחר יום ההר (שבת, ולכן לצאת מוקדם)."
     }
    ],
    "attractions": [
@@ -2833,11 +2910,11 @@
    }
   },
   {
-   "day": 4,
-   "date": "2027-08-18",
+   "day": 7,
+   "date": "2027-08-21",
    "weekday": {
-    "en": "Wed",
-    "he": "ד'"
+    "en": "Sat",
+    "he": "ש'"
    },
    "title": {
     "en": "Bakuriani: kids' park, mountain gondola and alpine coaster (1,700 m)",
@@ -2847,16 +2924,16 @@
    "overnight": "hotel_bj",
    "plan": [
     {
-     "en": "Leave at 09:30 and drive 29 km / 33 min up to Bakuriani (winding mountain road; a Wednesday, so calmer than the weekend). Check the lifts and the coaster online (Status.MTA.Ski) or at the hotel desk before you go.",
-     "he": "יציאה ב-09:30 ונסיעה של 29 ק\"מ / 33 דקות במעלה הדרך לבקוריאני (כביש הרים מתפתל; יום רביעי ולכן רגוע יותר מסוף השבוע). לבדוק את המעליות ואת מגלשת ההרים באינטרנט (Status.MTA.Ski) או בקבלה לפני היציאה."
+     "en": "Leave at 09:00 and drive 29 km / 33 min up to Bakuriani (winding mountain road). It is a Saturday: more people than on a weekday, so be at the lifts when they open. Check the lifts and the coaster online (Status.MTA.Ski) or at the hotel desk before you go.",
+     "he": "יציאה ב-09:00 ונסיעה של 29 ק\"מ / 33 דקות במעלה הדרך לבקוריאני (כביש הרים מתפתל). זו שבת: יותר אנשים מאשר ביום חול, ולכן להיות במעליות כשהן נפתחות. לבדוק את המעליות ואת מגלשת ההרים באינטרנט (Status.MTA.Ski) או בקבלה לפני היציאה."
     },
     {
-     "en": "10:00–11:15 Bakuriani central park and JoyLand: carousel, playground and the tube-slide rides in the pines (8–10 °C cooler than Borjomi).",
-     "he": "10:00–11:15 הפארק המרכזי של בקוריאני ו-JoyLand: קרוסלה, מגרש משחקים ומגלשות גלגלים בין האורנים (קריר ב-8–10 מעלות מבורג'ומי)."
+     "en": "09:30–10:45 Bakuriani central park and JoyLand: carousel, playground and the tube-slide rides in the pines (8–10 °C cooler than Borjomi).",
+     "he": "09:30–10:45 הפארק המרכזי של בקוריאני ו-JoyLand: קרוסלה, מגרש משחקים ומגלשות גלגלים בין האורנים (קריר ב-8–10 מעלות מבורג'ומי)."
     },
     {
-     "en": "11:30 Didveli (3 km / 6 min): the closed-cabin gondola up to the 2,100 m mid-station (8 min) and the rail toboggan (alpine coaster) back down: no hiking. Picnic or lunch in the village afterwards.",
-     "he": "11:30 דידוולי (3 ק\"מ / 6 דקות): הגונדולה בקרונות סגורים לתחנת הביניים ב-2,100 מ' (8 דקות) ומגלשת ההרים על המסילה בדרך חזרה: בלי הליכה. אחר כך פיקניק או ארוחת צהריים בכפר."
+     "en": "11:00 Didveli (3 km / 6 min): the closed-cabin gondola up to the 2,100 m mid-station (8 min) and the rail toboggan (alpine coaster) back down: no hiking. Picnic or lunch in the village afterwards.",
+     "he": "11:00 דידוולי (3 ק\"מ / 6 דקות): הגונדולה בקרונות סגורים לתחנת הביניים ב-2,100 מ' (8 דקות) ומגלשת ההרים על המסילה בדרך חזרה: בלי הליכה. אחר כך פיקניק או ארוחת צהריים בכפר."
     },
     {
      "en": "If the lifts or the coaster are closed: stay in the park, lunch and a flat walk, and be back in Borjomi (33 min) for the afternoon rest in the air-conditioned room by 15:30.",
@@ -3473,11 +3550,11 @@
    }
   },
   {
-   "day": 5,
-   "date": "2027-08-19",
+   "day": 8,
+   "date": "2027-08-22",
    "weekday": {
-    "en": "Thu",
-    "he": "ה'"
+    "en": "Sun",
+    "he": "א'"
    },
    "title": {
     "en": "Borjomi forest day: nature visitor centre, Likani pines and the sulfur pools",
@@ -3487,8 +3564,8 @@
    "overnight": "hotel_bj",
    "plan": [
     {
-     "en": "09:30 Borjomi-Kharagauli visitor centre (2 km / 3 min; call ahead for the opening hours): the exhibits and the first ~1 km of the Information Trail in forest shade, then turn back.",
-     "he": "09:30 מרכז המבקרים של בורג'ומי-חרגאולי (2 ק\"מ / 3 דקות; להתקשר מראש לשעות הפתיחה): התצוגות וכק\"מ הראשון של שביל המידע בצל היער, ואז חוזרים."
+     "en": "09:30 Borjomi-Kharagauli visitor centre (2 km / 3 min; on Sundays 09:00–16:00, weekdays 09:00–18:00 per the Agency of Protected Areas – call ahead): the exhibits and the first ~1 km of the Information Trail in forest shade, then turn back.",
+     "he": "09:30 מרכז המבקרים של בורג'ומי-חרגאולי (2 ק\"מ / 3 דקות; בימי ראשון 09:00–16:00, בימי חול 09:00–18:00 לפי הסוכנות לשטחים מוגנים – להתקשר מראש): התצוגות וכק\"מ הראשון של שביל המידע בצל היער, ואז חוזרים."
     },
     {
      "en": "11:30 Likani Park (3.3 km / 12 min): a flat 1.5 km loop under tall pines with springs and a river, then an early lunch.",
@@ -3499,12 +3576,12 @@
      "he": "13:30–16:30 הרחק מהחום בחדר הממוזג."
     },
     {
-     "en": "About 17:00 the Borjomi sulfur pools (6 km / 11 min; open until 20:00, a Thursday): lukewarm outdoor pools in the pine forest with a small kids' pool; bring towels and flip-flops. Back at the hotel by 19:30, pack and fill the tank: tomorrow is a travel day.",
-     "he": "בסביבות 17:00 בריכות הגופרית של בורג'ומי (6 ק\"מ / 11 דקות; פתוחות עד 20:00, יום חמישי): בריכות חיצוניות פושרות ביער האורנים עם בריכת ילדים קטנה; להביא מגבות וכפכפים. בחזרה במלון עד 19:30, לארוז ולתדלק: מחר יום נסיעה."
+     "en": "About 17:00 the Borjomi sulfur pools (6 km / 11 min; open daily until 20:00; a Sunday, so busier – the late afternoon is the calmer time): lukewarm outdoor pools in the pine forest with a small kids' pool; bring towels and flip-flops. Back at the hotel by 19:30 and start packing: tomorrow evening is the drive to the airport.",
+     "he": "בסביבות 17:00 בריכות הגופרית של בורג'ומי (6 ק\"מ / 11 דקות; פתוחות בכל יום עד 20:00; יום ראשון ולכן עמוס יותר – סוף אחר הצהריים רגוע יותר): בריכות חיצוניות פושרות ביער האורנים עם בריכת ילדים קטנה; להביא מגבות וכפכפים. בחזרה במלון עד 19:30 ולהתחיל לארוז: מחר בערב הנסיעה לשדה."
     },
     {
-     "en": "Option for a castle day instead of the morning: Rabati Castle in Akhaltsikhe (50 km / 57 min each way; towers and ramparts to climb, 1–1.5 h on site, back by 14:30). Not recommended on the same day as the pools.",
-     "he": "אפשרות ליום טירה במקום הבוקר: מבצר רבאטי באחלציחה (50 ק\"מ / 57 דקות לכל כיוון; מגדלים וחומות לטפס עליהם, שעה–שעה וחצי במקום, חזרה עד 14:30). לא מומלץ באותו יום עם הבריכות."
+     "en": "Option for a castle day instead of the morning: Rabati Castle in Akhaltsikhe (50 km / 57 min each way; towers and ramparts to climb, 1–1.5 h on site, back by 14:30). On a Sunday both the castle and its museum are open. Not recommended on the same day as the pools.",
+     "he": "אפשרות ליום טירה במקום הבוקר: מבצר רבאטי באחלציחה (50 ק\"מ / 57 דקות לכל כיוון; מגדלים וחומות לטפס עליהם, שעה–שעה וחצי במקום, חזרה עד 14:30). ביום ראשון גם המבצר וגם המוזיאון פתוחים. לא מומלץ באותו יום עם הבריכות."
     }
    ],
    "attractions": [
@@ -4022,64 +4099,50 @@
    }
   },
   {
-   "day": 6,
-   "date": "2027-08-20",
+   "day": 9,
+   "date": "2027-08-23",
    "weekday": {
-    "en": "Fri",
-    "he": "ו'"
+    "en": "Mon",
+    "he": "ב'"
    },
    "title": {
-    "en": "Uplistsikhe cave tunnels, car return and the Rike Park cable car in the evening",
-    "he": "מנהרות המערות באופליסציחה, החזרת הרכב ורכבל פארק ריקה בערב"
+    "en": "Easy last day in Borjomi, evening drive to Tbilisi Airport and the car return",
+    "he": "יום אחרון רגוע בבורג'ומי, נסיעת ערב לשדה התעופה של טביליסי והחזרת הרכב"
    },
    "trail": "green",
-   "overnight": "hotel_tb2",
+   "overnight": null,
    "plan": [
     {
-     "en": "Check out by 08:30 and drive 78 km / 1h18 to Uplistsikhe near Gori (stay on the main roads: the South Ossetia boundary line is further west; do not follow a navigation app towards Tskhinvali).",
-     "he": "צ'ק-אאוט עד 08:30 ונסיעה של 78 ק\"מ / 1:18 שעות לאופליסציחה ליד גורי (להישאר בכבישים הראשיים: קו הגבול של אוסטיה הדרומית רחוק יותר מערבה; לא לעקוב אחרי אפליקציית ניווט לכיוון צחינבאלי)."
+     "en": "Slow morning: breakfast, then pack everything except what you need for the day (the bags were mostly packed last night). Check out late if the hotel agrees (ask when booking); otherwise the bags wait at the front desk or in the car.",
+     "he": "בוקר איטי: ארוחת בוקר, ואז לארוז הכול חוץ ממה שצריך להיום (רוב המזוודות נארזו אתמול בערב). צ'ק-אאוט מאוחר אם המלון מסכים (לבקש בהזמנה); אחרת המזוודות מחכות בקבלה או ברכב."
     },
     {
-     "en": "10:00–11:00 Uplistsikhe, one hour only: carved streets, the hall and the dark tunnel down to the river to explore (about 1 km on rock; hold the 5-year-old's hand at the edges). If the kids are tired, skip it and drive straight to Tbilisi (2h14).",
-     "he": "10:00–11:00 אופליסציחה, שעה בלבד: רחובות חצובים, האולם והמנהרה החשוכה לנהר לחקור (כק\"מ על סלע; להחזיק את בן ה-5 ביד ליד הקצוות). אם הילדים עייפים – לדלג ולנסוע ישר לטביליסי (2:14 שעות)."
+     "en": "Late morning a last walk to Borjomi Central Park (the playground and the mineral spring near the entrance) or the hotel's board games and badminton in the shade; lunch and an afternoon rest.",
+     "he": "בסוף הבוקר הליכה אחרונה לפארק המרכזי של בורג'ומי (מגרש המשחקים והמעיין המינרלי ליד הכניסה) או משחקי הקופסה והבדמינטון של המלון בצל; ארוחת צהריים ומנוחת צהריים."
     },
     {
-     "en": "Drive 87 km / 1h13 to Tbilisi (total driving 2h31 with the detour), lunch, and return the car at the hotel by about 14:30 (agree the return place and the fuel level in the contract). It is Friday: afternoon traffic into Tbilisi is heavier, so do not leave Uplistsikhe later than about 11:30.",
-     "he": "נסיעה של 87 ק\"מ / 1:13 שעות לטביליסי (סה\"כ נהיגה 2:31 שעות עם העקיפה), ארוחת צהריים, והחזרת הרכב במלון עד כ-14:30 (לסכם בחוזה את מקום ההחזרה ואת רמת הדלק). זה יום שישי: תנועה כבדה יותר לטביליסי אחר הצהריים, ולכן לא לצאת מאופליסציחה אחרי כ-11:30."
+     "en": "17:30 early dinner in Borjomi; fill the tank to the level you got it at (same-to-same fuel rule) and buy water and snacks for the evening; the kids change into pyjamas.",
+     "he": "17:30 ארוחת ערב מוקדמת בבורג'ומי; לתדלק לאותה רמה שבה קיבלתם את הרכב (כלל 'אותה רמה') ולקנות מים וחטיפים לערב; הילדים מחליפים לפיג'מות."
     },
     {
-     "en": "15:00–17:30 the hotel pools (outdoor/indoor) and the air-conditioned room: the car is gone, the next days are by taxi/Bolt.",
-     "he": "15:00–17:30 בריכות המלון (חיצונית/מקורה) והחדר הממוזג: הרכב הוחזר, ובימים הבאים נעים במונית/Bolt."
+     "en": "About 18:30 leave Borjomi: 174 km / 2h36 on the E60 to Tbilisi Airport (OSRM time without traffic; plan about 3 h with a 15-minute break near Khashuri or Gori). The winding Borjomi gorge is behind you before sunset (about 20:00); the rest is the E60 motorway. The kids can sleep in the car. Stay on the E60 (no side roads towards Tskhinvali).",
+     "he": "בסביבות 18:30 יציאה מבורג'ומי: 174 ק\"מ / 2:36 שעות ב-E60 לשדה התעופה של טביליסי (זמן OSRM בלי תנועה; לתכנן כ-3 שעות עם הפסקה של 15 דקות ליד חשורי או גורי). ערוץ בורג'ומי המתפתל נשאר מאחור לפני השקיעה (בסביבות 20:00); השאר הוא הכביש המהיר E60. הילדים יכולים לישון ברכב. להישאר על ה-E60 (בלי כבישים צדדיים לכיוון צחינבאלי)."
     },
     {
-     "en": "About 18:00 a 4-minute taxi to Rike Park: the playground, the Bridge of Peace and the glass cable car up to Narikala in the evening light (a short flat walk to the Mother of Georgia statue); dinner in the Old Town and an early night.",
-     "he": "בסביבות 18:00 מונית של 4 דקות לפארק ריקה: מגרש המשחקים, גשר השלום והרכבל מזכוכית לנריקלה באור הערב (הליכה קצרה ושטוחה לפסל 'אם גאורגיה'); ארוחת ערב בעיר העתיקה ולישון מוקדם."
-    },
-    {
-     "en": "Optional only if nobody is tired: a 30–40 minute stop in Mtskheta for lunch and the cathedral courtyard on the way in (about 13 minutes extra driving).",
-     "he": "אופציונלי רק אם אף אחד לא עייף: עצירה של 30–40 דקות במצחטה לארוחת צהריים ולחצר הקתדרלה בדרך פנימה (כ-13 דקות נסיעה נוספות)."
+     "en": "About 21:30 return the car at the Carwiz desk at the airport (open until 23:00): 20–30 minutes for the check of the car and the fuel, then check in by 22:20 – 2 hours before the 00:20 flight.",
+     "he": "בסביבות 21:30 החזרת הרכב בדלפק של Carwiz בשדה (פתוח עד 23:00): 20–30 דקות לבדיקת הרכב והדלק, ואז צ'ק-אין עד 22:20 – שעתיים לפני הטיסה ב-00:20."
     }
    ],
-   "attractions": [
-    "uplis",
-    "cable",
-    "mtskheta"
-   ],
+   "attractions": [],
    "route": {
-    "km": 165.9,
-    "minutes": 151,
+    "km": 174.3,
+    "minutes": 156,
     "legs": [
      {
       "from": "Steel Tower Borjomi",
-      "to": "Uplistsikhe cave town",
-      "km": 78.6,
-      "min": 78
-     },
-     {
-      "from": "Uplistsikhe cave town",
-      "to": "Ramada by Wyndham Tbilisi Old City – car return",
-      "km": 87.3,
-      "min": 73
+      "to": "Tbilisi Airport (TBS) – car return",
+      "km": 174.3,
+      "min": 156
      }
     ],
     "points": [
@@ -4089,14 +4152,9 @@
       "lng": 43.3870919
      },
      {
-      "name": "Uplistsikhe cave town",
-      "lat": 41.9719059,
-      "lng": 44.1080477
-     },
-     {
-      "name": "Ramada by Wyndham Tbilisi Old City – car return",
-      "lat": 41.6923964,
-      "lng": 44.8229628
+      "name": "Tbilisi Airport (TBS) – car return",
+      "lat": 41.6692,
+      "lng": 44.9547
      }
     ],
     "geometry": {
@@ -4150,32 +4208,24 @@
        42.056431
       ],
       [
-       43.989304,
-       42.017442
+       43.986726,
+       42.018145
       ],
       [
-       44.062428,
-       42.009257
+       44.043546,
+       42.009743
       ],
       [
-       44.104625,
-       41.983979
+       44.141252,
+       42.016294
       ],
       [
-       44.108052,
-       41.971903
+       44.176038,
+       42.026669
       ],
       [
-       44.12564,
-       42.00603
-      ],
-      [
-       44.168155,
-       42.025041
-      ],
-      [
-       44.308383,
-       42.020003
+       44.281618,
+       42.023012
       ],
       [
        44.413814,
@@ -4186,8 +4236,8 @@
        41.899451
       ],
       [
-       44.714321,
-       41.893175
+       44.714859,
+       41.892955
       ],
       [
        44.730687,
@@ -4202,128 +4252,38 @@
        41.820075
       ],
       [
-       44.773716,
-       41.732367
+       44.76928,
+       41.742487
       ],
       [
-       44.794408,
-       41.704529
+       44.791524,
+       41.707234
       ],
       [
-       44.823198,
-       41.692391
+       44.824664,
+       41.684186
+      ],
+      [
+       44.834226,
+       41.691388
+      ],
+      [
+       44.873443,
+       41.683926
+      ],
+      [
+       44.951344,
+       41.69223
+      ],
+      [
+       44.954911,
+       41.669039
       ]
      ],
      "type": "LineString"
     },
-    "google_maps_url": "https://www.google.com/maps/dir/?api=1&origin=41.8425438,43.3870919&destination=41.6923964,44.8229628&travelmode=driving&waypoints=41.9719059%2C44.1080477"
+    "google_maps_url": "https://www.google.com/maps/dir/?api=1&origin=41.8425438,43.3870919&destination=41.6692,44.9547&travelmode=driving"
    }
-  },
-  {
-   "day": 7,
-   "date": "2027-08-21",
-   "weekday": {
-    "en": "Sat",
-    "he": "ש'"
-   },
-   "title": {
-    "en": "Lisi Lake boats and beach, then the children's railway in Mushtaidi Garden",
-    "he": "סירות וחוף באגם ליסי, ואחר כך רכבת הילדים בגן מושטאידי"
-   },
-   "trail": "yellow",
-   "overnight": "hotel_tb2",
-   "plan": [
-    {
-     "en": "09:00 taxi (about 9 km / 20 min) to Lisi Lake: shallow pebble-beach swimming (parents in the water with the kids), pedal or rowing boats and the sandbox playground. It is a Saturday: arrive early, the lake fills from about 11:00; stay on the flat shore (no 3 km loop).",
-     "he": "09:00 מונית (כ-9 ק\"מ / 20 דקות) לאגם ליסי: שחייה רדודה בחוף חלוקים (ההורים במים עם הילדים), סירות פדאלים או חתירה ומגרש משחקים עם ארגז חול. יום שבת: להגיע מוקדם, האגם מתמלא מכ-11:00; להישאר על החוף השטוח (בלי הסיבוב של 3 ק\"מ)."
-    },
-    {
-     "en": "11:30 taxi back, lunch, then 13:00–16:30 off the heat: hotel pools and the air-conditioned room (Tbilisi typically 33–36 °C in the afternoon).",
-     "he": "11:30 מונית חזרה, ארוחת צהריים, ואז 13:00–16:30 הרחק מהחום: בריכות המלון והחדר הממוזג (בטביליסי בדרך כלל 33–36 מעלות אחר הצהריים)."
-    },
-    {
-     "en": "About 17:00 a taxi (about 15 min) to Mushtaidi Garden: the historic children's railway, the Ferris wheel and kids' rides under shady trees (ask on the spot when the train runs); early dinner nearby and back by 20:00.",
-     "he": "בסביבות 17:00 מונית (כ-15 דקות) לגן מושטאידי: רכבת הילדים ההיסטורית, הגלגל הענק ומתקני הילדים מתחת לעצים מוצלים (לשאול במקום מתי הרכבת פועלת); ארוחת ערב מוקדמת בסביבה וחזרה עד 20:00."
-    }
-   ],
-   "attractions": [
-    "lisi",
-    "mushtaidi"
-   ],
-   "route": null,
-   "no_drive_key": "no_drive_city"
-  },
-  {
-   "day": 8,
-   "date": "2027-08-22",
-   "weekday": {
-    "en": "Sun",
-    "he": "א'"
-   },
-   "title": {
-    "en": "Vake Park and Turtle Lake with rowing boats, Mtatsminda rides at dusk",
-    "he": "פארק ואקה ואגם הצבים עם סירות חתירה, מתקני מצמינדה בשקיעה"
-   },
-   "trail": "yellow",
-   "overnight": "hotel_tb2",
-   "plan": [
-    {
-     "en": "09:30 taxi (about 20 min) to Vake Park: the playgrounds first, then the Vake cable car (about 6 min) up to Turtle Lake. Sunday: arrive early, the cable car queue grows from late morning.",
-     "he": "09:30 מונית (כ-20 דקות) לפארק ואקה: קודם מגרשי המשחקים, ואז רכבל ואקה (כ-6 דקות) לאגם הצבים. יום ראשון: להגיע מוקדם, התור לרכבל גדל מסוף הבוקר."
-    },
-    {
-     "en": "11:00 Turtle Lake: a rowing boat for 30 minutes, the ducks and turtles and a flat 1 km shore path; taxi back by 12:30 for lunch.",
-     "he": "11:00 אגם הצבים: סירת חתירה ל-30 דקות, ברווזים וצבים ושביל חוף שטוח של ק\"מ; מונית חזרה עד 12:30 לארוחת צהריים."
-    },
-    {
-     "en": "13:30–17:00 off the heat: hotel pool and the air-conditioned room (Tbilisi typically 33–36 °C in the afternoon).",
-     "he": "13:30–17:00 הרחק מהחום: בריכת המלון והחדר הממוזג (בטביליסי בדרך כלל 33–36 מעלות אחר הצהריים)."
-    },
-    {
-     "en": "About 17:45 a taxi (22 min) to Mtatsminda Park: funicular, Ferris wheel and kids' rides in the cooler evening (Sunday: expect longer queues, so arrive by about 18:00), dinner with a view, taxi back by 21:30.",
-     "he": "בסביבות 17:45 מונית (22 דקות) לפארק מצמינדה: פוניקולר, גלגל ענק ומתקני ילדים בערב הקריר יותר (יום ראשון: צפויים תורים ארוכים יותר, ולכן להגיע עד כ-18:00), ארוחת ערב עם נוף, מונית חזרה עד 21:30."
-    }
-   ],
-   "attractions": [
-    "turtle",
-    "mtatsminda"
-   ],
-   "route": null,
-   "no_drive_key": "no_drive_city"
-  },
-  {
-   "day": 9,
-   "date": "2027-08-23",
-   "weekday": {
-    "en": "Mon",
-    "he": "ב'"
-   },
-   "title": {
-    "en": "New Tbilisi Zoo in the morning, Gino water park in the afternoon",
-    "he": "גן החיות החדש של טביליסי בבוקר, פארק המים ג'ינו אחר הצהריים"
-   },
-   "trail": "yellow",
-   "overnight": "hotel_tb2",
-   "plan": [
-    {
-     "en": "Slow morning (hotel pool, pack). About 10:20 taxi (about 20 min) to the New Tbilisi Zoo, entrance at the end of Khudadov St near the Tbilisi Sea (open 11:00–19:00, every day; 2 GEL for kids 3–12, 4 GEL for adults): the bears and the Caucasus animals, about 2 hours with hats and water. Check zoo.ge or call before: in Aug 2026 the new site was still in test mode.",
-     "he": "בוקר איטי (בריכת המלון, לארוז). בסביבות 10:20 מונית (כ-20 דקות) לגן החיות החדש של טביליסי, הכניסה בסוף רחוב חודדוב ליד ים טביליסי (פתוח 11:00–19:00 בכל יום; 2 לארי לילדים 3–12, 4 לארי למבוגרים): הדובים וחיות הקווקז, כשעתיים עם כובעים ומים. לבדוק ב-zoo.ge או להתקשר לפני: באוגוסט 2026 האתר החדש עוד היה במצב ניסיון."
-    },
-    {
-     "en": "13:15 lunch near the zoo, then a short taxi (about 1 km) to Gino Paradise Aquapark (a weekday: tickets cost less and it is less crowded; book online in advance): slides, pools and a kids' water area from about 14:30 for 3–4 hours; taxi back to the hotel by about 19:00.",
-     "he": "13:15 ארוחת צהריים ליד גן החיות, ואז מונית קצרה (כק\"מ) לפארק המים Gino Paradise (יום חול: הכרטיסים זולים יותר והפארק פחות עמוס; להזמין אונליין מראש): מגלשות, בריכות ואזור מים לילדים מכ-14:30 ל-3–4 שעות; מונית חזרה למלון עד כ-19:00."
-    },
-    {
-     "en": "Early dinner and an early night: tonight is short, the taxi to the airport leaves at about 01:30 (the kids sleep in the room from about 20:00; pack everything and settle the bill beforehand).",
-     "he": "ארוחת ערב מוקדמת ולישון מוקדם: הלילה קצר, המונית לשדה יוצאת בסביבות 01:30 (הילדים ישנים בחדר מ-20:00 בערך; לארוז הכול ולהסדיר את החשבון מראש)."
-    }
-   ],
-   "attractions": [
-    "nzoo",
-    "gino"
-   ],
-   "route": null,
-   "no_drive_key": "no_drive_city"
   },
   {
    "day": 10,
@@ -4333,180 +4293,39 @@
     "he": "ג'"
    },
    "title": {
-    "en": "Night taxi at 01:30 and the early flight home",
-    "he": "מונית לילה ב-01:30 והטיסה המוקדמת הביתה"
+    "en": "Night flight at 00:20, home at 02:00",
+    "he": "טיסת לילה ב-00:20, בבית ב-02:00"
    },
    "trail": "green",
    "overnight": null,
    "plan": [
     {
-     "en": "Aegean A3 897 + A3 924 departs 04:35 and lands in TLV at 12:50.",
-     "he": "אגיאן A3 897 + A3 924 ממריאה ב-04:35 ונוחתת בנתב\"ג ב-12:50.",
+     "en": "Israir Airlines 6H 898 departs 00:20 and lands in TLV at 02:00.",
+     "he": "ישראייר 6H 898 ממריאה ב-00:20 ונוחתת בנתב\"ג ב-02:00.",
      "flight": "back"
     },
     {
-     "en": "About 01:30 on Tue 24 Aug (the night of Mon 23 → Tue 24) a pre-booked taxi (book it a day ahead and confirm by message in the evening; Bolt/Yandex are scarce at night) takes you to Tbilisi Airport (TBS): 14 km / 20 min on empty roads, to arrive about 02:00–02:30 for the 04:35 departure; the kids sleep in the taxi. Check-out was settled the evening before.",
-     "he": "בסביבות 01:30 ביום ג' 24 באוגוסט (בלילה שבין יום ב' 23 ליום ג' 24) מונית שהוזמנה מראש (להזמין יום קודם ולאשר בהודעה בערב; ב-Bolt/Yandex יש מעט נהגים בלילה) לוקחת אתכם לשדה התעופה של טביליסי (TBS): 14 ק\"מ / 20 דקות בכבישים ריקים, כדי להגיע בסביבות 02:00–02:30 לטיסה ב-04:35; הילדים ישנים במונית. הצ'ק-אאוט הוסדר בערב הקודם."
+     "en": "00:20 on Tue 24 Aug (the night of Mon 23 → Tue 24) the nonstop Israir flight leaves Tbilisi; 2h40 later (Israel is 1 hour behind Georgia) you land at Ben Gurion at 02:00. A pre-booked taxi or your parked car home, and everyone sleeps late on Tuesday.",
+     "he": "ב-00:20 ביום ג' 24 באוגוסט (בלילה שבין יום ב' 23 ליום ג' 24) הטיסה הישירה של ישראייר ממריאה מטביליסי; 2:40 שעות אחר כך (בישראל השעון מאחור בשעה) נוחתים בנתב\"ג ב-02:00. מונית שהוזמנה מראש או הרכב שחנה בשדה הביתה, וביום שלישי כולם ישנים עד מאוחר."
     }
    ],
    "attractions": [],
-   "route": {
-    "km": 14.3,
-    "minutes": 20,
-    "legs": [
-     {
-      "from": "Ramada by Wyndham Tbilisi Old City",
-      "to": "Tbilisi Airport (TBS)",
-      "km": 14.3,
-      "min": 20
-     }
-    ],
-    "points": [
-     {
-      "name": "Ramada by Wyndham Tbilisi Old City",
-      "lat": 41.6923964,
-      "lng": 44.8229628
-     },
-     {
-      "name": "Tbilisi Airport (TBS)",
-      "lat": 41.6692,
-      "lng": 44.9547
-     }
-    ],
-    "geometry": {
-     "coordinates": [
-      [
-       44.823198,
-       41.692391
-      ],
-      [
-       44.824739,
-       41.692283
-      ],
-      [
-       44.8252,
-       41.6929
-      ],
-      [
-       44.829464,
-       41.691754
-      ],
-      [
-       44.838872,
-       41.690684
-      ],
-      [
-       44.845656,
-       41.688153
-      ],
-      [
-       44.850885,
-       41.687726
-      ],
-      [
-       44.873443,
-       41.683926
-      ],
-      [
-       44.886618,
-       41.6843
-      ],
-      [
-       44.895054,
-       41.687216
-      ],
-      [
-       44.907867,
-       41.688906
-      ],
-      [
-       44.921317,
-       41.688116
-      ],
-      [
-       44.925995,
-       41.688274
-      ],
-      [
-       44.946875,
-       41.692018
-      ],
-      [
-       44.951018,
-       41.692288
-      ],
-      [
-       44.951943,
-       41.691893
-      ],
-      [
-       44.952701,
-       41.69048
-      ],
-      [
-       44.953586,
-       41.684696
-      ],
-      [
-       44.960644,
-       41.67594
-      ],
-      [
-       44.958911,
-       41.674567
-      ],
-      [
-       44.958319,
-       41.674881
-      ],
-      [
-       44.957479,
-       41.674239
-      ],
-      [
-       44.958202,
-       41.673709
-      ],
-      [
-       44.956969,
-       41.672757
-      ],
-      [
-       44.957885,
-       41.672106
-      ],
-      [
-       44.957741,
-       41.670761
-      ],
-      [
-       44.955942,
-       41.669247
-      ],
-      [
-       44.954911,
-       41.669039
-      ]
-     ],
-     "type": "LineString"
-    },
-    "google_maps_url": "https://www.google.com/maps/dir/?api=1&origin=41.6923964,44.8229628&destination=41.6692,44.9547&travelmode=driving"
-   }
+   "no_drive_key": "no_drive_city"
   }
  ],
  "routes_total": {
-  "km": 446.1,
-  "minutes": 464
+  "km": 450.2,
+  "minutes": 463
  },
  "budget": {
   "lines": [
    {
     "key": "flights",
-    "eur": 1703,
+    "eur": 1865,
     "status": "live",
     "label": {
-     "en": "Flights – Israir Airlines 6H 891 + Aegean A3 897 + A3 924, 4 passengers",
-     "he": "טיסות – ישראייר 6H 891 + אגיאן A3 897 + A3 924, 4 נוסעים"
+     "en": "Flights – Israir Airlines 6H 891 + Israir Airlines 6H 898, 4 passengers",
+     "he": "טיסות – ישראייר 6H 891 + ישראייר 6H 898, 4 נוסעים"
     }
    },
    {
@@ -4520,20 +4339,20 @@
    },
    {
     "key": "car",
-    "eur": 280,
-    "status": "estimate",
+    "eur": 368.83,
+    "status": "live",
     "label": {
-     "en": "Compact SUV/estate, automatic, full insurance",
-     "he": "קרוסאובר/סטיישן קומפקטי אוטומטי, ביטוח מלא"
+     "en": "Car – Toyota RAV4 or similar, automatic, 5 days, CDW + full coverage (Carwiz via DiscoverCars)",
+     "he": "רכב – טויוטה RAV4 או דומה, אוטומטי, 5 ימים, כיסוי נזק + כיסוי מלא (Carwiz דרך DiscoverCars)"
     }
    },
    {
     "key": "seats",
-    "eur": 40,
-    "status": "estimate",
+    "eur": 50.04,
+    "status": "live",
     "label": {
-     "en": "2 child boosters",
-     "he": "2 בוסטרים לילדים"
+     "en": "2 child boosters (Carwiz)",
+     "he": "2 בוסטרים לילדים (Carwiz)"
     }
    },
    {
@@ -4547,29 +4366,29 @@
    },
    {
     "key": "transfers",
-    "eur": 95,
+    "eur": 80,
     "status": "estimate",
     "label": {
-     "en": "Tbilisi taxis & airport transfers (with child seats)",
-     "he": "מוניות בטביליסי והסעות לשדה (עם מושבי ילדים)"
+     "en": "Taxis: TBS on arrival, the Tbilisi days, to the car desk (Bolt; estimate)",
+     "he": "מוניות: מהשדה בנחיתה, ימי טביליסי, לדלפק הרכב (Bolt; הערכה)"
     }
    },
    {
     "key": "vignette",
-    "eur": 20,
+    "eur": 0,
     "status": "estimate",
     "label": {
-     "en": "Delivery and return at the Tbilisi hotel",
-     "he": "משלוח והחזרה במלון בטביליסי"
+     "en": "Road tolls / vignette (none found)",
+     "he": "אגרות כביש / ויניאטה (לא נמצאו)"
     }
    },
    {
     "key": "fuel",
-    "eur": 31,
+    "eur": 39,
     "status": "estimate",
     "label": {
-     "en": "Fuel – ≈ 372 km",
-     "he": "דלק – כ-372 ק\"מ"
+     "en": "Fuel – ≈ 467 km",
+     "he": "דלק – כ-467 ק\"מ"
     }
    },
    {
@@ -4583,11 +4402,11 @@
    },
    {
     "key": "hotels",
-    "eur": 1460.84,
+    "eur": 1433.24,
     "status": "live",
     "label": {
-     "en": "Hotels – 3 stays, 9 nights, free cancellation",
-     "he": "מלונות – 3 מקומות, 9 לילות, ביטול חינם"
+     "en": "Hotels – 2 stays, 8 nights, free cancellation",
+     "he": "מלונות – 2 מקומות, 8 לילות, ביטול חינם"
     }
    },
    {
@@ -4600,24 +4419,24 @@
     }
    }
   ],
-  "total_eur": 4235.84,
-  "live_part_eur": 3163.84,
+  "total_eur": 4442.11,
+  "live_part_eur": 3717.11,
   "attractions_local": 835,
-  "fuel_km": 372
+  "fuel_km": 467
  },
  "ui": {
   "en": {
    "dir": "ltr",
    "lang": "en",
-   "eyebrow": "Georgia v5 research · hotels checked 10 Dec 2026, flights 19 Nov / 10 Dec 2026 · awaiting your approval",
+   "eyebrow": "Georgia v6 research · hotels and car checked 11 Dec 2026, flights 19 Nov / 10 Dec 2026 · awaiting your approval",
    "total": "Estimated total",
    "live_of": "of which {x} live prices",
    "flights": "Flights",
    "bases": "Bases",
-   "bases_v": "3 places",
-   "bases_s": "Borjomi 5 + Tbilisi apartment 4 nights",
+   "bases_v": "2 places",
+   "bases_s": "Tbilisi 4 + Borjomi 4 nights",
    "driving": "Driving",
-   "drive_s": "car Days 1–6 only",
+   "drive_s": "car Days 5–9 only",
    "changes": "How this plan was chosen",
    "sec_flights": "Flights and alternatives",
    "out_opts": "Outbound options",
@@ -4649,7 +4468,7 @@
    "km": "km",
    "time": "Time",
    "no_drive": "No driving",
-   "no_drive_city": "No car in Tbilisi; public transport and taxi.",
+   "no_drive_city": "No rental car today: taxi or on foot.",
    "no_drive_free": "Free day at Lipno (optional Kleť: 92 km, 1h50).",
    "sec_budget": "Budget",
    "item": "Item",
@@ -4662,20 +4481,20 @@
    "gmaps": "Google Maps",
    "open_route": "Open route in Google Maps",
    "overnight": "Overnight",
-   "home": "Home: TLV 12:50",
+   "home": "Home: TLV 02:00",
    "optional": "OPTIONAL",
    "live": "LIVE",
    "est": "EST",
    "checked": "CHECKED",
    "mixed": "MIXED",
    "photo_by": "Photo",
-   "legend": "LIVE = live price (hotels 10 Dec 2026, flights 19 Nov / 10 Dec 2026; ratings Oct–Dec 2026) · EST = estimate · CHECKED = official or 2026 ticket price. EUR; 1 € ≈ 3.03 GEL.",
+   "legend": "LIVE = live price (hotels and car 11 Dec 2026, flights 19 Nov / 10 Dec 2026; ratings Oct–Dec 2026) · EST = estimate · CHECKED = official or 2026 ticket price. EUR; 1 € ≈ 3.03 GEL.",
    "version": "Version",
    "book": "Book on Booking.com",
    "routes_note": "OSRM (OpenStreetMap) times without traffic; allow 10–20% extra.",
    "excluded": "Not included: food, souvenirs, insurance, home-airport parking, optional attractions.",
    "next": "Next step",
-   "next_t": "Georgia v5 is in the mobile web app next to the Czech trip (choose it at the top). Tell me what to change and I'll make the next version.",
+   "next_t": "Georgia v6 is in the mobile web app next to the Czech trip (choose it at the top). Tell me what to change and I'll make the next version.",
    "trails": {
     "red": "",
     "blue": "Borjomi",
@@ -4702,15 +4521,15 @@
   "he": {
    "dir": "rtl",
    "lang": "he",
-   "eyebrow": "גאורגיה גרסה 5 · מלונות נבדקו 10.12.2026, טיסות 19.11 / 10.12.2026 · ממתין לאישורך",
+   "eyebrow": "גאורגיה גרסה 6 · מלונות ורכב נבדקו 11.12.2026, טיסות 19.11 / 10.12.2026 · ממתין לאישורך",
    "total": "סה\"כ משוער",
    "live_of": "מתוכם {x} מחירים חיים",
    "flights": "טיסות",
    "bases": "בסיסים",
-   "bases_v": "3 מקומות",
-   "bases_s": "בורג'ומי 5 + דירה בטביליסי 4 לילות",
+   "bases_v": "2 מקומות",
+   "bases_s": "טביליסי 4 + בורג'ומי 4 לילות",
    "driving": "נהיגה",
-   "drive_s": "רכב רק בימים 1–6",
+   "drive_s": "רכב רק בימים 5–9",
    "changes": "איך נבחרה התוכנית",
    "sec_flights": "טיסות וחלופות",
    "out_opts": "אפשרויות טיסה הלוך",
@@ -4742,7 +4561,7 @@
    "km": "ק\"מ",
    "time": "זמן",
    "no_drive": "בלי נהיגה",
-   "no_drive_city": "בלי רכב בטביליסי; תחבורה ציבורית ומוניות.",
+   "no_drive_city": "בלי רכב שכור היום: מונית או ברגל.",
    "no_drive_free": "יום חופשי בליפנו (קלט אופציונלי: 92 ק\"מ, שעה ו-50 דקות).",
    "sec_budget": "תקציב",
    "item": "פריט",
@@ -4755,20 +4574,20 @@
    "gmaps": "Google Maps",
    "open_route": "פתח מסלול ב-Google Maps",
    "overnight": "לינה",
-   "home": "בבית: נתב\"ג 12:50",
+   "home": "בבית: נתב\"ג 02:00",
    "optional": "אופציונלי",
    "live": "חי",
    "est": "הערכה",
    "checked": "נבדק",
    "mixed": "משולב",
    "photo_by": "צילום",
-   "legend": "חי = מחיר חי (מלונות 10.12.2026, טיסות 19.11 / 10.12.2026; דירוגים אוקטובר–דצמבר 2026) · הערכה = הערכה · נבדק = מחיר כרטיס רשמי או מ-2026. אירו; 1 € ≈ 3.03 GEL.",
+   "legend": "חי = מחיר חי (מלונות ורכב 11.12.2026, טיסות 19.11 / 10.12.2026; דירוגים אוקטובר–דצמבר 2026) · הערכה = הערכה · נבדק = מחיר כרטיס רשמי או מ-2026. אירו; 1 € ≈ 3.03 GEL.",
    "version": "גרסה",
    "book": "הזמנה ב-Booking.com",
    "routes_note": "זמני OSRM (OpenStreetMap) בלי פקקים; כדאי להוסיף 10–20%.",
    "excluded": "לא כלול: אוכל, מזכרות, ביטוח, חניה בנתב\"ג, אטרקציות אופציונליות.",
    "next": "השלב הבא",
-   "next_t": "גאורגיה גרסה 5 נמצאת באפליקציית הטלפון ליד הטיול לצ'כיה (בוחרים למעלה). כתבו לי מה לשנות ואכין את הגרסה הבאה.",
+   "next_t": "גאורגיה גרסה 6 נמצאת באפליקציית הטלפון ליד הטיול לצ'כיה (בוחרים למעלה). כתבו לי מה לשנות ואכין את הגרסה הבאה.",
    "trails": {
     "red": "",
     "blue": "בורג'ומי",
@@ -4813,15 +4632,14 @@
  },
  "route_modes": {
   "D1": "taxi",
-  "D2": "car",
-  "D3": "car",
-  "D4": "car",
   "D5": "car",
-  "D6": "car to TBS, then taxi",
-  "D10": "taxi"
+  "D6": "car",
+  "D7": "car",
+  "D8": "car",
+  "D9": "car"
  },
  "points_of_interest_types": {
-  "airport": "TBS – arrival, departure, car pick-up and return",
+  "airport": "TBS – arrival, departure and car return",
   "hotel": "overnight stays",
   "attraction": "activities"
  }

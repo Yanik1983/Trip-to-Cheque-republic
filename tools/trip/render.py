@@ -151,7 +151,7 @@ def render_lang(D, L, legacy=False):
             route = (f'<p class="route"><b>{r["km"]:.0f} {U["km"]} · {hm(r["minutes"], L)}</b> <span>{E(names)}</span> '
                      f'{ext(U["open_route"], r["google_maps_url"])}{tn}</p>')
         else:
-            nd = U["no_drive_air"] if d["day"] == 1 else (U["no_drive_base"] if d["day"] < 6 else U["no_drive_city"])
+            nd = U[d["no_drive_key"]] if not legacy and d.get("no_drive_key") in U else (U["no_drive_air"] if d["day"] == 1 else (U["no_drive_base"] if d["day"] < 6 else U["no_drive_city"]))
             route = f'<p class="route"><b>{U["no_drive"]}</b> <span>{nd}</span></p>'
         plan = "".join(f"<li>{E(t(p, L))}</li>" for p in d["plan"])
         night = (f'<p class="night">{U["overnight"]}: <b>{E(hotels[d["overnight"]]["name"])}</b></p>' if d.get("overnight")
@@ -182,7 +182,7 @@ def render_lang(D, L, legacy=False):
         gg = next((r for r in h["ratings"] if r["source"].startswith("Google")), None)
         rate = stars(bk["score"], 10, bk["reviews"], "Booking.com", bk["url"]) + (("<br>" + stars(gg["score"], 5, gg["reviews"], "Google", gg["url"])) if gg else "")
         ac_s = f'<br><small class=acs>❄ {U["ac_short"]}</small>' if h.get("ac") else ""
-        rows += (f'<tr><td class="hph">{fig(h["photos"][0], h["name"], "ph sm")}</td><th scope="row">{ext(E(h["name"]), h["booking_url"])}{ac_s}</th>'
+        rows += (f'<tr><td class="hph">{fig(h["photos"][0], h["name"], "ph sm") if h["photos"] else ""}</td><th scope="row">{ext(E(h["name"]), h["booking_url"])}{ac_s}</th>'
                  f'<td>{E(t(h["area"], L))}</td><td>{rate}</td><td class="num">{h["nights"]}<br><small>{ci.day}–{co.day}.{co.month}</small></td>'
                  f'<td class="num">{m2(h["price_per_night_eur"])}</td><td class="num"><b>{m2(h["total_eur"])}</b> {tag("live", U)}</td></tr>')
         note = f'<p><small>{E(t(h["google_note"], L))}</small></p>' if h.get("google_note") else ""
@@ -208,7 +208,7 @@ def render_lang(D, L, legacy=False):
     for d in D["days"]:
         r = d.get("route")
         if not r:
-            nd = U["no_drive_air"] if d["day"] == 1 else (U["no_drive_base"] if d["day"] < 6 else U["no_drive_city"])
+            nd = U[d["no_drive_key"]] if not legacy and d.get("no_drive_key") in U else (U["no_drive_air"] if d["day"] == 1 else (U["no_drive_base"] if d["day"] < 6 else U["no_drive_city"]))
             rrows += f'<tr><th scope="row">{U["day"]} {d["day"]}</th><td colspan="4">{nd}</td></tr>'
             continue
         for i, leg in enumerate(r["legs"]):

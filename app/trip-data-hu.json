@@ -1,5 +1,5 @@
 {
- "no_airport_hotel": false,
+ "no_airport_hotel": true,
  "country": {
   "id": "hu",
   "name": {
@@ -25,33 +25,37 @@
  },
  "variant": "eve",
  "version": {
-  "id": "v5",
-  "date": "2026-12-10",
+  "id": "v6",
+  "date": "2026-12-11",
   "label": {
-   "en": "Hungary v5",
-   "he": "הונגריה גרסה 5"
+   "en": "Hungary v6",
+   "he": "הונגריה גרסה 6"
   }
  },
  "taxi_days": [
-  "D10"
+  "D1"
  ],
- "car_km": 446.7,
+ "car_km": 445.7,
  "changes": [
+  {
+   "en": "What changed in v6: at most 2 places to stay (your decision of 11 Dec 2026). The night next to the airport is gone: a taxi with child seats takes you from the evening landing straight to the Budapest apartment (nights 1–4), then the car to Lake Balaton (nights 5–9), and on the last morning you drive about 2 hours to the airport and return the car there. Hotels re-priced on Booking.com on 11 Dec 2026: €1,750.50 → €1,803.11 (the airport hotel's €234.80 is saved, but the Budapest apartment on 17–21 Aug and a fifth Balaton night cost more). The car is now a live quote from discovercars.com for Sat 21 – Thu 26 Aug: €297.22 with 2 boosters (was an estimate of €292). Budapest now comes first, so Fri 20 Aug – St Stephen's Day, Hungary's national holiday – is a Budapest day: pools on Margaret Island and the evening fireworks, with the Danube cruise moved to Thursday. Estimated total about €4,812 (was €4,750).",
+   "he": "מה השתנה בגרסה 6: לכל היותר 2 מקומות לינה (ההחלטה שלך מ-11.12.2026). הלילה ליד שדה התעופה בוטל: מונית עם מושבי ילדים לוקחת אתכם מהנחיתה בערב ישר לדירה בבודפשט (לילות 1–4), אחר כך רכב לאגם בלטון (לילות 5–9), ובבוקר האחרון נוסעים כשעתיים לשדה ומחזירים שם את הרכב. המלונות תומחרו מחדש ב-Booking.com ב-11.12.2026: 1,750.50 € ← 1,803.11 € (חוסכים את 234.80 € של המלון בשדה, אבל הדירה בבודפשט ב-17–21 באוגוסט ולילה חמישי בבלטון עולים יותר). הרכב הוא עכשיו הצעה חיה מ-discovercars.com לשבת 21 – יום ה' 26 באוגוסט: 297.22 € עם 2 בוסטרים (היה הערכה של 292 €). בודפשט באה עכשיו קודם, ולכן יום ו' 20 באוגוסט – יום סטפן הקדוש, החג הלאומי של הונגריה – הוא יום בבודפשט: בריכות באי מרגיט וזיקוקים בערב, והשיט בדנובה עבר ליום ה'. הסכום המשוער כ-4,812 € (היה 4,750 €)."
+  },
+  {
+   "en": "Dates Tue 17 – Thu 26 Aug 2027 (evening arrival) are kept. The per-date comparison table was removed in v6: it was priced for the old three-stay shape, and flights could not be priced for other dates, so the dates were not compared again.",
+   "he": "התאריכים ג' 17 – ה' 26 באוגוסט 2027 (נחיתה בערב) נשארים. טבלת ההשוואה לפי תאריכים הוסרה בגרסה 6: היא תומחרה לפי המבנה הישן של שלושה מקומות לינה, ולא היה אפשר לתמחר טיסות לתאריכים אחרים, ולכן התאריכים לא הושוו מחדש."
+  },
   {
    "en": "What changed in v5: the hotels were re-priced on 10 Dec 2026 on Booking.com (the same ones, free cancellation, air-conditioned): €1,750 → €1,750 – practically unchanged. Flights re-checked on 10 Dec 2026: outbound Wizz Air W6 2306 now €594 (was €600, on Kayak); return Israir 6H 728 now about €1,118 for the four of you on Israir's own site (was €946 on Google Flights on 19 Nov). The estimated total is now about €4,750 (it was €4,584). The plan itself – dates, places and days – is the same.",
    "he": "מה השתנה בגרסה 5: המלונות תומחרו מחדש ב-10.12.2026 ב-Booking.com (אותם מלונות, ביטול חינם, ממוזגים): 1,750 € ← 1,750 € – כמעט בלי שינוי. הטיסות נבדקו מחדש ב-10.12.2026: הלוך וויז אייר W6 2306 עכשיו 594 € (היה 600 €, ב-Kayak); חזור ישראייר 6H 728 עכשיו כ-1,118 € לארבעתכם באתר של ישראייר (היה 946 € ב-Google Flights ב-19.11). הסכום המשוער הוא עכשיו כ-4,750 € (היה 4,584 €). התוכנית עצמה – תאריכים, מקומות וימים – לא השתנתה."
-  },
-  {
-   "en": "Dates Tue 17 – Thu 26 Aug 2027 (evening arrival + airport night) are kept. Hotels were re-priced for every start date 14–22 Aug, but flights could not be priced for other dates, so the dates were not compared again.",
-   "he": "התאריכים ג' 17 – ה' 26 באוגוסט 2027 (נחיתה בערב + לילה בשדה) נשארים. המלונות תומחרו מחדש לכל תאריך התחלה 14–22 באוגוסט, אבל לא היה אפשר לתמחר טיסות לתאריכים אחרים, ולכן התאריכים לא הושוו מחדש."
   },
   {
    "en": "Flights (prices of 10 Dec 2026): out Wizz Air W6 2306 20:55→23:25; back Israir Airlines 6H 728 11:40→15:50.",
    "he": "טיסות (מחירים מ-10.12.2026): הלוך וויז אייר W6 2306 20:55←23:25; חזור ישראייר 6H 728 11:40←15:50."
   },
   {
-   "en": "Same rules as the Czech plan: no border crossings, max 3 hotels, all with free cancellation, lots of kids' attractions, little hiking, short days, no car in the city.",
-   "he": "אותם כללים כמו בתוכנית לצ'כיה: בלי מעבר גבולות, עד 3 מלונות, כולם עם ביטול חינם, הרבה אטרקציות לילדים, מעט הליכה, ימים קצרים, בלי רכב בעיר."
+   "en": "Same rules as the Czech plan: no border crossings, at most 2 places to stay, all with free cancellation and air conditioning, lots of kids' attractions, little hiking, short days, no car in the city.",
+   "he": "אותם כללים כמו בתוכנית לצ'כיה: בלי מעבר גבולות, לכל היותר 2 מקומות לינה, כולם עם ביטול חינם ומיזוג, הרבה אטרקציות לילדים, מעט הליכה, ימים קצרים, בלי רכב בעיר."
   }
  ],
  "trip": {
@@ -62,12 +66,12 @@
    "nights": 9
   },
   "title": {
-   "en": "Hungary Family Trip: Lake Balaton & Budapest",
-   "he": "טיול משפחתי בהונגריה: אגם בלטון ובודפשט"
+   "en": "Hungary Family Trip: Budapest & Lake Balaton",
+   "he": "טיול משפחתי בהונגריה: בודפשט ואגם בלטון"
   },
   "lede": {
-   "en": "Tue 17 – Thu 26 August 2027 · 10 days / 9 nights · 2 adults + 2 children (5 & 7) · from Tel Aviv. One night next to Budapest Airport, then a rental car to Veszprém Zoo and 4 nights at Lake Balaton (apartment with a pool, beaches, a ferry, an aquapark and a boat ride inside a cave), and finally 4 nights in a Budapest apartment without a car (zoo, Margaret Island pools, the Children's Railway, a chairlift and a Danube cruise).",
-   "he": "ג' 17 – ה' 26 באוגוסט 2027 · 10 ימים / 9 לילות · 2 מבוגרים + 2 ילדים (5 ו-7) · מתל אביב. לילה אחד צמוד לשדה התעופה של בודפשט, אחר כך רכב שכור לגן החיות של וספרם ו-4 לילות באגם בלטון (דירה עם בריכה, חופים, מעבורת, פארק מים ושיט בסירה בתוך מערה), ולסיום 4 לילות בדירה בבודפשט בלי רכב (גן חיות, הבריכות באי מרגיט, רכבת הילדים, רכבל כיסאות ושיט בדנובה)."
+   "en": "Tue 17 – Thu 26 August 2027 · 10 days / 9 nights · 2 adults + 2 children (5 & 7) · from Tel Aviv. Two places to stay: a taxi from the evening landing straight to a Budapest apartment for 4 nights without a car (zoo, the Children's Railway and a chairlift, a Danube cruise, Margaret Island pools and St Stephen's Day on 20 Aug), then a rental car to Veszprém Zoo and 5 nights at Lake Balaton (apartment with a pool, an aquapark, a boat ride inside a cave, a ferry to a shallow beach and a lake boat), and on the last morning a 2-hour drive to the airport.",
+   "he": "ג' 17 – ה' 26 באוגוסט 2027 · 10 ימים / 9 לילות · 2 מבוגרים + 2 ילדים (5 ו-7) · מתל אביב. שני מקומות לינה: מונית מהנחיתה בערב ישר לדירה בבודפשט ל-4 לילות בלי רכב (גן חיות, רכבת הילדים ורכבל כיסאות, שיט בדנובה, הבריכות באי מרגיט ויום סטפן הקדוש ב-20 באוגוסט), אחר כך רכב שכור לגן החיות של וספרם ו-5 לילות באגם בלטון (דירה עם בריכה, פארק מים, שיט בסירה בתוך מערה, מעבורת לחוף רדוד ושיט באגם), ובבוקר האחרון נסיעה של שעתיים לשדה התעופה."
   }
  },
  "currency": "EUR",
@@ -666,10 +670,6 @@
    "https://holtankoljak.hu/uzemanyag_arvaltozasok"
   ],
   [
-   "Cheapflights – car rental at Budapest Airport (monthly averages)",
-   "https://www.cheapflights.co.nz/car-rentals/Ferenc-Liszt-Intl/"
-  ],
-  [
    "BKK – ticket and pass prices",
    "https://bkk.hu/jegyek-es-berletek/arak/"
   ],
@@ -688,30 +688,38 @@
   [
    "aifly – El Al baggage",
    "https://aifly.one/guides/el-al-baggage-allowance/"
+  ],
+  [
+   "DiscoverCars – Budapest Airport offers, 21–26 Aug 2027 (searched 11 Dec 2026)",
+   "https://www.discovercars.com/hungary/budapest/bud"
+  ],
+  [
+   "Time Out Budapest – St Stephen's Day (20 Aug) fireworks and programme",
+   "https://www.timeout.com/hu/budapest/hirek/augusztus-20-i-tuzijatek-minden-amit-tudnod-erdemes-az-idei-unneplesrol-072126"
   ]
  ],
  "car": {
   "lines": [
    [
     {
-     "en": "Estate car, automatic, 4 days (≈ €60/day), Wed 18 – Sun 22 Aug",
-     "he": "רכב סטיישן אוטומטי, 4 ימים (כ-60 € ליום), ד' 18 – א' 22 באוגוסט"
+     "en": "Intermediate estate, automatic (Enterprise, KIA Ceed SW or similar), 5 rental days, Sat 21 – Thu 26 Aug",
+     "he": "רכב סטיישן בינוני אוטומטי (Enterprise, KIA Ceed SW או דומה), 5 ימי השכרה, ש' 21 – ה' 26 באוגוסט"
     },
-    240,
-    true
+    238.78,
+    false
    ],
    [
     {
-     "en": "2 child boosters, 4 days (€0 if you bring your own)",
-     "he": "2 בוסטרים לילדים, 4 ימים (0 € אם מביאים משלכם)"
+     "en": "2 booster seats, Enterprise extra (€29.22 each for the rental; €0 if you bring your own)",
+     "he": "2 בוסטרים, תוספת של Enterprise (29.22 € לכל אחד לכל תקופת ההשכרה; 0 € אם מביאים משלכם)"
     },
-    52,
-    true
+    58.44,
+    false
    ],
    [
     {
-     "en": "Motorway e-vignette (usually included with Hungarian rental cars; otherwise 10-day D1 e-matrica 6,900 HUF ≈ €19)",
-     "he": "מדבקת כביש מהיר אלקטרונית (בדרך כלל כלולה ברכב שכור הונגרי; אחרת e-matrica ל-10 ימים 6,900 פורינט, כ-19 €)"
+     "en": "Motorway e-vignette (usually included with Hungarian rental cars – confirm at the desk; otherwise 10-day D1 e-matrica 6,900 HUF ≈ €19)",
+     "he": "מדבקת כביש מהיר אלקטרונית (בדרך כלל כלולה ברכב שכור הונגרי – לוודא בדלפק; אחרת e-matrica ל-10 ימים 6,900 פורינט, כ-19 €)"
     },
     0,
     true
@@ -734,21 +742,21 @@
    ]
   ],
   "text": {
-   "en": "Pick-up Budapest Airport (Terminal 2) Wed 18 Aug 11:00, return Sun 22 Aug by 11:00 (4 days; check the grace period). Category: intermediate/standard estate, e.g. Škoda Octavia Combi automatic – 2 large suitcases + 2 trolleys in the boot, 2 high-back boosters on the rear seat. The price is an estimate (August averages for BUD are about $59/day for all classes; an automatic estate costs more). Confirm the e-vignette (e-matrica) is included.",
-   "he": "איסוף בשדה התעופה של בודפשט (טרמינל 2) ב-ד' 18 באוגוסט ב-11:00, החזרה ב-א' 22 באוגוסט עד 11:00 (4 ימים; לבדוק את זמן החסד). קטגוריה: סטיישן בינוני, למשל שקודה אוקטביה קומבי אוטומטית – 2 מזוודות גדולות ו-2 טרולים בתא המטען, 2 בוסטרים עם גב במושב האחורי. המחיר הוא הערכה (הממוצע באוגוסט בשדה של בודפשט כ-59 $ ליום לכל הקטגוריות; סטיישן אוטומטי יקר יותר). לוודא שמדבקת הכביש המהיר (e-matrica) כלולה."
+   "en": "Pick-up Budapest Airport (Enterprise, rental office outside the terminal) Sat 21 Aug 11:00, return there Thu 26 Aug at 09:00 (5 rental days; no grace period – do not be late). Desk hours 07:00–23:59 on both days. Offer found on discovercars.com on 11 Dec 2026 (driver living in Israel, age 35): KIA Ceed SW or similar, automatic, intermediate estate, 3 large bags + hand luggage, unlimited km, full to full, collision cover with €1,200 excess, free cancellation up to 48 h before pick-up – €238.78. Boosters are booked as extras (€29.22 each), paid at the desk and subject to availability, so bring your own if you can. Confirm the e-vignette (e-matrica) is included. In Budapest (Days 1–4) you have no car.",
+   "he": "איסוף בשדה התעופה של בודפשט (Enterprise, משרד ההשכרה מחוץ לטרמינל) בשבת 21 באוגוסט ב-11:00, החזרה שם ביום ה' 26 באוגוסט ב-09:00 (5 ימי השכרה; אין זמן חסד – לא לאחר). הדלפק פתוח 07:00–23:59 בשני הימים. ההצעה נמצאה ב-discovercars.com ב-11.12.2026 (נהג תושב ישראל, בן 35): KIA Ceed SW או דומה, אוטומטית, סטיישן בינוני, 3 מזוודות גדולות + תיקי יד, ק\"מ בלי הגבלה, מלא-מלא, ביטוח נזק עם השתתפות עצמית של 1,200 €, ביטול חינם עד 48 שעות לפני האיסוף – 238.78 €. הבוסטרים מוזמנים כתוספת (29.22 € לכל אחד), משלמים בדלפק ובכפוף לזמינות, אז עדיף להביא משלכם אם אפשר. לוודא שמדבקת הכביש המהיר (e-matrica) כלולה. בבודפשט (ימים 1–4) אין רכב."
   },
   "pickup": {
    "place": "Budapest Ferenc Liszt International Airport",
    "lat": 47.433,
    "lng": 19.2617,
-   "when": "2027-08-18T11:00",
+   "when": "2027-08-21T11:00",
    "nav_url": "https://www.google.com/maps/dir/?api=1&destination=47.433000,19.261700&travelmode=driving"
   },
   "dropoff": {
    "place": "Budapest Ferenc Liszt International Airport",
    "lat": 47.433,
    "lng": 19.2617,
-   "when": "2027-08-22T11:00",
+   "when": "2027-08-26T09:00",
    "nav_url": "https://www.google.com/maps/dir/?api=1&destination=47.433000,19.261700&travelmode=driving"
   }
  },
@@ -776,75 +784,75 @@
  ],
  "hotels": [
   {
-   "id": "hotel_ibisair",
-   "gkey": "hotel_ibisair",
-   "name": "ibis Styles Budapest Airport",
+   "id": "hotel_westside",
+   "gkey": "hotel_westside",
+   "name": "WestSide Garden Apartments by FirstHost",
    "area": {
-    "en": "Budapest Airport, Terminal 2 (about 3 min walk to arrivals)",
-    "he": "שדה התעופה של בודפשט, טרמינל 2 (כ-3 דקות הליכה מהנחיתות)"
+    "en": "Budapest District XIII, Szabolcs utca (quiet side street; Lehel tér metro M3 about 900 m, City Park and the zoo about 1.8 km, Margaret Island about 1.5 km)",
+    "he": "בודפשט רובע 13, רחוב סבולץ' (רחוב צדדי שקט; מטרו M3 בתחנת להל טר כ-900 מ', הפארק העירוני וגן החיות כ-1.8 ק\"מ, האי מרגיט כ-1.5 ק\"מ)"
    },
    "checkin": "2027-08-17",
-   "checkout": "2027-08-18",
-   "nights": 1,
-   "total_eur": 234.8,
-   "booking_score": 8.5,
-   "booking_reviews": 9814,
-   "booking_url": "https://www.booking.com/hotel/hu/ibis-styles-budapest-airport.html?checkin=2027-08-17&checkout=2027-08-18&no_rooms=1&group_adults=2&group_children=2&age=5&age=7&selected_currency=EUR",
+   "checkout": "2027-08-21",
+   "nights": 4,
+   "total_eur": 672.11,
+   "booking_score": 9.2,
+   "booking_reviews": 1262,
+   "booking_url": "https://www.booking.com/hotel/hu/westside-garden-by-urbanrent-budapest.html?checkin=2027-08-17&checkout=2027-08-21&no_rooms=1&group_adults=2&group_children=2&age=5&age=7&selected_currency=EUR",
    "room": {
-    "en": "Suite with a double bed and a sofa bed for 2 adults + 2 children, free cancellation. Breakfast included (per Booking.com Q&A). 24-hour reception, so the late landing is fine; the hotel is at Terminal 2, a few minutes on foot. Indoor play area. Confirm the sofa bed for 2 kids when booking.",
-    "he": "סוויטה עם מיטה זוגית וספה נפתחת ל-2 מבוגרים ו-2 ילדים, ביטול חינם. ארוחת בוקר כלולה (לפי Booking.com). קבלה 24 שעות, כך שנחיתה מאוחרת אינה בעיה; המלון בטרמינל 2, כמה דקות הליכה. יש פינת משחקים מקורה. כדאי לוודא בהזמנה שהספה מתאימה לשני הילדים."
+    "en": "One-bedroom apartment for 4: queen bed in the bedroom + sofa bed in the living room, fully equipped kitchenette, air conditioning, lift, garden courtyard, free cancellation until 11 Aug 2027. Self check-in with a key safe, so the arrival at about 00:30 after the late flight is no problem – ask FirstHost for the code and the night-arrival instructions before you fly. Check-out on Sat 21 in the morning, before the taxi to the airport. A two-bedroom apartment in the same building costs €873.56 for the 4 nights (free cancellation) if you want a real second bedroom.",
+    "he": "דירת חדר שינה אחד ל-4: מיטת קווין בחדר + ספה נפתחת בסלון, מטבחון מאובזר, מיזוג, מעלית, חצר עם גינה, ביטול חינם עד 11.8.2027. צ'ק-אין עצמי עם כספת מפתחות, כך שההגעה בסביבות 00:30 אחרי הטיסה המאוחרת אינה בעיה – לבקש מ-FirstHost את הקוד ואת ההוראות להגעה בלילה לפני הטיסה. צ'ק-אאוט בשבת 21 בבוקר, לפני המונית לשדה התעופה. דירת 2 חדרי שינה באותו בניין עולה 873.56 € ל-4 הלילות (ביטול חינם), אם רוצים חדר שינה שני אמיתי."
    },
    "alt": {
-    "en": "Re-checked 10 Dec 2026 for 17–18 Aug (free cancellation, A/C): Same building: TRIBE Budapest Airport €269 (Booking 9.0, 4,273 reviews; 'Tribe Max' room for 4, breakfast €22 per person extra). Budapest Airport Hotel Stáció €210.80 (Booking 9.2, 1,626 reviews; free 24/7 shuttle, indoor pool, breakfast included; about 5 min by shuttle). Cheapest: Vecsési Panzió €90.01 (Booking 9.1, 2,647 reviews), but a taxi is needed.",
-    "he": "נבדק שוב ב-10.12.2026 ל-17–18 באוגוסט (ביטול חינם, מיזוג): באותו בניין: TRIBE Budapest Airport ב-269 € (Booking 9.0, 4,273 ביקורות; חדר 'Tribe Max' ל-4, ארוחת בוקר 22 € לאדם בתוספת). Budapest Airport Hotel Stáció ב-210.80 € (Booking 9.2, 1,626 ביקורות; שאטל חינם 24/7, בריכה מקורה, ארוחת בוקר כלולה; כ-5 דקות בשאטל). הזול ביותר: Vecsési Panzió ב-90.01 € (Booking 9.1, 2,647 ביקורות), אבל צריך מונית."
+    "en": "Re-checked 11 Dec 2026 for 17–21 Aug (free cancellation, A/C): Near Deák tér (3 metro lines), with an indoor play area: Budapest Center Residence €1,031.68 (Booking 9.1, 1,470 reviews). With 24-hour reception: Florin Apart Hotel €1,261.29 (Booking 9.1, 6,547 reviews). Same building, two bedrooms: WestSide two-bedroom apartment €873.56.",
+    "he": "נבדק שוב ב-11.12.2026 ל-17–21 באוגוסט (ביטול חינם, מיזוג): ליד כיכר דאק (3 קווי מטרו), עם פינת משחקים מקורה: Budapest Center Residence ב-1,031.68 € (Booking 9.1, 1,470 ביקורות). עם קבלה 24 שעות: Florin Apart Hotel ב-1,261.29 € (Booking 9.1, 6,547 ביקורות). באותו בניין, 2 חדרי שינה: דירת 2 חדרים ב-WestSide ב-873.56 €."
    },
    "google": {
-    "name": "ibis Styles Budapest Airport",
-    "rating": 4.4,
-    "reviews": 3314,
-    "lat": 47.42978,
-    "lng": 19.262217,
-    "address": "Terminal2, Budapest Ferenc Liszt International Airport, Budapest, Hrsz 072 3, 1185 Hungary",
-    "website": "https://all.accor.com/lien_externe.svlt?goto=fiche_hotel&code_hotel=B0I7&merchantid=seo-maps-HU-B0I7&sourceid=aw-cen&utm_medium=seo%20maps&utm_source=google%20Maps&utm_campaign=seo%20maps",
-    "place_id": "ChIJybXMj7HBQUcRMrZCBER2ArM",
-    "maps_url": "https://www.google.com/maps/search/?api=1&query=ibis%20Styles%20Budapest%20Airport&query_place_id=ChIJybXMj7HBQUcRMrZCBER2ArM",
-    "nav_url": "https://www.google.com/maps/dir/?api=1&destination=47.429780,19.262217&travelmode=driving"
+    "name": "WestSide Garden Apartments by FirstHost",
+    "rating": 4.8,
+    "reviews": 84,
+    "lat": 47.518639,
+    "lng": 19.069401,
+    "address": "Budapest, Szabolcs u. 22, 1134 Hungary",
+    "website": "https://firsthost.hu/budapest/westside-garden-apartments/hu",
+    "place_id": "ChIJbU-KirvbQUcRLhDUE4bYLPg",
+    "maps_url": "https://www.google.com/maps/search/?api=1&query=WestSide%20Garden%20Apartments%20by%20FirstHost&query_place_id=ChIJbU-KirvbQUcRLhDUE4bYLPg",
+    "nav_url": "https://www.google.com/maps/dir/?api=1&destination=47.518639,19.069401&travelmode=driving"
    },
    "ac": {
-    "en": "Yes – the family room is air-conditioned, at no extra charge (Booking.com, 21 Oct 2026).",
-    "he": "יש – החדר המשפחתי ממוזג, בלי תוספת תשלום (Booking.com, 21.10.2026)."
+    "en": "Yes – the one-bedroom apartment lists air conditioning in its room facilities, at no extra charge (Booking.com, 11 Dec 2026).",
+    "he": "יש – בדירת חדר השינה האחד מופיע מיזוג אוויר ברשימת המתקנים של החדר, בלי תוספת תשלום (Booking.com, 11.12.2026)."
    },
    "photos": [
     {
-     "file": "img/hu/hotel_ibisair-1.jpg",
+     "file": "img/hu/hotel_westside-1.jpg",
      "w": 1000,
      "h": 750,
-     "source_page": "https://www.google.com/maps/search/?api=1&query=ibis%20Styles%20Budapest%20Airport&query_place_id=ChIJybXMj7HBQUcRMrZCBER2ArM",
+     "source_page": "https://www.google.com/maps/search/?api=1&query=WestSide%20Garden%20Apartments%20by%20FirstHost&query_place_id=ChIJbU-KirvbQUcRLhDUE4bYLPg",
      "credit": "Google Maps listing photo"
     },
     {
-     "file": "img/hu/hotel_ibisair-2.jpg",
+     "file": "img/hu/hotel_westside-2.jpg",
      "w": 1000,
-     "h": 667,
-     "source_page": "https://www.google.com/maps/search/?api=1&query=ibis%20Styles%20Budapest%20Airport&query_place_id=ChIJybXMj7HBQUcRMrZCBER2ArM",
+     "h": 750,
+     "source_page": "https://www.google.com/maps/search/?api=1&query=WestSide%20Garden%20Apartments%20by%20FirstHost&query_place_id=ChIJbU-KirvbQUcRLhDUE4bYLPg",
      "credit": "Google Maps listing photo"
     }
    ],
-   "price_per_night_eur": 234.8,
+   "price_per_night_eur": 168.03,
    "ratings": [
     {
      "source": "Booking.com",
-     "score": 8.5,
+     "score": 9.2,
      "out_of": 10,
-     "reviews": 9814,
-     "url": "https://www.booking.com/hotel/hu/ibis-styles-budapest-airport.html?checkin=2027-08-17&checkout=2027-08-18&no_rooms=1&group_adults=2&group_children=2&age=5&age=7&selected_currency=EUR"
+     "reviews": 1262,
+     "url": "https://www.booking.com/hotel/hu/westside-garden-by-urbanrent-budapest.html?checkin=2027-08-17&checkout=2027-08-21&no_rooms=1&group_adults=2&group_children=2&age=5&age=7&selected_currency=EUR"
     },
     {
      "source": "Google Maps",
-     "score": 4.4,
+     "score": 4.8,
      "out_of": 5,
-     "reviews": 3314,
-     "url": "https://www.google.com/maps/search/?api=1&query=ibis%20Styles%20Budapest%20Airport&query_place_id=ChIJybXMj7HBQUcRMrZCBER2ArM"
+     "reviews": 84,
+     "url": "https://www.google.com/maps/search/?api=1&query=WestSide%20Garden%20Apartments%20by%20FirstHost&query_place_id=ChIJbU-KirvbQUcRLhDUE4bYLPg"
     }
    ]
   },
@@ -856,20 +864,20 @@
     "en": "Balatonfüred, north shore of Lake Balaton (2.4 km to Esterházy Beach, 15 min to Tihany, 22 min to Veszprém Zoo)",
     "he": "בלטונפירד, החוף הצפוני של אגם בלטון (2.4 ק\"מ לחוף אסטרהאזי, 15 דקות לטיהאני, 22 דקות לגן החיות של וספרם)"
    },
-   "checkin": "2027-08-18",
-   "checkout": "2027-08-22",
-   "nights": 4,
-   "total_eur": 918.8,
+   "checkin": "2027-08-21",
+   "checkout": "2027-08-26",
+   "nights": 5,
+   "total_eur": 1131.0,
    "booking_score": 9.0,
    "booking_reviews": 43,
-   "booking_url": "https://www.booking.com/hotel/hu/landhaus-forra-s.html?checkin=2027-08-18&checkout=2027-08-22&no_rooms=1&group_adults=2&group_children=2&age=5&age=7&selected_currency=EUR",
+   "booking_url": "https://www.booking.com/hotel/hu/landhaus-forra-s.html?checkin=2027-08-21&checkout=2027-08-26&no_rooms=1&group_adults=2&group_children=2&age=5&age=7&selected_currency=EUR",
    "room": {
-    "en": "Two-bedroom apartment (sleeps up to 5) with a full kitchen (dishwasher, microwave), free cancellation. Seasonal outdoor pool in the garden under a retractable cover, garden with BBQ, free private parking. Check-in from 15:00, check-out by 10:00. The pool is not very big; the lake beaches are a 5–10 min drive.",
-    "he": "דירת 2 חדרי שינה (עד 5) עם מטבח מלא (מדיח, מיקרוגל), ביטול חינם. בריכה חיצונית עונתית בגינה עם כיסוי נפתח, גינה עם מנגל, חניה פרטית חינם. צ'ק-אין מ-15:00, צ'ק-אאוט עד 10:00. הבריכה לא גדולה; החופים של האגם במרחק 5–10 דקות נסיעה."
+    "en": "Two-bedroom apartment with terrace (85 m², sleeps up to 5) with a full kitchen (dishwasher, microwave, oven), free cancellation until 6 Aug 2027. Seasonal outdoor pool in the garden under a retractable cover, garden with BBQ, free private parking. Check-in from 15:00 (you arrive about 16:00 on Sat 21). Check-out is normally by 10:00, but you leave at 06:30 on Thu 26 – agree with the host where to leave the key. The pool is not very big; the lake beaches are a 5–10 min drive.",
+    "he": "דירת 2 חדרי שינה עם מרפסת (85 מ\"ר, עד 5) עם מטבח מלא (מדיח, מיקרוגל, תנור), ביטול חינם עד 6.8.2027. בריכה חיצונית עונתית בגינה עם כיסוי נפתח, גינה עם מנגל, חניה פרטית חינם. צ'ק-אין מ-15:00 (מגיעים בסביבות 16:00 בשבת 21). הצ'ק-אאוט בדרך כלל עד 10:00, אבל יוצאים ב-06:30 ביום ה' 26 – לתאם עם המארח איפה משאירים את המפתח. הבריכה לא גדולה; החופים של האגם במרחק 5–10 דקות נסיעה."
    },
    "alt": {
-    "en": "Re-checked 10 Dec 2026 for 18–22 Aug (free cancellation, A/C): South shore (very shallow water), with a pool: Happy Apartments, Balatonlelle, €899.40 (Booking 9.0, 117 reviews). No pool: Robinson szigete, Balatonfüred – not available with free cancellation on these dates (10 Dec 2026). Indoor pool and kids' play equipment: Balazs Villa, Balatonfüred, €1,046.32 (Booking 8.7, 169 reviews).",
-    "he": "נבדק שוב ב-10.12.2026 ל-18–22 באוגוסט (ביטול חינם, מיזוג): החוף הדרומי (מים רדודים מאוד), עם בריכה: Happy Apartments, בלטונלה, ב-899.40 € (Booking 9.0, 117 ביקורות). בלי בריכה: Robinson szigete, בלטונפיורד – לא זמין עם ביטול חינם בתאריכים האלה (10.12.2026). בריכה מקורה וציוד משחקים לילדים: Balazs Villa, בלטונפיורד, ב-1,046.32 € (Booking 8.7, 169 ביקורות)."
+    "en": "Re-checked 11 Dec 2026 for 21–26 Aug (free cancellation, A/C): Same address: Landhaus Forrás 2 €1,131 (Booking 8.6, 34 reviews). South shore (very shallow water), with a pool: Happy Apartments, Balatonlelle, €1,122.05 (Booking 9.0, 117 reviews). Indoor pool and kids' play equipment: Balazs Villa, Balatonfüred, €1,271.45 (Booking 8.7, 169 reviews). No pool: Robinson szigete, Balatonfüred – not available with free cancellation on these dates (11 Dec 2026).",
+    "he": "נבדק שוב ב-11.12.2026 ל-21–26 באוגוסט (ביטול חינם, מיזוג): באותה כתובת: Landhaus Forrás 2 ב-1,131 € (Booking 8.6, 34 ביקורות). החוף הדרומי (מים רדודים מאוד), עם בריכה: Happy Apartments, בלטונלה, ב-1,122.05 € (Booking 9.0, 117 ביקורות). בריכה מקורה וציוד משחקים לילדים: Balazs Villa, בלטונפירד, ב-1,271.45 € (Booking 8.7, 169 ביקורות). בלי בריכה: Robinson szigete, בלטונפירד – לא זמין עם ביטול חינם בתאריכים האלה (11.12.2026)."
    },
    "google_note": {
     "en": "Only 43 Booking.com and 23 Google reviews, but all very good.",
@@ -888,8 +896,8 @@
     "nav_url": "https://www.google.com/maps/dir/?api=1&destination=46.969608,17.890809&travelmode=driving"
    },
    "ac": {
-    "en": "Yes – the family apartment is air-conditioned, at no extra charge (Booking.com, 21 Oct 2026).",
-    "he": "יש – הדירה המשפחתית ממוזגת, בלי תוספת תשלום (Booking.com, 21.10.2026)."
+    "en": "Yes – the two-bedroom apartment lists air conditioning in its room facilities, at no extra charge (Booking.com, 11 Dec 2026).",
+    "he": "יש – בדירת 2 חדרי השינה מופיע מיזוג אוויר ברשימת המתקנים של החדר, בלי תוספת תשלום (Booking.com, 11.12.2026)."
    },
    "photos": [
     {
@@ -907,14 +915,14 @@
      "credit": "Google Maps listing photo"
     }
    ],
-   "price_per_night_eur": 229.7,
+   "price_per_night_eur": 226.2,
    "ratings": [
     {
      "source": "Booking.com",
      "score": 9.0,
      "out_of": 10,
      "reviews": 43,
-     "url": "https://www.booking.com/hotel/hu/landhaus-forra-s.html?checkin=2027-08-18&checkout=2027-08-22&no_rooms=1&group_adults=2&group_children=2&age=5&age=7&selected_currency=EUR"
+     "url": "https://www.booking.com/hotel/hu/landhaus-forra-s.html?checkin=2027-08-21&checkout=2027-08-26&no_rooms=1&group_adults=2&group_children=2&age=5&age=7&selected_currency=EUR"
     },
     {
      "source": "Google Maps",
@@ -922,79 +930,6 @@
      "out_of": 5,
      "reviews": 23,
      "url": "https://www.google.com/maps/search/?api=1&query=Landhaus%20Forr%C3%A1s&query_place_id=ChIJ0UEjMGy9aUcRWfMPnXuYtBg"
-    }
-   ]
-  },
-  {
-   "id": "hotel_westside",
-   "gkey": "hotel_westside",
-   "name": "WestSide Garden Apartments by FirstHost",
-   "area": {
-    "en": "Budapest District XIII, Szabolcs utca (quiet side street; Lehel tér metro M3 about 900 m, City Park and the zoo about 1.8 km, Margaret Island about 1.5 km)",
-    "he": "בודפשט רובע 13, רחוב סבולץ' (רחוב צדדי שקט; מטרו M3 בתחנת להל טר כ-900 מ', הפארק העירוני וגן החיות כ-1.8 ק\"מ, האי מרגיט כ-1.5 ק\"מ)"
-   },
-   "checkin": "2027-08-22",
-   "checkout": "2027-08-26",
-   "nights": 4,
-   "total_eur": 596.9,
-   "booking_score": 9.2,
-   "booking_reviews": 1261,
-   "booking_url": "https://www.booking.com/hotel/hu/westside-garden-by-urbanrent-budapest.html?checkin=2027-08-22&checkout=2027-08-26&no_rooms=1&group_adults=2&group_children=2&age=5&age=7&selected_currency=EUR",
-   "room": {
-    "en": "One-bedroom apartment for 4: queen bed in the bedroom + sofa bed in the living room, fully equipped kitchenette, air conditioning, lift, garden courtyard, free cancellation. Self check-in with a key safe (from 15:00); you arrive around 12:30, so leave the bags at the FirstHost reception (Dob utca 34–36) or ask for an early check-in.",
-    "he": "דירת חדר שינה אחד ל-4: מיטת קווין בחדר + ספה נפתחת בסלון, מטבחון מאובזר, מיזוג, מעלית, חצר עם גינה, ביטול חינם. צ'ק-אין עצמי עם כספת מפתחות (מ-15:00); מגיעים בסביבות 12:30, אז אפשר להשאיר מזוודות בקבלה של FirstHost (רחוב דוב 34–36) או לבקש צ'ק-אין מוקדם."
-   },
-   "alt": {
-    "en": "Re-checked 10 Dec 2026 for 22–26 Aug (free cancellation, A/C): Near Deák tér (3 metro lines), with an indoor play area: Budapest Center Residence – not available with free cancellation on these dates (10 Dec 2026). With 24-hour reception: Florin Apart Hotel €1,012.14 (Booking 9.1, 6,559 reviews). Dropped for having no confirmed air conditioning: Goldcentral Apartments.",
-    "he": "נבדק שוב ב-10.12.2026 ל-22–26 באוגוסט (ביטול חינם, מיזוג): ליד כיכר דאק (3 קווי מטרו), עם פינת משחקים מקורה: Budapest Center Residence – לא זמין עם ביטול חינם בתאריכים האלה (10.12.2026). עם קבלה 24 שעות: Florin Apart Hotel ב-1,012.14 € (Booking 9.1, 6,559 ביקורות). הוסר כי אין אישור למיזוג אוויר: Goldcentral Apartments."
-   },
-   "google": {
-    "name": "WestSide Garden Apartments by FirstHost",
-    "rating": 4.8,
-    "reviews": 84,
-    "lat": 47.518639,
-    "lng": 19.069401,
-    "address": "Budapest, Szabolcs u. 22, 1134 Hungary",
-    "website": "https://firsthost.hu/budapest/westside-garden-apartments/hu",
-    "place_id": "ChIJbU-KirvbQUcRLhDUE4bYLPg",
-    "maps_url": "https://www.google.com/maps/search/?api=1&query=WestSide%20Garden%20Apartments%20by%20FirstHost&query_place_id=ChIJbU-KirvbQUcRLhDUE4bYLPg",
-    "nav_url": "https://www.google.com/maps/dir/?api=1&destination=47.518639,19.069401&travelmode=driving"
-   },
-   "ac": {
-    "en": "Yes – the family apartment is air-conditioned, at no extra charge (Booking.com, 21 Oct 2026).",
-    "he": "יש – הדירה המשפחתית ממוזגת, בלי תוספת תשלום (Booking.com, 21.10.2026)."
-   },
-   "photos": [
-    {
-     "file": "img/hu/hotel_westside-1.jpg",
-     "w": 1000,
-     "h": 750,
-     "source_page": "https://www.google.com/maps/search/?api=1&query=WestSide%20Garden%20Apartments%20by%20FirstHost&query_place_id=ChIJbU-KirvbQUcRLhDUE4bYLPg",
-     "credit": "Google Maps listing photo"
-    },
-    {
-     "file": "img/hu/hotel_westside-2.jpg",
-     "w": 1000,
-     "h": 750,
-     "source_page": "https://www.google.com/maps/search/?api=1&query=WestSide%20Garden%20Apartments%20by%20FirstHost&query_place_id=ChIJbU-KirvbQUcRLhDUE4bYLPg",
-     "credit": "Google Maps listing photo"
-    }
-   ],
-   "price_per_night_eur": 149.22,
-   "ratings": [
-    {
-     "source": "Booking.com",
-     "score": 9.2,
-     "out_of": 10,
-     "reviews": 1261,
-     "url": "https://www.booking.com/hotel/hu/westside-garden-by-urbanrent-budapest.html?checkin=2027-08-22&checkout=2027-08-26&no_rooms=1&group_adults=2&group_children=2&age=5&age=7&selected_currency=EUR"
-    },
-    {
-     "source": "Google Maps",
-     "score": 4.8,
-     "out_of": 5,
-     "reviews": 84,
-     "url": "https://www.google.com/maps/search/?api=1&query=WestSide%20Garden%20Apartments%20by%20FirstHost&query_place_id=ChIJbU-KirvbQUcRLhDUE4bYLPg"
     }
    ]
   }
@@ -1519,8 +1454,8 @@
     "he": "האי מרגיט: מזרקה מוזיקלית, גן חיות קטן, כרכרות אופניים"
    },
    "hours": {
-    "en": "Island open 24/7; musical fountain shows 10:00–22:00 (light show 21:00); mini zoo 10:00–18:00",
-    "he": "האי פתוח תמיד; מופעי המזרקה המוזיקלית 10:00–22:00 (מופע אורות ב-21:00); גן החיות הקטן 10:00–18:00"
+    "en": "Island open 24/7; musical fountain shows 10:00–22:00 (light show 21:00); mini zoo 10:00–18:00. On 20 Aug (national holiday) the island is busy and has a family programme; the fountain times may change that evening.",
+    "he": "האי פתוח תמיד; מופעי המזרקה המוזיקלית 10:00–22:00 (מופע אורות ב-21:00); גן החיות הקטן 10:00–18:00. ב-20 באוגוסט (חג לאומי) יש עומס באי ותוכנית למשפחות; ייתכן ששעות המזרקה ישתנו בערב."
    },
    "price_text": {
     "en": "Fountain and mini zoo free. Bike-carriage (bringóhintó) rental is extra – price not found, ask at the Bringóvár stand.",
@@ -1653,15 +1588,15 @@
     "he": "פלטינוס – בריכות פתוחות באי מרגיט"
    },
    "hours": {
-    "en": "Daily 9:00–19:00 (cash desk closes 1 h earlier); slides and the main pool until 31 August",
-    "he": "מדי יום 9:00–19:00 (הקופה נסגרת שעה קודם); המגלשות והבריכה הגדולה עד 31 באוגוסט"
+    "en": "Daily 9:00–19:00 (cash desk closes 1 h earlier), also on the 20 Aug holiday (expect crowds); slides and the main pool until 31 August",
+    "he": "מדי יום 9:00–19:00 (הקופה נסגרת שעה קודם), גם בחג של 20 באוגוסט (צפוי עומס); המגלשות והבריכה הגדולה עד 31 באוגוסט"
    },
    "price_text": {
-    "en": "Family ticket for 4: 16,500 HUF weekdays / 18,000 HUF weekends (≈ €45 / €50), price list valid from 13 June 2026.",
-    "he": "כרטיס משפחתי ל-4: 16,500 פורינט בימי חול / 18,000 בסופי שבוע (כ-45 € / 50 €), מחירון מ-13 ביוני 2026."
+    "en": "Family ticket for 4: 16,500 HUF weekdays / 18,000 HUF weekends (≈ €45 / €50), price list valid from 13 June 2026. Fri 20 Aug is a public holiday – counted here at the weekend price.",
+    "he": "כרטיס משפחתי ל-4: 16,500 פורינט בימי חול / 18,000 בסופי שבוע (כ-45 € / 50 €), מחירון מ-13 ביוני 2026. ו' 20 באוגוסט הוא חג לאומי – חושב כאן במחיר של סוף שבוע."
    },
-   "price_czk": 16500,
-   "price_eur": 45.45,
+   "price_czk": 18000,
+   "price_eur": 49.59,
    "estimate": false,
    "time": {
     "en": "4–5 h",
@@ -1716,8 +1651,8 @@
     "he": "שיט תיירותי בדנובה (לגנדה 'Duna Bella', בשעות היום)"
    },
    "hours": {
-    "en": "Several daytime departures; 1 h 10 min (check legenda.hu for 2027 times)",
-    "he": "כמה הפלגות ביום; שעה ו-10 דקות (לבדוק ב-legenda.hu את זמני 2027)"
+    "en": "Several daytime departures; 1 h 10 min (check legenda.hu for 2027 times). Not on 20 Aug: the river is closed for the air parade and the fireworks.",
+    "he": "כמה הפלגות ביום; שעה ו-10 דקות (לבדוק ב-legenda.hu את זמני 2027). לא ב-20 באוגוסט: הנהר סגור בגלל מצעד המטוסים והזיקוקים."
    },
    "price_text": {
     "en": "≈ €40 (≈ 14,500 HUF): adults about €20 each, children up to 9 free (third-party 2026 listing). Estimate.",
@@ -2105,11 +2040,11 @@
     "he": "ג'"
    },
    "title": {
-    "en": "Evening flight, night at the airport",
-    "he": "טיסת ערב, לילה בשדה התעופה"
+    "en": "Evening flight, taxi to the Budapest apartment",
+    "he": "טיסת ערב, מונית לדירה בבודפשט"
    },
    "trail": "green",
-   "overnight": "hotel_ibisair",
+   "overnight": "hotel_westside",
    "plan": [
     {
      "en": "20:55 Wizz Air W6 2306 from TLV, landing at BUD 23:25.",
@@ -2117,13 +2052,157 @@
      "flight": "out"
     },
     {
-     "en": "Walk about 3 minutes from Terminal 2 arrivals to the ibis Styles Budapest Airport. Kids to bed.",
-     "he": "הליכה של כ-3 דקות מאולם הנחיתות בטרמינל 2 ל-ibis Styles Budapest Airport. הילדים למיטה."
+     "en": "Pre-booked taxi with 2 child seats from Terminal 2 straight to the apartment (about 30 min, ≈ €35). Self check-in with the key safe; kids in bed at about 00:30.",
+     "he": "מונית מוזמנת מראש עם 2 מושבי ילדים מטרמינל 2 ישר לדירה (כ-30 דקות, כ-35 €). צ'ק-אין עצמי עם כספת המפתחות; הילדים במיטה בסביבות 00:30."
     }
    ],
    "attractions": [],
-   "route": null,
-   "no_drive_key": "no_drive_air"
+   "route": {
+    "km": 23.2,
+    "minutes": 31,
+    "legs": [
+     {
+      "from": "Budapest Airport (BUD) – arrival",
+      "to": "WestSide Garden Apartments, Budapest",
+      "km": 23.2,
+      "min": 31
+     }
+    ],
+    "points": [
+     {
+      "name": "Budapest Airport (BUD) – arrival",
+      "lat": 47.433,
+      "lng": 19.2617
+     },
+     {
+      "name": "WestSide Garden Apartments, Budapest",
+      "lat": 47.51864,
+      "lng": 19.0694
+     }
+    ],
+    "geometry": {
+     "type": "LineString",
+     "coordinates": [
+      [
+       19.261713,
+       47.432987
+      ],
+      [
+       19.260837,
+       47.432035
+      ],
+      [
+       19.262049,
+       47.426009
+      ],
+      [
+       19.264491,
+       47.42421
+      ],
+      [
+       19.264357,
+       47.422978
+      ],
+      [
+       19.255615,
+       47.418529
+      ],
+      [
+       19.250489,
+       47.418278
+      ],
+      [
+       19.242453,
+       47.42145
+      ],
+      [
+       19.224454,
+       47.437206
+      ],
+      [
+       19.198887,
+       47.452092
+      ],
+      [
+       19.17658,
+       47.457856
+      ],
+      [
+       19.167207,
+       47.462073
+      ],
+      [
+       19.159084,
+       47.461159
+      ],
+      [
+       19.132854,
+       47.466102
+      ],
+      [
+       19.126125,
+       47.466285
+      ],
+      [
+       19.128356,
+       47.469303
+      ],
+      [
+       19.127639,
+       47.469839
+      ],
+      [
+       19.116647,
+       47.477661
+      ],
+      [
+       19.104141,
+       47.482234
+      ],
+      [
+       19.108999,
+       47.488539
+      ],
+      [
+       19.109284,
+       47.496473
+      ],
+      [
+       19.107847,
+       47.502553
+      ],
+      [
+       19.104702,
+       47.506758
+      ],
+      [
+       19.095507,
+       47.514153
+      ],
+      [
+       19.093937,
+       47.512981
+      ],
+      [
+       19.085809,
+       47.518504
+      ],
+      [
+       19.076618,
+       47.515191
+      ],
+      [
+       19.07124,
+       47.519502
+      ],
+      [
+       19.06949,
+       47.518562
+      ]
+     ]
+    },
+    "google_maps_url": "https://www.google.com/maps/dir/?api=1&origin=47.433,19.2617&destination=47.51864,19.0694&travelmode=driving"
+   }
   },
   {
    "day": 2,
@@ -2133,32 +2212,147 @@
     "he": "ד'"
    },
    "title": {
-    "en": "Car pick-up, Veszprém Zoo, on to Balatonfüred",
-    "he": "איסוף רכב, גן החיות של וספרם, והלאה לבלטונפירד"
+    "en": "Slow start, Budapest Zoo",
+    "he": "התחלה רגועה, גן החיות של בודפשט"
+   },
+   "trail": "yellow",
+   "overnight": "hotel_westside",
+   "plan": [
+    {
+     "en": "Sleep in after the late arrival; breakfast at the apartment. Start the 72-hour transport tickets (they cover Wed–Fri).",
+     "he": "לישון עד מאוחר אחרי ההגעה בלילה; ארוחת בוקר בדירה. מפעילים את כרטיסי התחבורה ל-72 שעות (מכסים ד'–ו')."
+    },
+    {
+     "en": "Trolleybus/metro to City Park (≈ 20 min); the zoo about 10:30–15:00 with lunch inside (weekday hours 9:00–18:00).",
+     "he": "טרוליבוס/מטרו לפארק העירוני (כ-20 דקות); גן החיות בערך 10:30–15:00 עם ארוחת צהריים בפנים (בימי חול 9:00–18:00)."
+    },
+    {
+     "en": "Rest at the apartment; evening playground in City Park. Rainy day? Aquaworld (indoor water park) or the Tropicarium shark aquarium instead.",
+     "he": "מנוחה בדירה; בערב מגרש משחקים בפארק העירוני. יורד גשם? אקוואוורלד (פארק מים מקורה) או אקווריום הכרישים טרופיקריום במקום."
+    }
+   ],
+   "attractions": [
+    "budapest_zoo",
+    "aquaworld",
+    "tropicarium"
+   ],
+   "route": null,
+   "no_drive_key": "no_drive_city"
+  },
+  {
+   "day": 3,
+   "date": "2027-08-19",
+   "weekday": {
+    "en": "Thu",
+    "he": "ה'"
+   },
+   "title": {
+    "en": "Children's Railway + chairlift, Danube cruise",
+    "he": "רכבת הילדים + רכבל כיסאות, שיט בדנובה"
+   },
+   "trail": "yellow",
+   "overnight": "hotel_westside",
+   "plan": [
+    {
+     "en": "Metro M3 + tram to Hűvösvölgy (≈ 45 min), the Children's Railway up to János-hegy station (≈ 40 min).",
+     "he": "מטרו M3 וחשמלית להווישווילג' (כ-45 דקות), ורכבת הילדים עד תחנת הר יאנוש (כ-40 דקות)."
+    },
+    {
+     "en": "Short flat forest path (≈ 700 m) to the chairlift and ride the Libegő down to Zugliget; bus 291 back to the city.",
+     "he": "שביל יער מישורי וקצר (כ-700 מ') לרכבל, ונסיעה בליבגו למטה לזוגליגט; אוטובוס 291 חזרה לעיר."
+    },
+    {
+     "en": "Rest, then tram 2 to the pier and the 70-minute Danube cruise in the late afternoon – today, because on Friday 20 Aug the river is closed for the holiday air parade and fireworks.",
+     "he": "מנוחה, ואז חשמלית 2 למזח ושיט של 70 דקות בדנובה אחר הצהריים – היום, כי ביום ו' 20 באוגוסט הנהר סגור בגלל מצעד המטוסים והזיקוקים של החג."
+    },
+    {
+     "en": "Optional instead of the rest: bus 16 up to Castle Hill and the funicular down.",
+     "he": "אופציונלי במקום המנוחה: אוטובוס 16 לגבעת הטירה והפוניקולר למטה."
+    }
+   ],
+   "attractions": [
+    "children_railway",
+    "libego",
+    "danube_cruise",
+    "castle_hill"
+   ],
+   "route": null,
+   "no_drive_key": "no_drive_city"
+  },
+  {
+   "day": 4,
+   "date": "2027-08-20",
+   "weekday": {
+    "en": "Fri",
+    "he": "ו'"
+   },
+   "title": {
+    "en": "St Stephen's Day: Palatinus pools, Margaret Island, fireworks",
+    "he": "יום סטפן הקדוש: בריכות פלטינוס, האי מרגיט, זיקוקים"
+   },
+   "trail": "yellow",
+   "overnight": "hotel_westside",
+   "plan": [
+    {
+     "en": "Hungary's national holiday: a ceremony and an air parade over the Danube in the morning, big crowds and closed riverside roads all day, fireworks over the river in the evening (about 21:00). Keep away from Parliament and the central embankments; trams and buses run, some on changed routes (check BKK).",
+     "he": "החג הלאומי של הונגריה: טקס ומצעד מטוסים מעל הדנובה בבוקר, המוני אנשים וכבישים סגורים לאורך הנהר כל היום, וזיקוקים מעל הנהר בערב (בסביבות 21:00). להתרחק מהפרלמנט ומהטיילות המרכזיות; החשמליות והאוטובוסים נוסעים, חלקם במסלול משתנה (לבדוק ב-BKK)."
+    },
+    {
+     "en": "Bus to Margaret Island from the north end, away from the centre: Palatinus Strand about 10:00–15:00 (open on the holiday; holiday/weekend price), then the free mini zoo, the bike carriages and the musical fountain.",
+     "he": "אוטובוס לאי מרגיט מהקצה הצפוני, הרחק מהמרכז: פלטינוס בערך 10:00–15:00 (פתוח בחג; מחיר של חג/סוף שבוע), ואחר כך גן החיות הקטן והחינמי, כרכרות האופניים והמזרקה המוזיקלית."
+    },
+    {
+     "en": "Rest and pack the bags at the apartment. Optional: walk about 20 min to the Pest embankment by Margaret Bridge for the fireworks – go early, hold the kids' hands and walk home afterwards instead of taking the crowded transport. Too tired? Skip it.",
+     "he": "מנוחה ואריזת המזוודות בדירה. אופציונלי: הליכה של כ-20 דקות לטיילת בצד פשט ליד גשר מרגיט לזיקוקים – להגיע מוקדם, להחזיק את הילדים ביד ולחזור ברגל במקום בתחבורה הצפופה. עייפים מדי? מוותרים."
+    }
+   ],
+   "attractions": [
+    "palatinus",
+    "margaret_island"
+   ],
+   "route": null,
+   "no_drive_key": "no_drive_city"
+  },
+  {
+   "day": 5,
+   "date": "2027-08-21",
+   "weekday": {
+    "en": "Sat",
+    "he": "ש'"
+   },
+   "title": {
+    "en": "Taxi to the airport, car pick-up, Veszprém Zoo, on to Balatonfüred",
+    "he": "מונית לשדה, איסוף רכב, גן החיות של וספרם, והלאה לבלטונפירד"
    },
    "trail": "green",
    "overnight": "hotel_forras",
    "plan": [
     {
-     "en": "Breakfast at the hotel (included), indoor play corner, then walk to Terminal 2 and pick up the car at 11:00.",
-     "he": "ארוחת בוקר במלון (כלולה), פינת המשחקים, ואז הליכה לטרמינל 2 ואיסוף הרכב ב-11:00."
+     "en": "Check out at about 10:00 and take a taxi with 2 child seats to Budapest Airport (32 min, ≈ €35), straight to the Enterprise car-rental office (desk open 07:00–23:59).",
+     "he": "צ'ק-אאוט בסביבות 10:00 ומונית עם 2 מושבי ילדים לשדה התעופה של בודפשט (32 דקות, כ-35 €), ישר למשרד השכרת הרכב של Enterprise (הדלפק פתוח 07:00–23:59)."
     },
     {
-     "en": "Drive 1h44 on the M0/M7 motorway to Veszprém Zoo: about 2–3 hours with lunch inside.",
-     "he": "נסיעה של שעה ו-44 דקות בכביש המהיר M0/M7 לגן החיות של וספרם: כ-2–3 שעות, עם ארוחת צהריים בפנים."
+     "en": "Pick up the car at 11:00 and fit the boosters. Drive 1h44 on the M0/M7 motorway to Veszprém Zoo (open every day): about 2–3 hours with lunch inside.",
+     "he": "איסוף הרכב ב-11:00 והתקנת הבוסטרים. נסיעה של שעה ו-44 דקות בכביש המהיר M0/M7 לגן החיות של וספרם (פתוח כל יום): כ-2–3 שעות, עם ארוחת צהריים בפנים."
     },
     {
-     "en": "22 min to Balatonfüred, check in from 15:00, swim in the apartment pool, shopping for the kitchen.",
-     "he": "22 דקות לבלטונפירד, צ'ק-אין מ-15:00, שחייה בבריכה של הדירה וקניות למטבח."
+     "en": "22 min to Balatonfüred, check in at about 16:00, swim in the apartment pool, shopping for the kitchen.",
+     "he": "22 דקות לבלטונפירד, צ'ק-אין בסביבות 16:00, שחייה בבריכה של הדירה וקניות למטבח."
     }
    ],
    "attractions": [
     "veszprem_zoo"
    ],
    "route": {
-    "km": 165.6,
-    "minutes": 126,
+    "km": 189.9,
+    "minutes": 158,
     "legs": [
+     {
+      "from": "WestSide Garden Apartments, Budapest",
+      "to": "Budapest Airport (BUD) – car pick-up",
+      "km": 24.3,
+      "min": 32
+     },
      {
       "from": "Budapest Airport (BUD) – car pick-up",
       "to": "Veszprém Zoo",
@@ -2173,6 +2367,11 @@
      }
     ],
     "points": [
+     {
+      "name": "WestSide Garden Apartments, Budapest",
+      "lat": 47.51864,
+      "lng": 19.0694
+     },
      {
       "name": "Budapest Airport (BUD) – car pick-up",
       "lat": 47.433,
@@ -2190,7 +2389,104 @@
      }
     ],
     "geometry": {
+     "type": "LineString",
      "coordinates": [
+      [
+       19.06949,
+       47.518562
+      ],
+      [
+       19.07124,
+       47.519502
+      ],
+      [
+       19.069466,
+       47.520987
+      ],
+      [
+       19.07784,
+       47.52547
+      ],
+      [
+       19.098271,
+       47.511859
+      ],
+      [
+       19.107411,
+       47.502756
+      ],
+      [
+       19.108962,
+       47.496436
+      ],
+      [
+       19.108645,
+       47.488749
+      ],
+      [
+       19.098916,
+       47.475321
+      ],
+      [
+       19.125356,
+       47.465763
+      ],
+      [
+       19.132401,
+       47.466173
+      ],
+      [
+       19.159076,
+       47.461139
+      ],
+      [
+       19.167207,
+       47.462073
+      ],
+      [
+       19.17658,
+       47.457856
+      ],
+      [
+       19.198887,
+       47.452092
+      ],
+      [
+       19.224426,
+       47.437136
+      ],
+      [
+       19.243013,
+       47.420813
+      ],
+      [
+       19.250293,
+       47.418244
+      ],
+      [
+       19.254691,
+       47.418132
+      ],
+      [
+       19.261552,
+       47.421652
+      ],
+      [
+       19.265528,
+       47.421583
+      ],
+      [
+       19.265176,
+       47.424067
+      ],
+      [
+       19.262334,
+       47.426527
+      ],
+      [
+       19.263661,
+       47.432358
+      ],
       [
        19.261713,
        47.432987
@@ -2351,275 +2647,40 @@
        17.890951,
        46.969683
       ]
-     ],
-     "type": "LineString"
+     ]
     },
-    "google_maps_url": "https://www.google.com/maps/dir/?api=1&origin=47.433,19.2617&destination=46.96961,17.89081&travelmode=driving&waypoints=47.09007%2C17.89252"
+    "google_maps_url": "https://www.google.com/maps/dir/?api=1&origin=47.51864,19.0694&destination=46.96961,17.89081&travelmode=driving&waypoints=47.433%2C19.2617%7C47.09007%2C17.89252"
    }
   },
   {
-   "day": 3,
-   "date": "2027-08-19",
+   "day": 6,
+   "date": "2027-08-22",
    "weekday": {
-    "en": "Thu",
-    "he": "ה'"
+    "en": "Sun",
+    "he": "א'"
    },
    "title": {
-    "en": "Ferry to the shallow south-shore beach, then Tihany",
-    "he": "מעבורת לחוף הרדוד בדרום, ואז טיהאני"
+    "en": "Aquapark day",
+    "he": "יום פארק מים"
    },
    "trail": "blue",
    "overnight": "hotel_forras",
    "plan": [
     {
-     "en": "19 min to Tihanyrév. Park and take the ferry on foot to Szántód (8 min) – adults pay, kids free.",
-     "he": "19 דקות לטיהאני-רב. חונים ועולים ברגל על המעבורת לסאנטוד (8 דקות) – המבוגרים משלמים, הילדים חינם."
+     "en": "7 min to Annagora Aquapark – be there at the 10:00 opening, Sunday is the busiest day. Wave pool, children's pool with small slides, big tube slides; stay until about 15:00.",
+     "he": "7 דקות לפארק המים אנהגורה – להגיע בפתיחה ב-10:00, יום ראשון הוא היום העמוס ביותר. בריכת גלים, בריכת ילדים עם מגלשות קטנות, מגלשות צינור גדולות; עד בערך 15:00."
     },
     {
-     "en": "Morning at the free Szántód beach next to the pier: very shallow, warm water. Lunch at the beach, ferry back.",
-     "he": "בוקר בחוף החופשי בסאנטוד ליד המזח: מים רדודים מאוד וחמימים. ארוחת צהריים בחוף, ומעבורת חזרה."
-    },
-    {
-     "en": "4 min up to Tihany Abbey: the view, the church and the children's corners in the museum, then ice cream in the village. 13 min home.",
-     "he": "4 דקות עלייה למנזר טיהאני: התצפית, הכנסייה ופינות הילדים במוזיאון, ואז גלידה בכפר. 13 דקות הביתה."
+     "en": "Rest and the apartment pool; evening stroll on the Tagore promenade.",
+     "he": "מנוחה ובריכת הדירה; בערב טיול בטיילת טאגורה."
     }
    ],
    "attractions": [
-    "tihany_ferry",
-    "szantod_beach",
-    "tihany_abbey"
+    "annagora"
    ],
    "route": {
-    "km": 24.9,
-    "minutes": 36,
-    "legs": [
-     {
-      "from": "Landhaus Forrás, Balatonfüred",
-      "to": "Tihanyrév ferry pier",
-      "km": 12.7,
-      "min": 19
-     },
-     {
-      "from": "Tihanyrév ferry pier",
-      "to": "Tihany Abbey",
-      "km": 2.5,
-      "min": 4
-     },
-     {
-      "from": "Tihany Abbey",
-      "to": "Landhaus Forrás, Balatonfüred",
-      "km": 9.7,
-      "min": 13
-     }
-    ],
-    "points": [
-     {
-      "name": "Landhaus Forrás, Balatonfüred",
-      "lat": 46.96961,
-      "lng": 17.89081
-     },
-     {
-      "name": "Tihanyrév ferry pier",
-      "lat": 46.8915,
-      "lng": 17.8885
-     },
-     {
-      "name": "Tihany Abbey",
-      "lat": 46.91396,
-      "lng": 17.88951
-     },
-     {
-      "name": "Landhaus Forrás, Balatonfüred",
-      "lat": 46.96961,
-      "lng": 17.89081
-     }
-    ],
-    "geometry": {
-     "coordinates": [
-      [
-       17.890951,
-       46.969683
-      ],
-      [
-       17.89027,
-       46.967951
-      ],
-      [
-       17.883592,
-       46.963804
-      ],
-      [
-       17.872149,
-       46.961102
-      ],
-      [
-       17.869748,
-       46.958316
-      ],
-      [
-       17.875676,
-       46.947051
-      ],
-      [
-       17.860968,
-       46.93686
-      ],
-      [
-       17.859249,
-       46.932074
-      ],
-      [
-       17.859619,
-       46.928559
-      ],
-      [
-       17.864702,
-       46.925343
-      ],
-      [
-       17.869592,
-       46.924089
-      ],
-      [
-       17.877138,
-       46.924575
-      ],
-      [
-       17.883774,
-       46.923612
-      ],
-      [
-       17.891699,
-       46.917343
-      ],
-      [
-       17.89225,
-       46.90842
-      ],
-      [
-       17.898674,
-       46.902136
-      ],
-      [
-       17.89404,
-       46.891573
-      ],
-      [
-       17.891356,
-       46.890111
-      ],
-      [
-       17.889814,
-       46.891948
-      ],
-      [
-       17.888997,
-       46.897621
-      ],
-      [
-       17.891007,
-       46.899696
-      ],
-      [
-       17.890964,
-       46.907272
-      ],
-      [
-       17.889371,
-       46.913181
-      ],
-      [
-       17.885168,
-       46.915498
-      ],
-      [
-       17.879757,
-       46.916264
-      ],
-      [
-       17.871455,
-       46.919179
-      ],
-      [
-       17.860297,
-       46.920188
-      ],
-      [
-       17.856695,
-       46.921924
-      ],
-      [
-       17.859639,
-       46.926583
-      ],
-      [
-       17.860205,
-       46.936046
-      ],
-      [
-       17.869144,
-       46.943242
-      ],
-      [
-       17.876027,
-       46.946934
-      ],
-      [
-       17.869748,
-       46.958316
-      ],
-      [
-       17.873747,
-       46.961246
-      ],
-      [
-       17.883592,
-       46.963804
-      ],
-      [
-       17.89027,
-       46.967951
-      ],
-      [
-       17.890951,
-       46.969683
-      ]
-     ],
-     "type": "LineString"
-    },
-    "google_maps_url": "https://www.google.com/maps/dir/?api=1&origin=46.96961,17.89081&destination=46.96961,17.89081&travelmode=driving&waypoints=46.8915%2C17.8885%7C46.91396%2C17.88951"
-   }
-  },
-  {
-   "day": 4,
-   "date": "2027-08-20",
-   "weekday": {
-    "en": "Fri",
-    "he": "ו'"
-   },
-   "title": {
-    "en": "Aquapark day + lake boat",
-    "he": "יום פארק מים + שיט באגם"
-   },
-   "trail": "blue",
-   "overnight": "hotel_forras",
-   "plan": [
-    {
-     "en": "7 min to Annagora Aquapark: 10:00 to about 15:00 (wave pool, children's pool, slides).",
-     "he": "7 דקות לפארק המים אנהגורה: מ-10:00 עד בערך 15:00 (בריכת גלים, בריכת ילדים, מגלשות)."
-    },
-    {
-     "en": "Rest, then the 1-hour sightseeing boat from Balatonfüred pier and an evening on the Tagore promenade.",
-     "he": "מנוחה, ואז שיט של שעה מהמזח של בלטונפירד וערב בטיילת טאגורה."
-    }
-   ],
-   "attractions": [
-    "annagora",
-    "bahart_boat"
-   ],
-   "route": {
-    "km": 9.0,
-    "minutes": 19,
+    "km": 7.3,
+    "minutes": 15,
     "legs": [
      {
       "from": "Landhaus Forrás, Balatonfüred",
@@ -2629,15 +2690,9 @@
      },
      {
       "from": "Annagora Aquapark",
-      "to": "Balatonfüred pier",
-      "km": 2.2,
-      "min": 5
-     },
-     {
-      "from": "Balatonfüred pier",
       "to": "Landhaus Forrás, Balatonfüred",
-      "km": 3.2,
-      "min": 7
+      "km": 3.7,
+      "min": 8
      }
     ],
     "points": [
@@ -2652,17 +2707,13 @@
       "lng": 17.87225
      },
      {
-      "name": "Balatonfüred pier",
-      "lat": 46.95221,
-      "lng": 17.89469
-     },
-     {
       "name": "Landhaus Forrás, Balatonfüred",
       "lat": 46.96961,
       "lng": 17.89081
      }
     ],
     "geometry": {
+     "type": "LineString",
      "coordinates": [
       [
        17.890951,
@@ -2761,100 +2812,60 @@
        46.949023
       ],
       [
-       17.875859,
-       46.946817
+       17.874565,
+       46.950517
       ],
       [
-       17.887239,
-       46.951025
+       17.873397,
+       46.951501
       ],
       [
-       17.888595,
-       46.952011
+       17.871797,
+       46.954142
       ],
       [
-       17.88929,
-       46.951981
+       17.871378,
+       46.956114
       ],
       [
-       17.891467,
-       46.953121
+       17.869748,
+       46.958316
       ],
       [
-       17.892183,
-       46.952478
+       17.871063,
+       46.959166
       ],
       [
-       17.891467,
-       46.953121
+       17.872138,
+       46.960542
       ],
       [
-       17.892961,
-       46.953797
+       17.873747,
+       46.961246
       ],
       [
-       17.893056,
-       46.954104
+       17.879336,
+       46.962226
       ],
       [
-       17.89227,
-       46.955024
+       17.881545,
+       46.962857
       ],
       [
-       17.889193,
-       46.956324
+       17.883592,
+       46.963804
       ],
       [
-       17.889144,
-       46.95665
+       17.884194,
+       46.964401
       ],
       [
-       17.891371,
-       46.95928
+       17.888001,
+       46.966416
       ],
       [
-       17.895146,
-       46.961059
-      ],
-      [
-       17.897929,
-       46.962022
-      ],
-      [
-       17.897008,
-       46.962515
-      ],
-      [
-       17.897165,
-       46.962883
-      ],
-      [
-       17.897855,
-       46.962983
-      ],
-      [
-       17.897993,
-       46.963351
-      ],
-      [
-       17.895771,
-       46.96544
-      ],
-      [
-       17.895193,
-       46.966365
-      ],
-      [
-       17.895983,
-       46.970806
-      ],
-      [
-       17.894177,
-       46.970743
-      ],
-      [
-       17.892637,
-       46.970158
+       17.89027,
+       46.967951
       ],
       [
        17.891348,
@@ -2864,42 +2875,40 @@
        17.890951,
        46.969683
       ]
-     ],
-     "type": "LineString"
+     ]
     },
-    "google_maps_url": "https://www.google.com/maps/dir/?api=1&origin=46.96961,17.89081&destination=46.96961,17.89081&travelmode=driving&waypoints=46.94813%2C17.87225%7C46.95221%2C17.89469"
+    "google_maps_url": "https://www.google.com/maps/dir/?api=1&origin=46.96961,17.89081&destination=46.96961,17.89081&travelmode=driving&waypoints=46.94813%2C17.87225"
    }
   },
   {
-   "day": 5,
-   "date": "2027-08-21",
+   "day": 7,
+   "date": "2027-08-23",
    "weekday": {
-    "en": "Sat",
-    "he": "ש'"
+    "en": "Mon",
+    "he": "ב'"
    },
    "title": {
-    "en": "Boat ride inside a cave, then the beach",
-    "he": "שיט בסירה בתוך מערה, ואז החוף"
+    "en": "Boat ride inside a cave",
+    "he": "שיט בסירה בתוך מערה"
    },
    "trail": "blue",
    "overnight": "hotel_forras",
    "plan": [
     {
-     "en": "44 min to Tapolca (book a morning slot online). Lake Cave with the rowing boat (≈ 1.5 h), then the little mill pond in the town centre.",
-     "he": "44 דקות לטאפולצה (להזמין שעה בבוקר באינטרנט). מערת האגם עם סירת המשוטים (כשעה וחצי), ואז בריכת הטחנה הקטנה במרכז העיירה."
+     "en": "44 min to Tapolca (book a morning slot online – a weekday is calmer than the weekend). Lake Cave with the rowing boat (≈ 1.5 h), then the little mill pond in the town centre and lunch.",
+     "he": "44 דקות לטאפולצה (להזמין שעה בבוקר באינטרנט – יום חול רגוע יותר מסוף השבוע). מערת האגם עם סירת המשוטים (כשעה וחצי), ואז בריכת הטחנה הקטנה במרכז העיירה וארוחת צהריים."
     },
     {
-     "en": "50 min back. Afternoon at Esterházy Beach (children's pool, lake) or simply the apartment pool, and packing.",
-     "he": "50 דקות חזרה. אחר הצהריים בחוף אסטרהאזי (בריכת ילדים, האגם) או פשוט בבריכה של הדירה, ואריזות."
+     "en": "45 min back; afternoon in the apartment pool.",
+     "he": "45 דקות חזרה; אחר הצהריים בבריכה של הדירה."
     }
    ],
    "attractions": [
-    "tapolca_cave",
-    "esterhazy_strand"
+    "tapolca_cave"
    ],
    "route": {
-    "km": 89.1,
-    "minutes": 100,
+    "km": 84.0,
+    "minutes": 89,
     "legs": [
      {
       "from": "Landhaus Forrás, Balatonfüred",
@@ -2909,15 +2918,9 @@
      },
      {
       "from": "Tapolca Lake Cave",
-      "to": "Esterházy Beach, Balatonfüred",
-      "km": 44.7,
-      "min": 50
-     },
-     {
-      "from": "Esterházy Beach, Balatonfüred",
       "to": "Landhaus Forrás, Balatonfüred",
-      "km": 2.6,
-      "min": 6
+      "km": 42.2,
+      "min": 45
      }
     ],
     "points": [
@@ -2932,17 +2935,13 @@
       "lng": 17.44342
      },
      {
-      "name": "Esterházy Beach, Balatonfüred",
-      "lat": 46.95605,
-      "lng": 17.90226
-     },
-     {
       "name": "Landhaus Forrás, Balatonfüred",
       "lat": 46.96961,
       "lng": 17.89081
      }
     ],
     "geometry": {
+     "type": "LineString",
      "coordinates": [
       [
        17.890951,
@@ -3177,8 +3176,8 @@
        46.880747
       ],
       [
-       17.749818,
-       46.88248
+       17.750052,
+       46.882519
       ],
       [
        17.79323,
@@ -3193,44 +3192,394 @@
        46.907718
       ],
       [
-       17.820664,
-       46.919433
+       17.821709,
+       46.920282
       ],
       [
-       17.833173,
-       46.92759
+       17.834647,
+       46.927777
       ],
       [
-       17.851078,
-       46.92098
+       17.836281,
+       46.935817
       ],
       [
-       17.856256,
-       46.921681
+       17.844103,
+       46.939936
+      ],
+      [
+       17.851982,
+       46.950116
+      ],
+      [
+       17.872339,
+       46.960639
+      ],
+      [
+       17.883106,
+       46.963557
+      ],
+      [
+       17.890951,
+       46.969683
+      ]
+     ]
+    },
+    "google_maps_url": "https://www.google.com/maps/dir/?api=1&origin=46.96961,17.89081&destination=46.96961,17.89081&travelmode=driving&waypoints=46.88324%2C17.44342"
+   }
+  },
+  {
+   "day": 8,
+   "date": "2027-08-24",
+   "weekday": {
+    "en": "Tue",
+    "he": "ג'"
+   },
+   "title": {
+    "en": "Ferry to the shallow south-shore beach, then Tihany",
+    "he": "מעבורת לחוף הרדוד בדרום, ואז טיהאני"
+   },
+   "trail": "blue",
+   "overnight": "hotel_forras",
+   "plan": [
+    {
+     "en": "19 min to Tihanyrév. Park and take the ferry on foot to Szántód (8 min) – adults pay, kids free.",
+     "he": "19 דקות לטיהאני-רב. חונים ועולים ברגל על המעבורת לסאנטוד (8 דקות) – המבוגרים משלמים, הילדים חינם."
+    },
+    {
+     "en": "Morning at the free Szántód beach next to the pier: very shallow, warm water. Lunch at the beach, ferry back.",
+     "he": "בוקר בחוף החופשי בסאנטוד ליד המזח: מים רדודים מאוד וחמימים. ארוחת צהריים בחוף, ומעבורת חזרה."
+    },
+    {
+     "en": "4 min up to Tihany Abbey: the view, the church and the children's corners in the museum, then ice cream in the village. 13 min home.",
+     "he": "4 דקות עלייה למנזר טיהאני: התצפית, הכנסייה ופינות הילדים במוזיאון, ואז גלידה בכפר. 13 דקות הביתה."
+    }
+   ],
+   "attractions": [
+    "tihany_ferry",
+    "szantod_beach",
+    "tihany_abbey"
+   ],
+   "route": {
+    "km": 24.9,
+    "minutes": 36,
+    "legs": [
+     {
+      "from": "Landhaus Forrás, Balatonfüred",
+      "to": "Tihanyrév ferry pier",
+      "km": 12.7,
+      "min": 19
+     },
+     {
+      "from": "Tihanyrév ferry pier",
+      "to": "Tihany Abbey",
+      "km": 2.5,
+      "min": 4
+     },
+     {
+      "from": "Tihany Abbey",
+      "to": "Landhaus Forrás, Balatonfüred",
+      "km": 9.7,
+      "min": 13
+     }
+    ],
+    "points": [
+     {
+      "name": "Landhaus Forrás, Balatonfüred",
+      "lat": 46.96961,
+      "lng": 17.89081
+     },
+     {
+      "name": "Tihanyrév ferry pier",
+      "lat": 46.8915,
+      "lng": 17.8885
+     },
+     {
+      "name": "Tihany Abbey",
+      "lat": 46.91396,
+      "lng": 17.88951
+     },
+     {
+      "name": "Landhaus Forrás, Balatonfüred",
+      "lat": 46.96961,
+      "lng": 17.89081
+     }
+    ],
+    "geometry": {
+     "coordinates": [
+      [
+       17.890951,
+       46.969683
+      ],
+      [
+       17.89027,
+       46.967951
+      ],
+      [
+       17.883592,
+       46.963804
+      ],
+      [
+       17.872149,
+       46.961102
+      ],
+      [
+       17.869748,
+       46.958316
+      ],
+      [
+       17.875676,
+       46.947051
+      ],
+      [
+       17.860968,
+       46.93686
+      ],
+      [
+       17.859249,
+       46.932074
+      ],
+      [
+       17.859619,
+       46.928559
+      ],
+      [
+       17.864702,
+       46.925343
+      ],
+      [
+       17.869592,
+       46.924089
+      ],
+      [
+       17.877138,
+       46.924575
+      ],
+      [
+       17.883774,
+       46.923612
+      ],
+      [
+       17.891699,
+       46.917343
+      ],
+      [
+       17.89225,
+       46.90842
+      ],
+      [
+       17.898674,
+       46.902136
+      ],
+      [
+       17.89404,
+       46.891573
+      ],
+      [
+       17.891356,
+       46.890111
+      ],
+      [
+       17.889814,
+       46.891948
+      ],
+      [
+       17.888997,
+       46.897621
+      ],
+      [
+       17.891007,
+       46.899696
+      ],
+      [
+       17.890964,
+       46.907272
+      ],
+      [
+       17.889371,
+       46.913181
+      ],
+      [
+       17.885168,
+       46.915498
+      ],
+      [
+       17.879757,
+       46.916264
+      ],
+      [
+       17.871455,
+       46.919179
+      ],
+      [
+       17.860297,
+       46.920188
+      ],
+      [
+       17.856695,
+       46.921924
       ],
       [
        17.859639,
        46.926583
       ],
       [
-       17.859809,
-       46.935438
+       17.860205,
+       46.936046
       ],
       [
-       17.867651,
-       46.942142
+       17.869144,
+       46.943242
       ],
       [
-       17.88796,
-       46.951424
+       17.876027,
+       46.946934
       ],
       [
-       17.889844,
-       46.957539
+       17.869748,
+       46.958316
       ],
       [
-       17.895769,
-       46.961314
+       17.873747,
+       46.961246
+      ],
+      [
+       17.883592,
+       46.963804
+      ],
+      [
+       17.89027,
+       46.967951
+      ],
+      [
+       17.890951,
+       46.969683
+      ]
+     ],
+     "type": "LineString"
+    },
+    "google_maps_url": "https://www.google.com/maps/dir/?api=1&origin=46.96961,17.89081&destination=46.96961,17.89081&travelmode=driving&waypoints=46.8915%2C17.8885%7C46.91396%2C17.88951"
+   }
+  },
+  {
+   "day": 9,
+   "date": "2027-08-25",
+   "weekday": {
+    "en": "Wed",
+    "he": "ד'"
+   },
+   "title": {
+    "en": "Easy last lake day: Esterházy Beach + lake boat",
+    "he": "יום אחרון ורגוע באגם: חוף אסטרהאזי + שיט"
+   },
+   "trail": "blue",
+   "overnight": "hotel_forras",
+   "plan": [
+    {
+     "en": "6 min to Esterházy Beach (9:00–18:00 from 24 Aug): the big lawn, a gentle entry into the lake, the 40–60 cm children's pool and playgrounds. Lunch at the beach.",
+     "he": "6 דקות לחוף אסטרהאזי (9:00–18:00 מ-24 באוגוסט): מדשאה גדולה, כניסה הדרגתית לאגם, בריכת ילדים של 40–60 ס\"מ ומגרשי משחקים. ארוחת צהריים בחוף."
+    },
+    {
+     "en": "Walk about 10 min along the promenade to the pier for the 1-hour sightseeing boat in the afternoon, ice cream on the Tagore promenade, then 6 min home.",
+     "he": "הליכה של כ-10 דקות לאורך הטיילת למזח לשיט של שעה אחר הצהריים, גלידה בטיילת טאגורה, ואז 6 דקות הביתה."
+    },
+    {
+     "en": "Pack everything and load the car in the evening; early to bed (alarm at about 05:45).",
+     "he": "אורזים הכול ומעמיסים את הרכב בערב; הולכים לישון מוקדם (שעון מעורר בסביבות 05:45)."
+    }
+   ],
+   "attractions": [
+    "esterhazy_strand",
+    "bahart_boat"
+   ],
+   "route": {
+    "km": 5.8,
+    "minutes": 14,
+    "legs": [
+     {
+      "from": "Landhaus Forrás, Balatonfüred",
+      "to": "Esterházy Beach, Balatonfüred",
+      "km": 3.2,
+      "min": 8
+     },
+     {
+      "from": "Esterházy Beach, Balatonfüred",
+      "to": "Landhaus Forrás, Balatonfüred",
+      "km": 2.6,
+      "min": 6
+     }
+    ],
+    "points": [
+     {
+      "name": "Landhaus Forrás, Balatonfüred",
+      "lat": 46.96961,
+      "lng": 17.89081
+     },
+     {
+      "name": "Esterházy Beach, Balatonfüred",
+      "lat": 46.95605,
+      "lng": 17.90226
+     },
+     {
+      "name": "Landhaus Forrás, Balatonfüred",
+      "lat": 46.96961,
+      "lng": 17.89081
+     }
+    ],
+    "geometry": {
+     "type": "LineString",
+     "coordinates": [
+      [
+       17.890951,
+       46.969683
+      ],
+      [
+       17.891348,
+       46.969335
+      ],
+      [
+       17.892637,
+       46.970158
+      ],
+      [
+       17.894177,
+       46.970743
+      ],
+      [
+       17.895983,
+       46.970806
+      ],
+      [
+       17.896011,
+       46.970521
+      ],
+      [
+       17.895579,
+       46.969723
+      ],
+      [
+       17.89515,
+       46.966555
+      ],
+      [
+       17.895771,
+       46.96544
+      ],
+      [
+       17.897986,
+       46.96344
+      ],
+      [
+       17.897855,
+       46.962983
+      ],
+      [
+       17.8971,
+       46.962836
+      ],
+      [
+       17.897027,
+       46.96242
       ],
       [
        17.897929,
@@ -3241,84 +3590,160 @@
        46.95667
       ],
       [
+       17.902937,
+       46.95663
+      ],
+      [
+       17.904188,
+       46.957161
+      ],
+      [
+       17.905577,
+       46.957329
+      ],
+      [
        17.90631,
        46.957603
+      ],
+      [
+       17.907237,
+       46.95658
       ],
       [
        17.907622,
        46.955894
       ],
       [
+       17.905209,
+       46.955898
+      ],
+      [
        17.902904,
        46.956427
+      ],
+      [
+       17.899846,
+       46.959806
+      ],
+      [
+       17.901665,
+       46.960597
       ],
       [
        17.900515,
        46.961818
       ],
       [
+       17.900287,
+       46.961866
+      ],
+      [
+       17.900272,
+       46.962045
+      ],
+      [
+       17.897929,
+       46.962022
+      ],
+      [
        17.897027,
        46.96242
+      ],
+      [
+       17.8971,
+       46.962836
+      ],
+      [
+       17.897855,
+       46.962983
+      ],
+      [
+       17.897986,
+       46.96344
+      ],
+      [
+       17.895771,
+       46.96544
+      ],
+      [
+       17.89515,
+       46.966555
+      ],
+      [
+       17.895579,
+       46.969723
+      ],
+      [
+       17.896011,
+       46.970521
       ],
       [
        17.895983,
        46.970806
       ],
       [
+       17.894177,
+       46.970743
+      ],
+      [
+       17.892637,
+       46.970158
+      ],
+      [
+       17.891348,
+       46.969335
+      ],
+      [
        17.890951,
        46.969683
       ]
-     ],
-     "type": "LineString"
+     ]
     },
-    "google_maps_url": "https://www.google.com/maps/dir/?api=1&origin=46.96961,17.89081&destination=46.96961,17.89081&travelmode=driving&waypoints=46.88324%2C17.44342%7C46.95605%2C17.90226"
+    "google_maps_url": "https://www.google.com/maps/dir/?api=1&origin=46.96961,17.89081&destination=46.96961,17.89081&travelmode=driving&waypoints=46.95605%2C17.90226"
    }
   },
   {
-   "day": 6,
-   "date": "2027-08-22",
+   "day": 10,
+   "date": "2027-08-26",
    "weekday": {
-    "en": "Sun",
-    "he": "א'"
+    "en": "Thu",
+    "he": "ה'"
    },
    "title": {
-    "en": "Back to Budapest, return the car, Margaret Island",
-    "he": "חזרה לבודפשט, החזרת הרכב, האי מרגיט"
+    "en": "Early drive to the airport, return the car, fly home",
+    "he": "נסיעה מוקדמת לשדה, החזרת הרכב, טיסה הביתה"
    },
    "trail": "green",
-   "overnight": "hotel_westside",
+   "overnight": null,
    "plan": [
     {
-     "en": "Check out by 08:45 and drive 1h56 to BUD (one rest stop). Return the car by 11:00 (4 rental days exactly).",
-     "he": "צ'ק-אאוט עד 08:45 ונסיעה של שעה ו-56 דקות לשדה התעופה (עצירת מנוחה אחת). החזרת הרכב עד 11:00 (בדיוק 4 ימי השכרה)."
+     "en": "Israir Airlines 6H 728 departs 11:40 and lands in TLV at 15:50.",
+     "he": "ישראייר 6H 728 ממריאה ב-11:40 ונוחתת בנתב\"ג ב-15:50.",
+     "flight": "back"
     },
     {
-     "en": "Taxi with 2 child seats to the apartment (31 min, ≈ €35). Leave the bags, lunch.",
-     "he": "מונית עם 2 מושבי ילדים לדירה (31 דקות, כ-35 €). משאירים מזוודות וארוחת צהריים."
+     "en": "Breakfast to go (sandwiches and fruit in the car); leave Balatonfüred at 06:30 and leave the key as agreed with the host.",
+     "he": "ארוחת בוקר לדרך (כריכים ופירות ברכב); יוצאים מבלטונפירד ב-06:30 ומשאירים את המפתח כפי שסוכם עם המארח."
     },
     {
-     "en": "Afternoon: walk 20 min to Margaret Island – bike carriage, free mini zoo, musical fountain (evening light show at 21:00 if the kids are still awake).",
-     "he": "אחר הצהריים: 20 דקות הליכה לאי מרגיט – כרכרת אופניים, גן חיות קטן וחינמי, המזרקה המוזיקלית (מופע אורות ב-21:00 אם הילדים עוד ערים)."
+     "en": "Drive 1h56 on the M7/M0 (one short stop; allow for morning traffic around Budapest), refuel near the airport (full to full) and return the car at the Enterprise office at about 09:00.",
+     "he": "נסיעה של שעה ו-56 דקות בכביש M7/M0 (עצירה קצרה אחת; לקחת בחשבון פקקי בוקר סביב בודפשט), תדלוק ליד השדה (מלא-מלא) והחזרת הרכב במשרד של Enterprise בסביבות 09:00."
+    },
+    {
+     "en": "Transfer to Terminal 2 and check in from about 09:30 – 2 hours before the 11:40 flight.",
+     "he": "מעבר לטרמינל 2 וצ'ק-אין מ-09:30 בערך – שעתיים לפני הטיסה של 11:40."
     }
    ],
-   "attractions": [
-    "margaret_island"
-   ],
+   "attractions": [],
    "route": {
-    "km": 181.3,
-    "minutes": 147,
+    "km": 158.1,
+    "minutes": 116,
     "legs": [
      {
       "from": "Landhaus Forrás, Balatonfüred",
       "to": "Budapest Airport (BUD) – car return",
       "km": 158.1,
       "min": 116
-     },
-     {
-      "from": "Budapest Airport (BUD) – car return",
-      "to": "WestSide Garden Apartments, Budapest",
-      "km": 23.2,
-      "min": 31
      }
     ],
     "points": [
@@ -3331,14 +3756,10 @@
       "name": "Budapest Airport (BUD) – car return",
       "lat": 47.433,
       "lng": 19.2617
-     },
-     {
-      "name": "WestSide Garden Apartments, Budapest",
-      "lat": 47.51864,
-      "lng": 19.0694
      }
     ],
     "geometry": {
+     "type": "LineString",
      "coordinates": [
       [
        17.890951,
@@ -3491,305 +3912,16 @@
       [
        19.261713,
        47.432987
-      ],
-      [
-       19.264357,
-       47.422978
-      ],
-      [
-       19.250489,
-       47.418278
-      ],
-      [
-       19.198887,
-       47.452092
-      ],
-      [
-       19.126125,
-       47.466285
-      ],
-      [
-       19.104141,
-       47.482234
-      ],
-      [
-       19.104702,
-       47.506758
-      ],
-      [
-       19.085809,
-       47.518504
-      ],
-      [
-       19.06949,
-       47.518562
       ]
-     ],
-     "type": "LineString"
+     ]
     },
-    "google_maps_url": "https://www.google.com/maps/dir/?api=1&origin=46.96961,17.89081&destination=47.51864,19.0694&travelmode=driving&waypoints=47.433%2C19.2617"
-   }
-  },
-  {
-   "day": 7,
-   "date": "2027-08-23",
-   "weekday": {
-    "en": "Mon",
-    "he": "ב'"
-   },
-   "title": {
-    "en": "Budapest Zoo",
-    "he": "גן החיות של בודפשט"
-   },
-   "trail": "yellow",
-   "overnight": "hotel_westside",
-   "plan": [
-    {
-     "en": "Start the 72-hour tickets. Trolleybus/metro to City Park (≈ 20 min), zoo about 9:30–14:30 with lunch inside.",
-     "he": "מפעילים את כרטיסי 72 השעות. טרוליבוס/מטרו לפארק העירוני (כ-20 דקות), גן החיות בערך 9:30–14:30 עם ארוחת צהריים בפנים."
-    },
-    {
-     "en": "Rest at the apartment; evening playground in City Park or by the Danube.",
-     "he": "מנוחה בדירה; בערב מגרש משחקים בפארק העירוני או ליד הדנובה."
-    }
-   ],
-   "attractions": [
-    "budapest_zoo"
-   ],
-   "route": null,
-   "no_drive_key": "no_drive_city"
-  },
-  {
-   "day": 8,
-   "date": "2027-08-24",
-   "weekday": {
-    "en": "Tue",
-    "he": "ג'"
-   },
-   "title": {
-    "en": "Palatinus pools + Danube cruise",
-    "he": "בריכות פלטינוס + שיט בדנובה"
-   },
-   "trail": "yellow",
-   "overnight": "hotel_westside",
-   "plan": [
-    {
-     "en": "Bus to Margaret Island: Palatinus Strand 10:00–15:00 (wave pool, slides, kids' pool).",
-     "he": "אוטובוס לאי מרגיט: פלטינוס 10:00–15:00 (בריכת גלים, מגלשות, בריכת ילדים)."
-    },
-    {
-     "en": "Short rest, then tram 2 to the pier and the 70-minute daytime Danube cruise.",
-     "he": "מנוחה קצרה, ואז חשמלית 2 למזח ושיט של 70 דקות בדנובה בשעות היום."
-    },
-    {
-     "en": "Rainy day? Aquaworld (indoor water park) or the Tropicarium shark aquarium instead.",
-     "he": "יורד גשם? אקוואוורלד (פארק מים מקורה) או אקווריום הכרישים טרופיקריום במקום."
-    }
-   ],
-   "attractions": [
-    "palatinus",
-    "danube_cruise",
-    "aquaworld",
-    "tropicarium"
-   ],
-   "route": null,
-   "no_drive_key": "no_drive_city"
-  },
-  {
-   "day": 9,
-   "date": "2027-08-25",
-   "weekday": {
-    "en": "Wed",
-    "he": "ד'"
-   },
-   "title": {
-    "en": "Children's Railway + chairlift in the Buda Hills",
-    "he": "רכבת הילדים + רכבל כיסאות בגבעות בודה"
-   },
-   "trail": "yellow",
-   "overnight": "hotel_westside",
-   "plan": [
-    {
-     "en": "Metro M3 + tram to Hűvösvölgy (≈ 45 min), the Children's Railway up to János-hegy station (≈ 40 min).",
-     "he": "מטרו M3 וחשמלית להווישווילג' (כ-45 דקות), ורכבת הילדים עד תחנת הר יאנוש (כ-40 דקות)."
-    },
-    {
-     "en": "Short flat forest path (≈ 700 m) to the chairlift and ride the Libegő down to Zugliget; bus 291 back to the city.",
-     "he": "שביל יער מישורי וקצר (כ-700 מ') לרכבל, ונסיעה בליבגו למטה לזוגליגט; אוטובוס 291 חזרה לעיר."
-    },
-    {
-     "en": "Optional late afternoon: bus 16 up to Castle Hill and the funicular down. Pack in the evening.",
-     "he": "אופציונלי לקראת ערב: אוטובוס 16 לגבעת הטירה והפוניקולר למטה. בערב אריזות."
-    }
-   ],
-   "attractions": [
-    "children_railway",
-    "libego",
-    "castle_hill"
-   ],
-   "route": null,
-   "no_drive_key": "no_drive_city"
-  },
-  {
-   "day": 10,
-   "date": "2027-08-26",
-   "weekday": {
-    "en": "Thu",
-    "he": "ה'"
-   },
-   "title": {
-    "en": "Fly home",
-    "he": "טיסה הביתה"
-   },
-   "trail": "green",
-   "overnight": null,
-   "plan": [
-    {
-     "en": "Israir Airlines 6H 728 departs 11:40 and lands in TLV at 15:50.",
-     "he": "ישראייר 6H 728 ממריאה ב-11:40 ונוחתת בנתב\"ג ב-15:50.",
-     "flight": "back"
-    },
-    {
-     "en": "Relaxed breakfast, taxi to the airport (32 min, ≈ €35) about 2.5 hours before departure.",
-     "he": "ארוחת בוקר רגועה, מונית לשדה התעופה (32 דקות, כ-35 €) כשעתיים וחצי לפני ההמראה."
-    }
-   ],
-   "attractions": [],
-   "route": {
-    "km": 24.3,
-    "minutes": 32,
-    "legs": [
-     {
-      "from": "WestSide Garden Apartments, Budapest",
-      "to": "Budapest Airport (BUD)",
-      "km": 24.3,
-      "min": 32
-     }
-    ],
-    "points": [
-     {
-      "name": "WestSide Garden Apartments, Budapest",
-      "lat": 47.51864,
-      "lng": 19.0694
-     },
-     {
-      "name": "Budapest Airport (BUD)",
-      "lat": 47.433,
-      "lng": 19.2617
-     }
-    ],
-    "geometry": {
-     "coordinates": [
-      [
-       19.06949,
-       47.518562
-      ],
-      [
-       19.07124,
-       47.519502
-      ],
-      [
-       19.069466,
-       47.520987
-      ],
-      [
-       19.07784,
-       47.52547
-      ],
-      [
-       19.098271,
-       47.511859
-      ],
-      [
-       19.107411,
-       47.502756
-      ],
-      [
-       19.108962,
-       47.496436
-      ],
-      [
-       19.108645,
-       47.488749
-      ],
-      [
-       19.098916,
-       47.475321
-      ],
-      [
-       19.125356,
-       47.465763
-      ],
-      [
-       19.132401,
-       47.466173
-      ],
-      [
-       19.159076,
-       47.461139
-      ],
-      [
-       19.167207,
-       47.462073
-      ],
-      [
-       19.17658,
-       47.457856
-      ],
-      [
-       19.198887,
-       47.452092
-      ],
-      [
-       19.224426,
-       47.437136
-      ],
-      [
-       19.243013,
-       47.420813
-      ],
-      [
-       19.250293,
-       47.418244
-      ],
-      [
-       19.254691,
-       47.418132
-      ],
-      [
-       19.261552,
-       47.421652
-      ],
-      [
-       19.265528,
-       47.421583
-      ],
-      [
-       19.265176,
-       47.424067
-      ],
-      [
-       19.262334,
-       47.426527
-      ],
-      [
-       19.263661,
-       47.432358
-      ],
-      [
-       19.261713,
-       47.432987
-      ]
-     ],
-     "type": "LineString"
-    },
-    "google_maps_url": "https://www.google.com/maps/dir/?api=1&origin=47.51864,19.0694&destination=47.433,19.2617&travelmode=driving"
+    "google_maps_url": "https://www.google.com/maps/dir/?api=1&origin=46.96961,17.89081&destination=47.433,19.2617&travelmode=driving"
    }
   }
  ],
  "routes_total": {
-  "km": 494.2,
-  "minutes": 460
+  "km": 493.2,
+  "minutes": 459
  },
  "budget": {
   "lines": [
@@ -3813,20 +3945,20 @@
    },
    {
     "key": "car",
-    "eur": 240,
-    "status": "estimate",
+    "eur": 238.78,
+    "status": "live",
     "label": {
-     "en": "Estate car, automatic, 4 days",
-     "he": "רכב סטיישן אוטומטי, 4 ימים"
+     "en": "Estate car, automatic, 5 days (Enterprise via discovercars.com)",
+     "he": "רכב סטיישן אוטומטי, 5 ימים (Enterprise דרך discovercars.com)"
     }
    },
    {
     "key": "seats",
-    "eur": 52,
-    "status": "estimate",
+    "eur": 58.44,
+    "status": "live",
     "label": {
-     "en": "2 child boosters",
-     "he": "2 בוסטרים לילדים"
+     "en": "2 booster seats (rental extra)",
+     "he": "2 בוסטרים (תוספת להשכרה)"
     }
    },
    {
@@ -3843,8 +3975,8 @@
     "eur": 70,
     "status": "estimate",
     "label": {
-     "en": "Budapest taxis & airport transfers (with child seats)",
-     "he": "מוניות בבודפשט והסעות לשדה (עם מושבי ילדים)"
+     "en": "Taxis with child seats: airport → apartment (night of Day 1) and apartment → airport (Day 5)",
+     "he": "מוניות עם מושבי ילדים: שדה ← דירה (לילה של יום 1) ודירה ← שדה (יום 5)"
     }
    },
    {
@@ -3861,8 +3993,8 @@
     "eur": 55,
     "status": "estimate",
     "label": {
-     "en": "Fuel – ≈ 482 km",
-     "he": "דלק – כ-482 ק\"מ"
+     "en": "Fuel – ≈ 481 km",
+     "he": "דלק – כ-481 ק\"מ"
     }
    },
    {
@@ -3876,41 +4008,41 @@
    },
    {
     "key": "hotels",
-    "eur": 1750.5,
+    "eur": 1803.11,
     "status": "live",
     "label": {
-     "en": "Hotels – 3 stays, 9 nights, free cancellation",
-     "he": "מלונות – 3 מקומות, 9 לילות, ביטול חינם"
+     "en": "Hotels – 2 stays, 9 nights, free cancellation",
+     "he": "מלונות – 2 מקומות, 9 לילות, ביטול חינם"
     }
    },
    {
     "key": "att",
-    "eur": 481,
+    "eur": 485,
     "status": "mixed",
     "label": {
-     "en": "Attractions & Budapest public transport (174,650 HUF)",
-     "he": "אטרקציות ותחבורה ציבורית בבודפשט (174,650 פורינט)"
+     "en": "Attractions & Budapest public transport (176,150 HUF)",
+     "he": "אטרקציות ותחבורה ציבורית בבודפשט (176,150 פורינט)"
     }
    }
   ],
-  "total_eur": 4750.5,
-  "live_part_eur": 3462.5,
-  "attractions_local": 174650,
-  "fuel_km": 482
+  "total_eur": 4812.33,
+  "live_part_eur": 3812.33,
+  "attractions_local": 176150,
+  "fuel_km": 481
  },
  "ui": {
   "en": {
    "dir": "ltr",
    "lang": "en",
-   "eyebrow": "Hungary v5 research · hotels checked 10 Dec 2026, flights 10 Dec 2026 · awaiting your approval",
+   "eyebrow": "Hungary v6 research · hotels and car checked 11 Dec 2026, flights 10 Dec 2026 · awaiting your approval",
    "total": "Estimated total",
    "live_of": "of which {x} live prices",
    "flights": "Flights",
    "bases": "Bases",
-   "bases_v": "3 places",
-   "bases_s": "Airport 1 + Lake Balaton 4 + Budapest apartment 4 nights",
+   "bases_v": "2 places",
+   "bases_s": "Budapest apartment 4 + Lake Balaton 5 nights",
    "driving": "Driving",
-   "drive_s": "car Days 2–6 only",
+   "drive_s": "car Days 5–10 only",
    "changes": "How this plan was chosen",
    "sec_flights": "Flights and alternatives",
    "out_opts": "Outbound options",
@@ -3962,13 +4094,13 @@
    "checked": "CHECKED",
    "mixed": "MIXED",
    "photo_by": "Photo",
-   "legend": "LIVE = live price (hotels 10 Dec 2026, flights 10 Dec 2026; ratings Oct–Dec 2026) · EST = estimate · CHECKED = official or 2026 ticket price. EUR; 1 € ≈ 363 HUF.",
+   "legend": "LIVE = live price (hotels and car 11 Dec 2026, flights 10 Dec 2026; ratings Oct–Dec 2026) · EST = estimate · CHECKED = official or 2026 ticket price. EUR; 1 € ≈ 363 HUF.",
    "version": "Version",
    "book": "Book on Booking.com",
    "routes_note": "OSRM (OpenStreetMap) times without traffic; allow 10–20% extra.",
    "excluded": "Not included: food, souvenirs, insurance, home-airport parking, optional attractions.",
    "next": "Next step",
-   "next_t": "Hungary v5 is in the mobile web app next to the Czech trip (choose it at the top). Tell me what to change and I'll make the next version.",
+   "next_t": "Hungary v6 is in the mobile web app next to the Czech trip (choose it at the top). Tell me what to change and I'll make the next version.",
    "trails": {
     "red": "",
     "blue": "Lake Balaton",
@@ -3987,7 +4119,7 @@
    "no_drive_base": "No driving today.",
    "fl_bags": "Flights + bags",
    "car_short": "Car",
-   "plan_eve": "evening arrival, airport night",
+   "plan_eve": "evening arrival, taxi to the city",
    "plan_day": "daytime arrival, straight to the base",
    "ac": "Air conditioning",
    "ac_short": "A/C ✓"
@@ -3995,15 +4127,15 @@
   "he": {
    "dir": "rtl",
    "lang": "he",
-   "eyebrow": "הונגריה גרסה 5 · מלונות נבדקו 10.12.2026, טיסות 10.12.2026 · ממתין לאישורך",
+   "eyebrow": "הונגריה גרסה 6 · מלונות ורכב נבדקו 11.12.2026, טיסות 10.12.2026 · ממתין לאישורך",
    "total": "סה\"כ משוער",
    "live_of": "מתוכם {x} מחירים חיים",
    "flights": "טיסות",
    "bases": "בסיסים",
-   "bases_v": "3 מקומות",
-   "bases_s": "שדה התעופה 1 + אגם בלטון 4 + דירה בבודפשט 4 לילות",
+   "bases_v": "2 מקומות",
+   "bases_s": "דירה בבודפשט 4 + אגם בלטון 5 לילות",
    "driving": "נהיגה",
-   "drive_s": "רכב רק בימים 2–6",
+   "drive_s": "רכב רק בימים 5–10",
    "changes": "איך נבחרה התוכנית",
    "sec_flights": "טיסות וחלופות",
    "out_opts": "אפשרויות טיסה הלוך",
@@ -4055,13 +4187,13 @@
    "checked": "נבדק",
    "mixed": "משולב",
    "photo_by": "צילום",
-   "legend": "חי = מחיר חי (מלונות 10.12.2026, טיסות 10.12.2026; דירוגים אוקטובר–דצמבר 2026) · הערכה = הערכה · נבדק = מחיר כרטיס רשמי או מ-2026. אירו; 1 € ≈ 363 פורינט.",
+   "legend": "חי = מחיר חי (מלונות ורכב 11.12.2026, טיסות 10.12.2026; דירוגים אוקטובר–דצמבר 2026) · הערכה = הערכה · נבדק = מחיר כרטיס רשמי או מ-2026. אירו; 1 € ≈ 363 פורינט.",
    "version": "גרסה",
    "book": "הזמנה ב-Booking.com",
    "routes_note": "זמני OSRM (OpenStreetMap) בלי פקקים; כדאי להוסיף 10–20%.",
    "excluded": "לא כלול: אוכל, מזכרות, ביטוח, חניה בנתב\"ג, אטרקציות אופציונליות.",
    "next": "השלב הבא",
-   "next_t": "הונגריה גרסה 5 נמצאת באפליקציית הטלפון ליד הטיול לצ'כיה (בוחרים למעלה). כתבו לי מה לשנות ואכין את הגרסה הבאה.",
+   "next_t": "הונגריה גרסה 6 נמצאת באפליקציית הטלפון ליד הטיול לצ'כיה (בוחרים למעלה). כתבו לי מה לשנות ואכין את הגרסה הבאה.",
    "trails": {
     "red": "",
     "blue": "אגם בלטון",
@@ -4080,7 +4212,7 @@
    "no_drive_base": "בלי נהיגה היום.",
    "fl_bags": "טיסות + כבודה",
    "car_short": "רכב",
-   "plan_eve": "נחיתה בערב, לילה בשדה",
+   "plan_eve": "נחיתה בערב, מונית לעיר",
    "plan_day": "נחיתה ביום, ישר לבסיס",
    "ac": "מיזוג אוויר",
    "ac_short": "מזגן ✓"
@@ -4105,12 +4237,13 @@
   }
  },
  "route_modes": {
-  "D2": "car",
-  "D3": "car",
-  "D4": "car",
-  "D5": "car",
-  "D6": "car to BUD, then taxi",
-  "D10": "taxi"
+  "D1": "taxi",
+  "D5": "taxi to BUD, then car",
+  "D6": "car",
+  "D7": "car",
+  "D8": "car",
+  "D9": "car",
+  "D10": "car"
  },
  "points_of_interest_types": {
   "airport": "BUD – arrival, departure, car pick-up and return",

@@ -1,5 +1,5 @@
 {
- "no_airport_hotel": false,
+ "no_airport_hotel": true,
  "country": {
   "id": "cz",
   "name": {
@@ -25,19 +25,26 @@
  },
  "variant": "eve",
  "version": {
-  "id": "v10",
-  "date": "2026-12-10",
+  "id": "v11",
+  "date": "2026-12-11",
   "label": {
-   "en": "Czechia v10",
-   "he": "צ'כיה גרסה 10"
+   "en": "Czechia v11",
+   "he": "צ'כיה גרסה 11"
   }
  },
  "taxi_days": [
-  "D10",
-  "D8"
+  "D1",
+  "D2",
+  "D3",
+  "D4",
+  "D5"
  ],
  "car_km": 561.6,
  "changes": [
+  {
+   "en": "What changed in v11 (11 Dec 2026): at most 2 places to stay, as you decided. No airport hotel any more – a taxi from the evening landing goes straight to The Nova Apart Hotel in Prague (nights 1–4, Days 2–4 in Prague: Sunday Petřín, Monday the water park, Tuesday the zoo and the Technical Museum, which is closed on Mondays), then a taxi to the airport for the car, Hluboká and Zoo Ohrada on the way to Lipno (nights 5–9, Jedeme Lipno), one new easy day (Hopsárium and Aquaworld, on foot), and on the last morning an early drive to the airport (leave about 06:30, car back by 10:00). Hotels €1,463 → €1,244 (The Nova €721 for 21–25 Aug, Jedeme Lipno €523 for 25–30 Aug; Holiday Inn Prague Airport €207 dropped). The car is now priced live on discovercars.com: €312 → €370 for car + 2 boosters (Alamo, 5 days; €189 car + €182 boosters – bring your own boosters and it is €189). Taxis €120 → €150, attractions €518 → €578 (the new easy day). The estimated total is now about €4,396 (it was €4,467). The date table no longer matches the new stays, so it was removed; flights and dates are unchanged.",
+   "he": "מה השתנה בגרסה 11 (11.12.2026): לכל היותר 2 מקומות לינה, כפי שהחלטתם. אין יותר מלון בשדה – מונית מהנחיתה בערב ישר ל-The Nova Apart Hotel בפראג (לילות 1–4, ימים 2–4 בפראג: ראשון פטרשין, שני פארק המים, שלישי גן החיות והמוזיאון הטכני, שסגור בימי שני), ואז מונית לשדה לאיסוף הרכב, הלובוקה וגן החיות אוהרדה בדרך לליפנו (לילות 5–9, Jedeme Lipno), יום קל חדש אחד (הופסריום ואקוואוורלד, ברגל), ובבוקר האחרון נסיעה מוקדמת לשדה (יציאה בסביבות 06:30, החזרת הרכב עד 10:00). מלונות 1,463 € ← 1,244 € (The Nova 721 € ל-21–25 באוגוסט, Jedeme Lipno 523 € ל-25–30 באוגוסט; Holiday Inn Prague Airport ב-207 € ירד). הרכב מתומחר עכשיו במחיר חי ב-discovercars.com: 312 € ← 370 € לרכב + 2 בוסטרים (Alamo, 5 ימים; 189 € רכב + 182 € בוסטרים – עם בוסטרים משלכם זה 189 €). מוניות 120 € ← 150 €, אטרקציות 518 € ← 578 € (היום הקל החדש). הסכום המשוער הוא עכשיו כ-4,396 € (היה 4,467 €). טבלת התאריכים כבר לא מתאימה למקומות הלינה החדשים ולכן הוסרה; הטיסות והתאריכים לא השתנו."
+  },
   {
    "en": "What changed in v10: the hotels were re-priced on 10 Dec 2026 on Booking.com (the same ones, free cancellation, air-conditioned): €1,440 → €1,463 (The Nova Apart Hotel €756 → €779). The flights were re-priced on 11 Dec 2026 (Google Flights and Expedia): €722 out and €914 back for the four of you. The estimated total is now about €4,467 (it was €4,435). The plan itself – dates, places and days – is the same.",
    "he": "מה השתנה בגרסה 10: המלונות תומחרו מחדש ב-10.12.2026 ב-Booking.com (אותם מלונות, ביטול חינם, ממוזגים): 1,440 € ← 1,463 € (The Nova Apart Hotel 756 € ← 779 €). הטיסות תומחרו מחדש ב-11.12.2026 (Google Flights ו-Expedia): 722 € הלוך ו-914 € חזור לארבעתכם. הסכום המשוער הוא עכשיו כ-4,467 € (היה 4,435 €). התוכנית עצמה – תאריכים, מקומות וימים – לא השתנתה."
@@ -67,12 +74,12 @@
    "nights": 9
   },
   "title": {
-   "en": "Czech Family Trip for Kids: Zoos, Treetops, Rafting, Water Park & Petřín",
-   "he": "טיול משפחתי לילדים בצ'כיה: גני חיות, שביל צמרות, רפטינג, פארק מים והר פטרשין"
+   "en": "Czech Family Trip for Kids: Petřín, Water Park, Zoos, Treetops, Rafting & Lake Lipno",
+   "he": "טיול משפחתי לילדים בצ'כיה: פטרשין, פארק מים, גני חיות, שביל צמרות, רפטינג ואגם ליפנו"
   },
   "lede": {
-   "en": "Sat 21 – Mon 30 August 2027 · 10 days / 9 nights · 2 adults + 2 children (5 & 7) · from Tel Aviv. One night at the airport, then a rental car to Hluboká Castle's kitchen and Zoo Ohrada and 4 nights at Lake Lipno (a beachfront apartment, treetop walk, forest playground, summer bobsled, rafting, bears, ferry), and finally 4 nights in a Prague apartment without a car (water park, dinosaurs, Prague Zoo, technical museum, Petřín funicular and mirror maze, pedal boats).",
-   "he": "שבת 21 – שני 30 באוגוסט 2027 · 10 ימים / 9 לילות · 2 מבוגרים + 2 ילדים (5 ו-7) · מתל אביב. לילה אחד ליד שדה התעופה, ואז רכב שכור למטבח טירת הלובוקה ולגן החיות אוהרדה ו-4 לילות באגם ליפנו (דירה על החוף, שביל צמרות, מגרש משחקים ביער, מזחלת קיץ, רפטינג, דובים, מעבורת), ולסיום 4 לילות בדירה בפראג בלי רכב (פארק מים, דינוזאורים, גן החיות של פראג, מוזיאון הטכנולוגיה, פוניקולר ומבוך המראות בפטרשין, סירות פדלים)."
+   "en": "Sat 21 – Mon 30 August 2027 · 10 days / 9 nights · 2 adults + 2 children (5 & 7) · from Tel Aviv. Two places to stay: a taxi from the evening landing straight to a Prague apartment for 4 nights without a car (Petřín funicular and mirror maze, water park, dinosaurs, Prague Zoo, technical museum, pedal boats), then a rental car to Hluboká Castle's kitchen and Zoo Ohrada and 5 nights at Lake Lipno (a beachfront apartment, treetop walk, forest playground, summer bobsled, rafting, bears, ferry, an easy pool-and-play day), and an early drive to Prague Airport on the last morning.",
+   "he": "שבת 21 – שני 30 באוגוסט 2027 · 10 ימים / 9 לילות · 2 מבוגרים + 2 ילדים (5 ו-7) · מתל אביב. שני מקומות לינה: מונית מהנחיתה בערב ישר לדירה בפראג ל-4 לילות בלי רכב (פוניקולר ומבוך המראות בפטרשין, פארק מים, דינוזאורים, גן החיות של פראג, מוזיאון הטכנולוגיה, סירות פדלים), ואז רכב שכור למטבח טירת הלובוקה ולגן החיות אוהרדה ו-5 לילות באגם ליפנו (דירה על החוף, שביל צמרות, מגרש משחקים ביער, מזחלת קיץ, רפטינג, דובים, מעבורת, יום קל של בריכות ומשחקים), ובבוקר האחרון נסיעה מוקדמת לשדה התעופה של פראג."
   }
  },
  "currency": "EUR",
@@ -695,19 +702,19 @@
   "lines": [
    [
     {
-     "en": "Estate car, automatic, 4 days (≈ €65/day), Sun 22 – Thu 26 Aug",
-     "he": "רכב סטיישן אוטומטי, 4 ימים (כ-65 € ליום), א' 22 – ה' 26 באוגוסט"
+     "en": "Hyundai i30 Wagon or similar (compact estate), automatic, Alamo, 5 days, Wed 25 – Mon 30 Aug (discovercars.com, 11 Dec 2026)",
+     "he": "יונדאי i30 סטיישן או דומה (סטיישן קומפקטי), אוטומטי, Alamo, 5 ימים, ד' 25 – ב' 30 באוגוסט (discovercars.com, 11.12.2026)"
     },
-    260,
-    true
+    188.88,
+    false
    ],
    [
     {
-     "en": "2 child boosters, 4 days (€0 if you bring your own)",
-     "he": "2 בוסטרים לילדים, 4 ימים (0 € אם מביאים משלכם)"
+     "en": "2 booster seats from Alamo (€90.75 each for the rental; €0 if you bring your own – you need them in the Prague taxis too)",
+     "he": "2 בוסטרים מ-Alamo (90.75 € כל אחד לכל תקופת ההשכרה; 0 € אם מביאים משלכם – צריך אותם גם במוניות בפראג)"
     },
-    52,
-    true
+    181.5,
+    false
    ],
    [
     {
@@ -727,28 +734,28 @@
    ]
   ],
   "text": {
-   "en": "Pick-up Prague Airport Sun 22 Aug 11:00, return Thu 26 Aug by 11:00 (4 days; most companies allow about 29–59 min grace, so check the terms). Sunday desk hours are shorter at some companies, so confirm that an 11:00 pick-up on Sunday is possible. Category: intermediate/standard estate, e.g. Škoda Octavia Combi automatic. 2 large suitcases + 2 trolleys fit in the boot, with 2 high-back boosters on the rear seat. Confirm the Czech e-vignette is included.",
-   "he": "איסוף בשדה התעופה בפראג ב-א' 22 באוגוסט ב-11:00, החזרה ב-ה' 26 באוגוסט עד 11:00 (4 ימים; ברוב החברות יש חסד של כ-29–59 דקות – לבדוק בתנאים). בחלק מהחברות שעות הדלפק בימי ראשון קצרות יותר, אז לאשר שאיסוף ב-11:00 ביום ראשון אפשרי. קטגוריה: סטיישן בינוני, למשל שקודה אוקטביה קומבי אוטומטית. 2 מזוודות גדולות ו-2 טרולים נכנסים לתא המטען, עם 2 בוסטרים עם גב במושב האחורי. לוודא שהווינייטה הצ'כית כלולה."
+   "en": "Pick-up Prague Airport (car rental centre) Wed 25 Aug 10:00, after a 32-min taxi from the Prague apartment; return there Mon 30 Aug by 10:00 = 5 rental days. Cheapest suitable offer from a well-known company on discovercars.com (11 Dec 2026; driver living in Israel, age 35): Alamo, Hyundai i30 Wagon or similar, automatic, €188.88 for 5 days (search list €197.74; full refund up to 48 h before pick-up; unlimited km; full-to-full fuel; CDW with €1,000 excess; €1,160.93 deposit on a credit card). Alamo desk hours 07:00–22:00, so both times are inside them. A compact estate takes 2 large suitcases + 2 trolleys with 2 high-back boosters on the rear seat; for more room the Toyota Corolla Touring at Alamo was €236.95. Cheaper offers from small local brokers (from €66) were left out. Confirm the Czech e-vignette is included.",
+   "he": "איסוף בשדה התעופה של פראג (מרכז השכרת הרכב) ביום ד' 25 באוגוסט ב-10:00, אחרי 32 דקות מונית מהדירה בפראג; החזרה שם ביום ב' 30 באוגוסט עד 10:00 = 5 ימי השכרה. ההצעה הזולה המתאימה מחברה מוכרת ב-discovercars.com (11.12.2026; נהג תושב ישראל, גיל 35): Alamo, יונדאי i30 סטיישן או דומה, אוטומטי, 188.88 € ל-5 ימים (ברשימת החיפוש 197.74 €; החזר מלא עד 48 שעות לפני האיסוף; קילומטראז' בלי הגבלה; דלק מלא-מלא; ביטוח CDW עם השתתפות עצמית 1,000 €; פיקדון 1,160.93 € בכרטיס אשראי). שעות הדלפק של Alamo 07:00–22:00, כך ששתי השעות בתוכן. סטיישן קומפקטי מכיל 2 מזוודות גדולות ו-2 טרולים עם 2 בוסטרים עם גב במושב האחורי; ליותר מקום, טויוטה קורולה טורינג ב-Alamo עלתה 236.95 €. הצעות זולות יותר של מתווכים מקומיים קטנים (מ-66 €) לא נבחרו. לוודא שהווינייטה הצ'כית כלולה."
   },
   "pickup": {
    "place": "Václav Havel Airport Prague",
    "lat": 50.1008,
    "lng": 14.26,
-   "when": "2027-08-22T11:00",
+   "when": "2027-08-25T10:00",
    "nav_url": "https://www.google.com/maps/dir/?api=1&destination=50.100800,14.260000&travelmode=driving"
   },
   "dropoff": {
    "place": "Václav Havel Airport Prague",
    "lat": 50.1008,
    "lng": 14.26,
-   "when": "2027-08-26T11:00",
+   "when": "2027-08-30T10:00",
    "nav_url": "https://www.google.com/maps/dir/?api=1&destination=50.100800,14.260000&travelmode=driving"
   }
  },
  "driving_notes": [
   {
-   "en": "Prague without a car: kids up to 15 ride free on Prague public transport as far as I know (verify); adults buy a 72-hour ticket (330 CZK). Taxis: book ones with child seats, or bring your 2 boosters (you'll need them in the car anyway).",
-   "he": "פראג בלי רכב: ככל הידוע לי ילדים עד גיל 15 נוסעים חינם בתחבורה הציבורית בפראג (לוודא); מבוגרים קונים כרטיס ל-72 שעות (330 קרונות). מוניות: להזמין עם מושבי ילדים, או להביא את 2 הבוסטרים (ממילא תצטרכו אותם ברכב)."
+   "en": "Prague (Days 1–4) without a car: kids up to 15 ride free on Prague public transport as far as I know (verify); adults buy a 72-hour ticket (330 CZK). Taxis: book ones with child seats, or bring your 2 boosters (you'll need them in the car anyway).",
+   "he": "פראג (ימים 1–4) בלי רכב: ככל הידוע לי ילדים עד גיל 15 נוסעים חינם בתחבורה הציבורית בפראג (לוודא); מבוגרים קונים כרטיס ל-72 שעות (330 קרונות). מוניות: להזמין עם מושבי ילדים, או להביא את 2 הבוסטרים (ממילא תצטרכו אותם ברכב)."
   },
   {
    "en": "Czech motorway e-vignette: normally included with Czech rental cars (10 days 300 CZK if not).",
@@ -769,75 +776,75 @@
  ],
  "hotels": [
   {
-   "id": "hotel_hiair",
-   "gkey": "hotel_hiair",
-   "name": "Holiday Inn Prague Airport",
+   "id": "hotel_nova",
+   "gkey": "hotel_nova",
+   "name": "The Nova Apart Hotel",
    "area": {
-    "en": "Prague Airport (800 m / 10–15 min walk to the terminals)",
-    "he": "שדה התעופה של פראג (800 מ' / 10–15 דקות הליכה לטרמינלים)"
+    "en": "Prague 2 – Nové Město (411 m to I.P. Pavlova metro, line C)",
+    "he": "פראג 2 – נובה מסטו (411 מ' למטרו I.P. Pavlova, קו C)"
    },
    "checkin": "2027-08-21",
-   "checkout": "2027-08-22",
-   "nights": 1,
-   "total_eur": 206.93,
-   "booking_score": 8.8,
-   "booking_reviews": 3315,
-   "booking_url": "https://www.booking.com/hotel/cz/hoteltranzitpraha.html?checkin=2027-08-21&checkout=2027-08-22&no_rooms=1&group_adults=2&group_children=2&age=5&age=7&selected_currency=EUR",
+   "checkout": "2027-08-25",
+   "nights": 4,
+   "total_eur": 721.0,
+   "booking_score": 9.4,
+   "booking_reviews": 602,
+   "booking_url": "https://www.booking.com/hotel/cz/the-nova.html?checkin=2027-08-21&checkout=2027-08-25&no_rooms=1&group_adults=2&group_children=2&age=5&age=7&selected_currency=EUR",
    "room": {
-    "en": "Family room, free cancellation. 24-hour reception, so the late arrival is fine; airport shuttle available (may cost extra) or a short walk. Breakfast not included (about €15 per person). Per Booking.com Q&A an extra bed costs €25 – confirm beds for 4 when booking.",
-    "he": "חדר משפחה, ביטול חינם. קבלה 24 שעות, כך שההגעה המאוחרת אינה בעיה; שאטל לשדה (ייתכן בתשלום) או הליכה קצרה. בלי ארוחת בוקר (כ-15 € לאדם). לפי Booking.com מיטה נוספת עולה 25 € – לוודא בהזמנה שיש מיטות ל-4."
-   },
-   "alt": {
-    "en": "Re-checked 10 Dec 2026 for 21–22 Aug (free cancellation, A/C): Ramada Airport Hotel €218 (Booking 7.7, 3,371 reviews). Courtyard by Marriott Prague Airport €462.03 (Booking 8.8, 3,936 reviews).",
-    "he": "נבדק שוב ב-10.12.2026 ל-21–22 באוגוסט (ביטול חינם, מיזוג): Ramada Airport Hotel ב-218 € (Booking 7.7, 3,371 ביקורות). Courtyard by Marriott Prague Airport ב-462.03 € (Booking 8.8, 3,936 ביקורות)."
+    "en": "One-bedroom apartment with a sofa bed in the living room (sleeps 4), kitchenette, free cancellation until 15 Aug 2027. Self check-in (private/contactless): you arrive late on Sat 21 Aug, at about 22:45–23:00 by taxi from the airport, and Booking.com lists check-in until 23:00 – send the flight number and ETA when booking and ask for the door code in advance. No breakfast (buy milk and cereal for the first morning). Departure Wed 25 Aug at about 09:15 by taxi to the airport for the car: self check-out. Book the one-bedroom with A/C – the slightly cheaper lower-ground-floor apartment (€689) has no air conditioning listed.",
+    "he": "דירת חדר שינה עם ספה נפתחת בסלון (עד 4 אנשים), מטבחון, ביטול חינם עד 15.8.2027. צ'ק-אין עצמי (פרטי, ללא מגע): מגיעים מאוחר ביום ש' 21 באוגוסט, בסביבות 22:45–23:00 במונית מהשדה, ו-Booking.com מציין צ'ק-אין עד 23:00 – לשלוח בהזמנה את מספר הטיסה ושעת ההגעה ולבקש את קוד הדלת מראש. בלי ארוחת בוקר (לקנות חלב ודגני בוקר לבוקר הראשון). היציאה ביום ד' 25 באוגוסט בסביבות 09:15 במונית לשדה לאיסוף הרכב: צ'ק-אאוט עצמי. להזמין את דירת חדר השינה הממוזגת – הדירה בקומת המרתף (689 €), הזולה מעט, בלי מיזוג ברשימה."
    },
    "ac": {
-    "en": "Yes – the family room is air-conditioned, free of charge (Booking.com, 21 Oct 2026).",
-    "he": "יש – חדר המשפחה ממוזג, ללא תשלום (Booking.com, 21.10.2026)."
+    "en": "Yes – 'Air conditioning' is in the room facilities of the One-Bedroom Apartment for 21–25 Aug (Booking.com, 11 Dec 2026); the living-room unit cools the whole apartment.",
+    "he": "יש – 'מיזוג אוויר' מופיע במתקני דירת חדר השינה ל-21–25 באוגוסט (Booking.com, 11.12.2026); המזגן בסלון מקרר את כל הדירה."
+   },
+   "alt": {
+    "en": "Re-checked 11 Dec 2026 for 21–25 Aug (free cancellation, A/C): Louren Apartments, Holešovice, €798.53 (Booking 9.1, 958 reviews; 2 bedrooms, metro 700 m). MOOo by the Castle, Malá Strana, €803 (Booking 9.7, 1,508 reviews). With a staffed 24-hour desk (easiest for the late arrival): Hotel Suite Home Prague €847.60 (Booking 9.0, 1,266 reviews; kitchen, metro 5 min). All three cost more than The Nova (€721) on these dates.",
+    "he": "נבדק שוב ב-11.12.2026 ל-21–25 באוגוסט (ביטול חינם, מיזוג): Louren Apartments בהולשוביצה ב-798.53 € (Booking 9.1, 958 ביקורות; 2 חדרי שינה, מטרו 700 מ'). MOOo by the Castle במלה סטרנה ב-803 € (Booking 9.7, 1,508 ביקורות). עם קבלה 24 שעות (הכי נוח להגעה המאוחרת): Hotel Suite Home Prague ב-847.60 € (Booking 9.0, 1,266 ביקורות; מטבח, מטרו 5 דקות). שלושתם יקרים מ-The Nova (721 €) בתאריכים האלה."
    },
    "google": {
-    "name": "Holiday Inn Prague Airport by IHG",
-    "rating": 4.2,
-    "reviews": 1598,
-    "lat": 50.10857,
-    "lng": 14.27693,
-    "address": "K Letišti 1074/32, 161 00 Praha 6, Czechia",
-    "website": "https://www.ihg.com/holidayinn/hotels/gb/en/prague/prgap/hoteldetail?cm_mmc=GoogleMaps-_-HI-_-CZ-_-PRGAP",
-    "place_id": "ChIJs-4O3BK_C0cRbebb3Dnfuew",
-    "maps_url": "https://www.google.com/maps/search/?api=1&query=Holiday%20Inn%20Prague%20Airport%20by%20IHG&query_place_id=ChIJs-4O3BK_C0cRbebb3Dnfuew",
-    "nav_url": "https://www.google.com/maps/dir/?api=1&destination=50.108570,14.276930&travelmode=driving"
+    "name": "The Nova Apart Hotel",
+    "rating": 4.8,
+    "reviews": 41,
+    "lat": 50.071869,
+    "lng": 14.430999,
+    "address": "Koubkova 1851/2, 120 00 Nové Město, Czechia",
+    "website": "https://thenova.cz/",
+    "place_id": "ChIJQ9zRRBmVC0cR_aRlzhH0cb0",
+    "maps_url": "https://www.google.com/maps/search/?api=1&query=The%20Nova%20Apart%20Hotel&query_place_id=ChIJQ9zRRBmVC0cR_aRlzhH0cb0",
+    "nav_url": "https://www.google.com/maps/dir/?api=1&destination=50.071869,14.430999&travelmode=driving"
    },
    "photos": [
     {
-     "file": "img/cz/hotel_hiair-1.jpg",
+     "file": "img/cz/hotel_nova-1.jpg",
      "w": 1000,
-     "h": 666,
-     "source_page": "https://www.google.com/maps/search/?api=1&query=Holiday%20Inn%20Prague%20Airport%20by%20IHG&query_place_id=ChIJs-4O3BK_C0cRbebb3Dnfuew",
+     "h": 667,
+     "source_page": "https://www.google.com/maps/search/?api=1&query=The%20Nova%20Apart%20Hotel&query_place_id=ChIJQ9zRRBmVC0cR_aRlzhH0cb0",
      "credit": "Google Maps listing photo"
     },
     {
-     "file": "img/cz/hotel_hiair-2.jpg",
+     "file": "img/cz/hotel_nova-2.jpg",
      "w": 1000,
-     "h": 666,
-     "source_page": "https://www.google.com/maps/search/?api=1&query=Holiday%20Inn%20Prague%20Airport%20by%20IHG&query_place_id=ChIJs-4O3BK_C0cRbebb3Dnfuew",
+     "h": 667,
+     "source_page": "https://www.google.com/maps/search/?api=1&query=The%20Nova%20Apart%20Hotel&query_place_id=ChIJQ9zRRBmVC0cR_aRlzhH0cb0",
      "credit": "Google Maps listing photo"
     }
    ],
-   "price_per_night_eur": 206.93,
+   "price_per_night_eur": 180.25,
    "ratings": [
     {
      "source": "Booking.com",
-     "score": 8.8,
+     "score": 9.4,
      "out_of": 10,
-     "reviews": 3315,
-     "url": "https://www.booking.com/hotel/cz/hoteltranzitpraha.html?checkin=2027-08-21&checkout=2027-08-22&no_rooms=1&group_adults=2&group_children=2&age=5&age=7&selected_currency=EUR"
+     "reviews": 602,
+     "url": "https://www.booking.com/hotel/cz/the-nova.html?checkin=2027-08-21&checkout=2027-08-25&no_rooms=1&group_adults=2&group_children=2&age=5&age=7&selected_currency=EUR"
     },
     {
      "source": "Google Maps",
-     "score": 4.2,
+     "score": 4.8,
      "out_of": 5,
-     "reviews": 1598,
-     "url": "https://www.google.com/maps/search/?api=1&query=Holiday%20Inn%20Prague%20Airport%20by%20IHG&query_place_id=ChIJs-4O3BK_C0cRbebb3Dnfuew"
+     "reviews": 41,
+     "url": "https://www.google.com/maps/search/?api=1&query=The%20Nova%20Apart%20Hotel&query_place_id=ChIJQ9zRRBmVC0cR_aRlzhH0cb0"
     }
    ]
   },
@@ -849,24 +856,24 @@
     "en": "Lipno nad Vltavou, beachfront (private beach area, children's playground)",
     "he": "ליפנו נאד ולטאבו, על החוף (אזור חוף פרטי, מגרש משחקים לילדים)"
    },
-   "checkin": "2027-08-22",
-   "checkout": "2027-08-26",
-   "nights": 4,
-   "total_eur": 477.0,
+   "checkin": "2027-08-25",
+   "checkout": "2027-08-30",
+   "nights": 5,
+   "total_eur": 523.0,
    "booking_score": 9.4,
    "booking_reviews": 8,
-   "booking_url": "https://www.booking.com/hotel/cz/lipno-na-pohodu.html?checkin=2027-08-22&checkout=2027-08-26&no_rooms=1&group_adults=2&group_children=2&age=5&age=7&selected_currency=EUR",
+   "booking_url": "https://www.booking.com/hotel/cz/lipno-na-pohodu.html?checkin=2027-08-25&checkout=2027-08-30&no_rooms=1&group_adults=2&group_children=2&age=5&age=7&selected_currency=EUR",
    "room": {
-    "en": "Apartment with 1 bedroom (sleeps up to 4 with proper beds), kitchenette, free cancellation. Self check-in (key access) on Sun 22 Aug; you arrive in the afternoon after Hluboká Castle, so send your ETA. Free parking, direct beach access. No pool. Only 8 reviews so far, so check the latest ones before booking.",
-    "he": "דירה עם חדר שינה אחד (עד 4 אנשים במיטות של ממש), מטבחון, ביטול חינם. צ'ק-אין עצמי (מפתח) ביום א' 22 באוגוסט; מגיעים אחר הצהריים אחרי טירת הלובוקה, אז לשלוח את שעת ההגעה. חניה חינם, גישה ישירה לחוף. בלי בריכה. רק 8 ביקורות עד עכשיו, כדאי לבדוק את החדשות לפני ההזמנה."
+    "en": "Apartment with 1 bedroom (53 m², sleeps up to 4 with proper beds), kitchenette, lake-view balcony, free cancellation until 25 Jul 2027. Self check-in (key access); Booking.com lists check-in 15:00–18:00 and you arrive at about 17:45–18:00 on Wed 25 Aug after Hluboká, so send your ETA. Free parking, direct beach access, playground. No pool. Leaving Mon 30 Aug at about 06:30 is before the listed check-out window (from 08:00): agree a key drop with the host when booking. Only 8 reviews so far, so check the latest ones before booking.",
+    "he": "דירה עם חדר שינה אחד (53 מ\"ר, עד 4 אנשים במיטות של ממש), מטבחון, מרפסת עם נוף לאגם, ביטול חינם עד 25.7.2027. צ'ק-אין עצמי (מפתח); ב-Booking.com הצ'ק-אין 15:00–18:00 ומגיעים בסביבות 17:45–18:00 ביום ד' 25 באוגוסט אחרי הלובוקה, אז לשלוח את שעת ההגעה. חניה חינם, גישה ישירה לחוף, מגרש משחקים. בלי בריכה. היציאה ביום ב' 30 באוגוסט בסביבות 06:30 מוקדמת מחלון הצ'ק-אאוט (מ-08:00): לתאם עם המארח השארת מפתח כבר בהזמנה. רק 8 ביקורות עד עכשיו, כדאי לבדוק את החדשות לפני ההזמנה."
    },
    "ac": {
-    "en": "Yes – air conditioning in the apartment (Booking.com, 21 Oct 2026).",
-    "he": "יש – מיזוג אוויר בדירה (Booking.com, 21.10.2026)."
+    "en": "Yes – 'Air conditioning' is in the property facilities on Booking.com and the property Q&A says the one-bedroom apartment is listed with air conditioning (11 Dec 2026; first seen 21 Oct 2026). The room list for these dates does not repeat it, so ask the host to confirm A/C in the apartment when booking.",
+    "he": "יש – 'מיזוג אוויר' מופיע במתקני הנכס ב-Booking.com, ולפי השאלות והתשובות של הנכס דירת חדר השינה רשומה עם מיזוג (11.12.2026; נראה לראשונה ב-21.10.2026). ברשימת מתקני החדר לתאריכים האלה הוא לא מופיע שוב, אז לבקש מהמארח אישור למיזוג בדירה בזמן ההזמנה."
    },
    "alt": {
-    "en": "Re-checked 10 Dec 2026 for 22–26 Aug (free cancellation, A/C): Molo Lipno apartment by Míra Hejda (beachfront) – not available with free cancellation on these dates (10 Dec 2026). Molo Lipno Residence (24-hour desk, water park) – not available with free cancellation on these dates (10 Dec 2026). Not beachfront: Apartmán PŘÍRODNÍ in Slupečná €522 (Booking 9.1, 21 reviews; A/C listed, about 1.5 km north of the centre by map; A/C not checked in the Q&A).",
-    "he": "נבדק שוב ב-10.12.2026 ל-22–26 באוגוסט (ביטול חינם, מיזוג): דירת Molo Lipno של Míra Hejda (על החוף) – לא זמין עם ביטול חינם בתאריכים האלה (10.12.2026). Molo Lipno Residence (קבלה 24 שעות, פארק מים) – לא זמין עם ביטול חינם בתאריכים האלה (10.12.2026). לא על החוף: Apartmán PŘÍRODNÍ בסלופצ'נה ב-522 € (Booking 9.1, 21 ביקורות; מיזוג מופיע ברשימה, כ-1.5 ק\"מ צפונית למרכז לפי המפה; המיזוג לא נבדק בשאלות ותשובות)."
+    "en": "Re-checked 11 Dec 2026 for 25–30 Aug (free cancellation, A/C listed): Apartmán Dara, beachfront, €616 (Booking 8.4, 47 reviews). Apartmán PŘÍRODNÍ in Slupečná €640 (Booking 9.1, 21 reviews; not beachfront, about 1.5 km north of the centre). Molo Lipno apartment by Míra Hejda, beachfront, €1,240 (Booking 9.7, 17 reviews). Jedeme Lipno (€523) is the cheapest of them.",
+    "he": "נבדק שוב ב-11.12.2026 ל-25–30 באוגוסט (ביטול חינם, מיזוג ברשימה): Apartmán Dara על החוף ב-616 € (Booking 8.4, 47 ביקורות). Apartmán PŘÍRODNÍ בסלופצ'נה ב-640 € (Booking 9.1, 21 ביקורות; לא על החוף, כ-1.5 ק\"מ צפונית למרכז). דירת Molo Lipno של Míra Hejda על החוף ב-1,240 € (Booking 9.7, 17 ביקורות). Jedeme Lipno (523 €) הזולה מכולן."
    },
    "google_note": {
     "en": "Google shows only 8 reviews for this apartment.",
@@ -900,14 +907,14 @@
      "credit": "Google Maps listing photo"
     }
    ],
-   "price_per_night_eur": 119.25,
+   "price_per_night_eur": 104.6,
    "ratings": [
     {
      "source": "Booking.com",
      "score": 9.4,
      "out_of": 10,
      "reviews": 8,
-     "url": "https://www.booking.com/hotel/cz/lipno-na-pohodu.html?checkin=2027-08-22&checkout=2027-08-26&no_rooms=1&group_adults=2&group_children=2&age=5&age=7&selected_currency=EUR"
+     "url": "https://www.booking.com/hotel/cz/lipno-na-pohodu.html?checkin=2027-08-25&checkout=2027-08-30&no_rooms=1&group_adults=2&group_children=2&age=5&age=7&selected_currency=EUR"
     },
     {
      "source": "Google Maps",
@@ -915,79 +922,6 @@
      "out_of": 5,
      "reviews": 8,
      "url": "https://www.google.com/maps/search/?api=1&query=Jedeme%20Lipno&query_place_id=ChIJ37vvuCl7c0cR7owsre4qmIc"
-    }
-   ]
-  },
-  {
-   "id": "hotel_nova",
-   "gkey": "hotel_nova",
-   "name": "The Nova Apart Hotel",
-   "area": {
-    "en": "Prague 2 – Nové Město (411 m to I.P. Pavlova metro, line C)",
-    "he": "פראג 2 – נובה מסטו (411 מ' למטרו I.P. Pavlova, קו C)"
-   },
-   "checkin": "2027-08-26",
-   "checkout": "2027-08-30",
-   "nights": 4,
-   "total_eur": 779.0,
-   "booking_score": 9.4,
-   "booking_reviews": 602,
-   "booking_url": "https://www.booking.com/hotel/cz/the-nova.html?checkin=2027-08-26&checkout=2027-08-30&no_rooms=1&group_adults=2&group_children=2&age=5&age=7&selected_currency=EUR",
-   "room": {
-    "en": "One-bedroom apartment with a sofa bed in the living room (sleeps 4), kitchenette, free cancellation. Self check-in; you arrive around midday on Thu 26 Aug from the airport, so ask about an early luggage drop. No breakfast. Departure Mon 30 Aug is at about 09:30 for the 12:45 flight: self check-out (leave the key as instructed).",
-    "he": "דירת חדר שינה עם ספה נפתחת בסלון (עד 4 אנשים), מטבחון, ביטול חינם. צ'ק-אין עצמי; מגיעים בסביבות הצהריים ביום ה' 26 באוגוסט מהשדה, אז כדאי לשאול על השארת מזוודות מוקדם. בלי ארוחת בוקר. היציאה ביום ב' 30 באוגוסט היא בסביבות 09:30 לטיסה של 12:45: צ'ק-אאוט עצמי (משאירים את המפתח לפי ההוראות)."
-   },
-   "ac": {
-    "en": "Yes – the air conditioning in the living room cools the whole apartment (Booking.com, 21 Oct 2026).",
-    "he": "יש – המזגן בסלון מקרר את כל הדירה (Booking.com, 21.10.2026)."
-   },
-   "alt": {
-    "en": "Re-checked 10 Dec 2026 for 26–30 Aug (free cancellation, A/C): MOOo by the Castle, Malá Strana, €858.00 (Booking 9.7, 1,508 reviews). Louren Apartments, Holešovice, €928.58 (Booking 9.1, 958 reviews; 2 bedrooms, metro 700 m). With a staffed 24-hour desk: Hotel Suite Home Prague €906.60 (Booking 9.0, 1,268 reviews; kitchen, metro 5 min). All three cost more than The Nova (€779) on these dates.",
-    "he": "נבדק שוב ב-10.12.2026 ל-26–30 באוגוסט (ביטול חינם, מיזוג): MOOo by the Castle במלה סטרנה ב-858.00 € (Booking 9.7, 1,508 ביקורות). Louren Apartments בהולשוביצה ב-928.58 € (Booking 9.1, 958 ביקורות; 2 חדרי שינה, מטרו 700 מ'). עם קבלה 24 שעות: Hotel Suite Home Prague ב-906.60 € (Booking 9.0, 1,268 ביקורות; מטבח, מטרו 5 דקות). שלושתם יקרים מ-The Nova (779 €) בתאריכים האלה."
-   },
-   "google": {
-    "name": "The Nova Apart Hotel",
-    "rating": 4.8,
-    "reviews": 41,
-    "lat": 50.071869,
-    "lng": 14.430999,
-    "address": "Koubkova 1851/2, 120 00 Nové Město, Czechia",
-    "website": "https://thenova.cz/",
-    "place_id": "ChIJQ9zRRBmVC0cR_aRlzhH0cb0",
-    "maps_url": "https://www.google.com/maps/search/?api=1&query=The%20Nova%20Apart%20Hotel&query_place_id=ChIJQ9zRRBmVC0cR_aRlzhH0cb0",
-    "nav_url": "https://www.google.com/maps/dir/?api=1&destination=50.071869,14.430999&travelmode=driving"
-   },
-   "photos": [
-    {
-     "file": "img/cz/hotel_nova-1.jpg",
-     "w": 1000,
-     "h": 667,
-     "source_page": "https://www.google.com/maps/search/?api=1&query=The%20Nova%20Apart%20Hotel&query_place_id=ChIJQ9zRRBmVC0cR_aRlzhH0cb0",
-     "credit": "Google Maps listing photo"
-    },
-    {
-     "file": "img/cz/hotel_nova-2.jpg",
-     "w": 1000,
-     "h": 667,
-     "source_page": "https://www.google.com/maps/search/?api=1&query=The%20Nova%20Apart%20Hotel&query_place_id=ChIJQ9zRRBmVC0cR_aRlzhH0cb0",
-     "credit": "Google Maps listing photo"
-    }
-   ],
-   "price_per_night_eur": 194.75,
-   "ratings": [
-    {
-     "source": "Booking.com",
-     "score": 9.4,
-     "out_of": 10,
-     "reviews": 602,
-     "url": "https://www.booking.com/hotel/cz/the-nova.html?checkin=2027-08-26&checkout=2027-08-30&no_rooms=1&group_adults=2&group_children=2&age=5&age=7&selected_currency=EUR"
-    },
-    {
-     "source": "Google Maps",
-     "score": 4.8,
-     "out_of": 5,
-     "reviews": 41,
-     "url": "https://www.google.com/maps/search/?api=1&query=The%20Nova%20Apart%20Hotel&query_place_id=ChIJQ9zRRBmVC0cR_aRlzhH0cb0"
     }
    ]
   }
@@ -1000,8 +934,8 @@
     "he": "גן החיות של פראג"
    },
    "hours": {
-    "en": "August 9:00–19:00 (last entry 18:30), open daily. Sat 28 Aug is the busiest day of the week: be at the gate for the 9:00 opening.",
-    "he": "אוגוסט 9:00–19:00 (כניסה אחרונה 18:30), פתוח מדי יום. שבת 28 באוגוסט היא היום העמוס בשבוע: להגיע לשער לפתיחה ב-9:00."
+    "en": "August 9:00–19:00 (last entry 18:30), open daily. Tue 24 Aug: a weekday, quieter than the weekend; still be at the gate for the 9:00 opening (cooler).",
+    "he": "אוגוסט 9:00–19:00 (כניסה אחרונה 18:30), פתוח מדי יום. יום ג' 24 באוגוסט: יום חול, שקט יותר מסוף השבוע; בכל זאת להגיע לשער לפתיחה ב-9:00 (קריר יותר)."
    },
    "price_text": {
     "en": "Family ticket (2 adults + up to 4 kids 3–15): 850 CZK online / 1,000 CZK at the gate (≈ €35–41). The chairlift is a separate ticket (≈ 40 CZK per ride per adult, under 6 free; DPP-operated, ESTIMATE).",
@@ -1067,8 +1001,8 @@
     "he": "טירת פראג: טקס החלפת המשמר של 12:00 בלבד (30 דקות)"
    },
    "hours": {
-    "en": "Grounds 6:00–22:00; big guard ceremony at 12:00 every day (Sun 29 Aug included).",
-    "he": "המתחם 6:00–22:00; טקס החלפת המשמר הגדול ב-12:00 בכל יום (כולל יום א' 29 באוגוסט)."
+    "en": "Grounds 6:00–22:00; big guard ceremony at 12:00 every day (Sun 22 Aug included).",
+    "he": "המתחם 6:00–22:00; טקס החלפת המשמר הגדול ב-12:00 בכל יום (כולל יום א' 22 באוגוסט)."
    },
    "price_text": {
     "en": "Grounds and ceremony free.",
@@ -1130,8 +1064,8 @@
     "he": "סירות פדלים באי סלובנקה"
    },
    "hours": {
-    "en": "Apr–Oct daily ≈ 11:00–23:00 (weather). Sun 29 Aug, about 17:00 (Sunday: a queue is possible, so go at 16:30).",
-    "he": "אפריל–אוקטובר מדי יום, בערך 11:00–23:00 (לפי מזג האוויר). יום א' 29 באוגוסט, בסביבות 17:00 (יום ראשון: ייתכן תור, אז להגיע ב-16:30)."
+    "en": "Apr–Oct daily ≈ 11:00–23:00 (weather). Sun 22 Aug, about 17:00 (Sunday: a queue is possible, so go at 16:30).",
+    "he": "אפריל–אוקטובר מדי יום, בערך 11:00–23:00 (לפי מזג האוויר). יום א' 22 באוגוסט, בסביבות 17:00 (יום ראשון: ייתכן תור, אז להגיע ב-16:30)."
    },
    "price_text": {
     "en": "≈ 350 CZK per hour (≈ €14); kids' life jackets free; cash advised.",
@@ -1189,8 +1123,8 @@
     "he": "ממלכת הרכבות – חלופה ליום גשום"
    },
    "hours": {
-    "en": "Daily 9:00–19:00 (last tickets 18:00), also open Sun 29 Aug. Rainy-day swap for the pedal boats.",
-    "he": "מדי יום 9:00–19:00 (כרטיס אחרון 18:00), פתוח גם ביום א' 29 באוגוסט. חלופה ליום גשום במקום סירות הפדלים."
+    "en": "Daily 9:00–19:00 (last tickets 18:00), also open Sun 22 Aug. Rainy-day swap for the pedal boats.",
+    "he": "מדי יום 9:00–19:00 (כרטיס אחרון 18:00), פתוח גם ביום א' 22 באוגוסט. חלופה ליום גשום במקום סירות הפדלים."
    },
    "price_text": {
     "en": "390 CZK per person incl. children (under 1 m: 50 CZK), so ≈ 1,560 CZK (≈ €64) for your family.",
@@ -1248,12 +1182,12 @@
     "he": "פארק המים אקווה-פאלאס"
    },
    "hours": {
-    "en": "Daily 9:00–22:00 (open Fri 27 Aug).",
-    "he": "מדי יום 9:00–22:00 (פתוח ביום ו' 27 באוגוסט)."
+    "en": "Daily 9:00–22:00 (open Mon 23 Aug).",
+    "he": "מדי יום 9:00–22:00 (פתוח ביום ב' 23 באוגוסט)."
    },
    "price_text": {
-    "en": "Family 3-hour ticket 2,849 CZK (≈ €116); the online shop charges weekday prices every day, so buy online. Fri 27 Aug is much quieter than the weekend. Under 100 cm free.",
-    "he": "כרטיס משפחתי ל-3 שעות 2,849 קרונות (כ-116 €); בחנות המקוונת המחיר הוא מחיר אמצע שבוע בכל יום, אז לקנות באינטרנט. יום ו' 27 באוגוסט שקט בהרבה מסוף השבוע. מתחת ל-100 ס\"מ חינם."
+    "en": "Family 3-hour ticket 2,849 CZK (≈ €116); the online shop charges weekday prices every day, so buy online. Mon 23 Aug is much quieter than the weekend. Under 100 cm free.",
+    "he": "כרטיס משפחתי ל-3 שעות 2,849 קרונות (כ-116 €); בחנות המקוונת המחיר הוא מחיר אמצע שבוע בכל יום, אז לקנות באינטרנט. יום ב' 23 באוגוסט שקט בהרבה מסוף השבוע. מתחת ל-100 ס\"מ חינם."
    },
    "price_czk": 2849,
    "price_eur": 116.29,
@@ -1307,8 +1241,8 @@
     "he": "דינו-פארק הרפה (פארק דינוזאורים על הגג)"
    },
    "hours": {
-    "en": "Apr–Sep daily 9:00–19:00 (2026 season); open Fri 27 Aug.",
-    "he": "אפריל–ספטמבר מדי יום 9:00–19:00 (עונת 2026); פתוח ביום ו' 27 באוגוסט."
+    "en": "Apr–Sep daily 9:00–19:00 (2026 season); open Mon 23 Aug.",
+    "he": "אפריל–ספטמבר מדי יום 9:00–19:00 (עונת 2026); פתוח ביום ב' 23 באוגוסט."
    },
    "price_text": {
     "en": "Family ticket (2+2) 1,130 CZK (≈ €46); adult 350, child 3–14 290 CZK.",
@@ -1370,8 +1304,8 @@
     "he": "טירת הלובוקה: סיור המטבח (35 דקות)"
    },
    "hours": {
-    "en": "July–August daily 9:00–17:00 (the main tours; kitchen times not published): Sun 22 Aug, about 14:00 after lunch. Buy a timed ticket online for a Sunday.",
-    "he": "יולי–אוגוסט מדי יום 9:00–17:00 (הסיורים הראשיים; שעות המטבח לא פורסמו): יום א' 22 באוגוסט, בסביבות 14:00 אחרי ארוחת צהריים. ביום ראשון לקנות כרטיס לפי שעה באינטרנט."
+    "en": "July–August daily 9:00–17:00 (the main tours; kitchen times not published): Wed 25 Aug, about 13:30 after lunch. Buy a timed ticket online (August is busy).",
+    "he": "יולי–אוגוסט מדי יום 9:00–17:00 (הסיורים הראשיים; שעות המטבח לא פורסמו): יום ד' 25 באוגוסט, בסביבות 13:30 אחרי ארוחת צהריים. לקנות כרטיס לפי שעה באינטרנט (אוגוסט עמוס)."
    },
    "price_text": {
     "en": "Park free. Castle Kitchen tour (35 min, family-friendly): 2026 price not found online, estimate ≈ 600 CZK (≈ €24) for your family.",
@@ -1433,8 +1367,8 @@
     "he": "גן החיות הלובוקה (אוהרדה): דובים, שונרים, לוטרות ומגרש משחקים"
    },
    "hours": {
-    "en": "Open daily all year, July–August about 9:00–19:00 (one source says to 20:00; check zoohluboka.cz). Sun 22 Aug, 15:00–17:15 (Google: 4.7 from 14,459 reviews).",
-    "he": "פתוח מדי יום כל השנה, ביולי–אוגוסט בערך 9:00–19:00 (מקור אחד אומר עד 20:00; לבדוק ב-zoohluboka.cz). יום א' 22 באוגוסט, 15:00–17:15 (גוגל: 4.7 מתוך 14,459 ביקורות)."
+    "en": "Open daily all year, July–August about 9:00–19:00 (one source says to 20:00; check zoohluboka.cz). Wed 25 Aug, 14:30–16:30 (Google: 4.7 from 14,459 reviews).",
+    "he": "פתוח מדי יום כל השנה, ביולי–אוגוסט בערך 9:00–19:00 (מקור אחד אומר עד 20:00; לבדוק ב-zoohluboka.cz). יום ד' 25 באוגוסט, 14:30–16:30 (גוגל: 4.7 מתוך 14,459 ביקורות)."
    },
    "price_text": {
     "en": "≈ 500 CZK (≈ €20), ESTIMATE from third-party 2026 tables (adult 180, child 140, family 2+2 500 CZK); the zoo's own price page was not readable. Children under about 90 cm free.",
@@ -1448,8 +1382,8 @@
     "he": "2–2.25 שעות (2.6 ק\"מ / 8 דקות מהטירה)"
    },
    "kids": {
-    "en": "The day's main kid stop: a shady zoo of European animals in a forest park (bears, lynx, wolves, otters, owls), with a children's playground. Flat paths, a few hundred metres at a time, plenty of shade, so the 15:00 start is comfortable. Then 1h08 on to Lipno and a self check-in.",
-    "he": "תחנת הילדים העיקרית של היום: גן חיות מוצל של חיות אירופאיות בפארק יער (דובים, שונרים, זאבים, לוטרות, ינשופים) עם מגרש משחקים לילדים. שבילים שטוחים, כמה מאות מטרים בכל פעם והרבה צל, כך שהתחלה ב-15:00 נוחה. אחר כך 1:08 שעות לליפנו וצ'ק-אין עצמי."
+    "en": "The day's main kid stop: a shady zoo of European animals in a forest park (bears, lynx, wolves, otters, owls), with a children's playground. Flat paths, a few hundred metres at a time, plenty of shade, so the 14:30 start is comfortable. Then 1h08 on to Lipno and a self check-in.",
+    "he": "תחנת הילדים העיקרית של היום: גן חיות מוצל של חיות אירופאיות בפארק יער (דובים, שונרים, זאבים, לוטרות, ינשופים) עם מגרש משחקים לילדים. שבילים שטוחים, כמה מאות מטרים בכל פעם והרבה צל, כך שהתחלה ב-14:30 נוחה. אחר כך 1:08 שעות לליפנו וצ'ק-אין עצמי."
    },
    "optional": false,
    "google": {
@@ -1496,8 +1430,8 @@
     "he": "שביל הצמרות בליפנו"
    },
    "hours": {
-    "en": "1 Jun – 28 Sep: 10:00–19:00 (last tickets 18:00). Mon 23 Aug, from 10:00 (a Monday: calm).",
-    "he": "1 ביוני – 28 בספטמבר: 10:00–19:00 (כרטיס אחרון 18:00). יום ב' 23 באוגוסט, מ-10:00 (יום שני: רגוע)."
+    "en": "1 Jun – 28 Sep: 10:00–19:00 (last tickets 18:00). Thu 26 Aug, from 10:00 (a weekday: calmer).",
+    "he": "1 ביוני – 28 בספטמבר: 10:00–19:00 (כרטיס אחרון 18:00). יום ה' 26 באוגוסט, מ-10:00 (יום חול: רגוע יותר)."
    },
    "price_text": {
     "en": "Dynamic: family (2+2) ≈ 730–1,140 CZK; budget 1,000 CZK (≈ €41). Cheaper if booked ~14 days ahead. Tube slide extra.",
@@ -1559,8 +1493,8 @@
     "he": "ממלכת היער"
    },
    "hours": {
-    "en": "Summer daily ≈ 10:00–19:00 (open Mon 23 Aug).",
-    "he": "בקיץ מדי יום, בערך 10:00–19:00 (פתוח ביום ב' 23 באוגוסט)."
+    "en": "Summer daily ≈ 10:00–19:00 (open Thu 26 Aug).",
+    "he": "בקיץ מדי יום, בערך 10:00–19:00 (פתוח ביום ה' 26 באוגוסט)."
    },
    "price_text": {
     "en": "From 340 CZK pp online; family from ≈ 1,120 CZK (≈ €46). Buy at lipnocard.cz.",
@@ -1618,8 +1552,8 @@
     "he": "מסלול מזחלות הקיץ סליידלנד"
    },
    "hours": {
-    "en": "Daily from ≈ 10:00 to 18:00 (longer on summer weekends); Mon 23 Aug ≈ 10:00–18:00, weather permitting.",
-    "he": "מדי יום, בערך 10:00–18:00 (ארוך יותר בסופי שבוע בקיץ); ב' 23 באוגוסט בערך 10:00–18:00, בהתאם למזג האוויר."
+    "en": "Daily from ≈ 10:00 to 18:00 (longer on summer weekends); Thu 26 Aug ≈ 10:00–18:00, weather permitting.",
+    "he": "מדי יום, בערך 10:00–18:00 (ארוך יותר בסופי שבוע בקיץ); ה' 26 באוגוסט בערך 10:00–18:00, בהתאם למזג האוויר."
    },
    "price_text": {
     "en": "≈ 120–150 CZK per ride; kids ride with a parent; budget 4 rides ≈ 600 CZK (≈ €24).",
@@ -1677,8 +1611,8 @@
     "he": "חוף אגם ליפנו"
    },
    "hours": {
-    "en": "Open access. Wed 25 Aug, 15:30–18:00 (after the A/C rest).",
-    "he": "גישה חופשית. יום ד' 25 באוגוסט, 15:30–18:00 (אחרי המנוחה במיזוג)."
+    "en": "Open access. Sat 28 Aug, 15:30–18:00 after the A/C rest, and every free evening.",
+    "he": "גישה חופשית. יום ש' 28 באוגוסט, 15:30–18:00 אחרי המנוחה במיזוג, ובכל ערב פנוי."
    },
    "price_text": {
     "en": "Free",
@@ -1736,8 +1670,8 @@
     "he": "רפטינג משפחתי בנהר הוולטאבה (מאלצ'ק)"
    },
    "hours": {
-    "en": "May–Sep daily (Tue 24 Aug is fine); short trips through the old town from 30 min. Book ahead.",
-    "he": "מאי–ספטמבר מדי יום (יום ג' 24 באוגוסט בסדר); שייט קצר דרך העיר העתיקה מ-30 דקות. להזמין מראש."
+    "en": "May–Sep daily (Fri 27 Aug is fine); short trips through the old town from 30 min. Book ahead.",
+    "he": "מאי–ספטמבר מדי יום (יום ו' 27 באוגוסט בסדר); שייט קצר דרך העיר העתיקה מ-30 דקות. להזמין מראש."
    },
    "price_text": {
     "en": "2026 price not published; estimate ≈ 1,200–1,800 CZK for a family raft (≈ €50–75). Life jackets included.",
@@ -1795,8 +1729,8 @@
     "he": "טירת צ'סקי קרומלוב – תעלת הדובים והחצרות"
    },
    "hours": {
-    "en": "Courtyards and moat open daily (Tue 24 Aug). Castle interiors and the tower follow a separate seasonal schedule (not needed for this plan).",
-    "he": "החצרות והתעלה פתוחות מדי יום (יום ג' 24 באוגוסט). פנים הטירה והמגדל לפי לוח עונתי נפרד (לא נחוץ לתוכנית הזו)."
+    "en": "Courtyards and moat open daily (Fri 27 Aug). Castle interiors and the tower follow a separate seasonal schedule (not needed for this plan).",
+    "he": "החצרות והתעלה פתוחות מדי יום (יום ו' 27 באוגוסט). פנים הטירה והמגדל לפי לוח עונתי נפרד (לא נחוץ לתוכנית הזו)."
    },
    "price_text": {
     "en": "Free. Optional tower + museum: adult 280, child 6–17 80 CZK.",
@@ -1854,8 +1788,8 @@
     "he": "המעבורת והחוף בפרימבורק"
    },
    "hours": {
-    "en": "Season from 24 Apr; sails every hour on the hour (Wed 25 Aug is fine).",
-    "he": "העונה מ-24 באפריל; מפליג כל שעה עגולה (יום ד' 25 באוגוסט בסדר)."
+    "en": "Season from 24 Apr; sails every hour on the hour (Sat 28 Aug is fine).",
+    "he": "העונה מ-24 באפריל; מפליג כל שעה עגולה (יום ש' 28 באוגוסט בסדר)."
    },
    "price_text": {
     "en": "2026 fare not published; similar Lipno ferry 25 CZK pp, so a family return ≈ 200 CZK (≈ €8).",
@@ -1909,29 +1843,29 @@
   "hopsarium": {
    "id": "hopsarium",
    "name": {
-    "en": "Hopsárium Lipno: indoor play park with slides and trampolines (optional)",
-    "he": "הופסריום ליפנו: פארק משחקים מקורה עם מגלשות וטרמפולינות (אופציונלי)"
+    "en": "Aquaworld Lipno & Hopsárium: indoor pools and play park",
+    "he": "אקוואוורלד ליפנו והופסריום: בריכות מקורות ופארק משחקים"
    },
    "hours": {
-    "en": "Lipno.info lists Mon–Sun 10:00–19:00; the Google listing shows Mon–Thu closed (probably off-season data). UNCONFIRMED for Wed 25 Aug: phone +420 728 006 500 or check lipno.hopsarium.cz before you go; if closed, stay at the beach.",
-    "he": "Lipno.info מציין שני–ראשון 10:00–19:00; ברישום בגוגל מופיע סגור ב'–ה' (כנראה נתוני מחוץ לעונה). לא מאושר ליום ד' 25 באוגוסט: להתקשר +420 728 006 500 או לבדוק ב-lipno.hopsarium.cz לפני; אם סגור – נשארים בחוף."
+    "en": "Sun 29 Aug. Hopsárium: lipno.info lists Mon–Sun 10:00–19:00 (the Google listing shows Mon–Thu closed – a Sunday is open either way). Aquaworld pools: daily 10:00–21:00 in July–August on lipno.info (2023 schedule; one listing gives weekends 14:00–21:00), so the plan uses it from 15:00, which fits both. The 2027 hours were not published on 11 Dec 2026: check lipno.info / call Aquaworld +420 720 483 007 the week before.",
+    "he": "יום א' 29 באוגוסט. הופסריום: ב-lipno.info שני–ראשון 10:00–19:00 (ברישום בגוגל סגור ב'–ה' – ביום ראשון פתוח בכל מקרה). בריכות אקוואוורלד: מדי יום 10:00–21:00 ביולי–אוגוסט לפי lipno.info (לוח 2023; ברישום אחר בסופי שבוע 14:00–21:00), ולכן בתוכנית מגיעים מ-15:00, שמתאים לשתי הגרסאות. שעות 2027 לא פורסמו ב-11.12.2026: לבדוק ב-lipno.info או להתקשר לאקוואוורלד +420 720 483 007 בשבוע שלפני."
    },
    "price_text": {
-    "en": "≈ 450 CZK (≈ €18), ESTIMATE: no current price found (an undated school rate was 120 CZK per child); assumed 2 kids × ≈ 200 CZK, accompanying adults free or small.",
-    "he": "כ-450 קרונות (כ-18 €), הערכה: לא נמצא מחיר עדכני (תעריף בית ספר לא מתוארך היה 120 קרונות לילד); הנחתי 2 ילדים × כ-200 קרונות, מבוגרים מלווים חינם או סמלי."
+    "en": "≈ 1,450 CZK (≈ €59), ESTIMATE: Hopsárium ≈ 450 CZK (no current price found; 2 kids × ≈ 200 CZK, adults free or small) + Aquaworld 2-hour family entry ≈ 1,000 CZK (no 2026/2027 price list found online). Lockers need a 10 CZK coin.",
+    "he": "כ-1,450 קרונות (כ-59 €), הערכה: הופסריום כ-450 קרונות (לא נמצא מחיר עדכני; 2 ילדים × כ-200 קרונות, מבוגרים חינם או סמלי) + כניסה משפחתית לשעתיים באקוואוורלד כ-1,000 קרונות (לא נמצא מחירון 2026/2027 באינטרנט). ללוקרים צריך מטבע של 10 קרונות."
    },
-   "price_czk": 450,
-   "price_eur": 18.37,
+   "price_czk": 1450,
+   "price_eur": 59.18,
    "estimate": true,
    "time": {
-    "en": "1.5–2 h (5 min from the apartment)",
-    "he": "1.5–2 שעות (5 דקות מהדירה)"
+    "en": "Hopsárium 1.5–2 h in the morning + Aquaworld about 2 h in the afternoon (500 m from the apartment, on foot)",
+    "he": "הופסריום 1.5–2 שעות בבוקר + אקוואוורלד כשעתיים אחר הצהריים (500 מ' מהדירה, ברגל)"
    },
    "kids": {
-    "en": "A large indoor play park (soft-play frames, a long slide, trampolines, a bouncy castle) in the Aquaworld building: a cool, safe way to spend the hottest hours; there is also an outdoor playground and a mat slope (good weather). Google: 4.0 from 539 reviews.",
-    "he": "פארק משחקים מקורה גדול (מבנים רכים, מגלשה ארוכה, טרמפולינות, מתנפח) בבניין אקוואוורלד: דרך קרירה ובטוחה להעביר את השעות החמות; יש גם מגרש משחקים בחוץ ומדרון מחצלות (במזג אוויר טוב). גוגל: 4.0 מתוך 539 ביקורות."
+    "en": "An easy day without the car, in one building 500 m from the apartment: Hopsárium is a large indoor play park (soft-play frames, a long slide, trampolines, a bouncy castle) with an outdoor playground; Aquaworld is the indoor water park next to it (pools with a children's area and slides). A cool, safe plan for a hot day and a calm last day before the early drive home. Google (Hopsárium): 4.0 from 539 reviews.",
+    "he": "יום קל בלי רכב, בבניין אחד 500 מ' מהדירה: הופסריום הוא פארק משחקים מקורה גדול (מבנים רכים, מגלשה ארוכה, טרמפולינות, מתנפח) עם מגרש משחקים בחוץ; אקוואוורלד הוא פארק המים המקורה שלידו (בריכות עם אזור לילדים ומגלשות). תוכנית קרירה ובטוחה ליום חם ויום אחרון רגוע לפני הנסיעה המוקדמת הביתה. גוגל (הופסריום): 4.0 מתוך 539 ביקורות."
    },
-   "optional": true,
+   "optional": false,
    "google": {
     "name": "Hopsárium, Lipno",
     "rating": 4,
@@ -1960,6 +1894,10 @@
    },
    "sources": [
     [
+     "Aquaworld Lipno (lipno.info)",
+     "https://www.lipno.info/en/adventures/aquaworld-lipno.html"
+    ],
+    [
      "Hopsárium Lipno (lipno.info)",
      "https://www.lipno.info/en/adventures/hopsarium-lipno.html"
     ],
@@ -1976,8 +1914,8 @@
     "he": "המוזיאון הלאומי הטכני: מטוסים, רכבות ומכוניות (שעה וחצי)"
    },
    "hours": {
-    "en": "Tuesday–Sunday 9:00–18:00, closed Mondays (Google and Prague City Tourism): open Sat 28 Aug. Go at 16:15 and stay until about 17:45.",
-    "he": "שלישי–ראשון 9:00–18:00, סגור בימי שני (גוגל וסיור פראג): פתוח ביום ש' 28 באוגוסט. להגיע ב-16:15 ולהישאר עד כ-17:45."
+    "en": "Tuesday–Sunday 9:00–18:00, closed Mondays (Google and Prague City Tourism): open Tue 24 Aug (this is why the zoo and museum day is not on Mon 23). Go at 16:15 and stay until about 17:45.",
+    "he": "שלישי–ראשון 9:00–18:00, סגור בימי שני (גוגל וסיור פראג): פתוח ביום ג' 24 באוגוסט (ולכן יום גן החיות והמוזיאון לא נקבע ליום ב' 23). להגיע ב-16:15 ולהישאר עד כ-17:45."
    },
    "price_text": {
     "en": "≈ 640 CZK (≈ €26), ESTIMATE: an undated Prague City Tourism page lists family 640 CZK (adult 290, reduced 180); children under 6 free. Check ntm.cz for the 2027 price.",
@@ -1991,8 +1929,8 @@
     "he": "שעה וחצי (מונית כ-20 דקות מהדירה, כ-250 קרונות, הערכה)"
    },
    "kids": {
-    "en": "Air-conditioned halls under a glass roof with real aeroplanes and a helicopter hanging overhead, a steam locomotive, vintage cars and motorbikes, plus interactive exhibits and children's workshops (ask at the desk what runs on Saturday). Calm, flat and cool after the zoo morning; leave when the kids tire. Fallback: the Letná park playground next door.",
-    "he": "אולמות ממוזגים מתחת לגג זכוכית עם מטוסים אמיתיים והליקופטר תלוי מעל, קטר קיטור, מכוניות ואופנועים עתיקים, ובנוסף תצוגות אינטראקטיביות וסדנאות ילדים (לשאול בקופה מה פועל בשבת). רגוע, שטוח וקריר אחרי בוקר בגן החיות; לצאת כשהילדים עייפים. חלופה: מגרש המשחקים בפארק לטנה ליד."
+    "en": "Air-conditioned halls under a glass roof with real aeroplanes and a helicopter hanging overhead, a steam locomotive, vintage cars and motorbikes, plus interactive exhibits and children's workshops (ask at the desk what runs on a Tuesday). Calm, flat and cool after the zoo morning; leave when the kids tire. Fallback: the Letná park playground next door.",
+    "he": "אולמות ממוזגים מתחת לגג זכוכית עם מטוסים אמיתיים והליקופטר תלוי מעל, קטר קיטור, מכוניות ואופנועים עתיקים, ובנוסף תצוגות אינטראקטיביות וסדנאות ילדים (לשאול בקופה מה פועל ביום שלישי). רגוע, שטוח וקריר אחרי בוקר בגן החיות; לצאת כשהילדים עייפים. חלופה: מגרש המשחקים בפארק לטנה ליד."
    },
    "optional": false,
    "google": {
@@ -2039,8 +1977,8 @@
     "he": "פטרשין: נסיעה בפוניקולר ומבוך המראות (ומגרשי המשחקים בפסגה)"
    },
    "hours": {
-    "en": "Funicular (reopened 22 Sep 2026 after 2 years): daily 7:00–22:15, every ~10 min. Mirror maze: daily 9:00–19:00 in June–August (prague.eu; Google 9:00–18:00 — arrive by 17:00 either way). Sun 29 Aug: funicular at 10:00, maze 10:15.",
-    "he": "פוניקולר (נפתח מחדש ב-22.9.2026 אחרי שנתיים): מדי יום 7:00–22:15, כל כ-10 דקות. מבוך המראות: מדי יום 9:00–19:00 ביוני–אוגוסט (prague.eu; בגוגל 9:00–18:00 – בכל מקרה להגיע עד 17:00). יום א' 29 באוגוסט: פוניקולר ב-10:00, מבוך ב-10:15."
+    "en": "Funicular (reopened 22 Sep 2026 after 2 years): daily 7:00–22:15, every ~10 min. Mirror maze: daily 9:00–19:00 in June–August (prague.eu; Google 9:00–18:00 — arrive by 17:00 either way). Sun 22 Aug: funicular at 10:15, maze 10:30.",
+    "he": "פוניקולר (נפתח מחדש ב-22.9.2026 אחרי שנתיים): מדי יום 7:00–22:15, כל כ-10 דקות. מבוך המראות: מדי יום 9:00–19:00 ביוני–אוגוסט (prague.eu; בגוגל 9:00–18:00 – בכל מקרה להגיע עד 17:00). יום א' 22 באוגוסט: פוניקולר ב-10:15, מבוך ב-10:30."
    },
    "price_text": {
     "en": "≈ 700 CZK (≈ €29), ESTIMATE: funicular is free for children up to 15, adults 100 CZK one way (90 in the PID Lítačka app), or included in a 24-hour PID ticket: ≈ 200; mirror maze adult 150, junior 6–15 100 CZK, under 5 free (the 5-year-old may count as a junior): ≈ 500.",
@@ -2109,11 +2047,11 @@
     "he": "ש'"
    },
    "title": {
-    "en": "Evening flight, night at the airport",
-    "he": "טיסת ערב, לילה ליד שדה התעופה"
+    "en": "Evening flight, taxi to the Prague apartment",
+    "he": "טיסת ערב ומונית לדירה בפראג"
    },
    "trail": "green",
-   "overnight": "hotel_hiair",
+   "overnight": "hotel_nova",
    "plan": [
     {
      "en": "18:25 Smartwings QS 1285 from TLV, landing at PRG 21:35.",
@@ -2121,13 +2059,169 @@
      "flight": "out"
     },
     {
-     "en": "Walk 800 m (10–15 min) or take the hotel shuttle to Holiday Inn Prague Airport. Kids to bed.",
-     "he": "800 מ' הליכה (10–15 דקות) או שאטל המלון ל-Holiday Inn Prague Airport. הילדים למיטה."
+     "en": "After bags (about 22:15) a pre-booked taxi with 2 child seats (or your own 2 boosters) to The Nova Apart Hotel: about 30–35 min, ≈ €40 at night. Self check-in at about 22:45–23:00 (door code sent in advance), kids straight to bed.",
+     "he": "אחרי איסוף המזוודות (בסביבות 22:15) מונית שהוזמנה מראש עם 2 מושבי ילדים (או 2 הבוסטרים שלכם) ל-The Nova Apart Hotel: כ-30–35 דקות, כ-40 € בלילה. צ'ק-אין עצמי בסביבות 22:45–23:00 (קוד הדלת נשלח מראש), הילדים ישר למיטה."
     }
    ],
    "attractions": [],
-   "route": null,
-   "no_drive_key": "no_drive_air"
+   "route": {
+    "km": 18.2,
+    "minutes": 35,
+    "legs": [
+     {
+      "from": "Prague Airport (PRG) – arrival",
+      "to": "The Nova Apart Hotel, Prague 2",
+      "km": 18.2,
+      "min": 35
+     }
+    ],
+    "points": [
+     {
+      "name": "Prague Airport (PRG) – arrival",
+      "lat": 50.1008,
+      "lng": 14.26
+     },
+     {
+      "name": "The Nova Apart Hotel, Prague 2",
+      "lat": 50.071869,
+      "lng": 14.430999
+     }
+    ],
+    "geometry": {
+     "type": "LineString",
+     "coordinates": [
+      [
+       14.259444,
+       50.096693
+      ],
+      [
+       14.260932,
+       50.096249
+      ],
+      [
+       14.261001,
+       50.091795
+      ],
+      [
+       14.25486,
+       50.091838
+      ],
+      [
+       14.252513,
+       50.08937
+      ],
+      [
+       14.251873,
+       50.086225
+      ],
+      [
+       14.255132,
+       50.084872
+      ],
+      [
+       14.255535,
+       50.083114
+      ],
+      [
+       14.258716,
+       50.081402
+      ],
+      [
+       14.267336,
+       50.079221
+      ],
+      [
+       14.281415,
+       50.078979
+      ],
+      [
+       14.292428,
+       50.077938
+      ],
+      [
+       14.295938,
+       50.076762
+      ],
+      [
+       14.306165,
+       50.077017
+      ],
+      [
+       14.314463,
+       50.075693
+      ],
+      [
+       14.326695,
+       50.075441
+      ],
+      [
+       14.334772,
+       50.076621
+      ],
+      [
+       14.351603,
+       50.081025
+      ],
+      [
+       14.365599,
+       50.085733
+      ],
+      [
+       14.380377,
+       50.087643
+      ],
+      [
+       14.381966,
+       50.088538
+      ],
+      [
+       14.381149,
+       50.086281
+      ],
+      [
+       14.38263,
+       50.08365
+      ],
+      [
+       14.398715,
+       50.07262
+      ],
+      [
+       14.406241,
+       50.07526
+      ],
+      [
+       14.419009,
+       50.075888
+      ],
+      [
+       14.419751,
+       50.077664
+      ],
+      [
+       14.430416,
+       50.077095
+      ],
+      [
+       14.430757,
+       50.070728
+      ],
+      [
+       14.432059,
+       50.070735
+      ],
+      [
+       14.432255,
+       50.072069
+      ],
+      [
+       14.430982,
+       50.071942
+      ]
+     ]
+    },
+    "google_maps_url": "https://www.google.com/maps/dir/?api=1&origin=50.1008,14.26&destination=50.071869,14.430999&travelmode=driving"
+   }
   },
   {
    "day": 2,
@@ -2137,31 +2231,431 @@
     "he": "א'"
    },
    "title": {
-    "en": "Car pick-up, Hluboká castle kitchen and Zoo Ohrada, on to Lipno (Sun 22)",
-    "he": "איסוף רכב, מטבח טירת הלובוקה וגן החיות אוהרדה, והמשך לליפנו (א' 22)"
+    "en": "Petřín funicular and mirror maze, castle guard, pedal boats (Sun 22)",
+    "he": "פוניקולר פטרשין ומבוך מראות, משמר הטירה וסירות פדלים (א' 22)"
+   },
+   "trail": "yellow",
+   "overnight": "hotel_nova",
+   "plan": [
+    {
+     "en": "09:45 (a late start after the late arrival) taxi (about 15 min, ≈ 200 CZK) or tram 22 from Karlovo náměstí to Újezd (check the PID app for the stop). 10:15 the Petřín funicular up (4 min; free for the kids), then the mirror maze (5 min walk) and the lawns and playgrounds around it until about 11:20.",
+     "he": "09:45 (התחלה מאוחרת אחרי ההגעה המאוחרת) מונית (כ-15 דקות, כ-200 קרונות) או חשמלית 22 מ-Karlovo náměstí ל-Újezd (לבדוק את התחנה באפליקציית PID). 10:15 הפוניקולר לפטרשין (4 דקות; חינם לילדים), ואז מבוך המראות (5 דקות הליכה) והמדשאות ומגרשי המשחקים סביבו עד כ-11:20."
+    },
+    {
+     "en": "11:25 funicular down and tram 22 from Újezd to Pražský hrad (about 12 min): the big guard ceremony at 12:00 in the first courtyard (30 min only; Sunday: stand by 11:50). Charles Bridge and the Astronomical Clock are dropped (crowded). Lunch in a café on the way down and tram or taxi home.",
+     "he": "11:25 פוניקולר למטה וחשמלית 22 מ-Újezd ל-Pražský hrad (כ-12 דקות): טקס החלפת המשמר הגדול ב-12:00 בחצר הראשונה (30 דקות בלבד; יום ראשון: לעמוד שם עד 11:50). גשר קארל והשעון האסטרונומי הוסרו (צפופים). ארוחת צהריים בבית קפה בדרך למטה וחשמלית או מונית הביתה."
+    },
+    {
+     "en": "14:00–16:30 rest in the air-conditioned apartment (the midday heat).",
+     "he": "14:00–16:30 מנוחה בדירה הממוזגת (חום הצהריים)."
+    },
+    {
+     "en": "16:30 pedal boats at Slovanka island (Sunday: a queue is possible), then tram or metro back. Rain? Railway Kingdom instead.",
+     "he": "16:30 סירות פדלים באי סלובנקה (יום ראשון: ייתכן תור) ואז חשמלית או מטרו חזרה. יורד גשם? ממלכת הרכבות במקום."
+    }
+   ],
+   "attractions": [
+    "petrin",
+    "prague_castle",
+    "slovanka",
+    "railway"
+   ],
+   "no_drive_key": "no_drive_city"
+  },
+  {
+   "day": 3,
+   "date": "2027-08-23",
+   "weekday": {
+    "en": "Mon",
+    "he": "ב'"
+   },
+   "title": {
+    "en": "Water park + dinosaurs (Mon 23)",
+    "he": "פארק מים + דינוזאורים (ב' 23)"
+   },
+   "trail": "yellow",
+   "overnight": "hotel_nova",
+   "plan": [
+    {
+     "en": "Taxi to Aquapalace (about 16 min, ≈ €20); 3-hour family ticket about 10:00–13:00. A Monday is much quieter than the weekend; buy the ticket online. (Public transport: metro C from I.P. Pavlova to Opatov + free Aquabus, about 40 min.)",
+     "he": "מונית לאקווה-פאלאס (כ-16 דק', כ-20 €); כרטיס משפחתי ל-3 שעות בערך 10:00–13:00. יום שני שקט בהרבה מסוף השבוע; לקנות את הכרטיס באינטרנט. (בתחבורה ציבורית: מטרו C מ-I.P. Pavlova לאופאטוב + אקווה-בוס חינם, כ-40 דק'.)"
+    },
+    {
+     "en": "Taxi to the Harfa mall for lunch and DinoPark on the roof (about 1 h), then a 13-min taxi home and a rest in the air-conditioned apartment. Evening: the Folimanka park playground (8 min walk), dinner nearby.",
+     "he": "מונית לקניון הרפה לארוחת צהריים ודינו-פארק על הגג (כשעה), ואז 13 דקות במונית הביתה ומנוחה בדירה הממוזגת. בערב: מגרש המשחקים בפארק פולימנקה (8 דקות הליכה), ארוחת ערב בסביבה."
+    }
+   ],
+   "attractions": [
+    "aquapalace",
+    "dinopark"
+   ],
+   "route": {
+    "km": 40.8,
+    "minutes": 53,
+    "legs": [
+     {
+      "from": "The Nova Apart Hotel, Prague 2",
+      "to": "Aquapalace Praha",
+      "km": 14.8,
+      "min": 16
+     },
+     {
+      "from": "Aquapalace Praha",
+      "to": "DinoPark Harfa",
+      "km": 18.1,
+      "min": 24
+     },
+     {
+      "from": "DinoPark Harfa",
+      "to": "The Nova Apart Hotel, Prague 2",
+      "km": 7.9,
+      "min": 13
+     }
+    ],
+    "points": [
+     {
+      "name": "The Nova Apart Hotel, Prague 2",
+      "lat": 50.071869,
+      "lng": 14.430999
+     },
+     {
+      "name": "Aquapalace Praha",
+      "lat": 50.0075,
+      "lng": 14.5715
+     },
+     {
+      "name": "DinoPark Harfa",
+      "lat": 50.1047,
+      "lng": 14.491
+     },
+     {
+      "name": "The Nova Apart Hotel, Prague 2",
+      "lat": 50.071869,
+      "lng": 14.430999
+     }
+    ],
+    "geometry": {
+     "coordinates": [
+      [
+       14.430982,
+       50.071942
+      ],
+      [
+       14.432255,
+       50.072069
+      ],
+      [
+       14.432059,
+       50.070735
+      ],
+      [
+       14.429438,
+       50.070739
+      ],
+      [
+       14.430696,
+       50.061811
+      ],
+      [
+       14.440521,
+       50.053316
+      ],
+      [
+       14.468694,
+       50.040612
+      ],
+      [
+       14.473975,
+       50.039702
+      ],
+      [
+       14.482662,
+       50.040188
+      ],
+      [
+       14.487577,
+       50.038936
+      ],
+      [
+       14.490762,
+       50.036472
+      ],
+      [
+       14.494582,
+       50.029466
+      ],
+      [
+       14.499352,
+       50.026135
+      ],
+      [
+       14.537836,
+       50.011034
+      ],
+      [
+       14.561864,
+       50.006087
+      ],
+      [
+       14.566716,
+       50.004377
+      ],
+      [
+       14.565987,
+       50.003741
+      ],
+      [
+       14.564227,
+       50.004369
+      ],
+      [
+       14.56465,
+       50.005066
+      ],
+      [
+       14.569816,
+       50.008274
+      ],
+      [
+       14.571555,
+       50.008727
+      ],
+      [
+       14.571439,
+       50.007907
+      ],
+      [
+       14.570132,
+       50.007712
+      ],
+      [
+       14.57035,
+       50.006463
+      ],
+      [
+       14.566638,
+       50.006956
+      ],
+      [
+       14.562849,
+       50.006189
+      ],
+      [
+       14.54159,
+       50.010069
+      ],
+      [
+       14.499118,
+       50.026415
+      ],
+      [
+       14.494347,
+       50.030021
+      ],
+      [
+       14.48851,
+       50.039295
+      ],
+      [
+       14.488765,
+       50.044863
+      ],
+      [
+       14.472706,
+       50.054258
+      ],
+      [
+       14.469582,
+       50.061454
+      ],
+      [
+       14.468964,
+       50.069603
+      ],
+      [
+       14.470934,
+       50.072093
+      ],
+      [
+       14.470248,
+       50.073485
+      ],
+      [
+       14.467881,
+       50.074209
+      ],
+      [
+       14.468695,
+       50.075786
+      ],
+      [
+       14.473218,
+       50.078221
+      ],
+      [
+       14.468009,
+       50.090556
+      ],
+      [
+       14.47584,
+       50.095477
+      ],
+      [
+       14.474979,
+       50.099239
+      ],
+      [
+       14.469725,
+       50.09944
+      ],
+      [
+       14.490303,
+       50.107292
+      ],
+      [
+       14.491863,
+       50.105399
+      ],
+      [
+       14.49079,
+       50.104946
+      ],
+      [
+       14.487494,
+       50.103691
+      ],
+      [
+       14.482309,
+       50.10461
+      ],
+      [
+       14.46913,
+       50.099415
+      ],
+      [
+       14.474926,
+       50.099271
+      ],
+      [
+       14.475686,
+       50.09553
+      ],
+      [
+       14.468575,
+       50.091889
+      ],
+      [
+       14.46778,
+       50.090302
+      ],
+      [
+       14.455157,
+       50.087337
+      ],
+      [
+       14.448815,
+       50.086731
+      ],
+      [
+       14.441859,
+       50.087373
+      ],
+      [
+       14.43827,
+       50.086565
+      ],
+      [
+       14.440721,
+       50.0849
+      ],
+      [
+       14.434836,
+       50.075986
+      ],
+      [
+       14.436086,
+       50.072845
+      ],
+      [
+       14.430982,
+       50.071942
+      ]
+     ],
+     "type": "LineString"
+    },
+    "google_maps_url": "https://www.google.com/maps/dir/?api=1&origin=50.071869,14.430999&destination=50.071869,14.430999&travelmode=driving&waypoints=50.0075%2C14.5715%7C50.1047%2C14.491"
+   }
+  },
+  {
+   "day": 4,
+   "date": "2027-08-24",
+   "weekday": {
+    "en": "Tue",
+    "he": "ג'"
+   },
+   "title": {
+    "en": "Prague Zoo with the chairlift, then the Technical Museum (Tue 24)",
+    "he": "גן החיות של פראג עם הרכבל, ואחר כך המוזיאון הטכני (ג' 24)"
+   },
+   "trail": "yellow",
+   "overnight": "hotel_nova",
+   "plan": [
+    {
+     "en": "Metro C from I.P. Pavlova to Nádraží Holešovice (direct), then bus 112 to the zoo (about 40 min); be at the gate for the 9:00 opening (a Tuesday is quieter than the weekend, and the morning is cooler). 9:00–13:00: the shaded lower part, the children's zoo, the chairlift up to the hilltop; buy tickets online.",
+     "he": "מטרו C מ-I.P. Pavlova ל-Nádraží Holešovice (ישיר) ואוטובוס 112 לגן החיות (כ-40 דק'); להיות בשער בפתיחה ב-9:00 (יום שלישי שקט יותר מסוף השבוע, והבוקר קריר יותר). 9:00–13:00: החלק התחתון המוצל, פינת הליטוף, הרכבל לפסגה; לקנות כרטיסים באינטרנט."
+    },
+    {
+     "en": "13:30 lunch and 14:00–16:00 rest in the air-conditioned apartment (the midday heat).",
+     "he": "13:30 ארוחת צהריים ו-14:00–16:00 מנוחה בדירה הממוזגת (חום הצהריים)."
+    },
+    {
+     "en": "16:00 taxi (about 20 min) to the National Technical Museum on Letná (Tue–Sun 9:00–18:00, closed on Mondays): aeroplanes, a locomotive and cars in cool halls, about 1.5 h; early dinner and back.",
+     "he": "16:00 מונית (כ-20 דקות) למוזיאון הלאומי הטכני בלטנה (שלישי–ראשון 9:00–18:00, סגור בימי שני): מטוסים, קטר ומכוניות באולמות קרירים, כשעה וחצי; ארוחת ערב מוקדמת וחזרה."
+    },
+    {
+     "en": "Pack in the evening: tomorrow at about 09:15 the taxi takes you to the airport for the rental car.",
+     "he": "לארוז בערב: מחר בסביבות 09:15 המונית לוקחת אתכם לשדה לאיסוף הרכב השכור."
+    }
+   ],
+   "attractions": [
+    "prague_zoo",
+    "ntm"
+   ],
+   "no_drive_key": "no_drive_city"
+  },
+  {
+   "day": 5,
+   "date": "2027-08-25",
+   "weekday": {
+    "en": "Wed",
+    "he": "ד'"
+   },
+   "title": {
+    "en": "Taxi to the airport, car pick-up, Hluboká castle kitchen and Zoo Ohrada, on to Lipno (Wed 25)",
+    "he": "מונית לשדה, איסוף רכב, מטבח טירת הלובוקה וגן החיות אוהרדה, והמשך לליפנו (ד' 25)"
    },
    "trail": "green",
    "overnight": "hotel_jedeme",
    "plan": [
     {
-     "en": "Slow morning and breakfast, then walk back to the terminal and pick up the car at 11:00 (Sunday: confirm the desk hours in advance).",
-     "he": "בוקר רגוע וארוחת בוקר, ואז הליכה חזרה לטרמינל ואיסוף הרכב ב-11:00 (יום ראשון: לאשר מראש את שעות הדלפק)."
+     "en": "Breakfast and self check-out; 09:15 a pre-booked taxi with 2 child seats to the airport (about 32 min, ≈ €30). 10:00 pick up the car at the car rental centre (Alamo desk 07:00–22:00); fit the 2 boosters.",
+     "he": "ארוחת בוקר וצ'ק-אאוט עצמי; 09:15 מונית שהוזמנה מראש עם 2 מושבי ילדים לשדה התעופה (כ-32 דקות, כ-30 €). 10:00 איסוף הרכב במרכז השכרת הרכב (דלפק Alamo 07:00–22:00); להתקין את 2 הבוסטרים."
     },
     {
-     "en": "Drive 2h04 to Hluboká (snack stop on the D3 if the kids are restless), lunch in the town by about 13:15.",
-     "he": "נסיעה של 2:04 שעות להלובוקה (עצירת חטיף בכביש D3 אם הילדים חסרי מנוחה), ארוחת צהריים בעיירה עד כ-13:15."
+     "en": "10:30 drive 2h04 to Hluboká (snack stop on the D3 if the kids are restless), lunch in the town by about 12:45.",
+     "he": "10:30 נסיעה של 2:04 שעות להלובוקה (עצירת חטיף בכביש D3 אם הילדים חסרי מנוחה), ארוחת צהריים בעיירה עד כ-12:45."
     },
     {
-     "en": "About 14:00 the castle kitchen tour (35 min, indoors in the hottest hour; book a timed ticket online) and a short flat walk round the white castle in the park.",
-     "he": "בסביבות 14:00 סיור מטבח הטירה (35 דקות, בפנים בשעה החמה ביותר; להזמין כרטיס לפי שעה באינטרנט) והליכה קצרה ושטוחה סביב הטירה הלבנה בפארק."
+     "en": "About 13:30 the castle kitchen tour (35 min, indoors in the hottest hour; book a timed ticket online) and a short flat walk round the white castle in the park.",
+     "he": "בסביבות 13:30 סיור מטבח הטירה (35 דקות, בפנים בשעה החמה ביותר; להזמין כרטיס לפי שעה באינטרנט) והליכה קצרה ושטוחה סביב הטירה הלבנה בפארק."
     },
     {
-     "en": "15:00–17:15 Zoo Hluboká (Ohrada, 8 min drive): bears, lynx, otters and the playground in the shade.",
-     "he": "15:00–17:15 גן החיות הלובוקה (אוהרדה, 8 דקות נסיעה): דובים, שונרים, לוטרות ומגרש משחקים בצל."
+     "en": "14:30–16:30 Zoo Hluboká (Ohrada, 8 min drive): bears, lynx, otters and the playground in the shade.",
+     "he": "14:30–16:30 גן החיות הלובוקה (אוהרדה, 8 דקות נסיעה): דובים, שונרים, לוטרות ומגרש משחקים בצל."
     },
     {
-     "en": "17:30 drive 1h08 to Lipno, self check-in and a first walk to the lake (the beach is at the door). Total driving 3h20 in two legs.",
-     "he": "17:30 נסיעה של 1:08 שעות לליפנו, צ'ק-אין עצמי והליכה ראשונה לאגם (החוף ממש ליד הדלת). סך הכול 3:20 שעות נסיעה בשני קטעים."
+     "en": "16:40 drive 1h08 to Lipno, self check-in at about 17:50 (the listed check-in ends at 18:00, so send your ETA) and a first walk to the lake (the beach is at the door). Total driving 3h20 in two legs, plus the 32-min taxi in the morning.",
+     "he": "16:40 נסיעה של 1:08 שעות לליפנו, צ'ק-אין עצמי בסביבות 17:50 (הצ'ק-אין הרשום מסתיים ב-18:00, אז לשלוח את שעת ההגעה) והליכה ראשונה לאגם (החוף ממש ליד הדלת). סך הכול 3:20 שעות נהיגה בשני קטעים, ועוד 32 דקות מונית בבוקר."
     }
    ],
    "attractions": [
@@ -2169,9 +2663,15 @@
     "zoo_ohrada"
    ],
    "route": {
-    "km": 240.8,
-    "minutes": 201,
+    "km": 258.6,
+    "minutes": 232,
     "legs": [
+     {
+      "from": "The Nova Apart Hotel, Prague 2",
+      "to": "Prague Airport (PRG) – car pick-up",
+      "km": 17.8,
+      "min": 32
+     },
      {
       "from": "Prague Airport (PRG) – car pick-up",
       "to": "Hluboká Castle (kitchen tour)",
@@ -2192,6 +2692,11 @@
      }
     ],
     "points": [
+     {
+      "name": "The Nova Apart Hotel, Prague 2",
+      "lat": 50.071869,
+      "lng": 14.430999
+     },
      {
       "name": "Prague Airport (PRG) – car pick-up",
       "lat": 50.1008,
@@ -2214,7 +2719,132 @@
      }
     ],
     "geometry": {
+     "type": "LineString",
      "coordinates": [
+      [
+       14.430982,
+       50.071942
+      ],
+      [
+       14.432255,
+       50.072069
+      ],
+      [
+       14.432059,
+       50.070735
+      ],
+      [
+       14.430757,
+       50.070728
+      ],
+      [
+       14.430416,
+       50.077095
+      ],
+      [
+       14.419751,
+       50.077664
+      ],
+      [
+       14.419009,
+       50.075888
+      ],
+      [
+       14.406241,
+       50.07526
+      ],
+      [
+       14.398715,
+       50.07262
+      ],
+      [
+       14.38263,
+       50.08365
+      ],
+      [
+       14.381149,
+       50.086281
+      ],
+      [
+       14.381966,
+       50.088538
+      ],
+      [
+       14.380377,
+       50.087643
+      ],
+      [
+       14.365599,
+       50.085733
+      ],
+      [
+       14.351603,
+       50.081025
+      ],
+      [
+       14.334772,
+       50.076621
+      ],
+      [
+       14.326695,
+       50.075441
+      ],
+      [
+       14.314463,
+       50.075693
+      ],
+      [
+       14.306165,
+       50.077017
+      ],
+      [
+       14.295938,
+       50.076762
+      ],
+      [
+       14.292428,
+       50.077938
+      ],
+      [
+       14.281415,
+       50.078979
+      ],
+      [
+       14.267336,
+       50.079221
+      ],
+      [
+       14.258716,
+       50.081402
+      ],
+      [
+       14.255535,
+       50.083114
+      ],
+      [
+       14.255132,
+       50.084872
+      ],
+      [
+       14.251873,
+       50.086225
+      ],
+      [
+       14.252513,
+       50.08937
+      ],
+      [
+       14.25486,
+       50.091838
+      ],
+      [
+       14.261001,
+       50.091795
+      ],
+      [
+       14.260932,
+       50.096249
+      ],
       [
        14.259444,
        50.096693
@@ -2351,29 +2981,28 @@
        14.224864,
        48.638212
       ]
-     ],
-     "type": "LineString"
+     ]
     },
-    "google_maps_url": "https://www.google.com/maps/dir/?api=1&origin=50.1008,14.26&destination=48.638175,14.224625&travelmode=driving&waypoints=49.0511%2C14.4416%7C49.0423%2C14.4224"
+    "google_maps_url": "https://www.google.com/maps/dir/?api=1&origin=50.071869,14.430999&destination=48.638175,14.224625&travelmode=driving&waypoints=50.1008%2C14.26%7C49.0511%2C14.4416%7C49.0423%2C14.4224"
    }
   },
   {
-   "day": 3,
-   "date": "2027-08-23",
+   "day": 6,
+   "date": "2027-08-26",
    "weekday": {
-    "en": "Mon",
-    "he": "ב'"
+    "en": "Thu",
+    "he": "ה'"
    },
    "title": {
-    "en": "Treetop walk, forest playground and summer bobsled (Mon 23)",
-    "he": "שביל צמרות, מגרש משחקים ביער ומזחלת קיץ (ב' 23)"
+    "en": "Treetop walk, forest playground and summer bobsled (Thu 26)",
+    "he": "שביל צמרות, מגרש משחקים ביער ומזחלת קיץ (ה' 26)"
    },
    "trail": "blue",
    "overnight": "hotel_jedeme",
    "plan": [
     {
-     "en": "10:00 Treetop Walkway (gentle ramp, a 40 m tower over the lake, the tube slide down), then Kingdom of the Forest next door (rope bridges, climbing, the new marble run). Monday is calm, so little queuing; both are in the shade of the forest.",
-     "he": "10:00 שביל הצמרות (רמפה מתונה, מגדל של 40 מ' מעל האגם, מגלשת הצינור למטה), ואז ממלכת היער ליד (גשרי חבלים, טיפוס, מסלול הגולות החדש). יום שני רגוע, כמעט בלי תורים; שניהם בצל היער."
+     "en": "10:00 Treetop Walkway (gentle ramp, a 40 m tower over the lake, the tube slide down), then Kingdom of the Forest next door (rope bridges, climbing, the new marble run). A Thursday is calmer than the weekend, so little queuing; both are in the shade of the forest.",
+     "he": "10:00 שביל הצמרות (רמפה מתונה, מגדל של 40 מ' מעל האגם, מגלשת הצינור למטה), ואז ממלכת היער ליד (גשרי חבלים, טיפוס, מסלול הגולות החדש). יום חמישי רגוע יותר מסוף השבוע, כמעט בלי תורים; שניהם בצל היער."
     },
     {
      "en": "13:00 lunch, then 13:30–15:30 rest in the air-conditioned apartment (the midday heat).",
@@ -2708,22 +3337,22 @@
    }
   },
   {
-   "day": 4,
-   "date": "2027-08-24",
+   "day": 7,
+   "date": "2027-08-27",
    "weekday": {
-    "en": "Tue",
-    "he": "ג'"
+    "en": "Fri",
+    "he": "ו'"
    },
    "title": {
-    "en": "Český Krumlov: family raft and the castle bears (Tue 24)",
-    "he": "צ'סקי קרומלוב: רפטינג משפחתי והדובים בטירה (ג' 24)"
+    "en": "Český Krumlov: family raft and the castle bears (Fri 27)",
+    "he": "צ'סקי קרומלוב: רפטינג משפחתי והדובים בטירה (ו' 27)"
    },
    "trail": "blue",
    "overnight": "hotel_jedeme",
    "plan": [
     {
-     "en": "35-min drive. 09:30 a short family raft through the old town (reserve ahead for Tue 24 Aug; life jackets included; ask Maleček about the minimum age for the 5-year-old).",
-     "he": "נסיעה של 35 דקות. 09:30 רפטינג משפחתי קצר דרך העיר העתיקה (להזמין מראש ליום ג' 24 באוגוסט; אפודי הצלה כלולים; לשאול את מאלצ'ק על גיל מינימום לבן ה-5)."
+     "en": "35-min drive. 09:30 a short family raft through the old town (reserve ahead for Fri 27 Aug; life jackets included; ask Maleček about the minimum age for the 5-year-old).",
+     "he": "נסיעה של 35 דקות. 09:30 רפטינג משפחתי קצר דרך העיר העתיקה (להזמין מראש ליום ו' 27 באוגוסט; אפודי הצלה כלולים; לשאול את מאלצ'ק על גיל מינימום לבן ה-5)."
     },
     {
      "en": "11:00 the bear moat and castle courtyards (open daily, flat, shady arcades), ice cream and an early lunch by the river.",
@@ -3033,15 +3662,15 @@
    }
   },
   {
-   "day": 5,
-   "date": "2027-08-25",
+   "day": 8,
+   "date": "2027-08-28",
    "weekday": {
-    "en": "Wed",
-    "he": "ד'"
+    "en": "Sat",
+    "he": "ש'"
    },
    "title": {
-    "en": "Lake day: Frymburk ferry, beach and playground (Wed 25)",
-    "he": "יום אגם: מעבורת פרימבורק, חוף ומגרש משחקים (ד' 25)"
+    "en": "Lake day: Frymburk ferry, beach and playground (Sat 28)",
+    "he": "יום אגם: מעבורת פרימבורק, חוף ומגרש משחקים (ש' 28)"
    },
    "trail": "blue",
    "overnight": "hotel_jedeme",
@@ -3051,18 +3680,17 @@
      "he": "20 דקות לפרימבורק. 10:00 המעבורת לצד השני של האגם וחזרה (כל שעה עגולה), ואז החוף החולי ומגרש המשחקים ליד המזח."
     },
     {
-     "en": "12:30 lunch, then 13:30–15:30 rest in the air-conditioned apartment. Optional instead (call first, the Google listing shows it closed Mon–Thu): Hopsárium Lipno, the indoor play park 5 min away.",
-     "he": "12:30 ארוחת צהריים, ואז 13:30–15:30 מנוחה בדירה הממוזגת. אופציונלי במקום זה (להתקשר קודם, ברישום בגוגל מופיע סגור ב'–ה'): הופסריום ליפנו, פארק המשחקים המקורה 5 דקות משם."
+     "en": "12:30 lunch, then 13:30–15:30 rest in the air-conditioned apartment.",
+     "he": "12:30 ארוחת צהריים, ואז 13:30–15:30 מנוחה בדירה הממוזגת."
     },
     {
-     "en": "15:30 swimming and sandcastles at the beach by the apartment. Pack tonight: tomorrow is the drive to Prague (Kleť chairlift dropped: 110 min of extra driving).",
-     "he": "15:30 שחייה וטירות חול בחוף ליד הדירה. לארוז הערב: מחר נוסעים לפראג (רכבל קלט הוסר: 110 דקות נסיעה נוספות)."
+     "en": "15:30 swimming and sandcastles at the beach by the apartment (Saturday: the beach is busier). Kleť chairlift dropped: 110 min of extra driving.",
+     "he": "15:30 שחייה וטירות חול בחוף ליד הדירה (שבת: החוף עמוס יותר). רכבל קלט הוסר: 110 דקות נסיעה נוספות."
     }
    ],
    "attractions": [
     "frymburk_ferry",
-    "lipno_beach",
-    "hopsarium"
+    "lipno_beach"
    ],
    "route": {
     "km": 19.7,
@@ -3355,48 +3983,76 @@
    }
   },
   {
-   "day": 6,
-   "date": "2027-08-26",
+   "day": 9,
+   "date": "2027-08-29",
    "weekday": {
-    "en": "Thu",
-    "he": "ה'"
+    "en": "Sun",
+    "he": "א'"
    },
    "title": {
-    "en": "Back to Prague, return the car",
-    "he": "חזרה לפראג והחזרת הרכב"
+    "en": "Easy day: Hopsárium play park and Aquaworld pools, all on foot (Sun 29)",
+    "he": "יום קל: פארק המשחקים הופסריום ובריכות אקוואוורלד, הכול ברגל (א' 29)"
    },
-   "trail": "green",
-   "overnight": "hotel_nova",
+   "trail": "blue",
+   "overnight": "hotel_jedeme",
    "plan": [
     {
-     "en": "Leave Lipno about 07:45 and drive 2h54 to PRG (rest stop on the motorway). Return the car by 11:00 (4 rental days exactly).",
-     "he": "יציאה מליפנו בערך ב-07:45 ונסיעה של שעתיים ו-54 דקות לשדה התעופה (עצירת מנוחה בכביש המהיר). החזרת הרכב עד 11:00 (בדיוק 4 ימי השכרה)."
+     "en": "Slow breakfast. 10:00–12:00 Hopsárium (500 m walk): soft-play frames, the long slide, trampolines and the outdoor playground. If it is closed, the playground and the beach in front of the apartment instead.",
+     "he": "ארוחת בוקר בנחת. 10:00–12:00 הופסריום (500 מ' הליכה): מבנים רכים, המגלשה הארוכה, טרמפולינות ומגרש המשחקים בחוץ. אם סגור – מגרש המשחקים והחוף מול הדירה במקום."
     },
     {
-     "en": "Taxi with 2 child seats to the apartment (about 34 min, ≈ €40). Lunch, then 13:30–16:30 rest in the air-conditioned apartment; 17:30 the Folimanka park playground (8 min walk), dinner nearby.",
-     "he": "מונית עם 2 מושבי ילדים לדירה (כ-34 דק', כ-40 €). ארוחת צהריים, ואז 13:30–16:30 מנוחה בדירה הממוזגת; 17:30 מגרש המשחקים בפארק פולימנקה (8 דקות הליכה), ארוחת ערב בסביבה."
+     "en": "12:15 lunch, then 13:00–15:00 rest in the air-conditioned apartment and pack the big suitcases.",
+     "he": "12:15 ארוחת צהריים, ואז 13:00–15:00 מנוחה בדירה הממוזגת ואריזת המזוודות הגדולות."
     },
     {
-     "en": "No kid stop fits on the way: the drive is already 2h54 and the car must be back by 11:00 (a stop would cost an extra rental day). The kid time is in the evening instead.",
-     "he": "אין עצירת ילדים שמתאימה בדרך: הנסיעה כבר 2:54 שעות והרכב חייב לחזור עד 11:00 (עצירה תעלה יום השכרה נוסף). זמן הילדים הוא בערב."
+     "en": "15:00–17:00 Aquaworld Lipno pools (same building), then a last hour at the beach. Early dinner, everything packed and in the car tonight, breakfast boxes ready: tomorrow you leave at about 06:30.",
+     "he": "15:00–17:00 הבריכות של אקוואוורלד ליפנו (באותו בניין), ואז שעה אחרונה בחוף. ארוחת ערב מוקדמת, הכול ארוז וברכב כבר הערב, קופסאות ארוחת בוקר מוכנות: מחר יוצאים בסביבות 06:30."
+    }
+   ],
+   "attractions": [
+    "hopsarium",
+    "lipno_beach"
+   ],
+   "no_drive_key": "no_drive_walk"
+  },
+  {
+   "day": 10,
+   "date": "2027-08-30",
+   "weekday": {
+    "en": "Mon",
+    "he": "ב'"
+   },
+   "title": {
+    "en": "Early drive to Prague Airport, car return and fly home (Mon 30)",
+    "he": "נסיעה מוקדמת לשדה התעופה של פראג, החזרת הרכב וטיסה הביתה (ב' 30)"
+   },
+   "trail": "green",
+   "overnight": null,
+   "plan": [
+    {
+     "en": "Smartwings QS 1284 departs 12:45 and lands in TLV at 17:35.",
+     "he": "סמארטווינגס QS 1284 ממריאה ב-12:45 ונוחתת בנתב\"ג ב-17:35.",
+     "flight": "back"
+    },
+    {
+     "en": "06:30 leave Lipno (key drop agreed with the host; kids in pyjamas with breakfast boxes in the car). Drive 2h54 to PRG plus one 15-min rest stop on the D3/D1, so arrive at about 09:40; Monday-morning traffic round Prague can add 15–30 min.",
+     "he": "06:30 יציאה מליפנו (השארת מפתח בתיאום עם המארח; הילדים בפיג'מות עם קופסאות ארוחת בוקר ברכב). נסיעה של 2:54 שעות לשדה ועוד עצירת מנוחה אחת של 15 דקות בכביש D3/D1, כלומר הגעה בסביבות 09:40; תנועת בוקר של יום שני סביב פראג יכולה להוסיף 15–30 דקות."
+    },
+    {
+     "en": "Fill the tank near the airport (full-to-full), return the car at the car rental centre by 10:00 (5 rental days exactly; 20–30 min with the check), walk to the terminal and check in by about 10:45 – two hours before the 12:45 departure. Lunch at the terminal.",
+     "he": "מילוי מיכל ליד השדה (מלא-מלא), החזרת הרכב במרכז השכרת הרכב עד 10:00 (בדיוק 5 ימי השכרה; 20–30 דקות עם הבדיקה), הליכה לטרמינל וצ'ק-אין עד כ-10:45 – שעתיים לפני ההמראה ב-12:45. ארוחת צהריים בטרמינל."
     }
    ],
    "attractions": [],
    "route": {
-    "km": 249.4,
-    "minutes": 209,
+    "km": 231.2,
+    "minutes": 174,
     "legs": [
      {
       "from": "Jedeme Lipno apartment",
       "to": "Prague Airport (PRG) – car return",
       "km": 231.2,
       "min": 174
-     },
-     {
-      "from": "Prague Airport (PRG) – car return",
-      "to": "The Nova Apart Hotel, Prague 2",
-      "km": 18.2,
-      "min": 35
      }
     ],
     "points": [
@@ -3409,14 +4065,10 @@
       "name": "Prague Airport (PRG) – car return",
       "lat": 50.1008,
       "lng": 14.26
-     },
-     {
-      "name": "The Nova Apart Hotel, Prague 2",
-      "lat": 50.071869,
-      "lng": 14.430999
      }
     ],
     "geometry": {
+     "type": "LineString",
      "coordinates": [
       [
        14.224864,
@@ -3525,607 +4177,16 @@
       [
        14.259444,
        50.096693
-      ],
-      [
-       14.267336,
-       50.079221
-      ],
-      [
-       14.430982,
-       50.071942
       ]
-     ],
-     "type": "LineString"
+     ]
     },
-    "google_maps_url": "https://www.google.com/maps/dir/?api=1&origin=48.638175,14.224625&destination=50.071869,14.430999&travelmode=driving&waypoints=50.1008%2C14.26"
-   }
-  },
-  {
-   "day": 7,
-   "date": "2027-08-27",
-   "weekday": {
-    "en": "Fri",
-    "he": "ו'"
-   },
-   "title": {
-    "en": "Water park + dinosaurs (Fri 27)",
-    "he": "פארק מים + דינוזאורים (ו' 27)"
-   },
-   "trail": "yellow",
-   "overnight": "hotel_nova",
-   "plan": [
-    {
-     "en": "Taxi to Aquapalace (about 16 min, ≈ €20); 3-hour family ticket about 10:00–13:00. Friday is much quieter than the weekend; buy the ticket online. (Public transport: metro C from I.P. Pavlova to Opatov + free Aquabus, about 40 min.)",
-     "he": "מונית לאקווה-פאלאס (כ-16 דק', כ-20 €); כרטיס משפחתי ל-3 שעות בערך 10:00–13:00. יום שישי שקט בהרבה מסוף השבוע; לקנות את הכרטיס באינטרנט. (בתחבורה ציבורית: מטרו C מ-I.P. Pavlova לאופאטוב + אקווה-בוס חינם, כ-40 דק'.)"
-    },
-    {
-     "en": "Taxi to the Harfa mall for lunch and DinoPark on the roof (about 1 h), then a 13-min taxi home.",
-     "he": "מונית לקניון הרפה לארוחת צהריים ודינו-פארק על הגג (כשעה), ואז 13 דקות במונית הביתה."
-    }
-   ],
-   "attractions": [
-    "aquapalace",
-    "dinopark"
-   ],
-   "route": {
-    "km": 40.8,
-    "minutes": 53,
-    "legs": [
-     {
-      "from": "The Nova Apart Hotel, Prague 2",
-      "to": "Aquapalace Praha",
-      "km": 14.8,
-      "min": 16
-     },
-     {
-      "from": "Aquapalace Praha",
-      "to": "DinoPark Harfa",
-      "km": 18.1,
-      "min": 24
-     },
-     {
-      "from": "DinoPark Harfa",
-      "to": "The Nova Apart Hotel, Prague 2",
-      "km": 7.9,
-      "min": 13
-     }
-    ],
-    "points": [
-     {
-      "name": "The Nova Apart Hotel, Prague 2",
-      "lat": 50.071869,
-      "lng": 14.430999
-     },
-     {
-      "name": "Aquapalace Praha",
-      "lat": 50.0075,
-      "lng": 14.5715
-     },
-     {
-      "name": "DinoPark Harfa",
-      "lat": 50.1047,
-      "lng": 14.491
-     },
-     {
-      "name": "The Nova Apart Hotel, Prague 2",
-      "lat": 50.071869,
-      "lng": 14.430999
-     }
-    ],
-    "geometry": {
-     "coordinates": [
-      [
-       14.430982,
-       50.071942
-      ],
-      [
-       14.432255,
-       50.072069
-      ],
-      [
-       14.432059,
-       50.070735
-      ],
-      [
-       14.429438,
-       50.070739
-      ],
-      [
-       14.430696,
-       50.061811
-      ],
-      [
-       14.440521,
-       50.053316
-      ],
-      [
-       14.468694,
-       50.040612
-      ],
-      [
-       14.473975,
-       50.039702
-      ],
-      [
-       14.482662,
-       50.040188
-      ],
-      [
-       14.487577,
-       50.038936
-      ],
-      [
-       14.490762,
-       50.036472
-      ],
-      [
-       14.494582,
-       50.029466
-      ],
-      [
-       14.499352,
-       50.026135
-      ],
-      [
-       14.537836,
-       50.011034
-      ],
-      [
-       14.561864,
-       50.006087
-      ],
-      [
-       14.566716,
-       50.004377
-      ],
-      [
-       14.565987,
-       50.003741
-      ],
-      [
-       14.564227,
-       50.004369
-      ],
-      [
-       14.56465,
-       50.005066
-      ],
-      [
-       14.569816,
-       50.008274
-      ],
-      [
-       14.571555,
-       50.008727
-      ],
-      [
-       14.571439,
-       50.007907
-      ],
-      [
-       14.570132,
-       50.007712
-      ],
-      [
-       14.57035,
-       50.006463
-      ],
-      [
-       14.566638,
-       50.006956
-      ],
-      [
-       14.562849,
-       50.006189
-      ],
-      [
-       14.54159,
-       50.010069
-      ],
-      [
-       14.499118,
-       50.026415
-      ],
-      [
-       14.494347,
-       50.030021
-      ],
-      [
-       14.48851,
-       50.039295
-      ],
-      [
-       14.488765,
-       50.044863
-      ],
-      [
-       14.472706,
-       50.054258
-      ],
-      [
-       14.469582,
-       50.061454
-      ],
-      [
-       14.468964,
-       50.069603
-      ],
-      [
-       14.470934,
-       50.072093
-      ],
-      [
-       14.470248,
-       50.073485
-      ],
-      [
-       14.467881,
-       50.074209
-      ],
-      [
-       14.468695,
-       50.075786
-      ],
-      [
-       14.473218,
-       50.078221
-      ],
-      [
-       14.468009,
-       50.090556
-      ],
-      [
-       14.47584,
-       50.095477
-      ],
-      [
-       14.474979,
-       50.099239
-      ],
-      [
-       14.469725,
-       50.09944
-      ],
-      [
-       14.490303,
-       50.107292
-      ],
-      [
-       14.491863,
-       50.105399
-      ],
-      [
-       14.49079,
-       50.104946
-      ],
-      [
-       14.487494,
-       50.103691
-      ],
-      [
-       14.482309,
-       50.10461
-      ],
-      [
-       14.46913,
-       50.099415
-      ],
-      [
-       14.474926,
-       50.099271
-      ],
-      [
-       14.475686,
-       50.09553
-      ],
-      [
-       14.468575,
-       50.091889
-      ],
-      [
-       14.46778,
-       50.090302
-      ],
-      [
-       14.455157,
-       50.087337
-      ],
-      [
-       14.448815,
-       50.086731
-      ],
-      [
-       14.441859,
-       50.087373
-      ],
-      [
-       14.43827,
-       50.086565
-      ],
-      [
-       14.440721,
-       50.0849
-      ],
-      [
-       14.434836,
-       50.075986
-      ],
-      [
-       14.436086,
-       50.072845
-      ],
-      [
-       14.430982,
-       50.071942
-      ]
-     ],
-     "type": "LineString"
-    },
-    "google_maps_url": "https://www.google.com/maps/dir/?api=1&origin=50.071869,14.430999&destination=50.071869,14.430999&travelmode=driving&waypoints=50.0075%2C14.5715%7C50.1047%2C14.491"
-   }
-  },
-  {
-   "day": 8,
-   "date": "2027-08-28",
-   "weekday": {
-    "en": "Sat",
-    "he": "ש'"
-   },
-   "title": {
-    "en": "Prague Zoo with the chairlift, then the Technical Museum (Sat 28)",
-    "he": "גן החיות של פראג עם הרכבל, ואחר כך המוזיאון הטכני (ש' 28)"
-   },
-   "trail": "yellow",
-   "overnight": "hotel_nova",
-   "plan": [
-    {
-     "en": "Metro C from I.P. Pavlova to Nádraží Holešovice (direct), then bus 112 to the zoo (about 40 min); be at the gate for the 9:00 opening, because Saturday is the busiest day. 9:00–13:00: the shaded lower part, the children's zoo, the chairlift up to the hilltop; buy tickets online.",
-     "he": "מטרו C מ-I.P. Pavlova ל-Nádraží Holešovice (ישיר) ואוטובוס 112 לגן החיות (כ-40 דק'); להיות בשער בפתיחה ב-9:00, כי שבת היא היום העמוס ביותר. 9:00–13:00: החלק התחתון המוצל, פינת הליטוף, הרכבל לפסגה; לקנות כרטיסים באינטרנט."
-    },
-    {
-     "en": "13:30 lunch and 14:00–16:00 rest in the air-conditioned apartment (the midday heat).",
-     "he": "13:30 ארוחת צהריים ו-14:00–16:00 מנוחה בדירה הממוזגת (חום הצהריים)."
-    },
-    {
-     "en": "16:00 taxi (about 20 min) to the National Technical Museum on Letná (open until 18:00 on Saturday): aeroplanes, a locomotive and cars in cool halls, about 1.5 h; early dinner and back.",
-     "he": "16:00 מונית (כ-20 דקות) למוזיאון הלאומי הטכני בלטנה (פתוח עד 18:00 בשבת): מטוסים, קטר ומכוניות באולמות קרירים, כשעה וחצי; ארוחת ערב מוקדמת וחזרה."
-    }
-   ],
-   "attractions": [
-    "prague_zoo",
-    "ntm"
-   ],
-   "route": null,
-   "no_drive_key": "no_drive_city"
-  },
-  {
-   "day": 9,
-   "date": "2027-08-29",
-   "weekday": {
-    "en": "Sun",
-    "he": "א'"
-   },
-   "title": {
-    "en": "Petřín funicular and mirror maze, castle guard, pedal boats (Sun 29)",
-    "he": "פוניקולר פטרשין ומבוך מראות, משמר הטירה וסירות פדלים (א' 29)"
-   },
-   "trail": "yellow",
-   "overnight": "hotel_nova",
-   "plan": [
-    {
-     "en": "09:30 taxi (about 15 min, ≈ 200 CZK) or tram 22 from Karlovo náměstí to Újezd (check the PID app for the stop). 10:00 the Petřín funicular up (4 min; free for the kids), then the mirror maze (5 min walk) and the lawns and playgrounds around it until about 11:20.",
-     "he": "09:30 מונית (כ-15 דקות, כ-200 קרונות) או חשמלית 22 מ-Karlovo náměstí ל-Újezd (לבדוק את התחנה באפליקציית PID). 10:00 הפוניקולר לפטרשין (4 דקות; חינם לילדים), ואז מבוך המראות (5 דקות הליכה) והמדשאות ומגרשי המשחקים סביבו עד כ-11:20."
-    },
-    {
-     "en": "11:25 funicular down and tram 22 from Újezd to Pražský hrad (about 12 min): the big guard ceremony at 12:00 in the first courtyard (30 min only; Sunday: stand by 11:50). Charles Bridge and the Astronomical Clock are dropped (crowded). Lunch in a café on the way down and tram or taxi home.",
-     "he": "11:25 פוניקולר למטה וחשמלית 22 מ-Újezd ל-Pražský hrad (כ-12 דקות): טקס החלפת המשמר הגדול ב-12:00 בחצר הראשונה (30 דקות בלבד; יום ראשון: לעמוד שם עד 11:50). גשר קארל והשעון האסטרונומי הוסרו (צפופים). ארוחת צהריים בבית קפה בדרך למטה וחשמלית או מונית הביתה."
-    },
-    {
-     "en": "14:00–16:30 rest in the air-conditioned apartment (the midday heat).",
-     "he": "14:00–16:30 מנוחה בדירה הממוזגת (חום הצהריים)."
-    },
-    {
-     "en": "16:30 pedal boats at Slovanka island (Sunday: a queue is possible), then tram or metro back. Rain? Railway Kingdom instead. Pack in the evening: the taxi to the airport leaves tomorrow at about 09:30.",
-     "he": "16:30 סירות פדלים באי סלובנקה (יום ראשון: ייתכן תור) ואז חשמלית או מטרו חזרה. יורד גשם? ממלכת הרכבות במקום. לארוז בערב: המונית לשדה יוצאת מחר בסביבות 09:30."
-    }
-   ],
-   "attractions": [
-    "petrin",
-    "prague_castle",
-    "slovanka",
-    "railway"
-   ],
-   "route": null,
-   "no_drive_key": "no_drive_city"
-  },
-  {
-   "day": 10,
-   "date": "2027-08-30",
-   "weekday": {
-    "en": "Mon",
-    "he": "ב'"
-   },
-   "title": {
-    "en": "Relaxed morning and fly home (Mon 30)",
-    "he": "בוקר רגוע וטיסה הביתה (ב' 30)"
-   },
-   "trail": "green",
-   "overnight": null,
-   "plan": [
-    {
-     "en": "Smartwings QS 1284 departs 12:45 and lands in TLV at 17:35.",
-     "he": "סמארטווינגס QS 1284 ממריאה ב-12:45 ונוחתת בנתב\"ג ב-17:35.",
-     "flight": "back"
-    },
-    {
-     "en": "Breakfast in the apartment, self check-out and a pre-booked taxi with 2 child seats at about 09:30 to the airport (32 min, ≈ €30; on a Monday morning leave a margin for traffic). Check-in and security about two and a half hours before the 12:45 departure; lunch at the terminal.",
-     "he": "ארוחת בוקר בדירה, צ'ק-אאוט עצמי ומונית שהוזמנה מראש עם 2 מושבי ילדים בסביבות 09:30 לשדה התעופה (32 דקות, כ-30 €; ביום שני בבוקר כדאי להשאיר מרווח לפקקים). צ'ק-אין ובידוק כשעתיים וחצי לפני ההמראה ב-12:45; ארוחת צהריים בטרמינל."
-    }
-   ],
-   "attractions": [],
-   "route": {
-    "km": 17.8,
-    "minutes": 32,
-    "legs": [
-     {
-      "from": "The Nova Apart Hotel, Prague 2",
-      "to": "Prague Airport (PRG)",
-      "km": 17.8,
-      "min": 32
-     }
-    ],
-    "points": [
-     {
-      "name": "The Nova Apart Hotel, Prague 2",
-      "lat": 50.071869,
-      "lng": 14.430999
-     },
-     {
-      "name": "Prague Airport (PRG)",
-      "lat": 50.1008,
-      "lng": 14.26
-     }
-    ],
-    "geometry": {
-     "coordinates": [
-      [
-       14.430982,
-       50.071942
-      ],
-      [
-       14.432255,
-       50.072069
-      ],
-      [
-       14.432059,
-       50.070735
-      ],
-      [
-       14.430757,
-       50.070728
-      ],
-      [
-       14.430416,
-       50.077095
-      ],
-      [
-       14.419751,
-       50.077664
-      ],
-      [
-       14.419009,
-       50.075888
-      ],
-      [
-       14.406241,
-       50.07526
-      ],
-      [
-       14.398715,
-       50.07262
-      ],
-      [
-       14.38263,
-       50.08365
-      ],
-      [
-       14.381149,
-       50.086281
-      ],
-      [
-       14.381966,
-       50.088538
-      ],
-      [
-       14.380377,
-       50.087643
-      ],
-      [
-       14.365599,
-       50.085733
-      ],
-      [
-       14.351603,
-       50.081025
-      ],
-      [
-       14.334772,
-       50.076621
-      ],
-      [
-       14.326695,
-       50.075441
-      ],
-      [
-       14.314463,
-       50.075693
-      ],
-      [
-       14.306165,
-       50.077017
-      ],
-      [
-       14.295938,
-       50.076762
-      ],
-      [
-       14.292428,
-       50.077938
-      ],
-      [
-       14.281415,
-       50.078979
-      ],
-      [
-       14.267336,
-       50.079221
-      ],
-      [
-       14.258716,
-       50.081402
-      ],
-      [
-       14.255535,
-       50.083114
-      ],
-      [
-       14.255132,
-       50.084872
-      ],
-      [
-       14.251873,
-       50.086225
-      ],
-      [
-       14.252513,
-       50.08937
-      ],
-      [
-       14.25486,
-       50.091838
-      ],
-      [
-       14.261001,
-       50.091795
-      ],
-      [
-       14.260932,
-       50.096249
-      ],
-      [
-       14.259444,
-       50.096693
-      ]
-     ],
-     "type": "LineString"
-    },
-    "google_maps_url": "https://www.google.com/maps/dir/?api=1&origin=50.071869,14.430999&destination=50.1008,14.26&travelmode=driving"
+    "google_maps_url": "https://www.google.com/maps/dir/?api=1&origin=48.638175,14.224625&destination=50.1008,14.26&travelmode=driving"
    }
   }
  ],
  "routes_total": {
   "km": 638.4,
-  "minutes": 615
+  "minutes": 614
  },
  "budget": {
   "lines": [
@@ -4149,20 +4210,20 @@
    },
    {
     "key": "car",
-    "eur": 260,
-    "status": "estimate",
+    "eur": 188.88,
+    "status": "live",
     "label": {
-     "en": "Estate car, automatic, 4 days",
-     "he": "רכב סטיישן אוטומטי, 4 ימים"
+     "en": "Car – Alamo compact estate, automatic, 5 days (discovercars.com)",
+     "he": "רכב – Alamo סטיישן קומפקטי אוטומטי, 5 ימים (discovercars.com)"
     }
    },
    {
     "key": "seats",
-    "eur": 52,
-    "status": "estimate",
+    "eur": 181.5,
+    "status": "live",
     "label": {
-     "en": "2 child boosters",
-     "he": "2 בוסטרים לילדים"
+     "en": "2 booster seats from the rental company (€0 if you bring your own)",
+     "he": "2 בוסטרים מחברת ההשכרה (0 € אם מביאים משלכם)"
     }
    },
    {
@@ -4176,11 +4237,11 @@
    },
    {
     "key": "transfers",
-    "eur": 120,
+    "eur": 150,
     "status": "estimate",
     "label": {
-     "en": "Prague taxis & airport transfers (with child seats)",
-     "he": "מוניות בפראג והסעות לשדה (עם מושבי ילדים)"
+     "en": "Taxis with child seats: airport → Prague flat at night, Prague days, flat → airport for the car",
+     "he": "מוניות עם מושבי ילדים: שדה ← דירה בפראג בלילה, ימי פראג, דירה ← שדה לאיסוף הרכב"
     }
    },
    {
@@ -4188,8 +4249,8 @@
     "eur": 0,
     "status": "estimate",
     "label": {
-     "en": "Cross-border fee",
-     "he": "עמלת מעבר גבול"
+     "en": "Motorway e-vignette (normally included with the rental car)",
+     "he": "וינייטה לכבישים מהירים (בדרך כלל כלולה ברכב השכור)"
     }
    },
    {
@@ -4212,41 +4273,41 @@
    },
    {
     "key": "hotels",
-    "eur": 1462.93,
+    "eur": 1244.0,
     "status": "live",
     "label": {
-     "en": "Hotels – 3 stays, 9 nights, free cancellation",
-     "he": "מלונות – 3 מקומות, 9 לילות, ביטול חינם"
+     "en": "Hotels – 2 stays, 9 nights, free cancellation",
+     "he": "מלונות – 2 מקומות, 9 לילות, ביטול חינם"
     }
    },
    {
     "key": "att",
-    "eur": 518,
+    "eur": 578,
     "status": "mixed",
     "label": {
-     "en": "Attractions & Prague public transport (12,699 CZK)",
-     "he": "אטרקציות ותחבורה ציבורית בפראג (12,699 CZK)"
+     "en": "Attractions & Prague public transport (14,149 CZK)",
+     "he": "אטרקציות ותחבורה ציבורית בפראג (14,149 CZK)"
     }
    }
   ],
-  "total_eur": 4466.93,
-  "live_part_eur": 3098.93,
-  "attractions_local": 12699,
+  "total_eur": 4396.38,
+  "live_part_eur": 3250.38,
+  "attractions_local": 14149,
   "fuel_km": 607
  },
  "ui": {
   "en": {
    "dir": "ltr",
    "lang": "en",
-   "eyebrow": "Czechia v10 research · hotels checked 10 Dec 2026, flights 11 Dec 2026 · awaiting your approval",
+   "eyebrow": "Czechia v11 research · 2 places to stay · hotels and car checked 11 Dec 2026, flights 11 Dec 2026 · awaiting your approval",
    "total": "Estimated total",
    "live_of": "of which {x} live prices",
    "flights": "Flights",
    "bases": "Bases",
-   "bases_v": "3 places",
-   "bases_s": "Airport 1 + Lipno nad Vltavou 4 + Prague apartment 4 nights",
+   "bases_v": "2 places",
+   "bases_s": "Prague apartment 4 + Lipno nad Vltavou 5 nights",
    "driving": "Driving",
-   "drive_s": "car Days 2–6 only",
+   "drive_s": "car Days 5–10 only",
    "changes": "How this plan was chosen",
    "sec_flights": "Flights and alternatives",
    "out_opts": "Outbound options",
@@ -4298,13 +4359,13 @@
    "checked": "CHECKED",
    "mixed": "MIXED",
    "photo_by": "Photo",
-   "legend": "LIVE = live price (hotels 10 Dec 2026, flights 11 Dec 2026; ratings Oct–Dec 2026) · EST = estimate · CHECKED = official or 2026 ticket price. EUR; 1 € ≈ 24.5 CZK.",
+   "legend": "LIVE = live price (hotels and car 11 Dec 2026, flights 11 Dec 2026; ratings Oct–Dec 2026) · EST = estimate · CHECKED = official or 2026 ticket price. EUR; 1 € ≈ 24.5 CZK.",
    "version": "Version",
    "book": "Book on Booking.com",
    "routes_note": "OSRM (OpenStreetMap) times without traffic; allow 10–20% extra.",
    "excluded": "Not included: food, souvenirs, insurance, home-airport parking, optional attractions.",
    "next": "Next step",
-   "next_t": "Czechia v10 is in the mobile web app next to the Czech trip (choose it at the top). Tell me what to change and I'll make the next version.",
+   "next_t": "Czechia v11 is in the mobile web app next to the Czech trip (choose it at the top). Tell me what to change and I'll make the next version.",
    "trails": {
     "red": "",
     "blue": "Lipno nad Vltavou",
@@ -4313,33 +4374,34 @@
    },
    "trail_note": "(colour = area of the trip)",
    "taxi_note": "Taxi leg (no rental car).",
-   "no_drive_air": "Short walk or hotel shuttle from the terminal.",
+   "no_drive_air": "Taxi from the terminal to the Prague apartment.",
    "cmp_item": "Item",
    "dates2": "Dates compared on 19 Nov 2026 (flights that fit the plan + estimated bags, hotels with free cancellation, car)",
    "start": "Dates",
-   "airport_n": "Airport night",
-   "lipno_n": "Lipno 4 nights",
-   "prague_n": "Prague 4 nights",
+   "airport_n": "Prague 4 nights",
+   "lipno_n": "Lipno 5 nights",
+   "prague_n": "–",
    "no_drive_base": "No driving today.",
    "fl_bags": "Flights + bags",
    "car_short": "Car",
-   "plan_eve": "evening arrival, airport night",
+   "plan_eve": "evening arrival, taxi to the Prague apartment",
    "plan_day": "daytime arrival, straight to the base",
    "ac": "Air conditioning",
-   "ac_short": "A/C ✓"
+   "ac_short": "A/C ✓",
+   "no_drive_walk": "No driving today: everything is a short walk from the Lipno apartment."
   },
   "he": {
    "dir": "rtl",
    "lang": "he",
-   "eyebrow": "צ'כיה גרסה 10 · מלונות נבדקו 10.12.2026, טיסות 11.12.2026 · ממתין לאישורך",
+   "eyebrow": "צ'כיה גרסה 11 · 2 מקומות לינה · מלונות ורכב נבדקו 11.12.2026, טיסות 11.12.2026 · ממתין לאישורך",
    "total": "סה\"כ משוער",
    "live_of": "מתוכם {x} מחירים חיים",
    "flights": "טיסות",
    "bases": "בסיסים",
-   "bases_v": "3 מקומות",
-   "bases_s": "שדה התעופה 1 + ליפנו 4 + דירה בפראג 4 לילות",
+   "bases_v": "2 מקומות",
+   "bases_s": "דירה בפראג 4 + ליפנו 5 לילות",
    "driving": "נהיגה",
-   "drive_s": "רכב רק בימים 2–6",
+   "drive_s": "רכב רק בימים 5–10",
    "changes": "איך נבחרה התוכנית",
    "sec_flights": "טיסות וחלופות",
    "out_opts": "אפשרויות טיסה הלוך",
@@ -4391,13 +4453,13 @@
    "checked": "נבדק",
    "mixed": "משולב",
    "photo_by": "צילום",
-   "legend": "חי = מחיר חי (מלונות 10.12.2026, טיסות 11.12.2026; דירוגים אוקטובר–דצמבר 2026) · הערכה = הערכה · נבדק = מחיר כרטיס רשמי או מ-2026. אירו; 1 € ≈ 24.5 CZK.",
+   "legend": "חי = מחיר חי (מלונות ורכב 11.12.2026, טיסות 11.12.2026; דירוגים אוקטובר–דצמבר 2026) · הערכה = הערכה · נבדק = מחיר כרטיס רשמי או מ-2026. אירו; 1 € ≈ 24.5 CZK.",
    "version": "גרסה",
    "book": "הזמנה ב-Booking.com",
    "routes_note": "זמני OSRM (OpenStreetMap) בלי פקקים; כדאי להוסיף 10–20%.",
    "excluded": "לא כלול: אוכל, מזכרות, ביטוח, חניה בנתב\"ג, אטרקציות אופציונליות.",
    "next": "השלב הבא",
-   "next_t": "צ'כיה גרסה 10 נמצאת באפליקציית הטלפון ליד הטיול לצ'כיה (בוחרים למעלה). כתבו לי מה לשנות ואכין את הגרסה הבאה.",
+   "next_t": "צ'כיה גרסה 11 נמצאת באפליקציית הטלפון ליד הטיול לצ'כיה (בוחרים למעלה). כתבו לי מה לשנות ואכין את הגרסה הבאה.",
    "trails": {
     "red": "",
     "blue": "ליפנו",
@@ -4406,20 +4468,21 @@
    },
    "trail_note": "(הצבע = אזור בטיול)",
    "taxi_note": "נסיעה במונית (בלי רכב שכור).",
-   "no_drive_air": "הליכה קצרה או שאטל המלון מהטרמינל.",
+   "no_drive_air": "מונית מהטרמינל לדירה בפראג.",
    "cmp_item": "פריט",
    "dates2": "השוואת תאריכים מ-19.11.2026 (טיסות שמתאימות לתוכנית + הערכת כבודה, מלונות עם ביטול חינם, רכב)",
    "start": "תאריכים",
-   "airport_n": "לילה בשדה",
-   "lipno_n": "ליפנו 4 לילות",
-   "prague_n": "פראג 4 לילות",
+   "airport_n": "פראג 4 לילות",
+   "lipno_n": "ליפנו 5 לילות",
+   "prague_n": "–",
    "no_drive_base": "בלי נהיגה היום.",
    "fl_bags": "טיסות + כבודה",
    "car_short": "רכב",
-   "plan_eve": "נחיתה בערב, לילה בשדה",
+   "plan_eve": "נחיתה בערב, מונית לדירה בפראג",
    "plan_day": "נחיתה ביום, ישר לבסיס",
    "ac": "מיזוג אוויר",
-   "ac_short": "מזגן ✓"
+   "ac_short": "מזגן ✓",
+   "no_drive_walk": "בלי נהיגה היום: הכול במרחק הליכה קצר מהדירה בליפנו."
   }
  },
  "approved": {
@@ -4441,13 +4504,13 @@
   }
  },
  "route_modes": {
-  "D2": "car",
-  "D3": "car",
-  "D4": "car",
-  "D5": "car",
-  "D6": "car to PRG, then taxi",
-  "D7": "taxi",
-  "D10": "taxi"
+  "D1": "taxi",
+  "D3": "taxi",
+  "D5": "taxi to PRG, then car",
+  "D6": "car",
+  "D7": "car",
+  "D8": "car",
+  "D10": "car"
  },
  "points_of_interest_types": {
   "airport": "PRG – arrival, departure, car pick-up and return",
