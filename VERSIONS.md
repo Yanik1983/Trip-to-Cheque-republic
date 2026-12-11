@@ -71,21 +71,23 @@ Also new in these versions: the taxi notes follow the real car days (the Black F
 
 Older versions stay in their folders (`cz/v7`, `cz/v8`, `v2`…`v6/`, `hu/v1`…`v3`, `pl/v1`…`v5`, `ro/v1`…`v4`, `si/v1`…`v3`, `ge/v1`…`v3`, `de/v1`, `de/v2`).
 
-## Price update, 10 Dec 2026 (all in the app)
+## Price update, 10–11 Dec 2026 (all in the app)
 
 On 10 Dec 2026 the hotels were checked again on Booking.com for every start date 14–22 Aug (free cancellation, air-conditioned), together with the alternatives of every hotel. Google Flights could not be reached from the environment used that day, so flights were checked one by one on the airlines' own sites (and Kayak for one leg). Four legs were re-priced as totals for the four travellers: Hungary out (Wizz Air €594, Kayak) and back (Israir about €1,118, Israir's site), Romania back (TAROM €1,174, TAROM's site) and Georgia out (Israir about €908, Israir's site). The other legs keep their 19 Nov prices (Slovenia: 9 Nov): Wizz Air does not sell August 2027 yet, Smartwings stopped at a human check, Lufthansa shows only a price per adult, Aegean's site turned the search away and Iberia's site showed an error. Each page says which leg was checked where (`tools/data/2026-12-10/airline_prices.json`, applied with `tools/trip/airline_prices.py`; USD at 1.0880 and PLN at 4.4325 per euro, ECB). Without flight prices for other dates no trip was moved; each page names the start date that is cheapest for the hotels alone. Plans, places and dates did not change.
+
+On 11 Dec 2026 the four remaining trips' flights were priced on Google Flights and Expedia (Slovenia: Expedia only), on their current dates, and applied the same way (`tools/data/2026-12-11/airline_prices.json`): Czechia €722 · €914, Poland €1,008 · €1,032, Slovenia out about €1,312 (the Aegean return keeps its 9 Nov €984; the cheapest return that day was about €1,254) and Black Forest back about €1,070. The planned Black Forest outbound (Aegean A3 459 + A3 448) is no longer sold; the cheapest outbound that day was Iberia IB 1874 + IB 629 at €944, so its €818 stays only until the outbound is chosen again. Slovenia was about €420 cheaper starting 17 or 21 Aug and the Black Forest about €136 cheaper on 21–30 Aug; dates were not moved.
 
 Hotel decisions that changed since 19 Nov: Louren Apartments (Prague) is no longer cheaper than The Nova; the Bucharest saving with Bucur Accommodation fell from €181 to €80 and Mercure is no longer cheaper; Kindli (Tbilisi) still saves €139 against the Ramada; starting Slovenia one day later no longer brings Muznik back to €900 (Apartmaji Sparakel still saves €141).
 
 | Destination | Version | Dates | Folder | Flights (out · back) | Estimated total | Before |
 |---|---|---|---|---|---|---|
-| Czechia | v10 | Sat 21 – Mon 30 Aug 2027 | `cz/v10/` | QS 1285 18:25 €711 · QS 1284 12:45 €916 | about €4,458 | v9: €4,435 |
+| Czechia | v10 | Sat 21 – Mon 30 Aug 2027 | `cz/v10/` | QS 1285 18:25 €722 · QS 1284 12:45 €914 | about €4,467 | v9: €4,435 |
 | Hungary | v5 | Tue 17 – Thu 26 Aug 2027 | `hu/v5/` | W6 2306 20:55 €594 · 6H 728 11:40 €1,118 | about €4,751 | v4: €4,585 |
-| Poland | v7 | Tue 17 – Thu 26 Aug 2027 | `pl/v7/` | LH 681 + LH 1626 17:05 €993 · LH 1363 + LH 690 11:10 €932 | about €5,130 | v6: €5,067 |
+| Poland | v7 | Tue 17 – Thu 26 Aug 2027 | `pl/v7/` | LH 681 + LH 1626 17:05 €1,008 · LH 1363 + LH 690 11:10 €1,032 | about €5,245 | v6: €5,067 |
 | Romania | v6 | Thu 19 – Sat 28 Aug 2027 | `ro/v6/` | W4 3254 16:45 €720 · RO 155 20:45 €1,174 | about €4,774 | v5: €4,424 |
-| Slovenia | v5 | Sun 15 – Tue 24 Aug 2027 | `si/v5/` | LH 695 + LH 1462 08:00 €1,015 · A3 791 + A3 926 09:20 €984 | about €5,538 | v4: €5,286 |
+| Slovenia | v5 | Sun 15 – Tue 24 Aug 2027 | `si/v5/` | LH 695 + LH 1462 08:00 about €1,312 · A3 791 + A3 926 09:20 €984 (9 Nov) | about €5,835 | v4: €5,286 |
 | Georgia | v5 | Sun 15 – Tue 24 Aug 2027 | `ge/v5/` | 6H 891 19:40 €908 · A3 897 + A3 924 04:35 €795 | about €4,236 | v4: €4,035 |
-| Black Forest | v4 | Sun 15 – Tue 24 Aug 2027 | `de/v4/` | A3 459 + A3 448 07:15 €818 · IB 628 + IB 1873 11:55 €796 | about €5,706 | v3: €5,706 |
+| Black Forest | v4 | Sun 15 – Tue 24 Aug 2027 | `de/v4/` | A3 459 + A3 448 07:15 €818 (no longer sold) · IB 628 + IB 1873 11:55 about €1,070 | about €5,980 | v3: €5,706 |
 
 Tools: `update.py` legend rewrite now matches every earlier wording (known issue a), the previous-check date can be passed (`--prev-checked`, issue b), and a hotels-only update takes `--flights-checked` for the date of the kept flight prices. Snapshot: `tools/data/2026-12-10/`.
 
@@ -93,5 +95,5 @@ Older versions stay in their folders (`cz/v7`…`cz/v9`, `v2`…`v6/`, `hu/v1`�
 
 ## Trip app (Phase 2)
 
-`app/` – mobile web app built only from the approved data (hotel prices of 10 Dec 2026, flight prices of 19 Nov 2026 except four legs re-checked on 10 Dec, Slovenia's of 9 Nov): Czechia v10 (`app/trip-data-cz.json`), Hungary v5 (`trip-data-hu.json`), Poland v7 (`trip-data-pl.json`), Romania v6 (`trip-data-ro.json`), Slovenia v5 (`trip-data-si.json`), Georgia v5 (`trip-data-ge.json`), Black Forest v4 (`trip-data-de.json`); choose the country at the top (link straight to one with `?d=cz`, `?d=hu`, `?d=pl`, `?d=ro`, `?d=si`, `?d=ge` or `?d=de`): overview, map with all routes, day-by-day view, flights, hotels (with the air-conditioning line), car and budget, in Hebrew and English.
+`app/` – mobile web app built only from the approved data (hotel prices of 10 Dec 2026, flight prices of 10–11 Dec 2026, except the Slovenia return (9 Nov) and the Black Forest outbound (19 Nov, no longer sold)): Czechia v10 (`app/trip-data-cz.json`), Hungary v5 (`trip-data-hu.json`), Poland v7 (`trip-data-pl.json`), Romania v6 (`trip-data-ro.json`), Slovenia v5 (`trip-data-si.json`), Georgia v5 (`trip-data-ge.json`), Black Forest v4 (`trip-data-de.json`); choose the country at the top (link straight to one with `?d=cz`, `?d=hu`, `?d=pl`, `?d=ro`, `?d=si`, `?d=ge` or `?d=de`): overview, map with all routes, day-by-day view, flights, hotels (with the air-conditioning line), car and budget, in Hebrew and English.
 Open on the phone: https://yanik1983.github.io/Trip-to-Cheque-republic/app/

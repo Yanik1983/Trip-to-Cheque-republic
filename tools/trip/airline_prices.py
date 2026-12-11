@@ -55,16 +55,22 @@ def main(path):
         new_total = D["budget"]["total_eur"]
         fl["note"] = spec["note"]
         ch0 = D["changes"][0]
-        ch0["en"] = re.sub(r"The flights are the ones priced on .*? so their prices could not be re-checked\. The estimated total is now about €[\d,]+",
-                           spec["change_en"] + f" The estimated total is now about {money(new_total)}", ch0["en"])
-        ch0["he"] = re.sub(r"הטיסות הן אלה שתומחרו ב-.*?ולכן המחירים שלהן לא נבדקו מחדש\. הסכום המשוער הוא עכשיו כ-[\d,]+ €",
-                           spec["change_he"] + f" הסכום המשוער הוא עכשיו כ-{new_total:,.0f} €", ch0["he"])
+        if "change_old_en" in spec:  # a later update: replace the sentence an earlier run wrote
+            pat_en = re.escape(spec["change_old_en"]) + r" The estimated total is now about €[\d,]+"
+            pat_he = re.escape(spec["change_old_he"]) + r" הסכום המשוער הוא עכשיו כ-[\d,]+ €"
+            assert re.search(pat_en, ch0["en"]) and re.search(pat_he, ch0["he"]), cc
+        else:
+            pat_en = r"The flights are the ones priced on .*? so their prices could not be re-checked\. The estimated total is now about €[\d,]+"
+            pat_he = r"הטיסות הן אלה שתומחרו ב-.*?ולכן המחירים שלהן לא נבדקו מחדש\. הסכום המשוער הוא עכשיו כ-[\d,]+ €"
+        ch0["en"] = re.sub(pat_en, lambda m: spec["change_en"] + f" The estimated total is now about {money(new_total)}", ch0["en"])
+        ch0["he"] = re.sub(pat_he, lambda m: spec["change_he"] + f" הסכום המשוער הוא עכשיו כ-{new_total:,.0f} €", ch0["he"])
         assert spec["change_en"] in ch0["en"] and spec["change_he"] in ch0["he"], cc
         ch2 = next(x for x in D["changes"] if x["en"].startswith("Flights (prices of"))
         ch2["en"] = re.sub(r"^Flights \(prices of [^)]*\)", f"Flights ({spec['prices_of']['en']})", ch2["en"])
         ch2["he"] = re.sub(r"^טיסות \(מחירים מ-[^)]*\)", f"טיסות ({spec['prices_of']['he']})", ch2["he"])
         for L in ("en", "he"):
             U = D["ui"][L]
+            assert spec["eyebrow_from"][L] in U["eyebrow"], (cc, L)
             U["eyebrow"] = U["eyebrow"].replace(spec["eyebrow_from"][L], spec["eyebrow_to"][L])
             U["legend"] = U["legend"].replace(spec["eyebrow_from"][L], spec["eyebrow_to"][L])
         json.dump(D, open(f, "w", encoding="utf8"), ensure_ascii=False, indent=1)

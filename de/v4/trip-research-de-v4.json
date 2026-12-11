@@ -40,16 +40,16 @@
  "car_km": 690.2,
  "changes": [
   {
-   "en": "What changed in v4: the hotels were re-priced on 10 Dec 2026 on Booking.com (the same ones, free cancellation, air-conditioned): €2,057 → €2,057 – practically unchanged. The flights are the ones priced on 19 Nov 2026: on 10 Dec 2026 neither Google Flights nor the Aegean and Iberia sites could be searched, so their prices could not be re-checked. The estimated total is now about €5,706 (it was €5,706). The plan itself – dates, places and days – is the same.",
-   "he": "מה השתנה בגרסה 4: המלונות תומחרו מחדש ב-10.12.2026 ב-Booking.com (אותם מלונות, ביטול חינם, ממוזגים): 2,057 € ← 2,057 € – כמעט בלי שינוי. הטיסות הן אלה שתומחרו ב-19.11.2026: ב-10.12.2026 לא היה אפשר לחפש לא ב-Google Flights ולא באתרים של אגיאן ואיבריה, ולכן המחירים שלהן לא נבדקו מחדש. הסכום המשוער הוא עכשיו כ-5,706 € (היה 5,706 €). התוכנית עצמה – תאריכים, מקומות וימים – לא השתנתה."
+   "en": "What changed in v4: the hotels were re-priced on 10 Dec 2026 on Booking.com (the same ones, free cancellation, air-conditioned): €2,057 → €2,057 – practically unchanged. On 11 Dec 2026 the planned Aegean outbound was no longer sold (the cheapest Iberia outbound was €944, €126 more), and the Iberia return was about €1,070 for the four of you (Google Flights and Expedia). The estimated total is now about €5,980 (it was €5,706). The plan itself – dates, places and days – is the same.",
+   "he": "מה השתנה בגרסה 4: המלונות תומחרו מחדש ב-10.12.2026 ב-Booking.com (אותם מלונות, ביטול חינם, ממוזגים): 2,057 € ← 2,057 € – כמעט בלי שינוי. ב-11.12.2026 טיסת ההלוך המתוכננת של אגיאן כבר לא נמכרה (ההלוך הזול ביותר של איבריה עלה 944 €, 126 € יותר), והחזור של איבריה עלה כ-1,070 € לארבעתכם (Google Flights ו-Expedia). הסכום המשוער הוא עכשיו כ-5,980 € (היה 5,706 €). התוכנית עצמה – תאריכים, מקומות וימים – לא השתנתה."
   },
   {
    "en": "Dates Sun 15 – Tue 24 Aug 2027 (evening arrival, late drive to the base) are kept. Hotels were re-priced for every start date 14–22 Aug, but flights could not be priced for other dates, so the dates were not compared again.",
    "he": "התאריכים א' 15 – ג' 24 באוגוסט 2027 (נחיתה בערב, נסיעה מאוחרת לבסיס) נשארים. המלונות תומחרו מחדש לכל תאריך התחלה 14–22 באוגוסט, אבל לא היה אפשר לתמחר טיסות לתאריכים אחרים, ולכן התאריכים לא הושוו מחדש."
   },
   {
-   "en": "Flights (prices of 19 Nov 2026): out Aegean A3 459 + A3 448 07:15→19:45; back Iberia IB 628 + IB 1873 11:55→23:20.",
-   "he": "טיסות (מחירים מ-19.11.2026): הלוך אגיאן A3 459 + A3 448 07:15←19:45; חזור איבריה IB 628 + IB 1873 11:55←23:20."
+   "en": "Flights (prices of 19 Nov 2026 out, 11 Dec 2026 back): out Aegean A3 459 + A3 448 07:15→19:45; back Iberia IB 628 + IB 1873 11:55→23:20.",
+   "he": "טיסות (מחירים מ-19.11.2026 הלוך, 11.12.2026 חזור): הלוך אגיאן A3 459 + A3 448 07:15←19:45; חזור איבריה IB 628 + IB 1873 11:55←23:20."
   },
   {
    "en": "Same rules as the Czech plan: no border crossings, max 3 hotels, all with free cancellation, lots of kids' attractions, little hiking, short days, no car in the city.",
@@ -267,7 +267,7 @@
      "stops": 1,
      "via": "MAD",
      "next_day": false,
-     "price_eur": 796,
+     "price_eur": 1070,
      "bags_eur": 160,
      "fit": true,
      "default": true
@@ -476,7 +476,7 @@
     "dep": "11:55",
     "arr": "23:20",
     "duration": "10h 25m",
-    "price_eur": 796
+    "price_eur": 1070
    }
   ],
   "evening_outbound_options": [
@@ -603,7 +603,7 @@
      "en": "Tue 24 Aug",
      "he": "ג' 24 באוגוסט"
     },
-    "price_eur": 796,
+    "price_eur": 1070,
     "note": {
      "en": "Chosen: the cheapest flight that fits the plan (flight + estimated bags).",
      "he": "נבחרה: הזולה ביותר שמתאימה לתוכנית (טיסה + הערכת כבודה)."
@@ -621,8 +621,8 @@
     },
     "price_eur": 961,
     "note": {
-     "en": "€165 more; 6 hr 45 min with a connection.",
-     "he": "יקרה ב-165 €; 6 שע׳ 45 דק׳ עם קונקשן."
+     "en": "€109 cheaper; 6 hr 45 min with a connection.",
+     "he": "זולה ב-109 €; 6 שע׳ 45 דק׳ עם קונקשן."
     },
     "best": false
    },
@@ -637,8 +637,8 @@
     },
     "price_eur": 1088,
     "note": {
-     "en": "€292 more; 6 hr 50 min with a connection.",
-     "he": "יקרה ב-292 €; 6 שע׳ 50 דק׳ עם קונקשן."
+     "en": "€18 more; 6 hr 50 min with a connection.",
+     "he": "יקרה ב-18 €; 6 שע׳ 50 דק׳ עם קונקשן."
     },
     "best": false
    },
@@ -653,8 +653,8 @@
     },
     "price_eur": 1386,
     "note": {
-     "en": "€590 more.",
-     "he": "יקרה ב-590 €."
+     "en": "€316 more.",
+     "he": "יקרה ב-316 €."
     },
     "best": false
    },
@@ -669,8 +669,8 @@
     },
     "price_eur": 1412,
     "note": {
-     "en": "€616 more; 5 hr 35 min with a connection.",
-     "he": "יקרה ב-616 €; 5 שע׳ 35 דק׳ עם קונקשן."
+     "en": "€342 more; 5 hr 35 min with a connection.",
+     "he": "יקרה ב-342 €; 5 שע׳ 35 דק׳ עם קונקשן."
     },
     "best": false
    },
@@ -685,8 +685,8 @@
     },
     "price_eur": 2443,
     "note": {
-     "en": "€1647 more.",
-     "he": "יקרה ב-1647 €."
+     "en": "€1373 more.",
+     "he": "יקרה ב-1373 €."
     },
     "best": false
    },
@@ -701,8 +701,8 @@
     },
     "price_eur": 961,
     "note": {
-     "en": "€165 more; 6 hr 45 min with a connection; arrives the next day.",
-     "he": "יקרה ב-165 €; 6 שע׳ 45 דק׳ עם קונקשן; נוחתת למחרת."
+     "en": "€109 cheaper; 6 hr 45 min with a connection; arrives the next day.",
+     "he": "זולה ב-109 €; 6 שע׳ 45 דק׳ עם קונקשן; נוחתת למחרת."
     },
     "best": false
    }
@@ -713,8 +713,8 @@
    "he": "כללי הכבודה משתנים לפי תעריף וחברה; ל-2 המזוודות ו-2 הטרולים אני מניח כ-160 € לכיוון (הערכה – לבדוק בתנאי התעריף בזמן ההזמנה). סה\"כ כ-320 €."
   },
   "note": {
-   "en": "Flight prices are from 19 Nov 2026 (Google Flights, total for 2 adults + 2 children, cheapest fare, bags not included). On 10 Dec 2026 Google Flights could not be searched automatically, Aegean's site turned the search away and Iberia's site showed an error, so they could not be re-checked – look at them again before booking.",
-   "he": "מחירי הטיסות הם מ-19.11.2026 (Google Flights, סה\"כ ל-2 מבוגרים + 2 ילדים, התעריף הזול ביותר, ללא כבודה). ב-10.12.2026 לא היה אפשר לחפש ב-Google Flights באופן אוטומטי, האתר של אגיאן חסם את החיפוש והאתר של איבריה הראה שגיאה, ולכן לא נבדקו מחדש – כדאי לבדוק אותם שוב לפני ההזמנה."
+   "en": "On 11 Dec 2026 (Google Flights and Expedia, totals for 2 adults + 2 children, cheapest fare, bags not included) the planned outbound A3 459 + A3 448 on Sun 15 Aug was no longer sold. The cheapest outbound that day was Iberia IB 1874 + IB 629 at €944, €126 more than the €818 still counted here. The return IB 628 + IB 1873 was about €1,050 to €1,090 (€1,070 used here); the cheapest return was IB 634 + IB 1873 at €912. Flying 21 to 30 Aug was about €136 cheaper. Choose the outbound again before booking.",
+   "he": "ב-11.12.2026 (Google Flights ו-Expedia, סה\"כ ל-2 מבוגרים + 2 ילדים, התעריף הזול ביותר, ללא כבודה) טיסת ההלוך המתוכננת A3 459 + A3 448 ביום א' 15 באוגוסט כבר לא נמכרה. ההלוך הזול ביותר באותו יום היה איבריה IB 1874 + IB 629 ב-944 €, 126 € יותר מ-818 € שעדיין נספרים כאן. החזור IB 628 + IB 1873 עלה כ-1,050 עד 1,090 € (כאן 1,070 €); החזור הזול ביותר היה IB 634 + IB 1873 ב-912 €. טיסה ב-21 עד 30 באוגוסט הייתה זולה בכ-136 €. כדאי לבחור שוב את טיסת ההלוך לפני ההזמנה."
   }
  },
  "date_options": [],
@@ -5567,7 +5567,7 @@
   "lines": [
    {
     "key": "flights",
-    "eur": 1614,
+    "eur": 1888,
     "status": "live",
     "label": {
      "en": "Flights – Aegean A3 459 + A3 448 + Iberia IB 628 + IB 1873, 4 passengers",
@@ -5665,8 +5665,8 @@
     }
    }
   ],
-  "total_eur": 5706.35,
-  "live_part_eur": 3671.35,
+  "total_eur": 5980.35,
+  "live_part_eur": 3945.35,
   "attractions_local": 840.0,
   "fuel_km": 745
  }

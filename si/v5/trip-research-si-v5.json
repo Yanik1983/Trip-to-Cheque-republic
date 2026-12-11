@@ -38,16 +38,16 @@
  "car_km": 367.6,
  "changes": [
   {
-   "en": "What changed in v5: the hotels were re-priced on 10 Dec 2026 on Booking.com (the same ones, free cancellation, air-conditioned): €1,739 → €1,991 (Absolutum Apartments €709 → €961). The flights are the ones priced on 9 Nov 2026: on 10 Dec 2026 Lufthansa no longer offered the 08:00 outbound via Munich, and Aegean's site turned the return search away, so their prices could not be re-checked. The estimated total is now about €5,538 (it was €5,286). The plan itself – dates, places and days – is the same.",
-   "he": "מה השתנה בגרסה 5: המלונות תומחרו מחדש ב-10.12.2026 ב-Booking.com (אותם מלונות, ביטול חינם, ממוזגים): 1,739 € ← 1,991 € (Absolutum Apartments 709 € ← 961 €). הטיסות הן אלה שתומחרו ב-9.11.2026: ב-10.12.2026 לופטהנזה כבר לא הציעה את טיסת ההלוך של 08:00 דרך מינכן, והאתר של אגיאן חסם את חיפוש החזור, ולכן המחירים שלהן לא נבדקו מחדש. הסכום המשוער הוא עכשיו כ-5,538 € (היה 5,286 €). התוכנית עצמה – תאריכים, מקומות וימים – לא השתנתה."
+   "en": "What changed in v5: the hotels were re-priced on 10 Dec 2026 on Booking.com (the same ones, free cancellation, air-conditioned): €1,739 → €1,991 (Absolutum Apartments €709 → €961). The outbound flight was re-priced on 11 Dec 2026 (Expedia, about €1,312 for the four of you). The Aegean return keeps its 9 Nov price of €984; the cheapest return found that day was about €1,254. The estimated total is now about €5,835 (it was €5,286). The plan itself – dates, places and days – is the same.",
+   "he": "מה השתנה בגרסה 5: המלונות תומחרו מחדש ב-10.12.2026 ב-Booking.com (אותם מלונות, ביטול חינם, ממוזגים): 1,739 € ← 1,991 € (Absolutum Apartments 709 € ← 961 €). טיסת ההלוך תומחרה מחדש ב-11.12.2026 (Expedia, כ-1,312 € לארבעתכם). החזור של אגיאן נשאר במחיר של 9.11, 984 €; החזור הזול ביותר שנמצא באותו יום עלה כ-1,254 €. הסכום המשוער הוא עכשיו כ-5,835 € (היה 5,286 €). התוכנית עצמה – תאריכים, מקומות וימים – לא השתנתה."
   },
   {
    "en": "Dates Sun 15 – Tue 24 Aug 2027 (evening arrival, late drive to the base) are kept. Hotels were re-priced for every start date 14–22 Aug, but flights could not be priced for other dates, so the dates were not compared again. For the hotels alone, Sun 22 – Tue 31 Aug would be the cheapest start (€1,861, €130 less), but its flights have not been priced, and the return day can change the flight price by more than that.",
    "he": "התאריכים א' 15 – ג' 24 באוגוסט 2027 (נחיתה בערב, נסיעה מאוחרת לבסיס) נשארים. המלונות תומחרו מחדש לכל תאריך התחלה 14–22 באוגוסט, אבל לא היה אפשר לתמחר טיסות לתאריכים אחרים, ולכן התאריכים לא הושוו מחדש. לפי המלונות בלבד, א' 22 – ג' 31 באוגוסט הוא תאריך ההתחלה הזול ביותר (1,861 €, 130 € פחות), אבל הטיסות שלו לא תומחרו, ויום החזרה יכול לשנות את מחיר הטיסה ביותר מזה."
   },
   {
-   "en": "Flights (prices of 9 Nov 2026): out Lufthansa LH 695 + LH 1462 08:00→21:50; back Aegean A3 791 + A3 926 09:20→19:00.",
-   "he": "טיסות (מחירים מ-9.11.2026): הלוך לופטהנזה LH 695 + LH 1462 08:00←21:50; חזור אגיאן A3 791 + A3 926 09:20←19:00."
+   "en": "Flights (prices of 11 Dec 2026 out, 9 Nov 2026 back): out Lufthansa LH 695 + LH 1462 08:00→21:50; back Aegean A3 791 + A3 926 09:20→19:00.",
+   "he": "טיסות (מחירים מ-11.12.2026 הלוך, 9.11.2026 חזור): הלוך לופטהנזה LH 695 + LH 1462 08:00←21:50; חזור אגיאן A3 791 + A3 926 09:20←19:00."
   },
   {
    "en": "Hotel prices, worth a look: Apartment Muznik in Bled still costs €1,030 for 15–20 Aug, and starting one day later no longer helps (on 10 Dec 2026 the same five nights cost €1,030 from 16 Aug too). Apartmaji Sparakel (Booking 8.9, air-conditioned, 1.1 km from the lake) costs €889 on the current dates, €141 less. Absolutum Apartments in Ljubljana rose from €709 to €961. I kept the plan as it is; tell me which you prefer.",
@@ -91,7 +91,7 @@
      "stops": 1,
      "via": "",
      "next_day": false,
-     "price_eur": 1015,
+     "price_eur": 1312,
      "bags_eur": 160,
      "fit": true,
      "default": true
@@ -555,7 +555,7 @@
     "dep": "08:00",
     "arr": "21:50",
     "duration": "14h 50m",
-    "price_eur": 1015
+    "price_eur": 1312
    },
    {
     "dir": {
@@ -587,7 +587,7 @@
      "en": "Sun 15 Aug",
      "he": "א' 15 באוגוסט"
     },
-    "price_eur": 1015,
+    "price_eur": 1312,
     "note": {
      "en": "Chosen: cheapest total once bags and hotels for these dates are counted.",
      "he": "נבחרה: הזולה ביותר בסה\"כ כשסופרים כבודה ומלונות בתאריכים האלה."
@@ -605,8 +605,8 @@
     },
     "price_eur": 1387,
     "note": {
-     "en": "€372 more; 8 hr 40 min with a connection.",
-     "he": "יקרה ב-372 €; 8 שע׳ 40 דק׳ עם קונקשן."
+     "en": "€75 more; 8 hr 40 min with a connection.",
+     "he": "יקרה ב-75 €; 8 שע׳ 40 דק׳ עם קונקשן."
     },
     "best": false
    },
@@ -621,8 +621,8 @@
     },
     "price_eur": 1390,
     "note": {
-     "en": "€375 more; 13 hr 20 min with a connection.",
-     "he": "יקרה ב-375 €; 13 שע׳ 20 דק׳ עם קונקשן."
+     "en": "€78 more; 13 hr 20 min with a connection.",
+     "he": "יקרה ב-78 €; 13 שע׳ 20 דק׳ עם קונקשן."
     },
     "best": false
    }
@@ -699,8 +699,8 @@
    "he": "כללי הכבודה משתנים לפי תעריף וחברה; ל-2 המזוודות ו-2 הטרולים אני מניח כ-160 € לכיוון (הערכה – לבדוק בתנאי התעריף בזמן ההזמנה). סה\"כ כ-320 €."
   },
   "note": {
-   "en": "Flight prices are from 9 Nov 2026 (Google Flights, total for 2 adults + 2 children, cheapest fare, bags not included). On 10 Dec 2026 Lufthansa's own site no longer offered the 08:00 outbound via Munich on Sun 15 Aug. The cheapest that day was 08:00 via Frankfurt with an 8h 50m wait, landing 21:50, at $381.68 per adult (about €351); 06:30 via Brussels (Brussels Airlines), landing 14:10, was $418.68 per adult (about €385). Lufthansa shows only a price per adult. Aegean's site turned the search away, so the return could not be re-checked. Look at both again before booking.",
-   "he": "מחירי הטיסות הם מ-9.11.2026 (Google Flights, סה\"כ ל-2 מבוגרים + 2 ילדים, התעריף הזול ביותר, ללא כבודה). ב-10.12.2026 האתר של לופטהנזה כבר לא הציע את טיסת ההלוך של 08:00 דרך מינכן ביום א' 15 באוגוסט. הזולה ביותר באותו יום הייתה 08:00 דרך פרנקפורט עם המתנה של 8:50 שעות ונחיתה ב-21:50, 381.68$ למבוגר (כ-351 €); 06:30 דרך בריסל (בריסל איירליינס), נחיתה ב-14:10, עלתה 418.68$ למבוגר (כ-385 €). לופטהנזה מראה רק מחיר למבוגר. האתר של אגיאן חסם את החיפוש, ולכן החזור לא נבדק מחדש. כדאי לבדוק את שתיהן שוב לפני ההזמנה."
+   "en": "The outbound price is from 11 Dec 2026 (Expedia, total for 2 adults + 2 children, cheapest fare, bags not included): LH 695 + LH 1462 about €1,312. The return A3 791 + A3 926 keeps its 9 Nov 2026 price of €984, because it could not be re-checked; the cheapest return found on 11 Dec was LH 1459 + LH 694 at about €1,254, so the total may be about €270 higher. Starting on 17 or 21 Aug was about €420 cheaper for the flights. Look at them again before booking.",
+   "he": "מחיר ההלוך הוא מ-11.12.2026 (Expedia, סה\"כ ל-2 מבוגרים + 2 ילדים, התעריף הזול ביותר, ללא כבודה): LH 695 + LH 1462 כ-1,312 €. החזור A3 791 + A3 926 נשאר במחיר של 9.11.2026, 984 €, כי לא היה אפשר לבדוק אותו מחדש; החזור הזול ביותר שנמצא ב-11.12 היה LH 1459 + LH 694 בכ-1,254 €, כך שהסכום עשוי להיות גבוה בכ-270 €. יציאה ב-17 או ב-21 באוגוסט הייתה זולה בכ-420 € בטיסות. כדאי לבדוק אותן שוב לפני ההזמנה."
   }
  },
  "date_options": [],
@@ -4113,7 +4113,7 @@
   "lines": [
    {
     "key": "flights",
-    "eur": 1999,
+    "eur": 2296,
     "status": "live",
     "label": {
      "en": "Flights – Lufthansa LH 695 + LH 1462 + Aegean A3 791 + A3 926, 4 passengers",
@@ -4211,8 +4211,8 @@
     }
    }
   ],
-  "total_eur": 5538.3,
-  "live_part_eur": 3990.3,
+  "total_eur": 5835.3,
+  "live_part_eur": 4287.3,
   "attractions_local": 634.5,
   "fuel_km": 397
  }

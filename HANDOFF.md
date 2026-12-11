@@ -9,7 +9,9 @@ new Claude session) continues the work. Read this first, then `VERSIONS.md` (his
 > `www.google.com` is refused by the network policy of the environment used that day (HTTP 403 from the proxy), so
 > section 4.1 and 4.2 are still open. Flights were then checked by hand on the airlines' own sites: four legs got new
 > totals (hu both ways, ro back, ge out); the rest keep their 19 Nov prices (Slovenia 9 Nov) – see `VERSIONS.md` and
-> `tools/data/2026-12-10/airline_prices.json`. The Expedia
+> `tools/data/2026-12-10/airline_prices.json`. On 11 Dec the other four trips' flights were priced on Google Flights and
+> Expedia and applied too (`tools/data/2026-12-11/airline_prices.json`); the Black Forest's planned Aegean outbound is no
+> longer sold and must be chosen again, and the Slovenia return keeps its 9 Nov price. The Expedia
 > connector was tried once more (TLV→PRG 21 Aug): it again lacked Smartwings and its cheapest evening flight that fits
 > was about $1,120, so it is still not a substitute. Known issues (a) and (b) are fixed. `verify.js` could not run there
 > (Playwright browsers not installed and downloads disabled); the pages were checked statically instead (inline

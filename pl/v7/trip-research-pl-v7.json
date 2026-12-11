@@ -41,16 +41,16 @@
  "car_km": 421.4,
  "changes": [
   {
-   "en": "What changed in v7: the hotels were re-priced on 10 Dec 2026 on Booking.com (the same ones, free cancellation, air-conditioned): €1,475 → €1,538 (Hampton by Hilton Krakow Airport €251 → €225; PlayRoom Aparthotel €364 → €460). The flights are the ones priced on 19 Nov 2026: on 10 Dec 2026 Lufthansa's own site still sold both flights, but it shows only a price per adult, so the totals for the four of you could not be re-checked. The estimated total is now about €5,130 (it was €5,067). The plan itself – dates, places and days – is the same.",
-   "he": "מה השתנה בגרסה 7: המלונות תומחרו מחדש ב-10.12.2026 ב-Booking.com (אותם מלונות, ביטול חינם, ממוזגים): 1,475 € ← 1,538 € (Hampton by Hilton Krakow Airport 251 € ← 225 €; PlayRoom Aparthotel 364 € ← 460 €). הטיסות הן אלה שתומחרו ב-19.11.2026: ב-10.12.2026 האתר של לופטהנזה עוד מכר את שתי הטיסות, אבל הוא מראה רק מחיר למבוגר, ולכן לא היה אפשר לבדוק מחדש את הסכום לארבעתכם. הסכום המשוער הוא עכשיו כ-5,130 € (היה 5,067 €). התוכנית עצמה – תאריכים, מקומות וימים – לא השתנתה."
+   "en": "What changed in v7: the hotels were re-priced on 10 Dec 2026 on Booking.com (the same ones, free cancellation, air-conditioned): €1,475 → €1,538 (Hampton by Hilton Krakow Airport €251 → €225; PlayRoom Aparthotel €364 → €460). The flights were re-priced on 11 Dec 2026 (Google Flights and Expedia): €1,008 out and €1,032 back for the four of you. The estimated total is now about €5,245 (it was €5,067). The plan itself – dates, places and days – is the same.",
+   "he": "מה השתנה בגרסה 7: המלונות תומחרו מחדש ב-10.12.2026 ב-Booking.com (אותם מלונות, ביטול חינם, ממוזגים): 1,475 € ← 1,538 € (Hampton by Hilton Krakow Airport 251 € ← 225 €; PlayRoom Aparthotel 364 € ← 460 €). הטיסות תומחרו מחדש ב-11.12.2026 (Google Flights ו-Expedia): 1,008 € הלוך ו-1,032 € חזור לארבעתכם. הסכום המשוער הוא עכשיו כ-5,245 € (היה 5,067 €). התוכנית עצמה – תאריכים, מקומות וימים – לא השתנתה."
   },
   {
    "en": "Dates Tue 17 – Thu 26 Aug 2027 (evening arrival + airport night) are kept. Hotels were re-priced for every start date 14–22 Aug, but flights could not be priced for other dates, so the dates were not compared again. For the hotels alone, Sat 21 – Mon 30 Aug would be the cheapest start (€1,430, €108 less), but its flights have not been priced, and the return day can change the flight price by more than that.",
    "he": "התאריכים ג' 17 – ה' 26 באוגוסט 2027 (נחיתה בערב + לילה בשדה) נשארים. המלונות תומחרו מחדש לכל תאריך התחלה 14–22 באוגוסט, אבל לא היה אפשר לתמחר טיסות לתאריכים אחרים, ולכן התאריכים לא הושוו מחדש. לפי המלונות בלבד, ש' 21 – ב' 30 באוגוסט הוא תאריך ההתחלה הזול ביותר (1,430 €, 108 € פחות), אבל הטיסות שלו לא תומחרו, ויום החזרה יכול לשנות את מחיר הטיסה ביותר מזה."
   },
   {
-   "en": "Flights (prices of 19 Nov 2026): out Lufthansa LH 681 + LH 1626 17:05→23:30; back Lufthansa LH 1363 + LH 690 11:10→23:15.",
-   "he": "טיסות (מחירים מ-19.11.2026): הלוך לופטהנזה LH 681 + LH 1626 17:05←23:30; חזור לופטהנזה LH 1363 + LH 690 11:10←23:15."
+   "en": "Flights (prices of 11 Dec 2026): out Lufthansa LH 681 + LH 1626 17:05→23:30; back Lufthansa LH 1363 + LH 690 11:10→23:15.",
+   "he": "טיסות (מחירים מ-11.12.2026): הלוך לופטהנזה LH 681 + LH 1626 17:05←23:30; חזור לופטהנזה LH 1363 + LH 690 11:10←23:15."
   },
   {
    "en": "Same rules as the Czech plan: no border crossings, max 3 hotels, all with free cancellation, lots of kids' attractions, little hiking, short days, no car in the city.",
@@ -90,7 +90,7 @@
      "stops": 1,
      "via": "MUC",
      "next_day": false,
-     "price_eur": 993,
+     "price_eur": 1008,
      "bags_eur": 160,
      "fit": true,
      "default": true
@@ -220,7 +220,7 @@
      "stops": 1,
      "via": "FRA",
      "next_day": false,
-     "price_eur": 932,
+     "price_eur": 1032,
      "bags_eur": 160,
      "fit": true,
      "default": true
@@ -362,7 +362,7 @@
     "dep": "17:05",
     "arr": "23:30",
     "duration": "7h 25m",
-    "price_eur": 993
+    "price_eur": 1008
    },
    {
     "dir": {
@@ -381,7 +381,7 @@
     "dep": "11:10",
     "arr": "23:15",
     "duration": "11h 5m",
-    "price_eur": 932
+    "price_eur": 1032
    }
   ],
   "evening_outbound_options": [
@@ -394,7 +394,7 @@
      "en": "Tue 17 Aug",
      "he": "ג' 17 באוגוסט"
     },
-    "price_eur": 993,
+    "price_eur": 1008,
     "note": {
      "en": "Chosen: the cheapest flight that fits the plan (flight + estimated bags).",
      "he": "נבחרה: הזולה ביותר שמתאימה לתוכנית (טיסה + הערכת כבודה)."
@@ -412,8 +412,8 @@
     },
     "price_eur": 1080,
     "note": {
-     "en": "€87 more.",
-     "he": "יקרה ב-87 €."
+     "en": "€72 more.",
+     "he": "יקרה ב-72 €."
     },
     "best": false
    },
@@ -428,8 +428,8 @@
     },
     "price_eur": 1320,
     "note": {
-     "en": "€327 more.",
-     "he": "יקרה ב-327 €."
+     "en": "€312 more.",
+     "he": "יקרה ב-312 €."
     },
     "best": false
    },
@@ -444,8 +444,8 @@
     },
     "price_eur": 1025,
     "note": {
-     "en": "€32 more; 8 hr 15 min with a connection; lands too early for this plan (it is built on an evening arrival).",
-     "he": "יקרה ב-32 €; 8 שע׳ 15 דק׳ עם קונקשן; נוחתת מוקדם מדי לתוכנית (שבנויה על נחיתה בערב)."
+     "en": "€17 more; 8 hr 15 min with a connection; lands too early for this plan (it is built on an evening arrival).",
+     "he": "יקרה ב-17 €; 8 שע׳ 15 דק׳ עם קונקשן; נוחתת מוקדם מדי לתוכנית (שבנויה על נחיתה בערב)."
     },
     "best": false
    },
@@ -460,8 +460,8 @@
     },
     "price_eur": 1118,
     "note": {
-     "en": "€125 more; 6 hr 40 min with a connection; lands too early for this plan (it is built on an evening arrival).",
-     "he": "יקרה ב-125 €; 6 שע׳ 40 דק׳ עם קונקשן; נוחתת מוקדם מדי לתוכנית (שבנויה על נחיתה בערב)."
+     "en": "€110 more; 6 hr 40 min with a connection; lands too early for this plan (it is built on an evening arrival).",
+     "he": "יקרה ב-110 €; 6 שע׳ 40 דק׳ עם קונקשן; נוחתת מוקדם מדי לתוכנית (שבנויה על נחיתה בערב)."
     },
     "best": false
    },
@@ -476,8 +476,8 @@
     },
     "price_eur": 1249,
     "note": {
-     "en": "€256 more; 9 hr 5 min with a connection; lands too early for this plan (it is built on an evening arrival).",
-     "he": "יקרה ב-256 €; 9 שע׳ 5 דק׳ עם קונקשן; נוחתת מוקדם מדי לתוכנית (שבנויה על נחיתה בערב)."
+     "en": "€241 more; 9 hr 5 min with a connection; lands too early for this plan (it is built on an evening arrival).",
+     "he": "יקרה ב-241 €; 9 שע׳ 5 דק׳ עם קונקשן; נוחתת מוקדם מדי לתוכנית (שבנויה על נחיתה בערב)."
     },
     "best": false
    },
@@ -492,8 +492,8 @@
     },
     "price_eur": 1480,
     "note": {
-     "en": "€487 more; lands too early for this plan (it is built on an evening arrival).",
-     "he": "יקרה ב-487 €; נוחתת מוקדם מדי לתוכנית (שבנויה על נחיתה בערב)."
+     "en": "€472 more; lands too early for this plan (it is built on an evening arrival).",
+     "he": "יקרה ב-472 €; נוחתת מוקדם מדי לתוכנית (שבנויה על נחיתה בערב)."
     },
     "best": false
    }
@@ -508,7 +508,7 @@
      "en": "Thu 26 Aug",
      "he": "ה' 26 באוגוסט"
     },
-    "price_eur": 932,
+    "price_eur": 1032,
     "note": {
      "en": "Chosen: the cheapest flight that fits the plan (flight + estimated bags).",
      "he": "נבחרה: הזולה ביותר שמתאימה לתוכנית (טיסה + הערכת כבודה)."
@@ -526,8 +526,8 @@
     },
     "price_eur": 1043,
     "note": {
-     "en": "€111 more; 7 hr with a connection.",
-     "he": "יקרה ב-111 €; 7 שע׳ עם קונקשן."
+     "en": "€11 more; 7 hr with a connection.",
+     "he": "יקרה ב-11 €; 7 שע׳ עם קונקשן."
     },
     "best": false
    },
@@ -542,8 +542,8 @@
     },
     "price_eur": 1043,
     "note": {
-     "en": "€111 more; 9 hr 30 min with a connection.",
-     "he": "יקרה ב-111 €; 9 שע׳ 30 דק׳ עם קונקשן."
+     "en": "€11 more; 9 hr 30 min with a connection.",
+     "he": "יקרה ב-11 €; 9 שע׳ 30 דק׳ עם קונקשן."
     },
     "best": false
    },
@@ -558,8 +558,8 @@
     },
     "price_eur": 1174,
     "note": {
-     "en": "€242 more; 8 hr 25 min with a connection.",
-     "he": "יקרה ב-242 €; 8 שע׳ 25 דק׳ עם קונקשן."
+     "en": "€142 more; 8 hr 25 min with a connection.",
+     "he": "יקרה ב-142 €; 8 שע׳ 25 דק׳ עם קונקשן."
     },
     "best": false
    },
@@ -574,8 +574,8 @@
     },
     "price_eur": 2092,
     "note": {
-     "en": "€1160 more.",
-     "he": "יקרה ב-1160 €."
+     "en": "€1060 more.",
+     "he": "יקרה ב-1060 €."
     },
     "best": false
    },
@@ -590,8 +590,8 @@
     },
     "price_eur": 1259,
     "note": {
-     "en": "€327 more; 7 hr 40 min with a connection; arrives the next day.",
-     "he": "יקרה ב-327 €; 7 שע׳ 40 דק׳ עם קונקשן; נוחתת למחרת."
+     "en": "€227 more; 7 hr 40 min with a connection; arrives the next day.",
+     "he": "יקרה ב-227 €; 7 שע׳ 40 דק׳ עם קונקשן; נוחתת למחרת."
     },
     "best": false
    },
@@ -606,8 +606,8 @@
     },
     "price_eur": 1684,
     "note": {
-     "en": "€752 more; arrives the next day.",
-     "he": "יקרה ב-752 €; נוחתת למחרת."
+     "en": "€652 more; arrives the next day.",
+     "he": "יקרה ב-652 €; נוחתת למחרת."
     },
     "best": false
    }
@@ -618,8 +618,8 @@
    "he": "כללי הכבודה משתנים לפי תעריף וחברה; ל-2 המזוודות ו-2 הטרולים אני מניח כ-160 € לכיוון (הערכה – לבדוק בתנאי התעריף בזמן ההזמנה). סה\"כ כ-320 €."
   },
   "note": {
-   "en": "Flight prices are from 19 Nov 2026 (Google Flights, total for 2 adults + 2 children, cheapest fare, bags not included). On 10 Dec 2026 Lufthansa's own site still sold both flights but showed only a price per adult: outbound LH 681 + LH 1626 $288.78 (about €265), return LH 1363 + LH 690 PLN 1,374.10 (about €310). Four adult fares would be about €1,062 and €1,240, and children usually pay less, so the totals were left as they were – look at them again before booking.",
-   "he": "מחירי הטיסות הם מ-19.11.2026 (Google Flights, סה\"כ ל-2 מבוגרים + 2 ילדים, התעריף הזול ביותר, ללא כבודה). ב-10.12.2026 האתר של לופטהנזה עוד מכר את שתי הטיסות, אבל הראה רק מחיר למבוגר: הלוך LH 681 + LH 1626 288.78$ (כ-265 €), חזור LH 1363 + LH 690 1,374.10 זלוטי (כ-310 €). ארבעה תעריפי מבוגר יהיו כ-1,062 € וכ-1,240 €, וילדים בדרך כלל משלמים פחות, ולכן הסכומים נשארו כמו שהיו – כדאי לבדוק אותם שוב לפני ההזמנה."
+   "en": "Flight prices are from 11 Dec 2026 (Google Flights and Expedia, total for 2 adults + 2 children, cheapest fare, bags not included): outbound LH 681 + LH 1626 €1,008, return LH 1363 + LH 690 €1,032. Lufthansa's own site still sold both flights on 10 Dec but showed only a price per adult ($288.78 out, PLN 1,374.10 back). Look at them again before booking.",
+   "he": "מחירי הטיסות הם מ-11.12.2026 (Google Flights ו-Expedia, סה\"כ ל-2 מבוגרים + 2 ילדים, התעריף הזול ביותר, ללא כבודה): הלוך LH 681 + LH 1626 1,008 €, חזור LH 1363 + LH 690 1,032 €. האתר של לופטהנזה עוד מכר את שתי הטיסות ב-10.12, אבל הראה רק מחיר למבוגר (288.78$ הלוך, 1,374.10 זלוטי חזור). כדאי לבדוק אותם שוב לפני ההזמנה."
   }
  },
  "date_options": [],
@@ -5293,7 +5293,7 @@
   "lines": [
    {
     "key": "flights",
-    "eur": 1925,
+    "eur": 2040,
     "status": "live",
     "label": {
      "en": "Flights – Lufthansa LH 681 + LH 1626 + Lufthansa LH 1363 + LH 690, 4 passengers",
@@ -5391,8 +5391,8 @@
     }
    }
   ],
-  "total_eur": 5129.57,
-  "live_part_eur": 3462.57,
+  "total_eur": 5244.57,
+  "live_part_eur": 3577.57,
   "attractions_local": 3568,
   "fuel_km": 455
  }
