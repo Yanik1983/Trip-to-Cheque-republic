@@ -41,6 +41,8 @@ Pages: https://yanik1983.github.io/Trip-to-Cheque-republic/ opens the latest Cze
 
 On 9 Nov 2026 every flight and hotel was re-checked and each trip was moved to its cheapest dates. The app now has a flight drop-down (Flights tab): the default is the cheapest flight that fits the plan; picking another one updates the budget total.
 
+Later on 11 Dec 2026 the owner set a new rule: at most 2 places to stay per trip. Czechia v11, Hungary v6, Poland v8 and Georgia v6 drop the first night at the airport: a taxi from the evening landing to the city flat (nights 1–4), then the nature base (nights 5–9), and on the last day an early drive to the airport (Georgia: Tbilisi 4 nights, Borjomi 4 nights, evening drive and the Israir 00:20 nonstop home, landing 02:00). PlayRoom (Kraków) was full, so Kraków is Relaks Apartamenty (no photos yet). Hotels re-priced on Booking.com and cars on DiscoverCars for the new dates (`tools/data/2026-12-11/two_stays/`). Romania, Slovenia and the Black Forest already had 2 stays.
+
 | Destination | Version | Dates | Folder | Estimated total |
 |---|---|---|---|---|
 | Czechia | v8 (kids-first rework) | Sat 21 – Mon 30 Aug 2027 | `cz/v8/` | about €4,216 |
@@ -81,19 +83,19 @@ Hotel decisions that changed since 19 Nov: Louren Apartments (Prague) is no long
 
 | Destination | Version | Dates | Folder | Flights (out · back) | Estimated total | Before |
 |---|---|---|---|---|---|---|
-| Czechia | v10 | Sat 21 – Mon 30 Aug 2027 | `cz/v10/` | QS 1285 18:25 €722 · QS 1284 12:45 €914 | about €4,467 | v9: €4,435 |
-| Hungary | v5 | Tue 17 – Thu 26 Aug 2027 | `hu/v5/` | W6 2306 20:55 €594 · 6H 728 11:40 €1,118 | about €4,751 | v4: €4,585 |
-| Poland | v7 | Tue 17 – Thu 26 Aug 2027 | `pl/v7/` | LH 681 + LH 1626 17:05 €1,008 · LH 1363 + LH 690 11:10 €1,032 | about €5,245 | v6: €5,067 |
+| Czechia | v11 | Sat 21 – Mon 30 Aug 2027 | `cz/v11/` | QS 1285 18:25 €722 · QS 1284 12:45 €914 | about €4,396 | v10: €4,467 |
+| Hungary | v6 | Tue 17 – Thu 26 Aug 2027 | `hu/v6/` | W6 2306 20:55 €594 · 6H 728 11:40 €1,118 | about €4,812 | v5: €4,751 |
+| Poland | v8 | Tue 17 – Thu 26 Aug 2027 | `pl/v8/` | LH 681 + LH 1626 17:05 €1,008 · LH 1363 + LH 690 11:10 €1,032 | about €5,404 | v7: €5,245 |
 | Romania | v6 | Thu 19 – Sat 28 Aug 2027 | `ro/v6/` | W4 3254 16:45 €720 · RO 155 20:45 €1,174 | about €4,774 | v5: €4,424 |
 | Slovenia | v5 | Sun 15 – Tue 24 Aug 2027 | `si/v5/` | LH 695 + LH 1462 08:00 about €1,312 · A3 791 + A3 926 09:20 €984 (9 Nov) | about €5,835 | v4: €5,286 |
-| Georgia | v5 | Sun 15 – Tue 24 Aug 2027 | `ge/v5/` | 6H 891 19:40 €908 · A3 897 + A3 924 04:35 €795 | about €4,236 | v4: €4,035 |
+| Georgia | v6 | Sun 15 – Tue 24 Aug 2027 | `ge/v6/` | 6H 891 19:40 €908 · 6H 898 00:20 €957 (19 Nov) | about €4,442 | v5: €4,236 |
 | Black Forest | v4 | Sun 15 – Tue 24 Aug 2027 | `de/v4/` | A3 459 + A3 448 07:15 €818 (no longer sold) · IB 628 + IB 1873 11:55 about €1,070 | about €5,980 | v3: €5,706 |
 
 Tools: `update.py` legend rewrite now matches every earlier wording (known issue a), the previous-check date can be passed (`--prev-checked`, issue b), and a hotels-only update takes `--flights-checked` for the date of the kept flight prices. Snapshot: `tools/data/2026-12-10/`.
 
-Older versions stay in their folders (`cz/v7`…`cz/v9`, `v2`…`v6/`, `hu/v1`…`v4`, `pl/v1`…`v6`, `ro/v1`…`v5`, `si/v1`…`v4`, `ge/v1`…`v4`, `de/v1`…`v3`).
+Older versions stay in their folders (`cz/v7`…`cz/v10`, `v2`…`v6/`, `hu/v1`…`v5`, `pl/v1`…`v7`, `ro/v1`…`v5`, `si/v1`…`v4`, `ge/v1`…`v5`, `de/v1`…`v3`).
 
 ## Trip app (Phase 2)
 
-`app/` – mobile web app built only from the approved data (hotel prices of 10 Dec 2026, flight prices of 10–11 Dec 2026, except the Slovenia return (9 Nov) and the Black Forest outbound (19 Nov, no longer sold)): Czechia v10 (`app/trip-data-cz.json`), Hungary v5 (`trip-data-hu.json`), Poland v7 (`trip-data-pl.json`), Romania v6 (`trip-data-ro.json`), Slovenia v5 (`trip-data-si.json`), Georgia v5 (`trip-data-ge.json`), Black Forest v4 (`trip-data-de.json`); choose the country at the top (link straight to one with `?d=cz`, `?d=hu`, `?d=pl`, `?d=ro`, `?d=si`, `?d=ge` or `?d=de`): overview, map with all routes, day-by-day view, flights, hotels (with the air-conditioning line), car and budget, in Hebrew and English.
+`app/` – mobile web app built only from the approved data (hotel prices of 10 Dec 2026, flight prices of 10–11 Dec 2026, except the Slovenia return (9 Nov) and the Black Forest outbound (19 Nov, no longer sold)): Czechia v11 (`app/trip-data-cz.json`), Hungary v6 (`trip-data-hu.json`), Poland v8 (`trip-data-pl.json`), Romania v6 (`trip-data-ro.json`), Slovenia v5 (`trip-data-si.json`), Georgia v6 (`trip-data-ge.json`), Black Forest v4 (`trip-data-de.json`); choose the country at the top (link straight to one with `?d=cz`, `?d=hu`, `?d=pl`, `?d=ro`, `?d=si`, `?d=ge` or `?d=de`): overview, map with all routes, day-by-day view, flights, hotels (with the air-conditioning line), car and budget, in Hebrew and English.
 Open on the phone: https://yanik1983.github.io/Trip-to-Cheque-republic/app/

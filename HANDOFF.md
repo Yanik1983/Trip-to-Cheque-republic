@@ -39,7 +39,7 @@ Each plan exists as a bilingual page (Hebrew + English) and inside a mobile web 
 | Flights | At most 1 stop, no overnight connections, total price for 2 adults + 2 children, two one-way tickets. |
 | Kids first | At least two kid activities on every full day; little hiking (2 km at most); short days. |
 | Driving | At most about 2.5 hours on a day with a hotel move. No car in the big city. |
-| Hotels | Few hotel changes (max 3 hotels; Black Forest max 2). **Free cancellation on every hotel.** |
+| Hotels | At most 2 places to stay per trip (owner, 11 Dec 2026: city flat first, then the nature base).  **Free cancellation on every hotel.** |
 | Air conditioning | **A must in every hotel and in every alternative that is offered.** |
 | Black Forest | Landing at a nearby airport across the border is allowed to make flights cheaper (hence Zurich). |
 | Languages | Hebrew and English on every page and in the app. |
