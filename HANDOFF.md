@@ -18,6 +18,15 @@ new Claude session) continues the work. Read this first, then `VERSIONS.md` (his
 > scripts parse, every local link and photo exists, totals shown, app totals and links updated). Sections 3 and 4.3
 > below describe the state of 25 Nov; the current prices are in the data files and `VERSIONS.md`.
 
+> **Update 18 Dec 2026.** Every planned hotel (Booking.com) and flight (Expedia; Google Flights blocked automated
+> searches that day: home page, then HTTP 429) was re-checked on the current dates (`tools/data/2026-12-18/`). Published:
+> hu v7 €4,837, pl v9 €5,408, ro v7 €4,949, si v6 €6,054, ge v7 €4,352 (Expedia USD converted at the 11 Dec same-flight
+> rate, about ±5%). **Not final, still cz v11 and de v4 in the app:** Czechia – Smartwings (QS) is not on Expedia, so its
+> flights need Google Flights or smartwings.com by hand, and Jedeme Lipno's room list shows no A/C (unit now €615);
+> Black Forest – Schluchsee's room list shows a fan, not A/C (needs the owner's decision or a replacement), and the
+> outbound must be chosen (cheapest evening-shape fit IB 1874 + IB 631 05:30→19:00 ≈ €1,028). Engine: Day-1 taxi ≤ 35 min
+> counts as near the airport; ge `back_latest_dep` 02:00. See `VERSIONS.md`.
+
 ---
 
 ## 1. What this project is

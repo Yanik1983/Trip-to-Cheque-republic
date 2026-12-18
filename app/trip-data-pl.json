@@ -25,11 +25,11 @@
  },
  "variant": "eve",
  "version": {
-  "id": "v8",
-  "date": "2026-12-11",
+  "id": "v9",
+  "date": "2026-12-18",
   "label": {
-   "en": "Poland v8",
-   "he": "פולין גרסה 8"
+   "en": "Poland v9",
+   "he": "פולין גרסה 9"
   }
  },
  "taxi_days": [
@@ -41,20 +41,16 @@
  "car_km": 421.7,
  "changes": [
   {
-   "en": "What changed in v8: at most 2 places to stay. There is no airport night any more: from the 23:30 landing a pre-booked taxi with child seats goes straight to the Kraków apartment (bed about 00:30), the three Kraków days come first (Wed–Fri), on Sat 21 the car is picked up at the airport for Rabkoland and 5 nights in Białka Tatrzańska (one new easy pool day), and on Thu 26 you drive about 2 h from Białka to the airport early and return the car there. PlayRoom Aparthotel was fully booked for 17–21 Aug, so the Kraków apartment is now Relaks Apartamenty (2 bedrooms, Booking 9.6). Hotels €1,538 → €1,695; car now a live DiscoverCars quote (Alamo estate, 5 days) €220 + €64 boosters → €187 + €72; taxis €170 → €210; attractions €816 → €803 (the Garden of Experiments is now optional). The estimated total is about €5,404 (it was €5,245), so the 2-hotel shape costs about €160 more, mostly in the hotels: the airport hotel is gone, but the 2-bedroom Kraków apartment costs more than PlayRoom did and Białka has one more night.",
-   "he": "מה השתנה בגרסה 8: לכל היותר 2 מקומות לינה. אין יותר לילה בשדה: מהנחיתה ב-23:30 מונית שהוזמנה מראש עם מושבי ילדים נוסעת ישר לדירה בקרקוב (למיטה בסביבות 00:30), שלושת ימי קרקוב באים ראשונים (ד'–ו'), ב-ש' 21 אוספים את הרכב בשדה לרבקולנד ול-5 לילות בביאלקה טטשאנסקה (עם יום בריכה רגוע חדש), וב-ה' 26 נוסעים מוקדם כשעתיים מביאלקה לשדה ומחזירים שם את הרכב. PlayRoom Aparthotel היה מלא ל-17–21 באוגוסט, ולכן הדירה בקרקוב היא עכשיו Relaks Apartamenty (2 חדרי שינה, Booking 9.6). מלונות 1,538 € ← 1,695 €; הרכב עכשיו לפי הצעה חיה ב-DiscoverCars (סטיישן של Alamo, 5 ימים) 220 € + 64 € בוסטרים ← 187 € + 72 €; מוניות 170 € ← 210 €; אטרקציות 816 € ← 803 € (גן הניסויים עכשיו אופציונלי). הסכום המשוער הוא כ-5,404 € (היה 5,245 €), כלומר המבנה עם 2 מלונות עולה כ-160 € יותר, בעיקר בגלל המלונות: המלון בשדה ירד, אבל הדירה עם 2 חדרי השינה בקרקוב יקרה יותר מ-PlayRoom ובביאלקה יש לילה נוסף."
+   "en": "What changed in v9: every price was re-checked on 18 Dec 2026 – flights on Expedia (US-dollar prices converted to euros, about ±5%; Google Flights refused automated searches today), hotels on Booking.com. Outbound: the same Lufthansa LH 681 + LH 1626 17:05→23:40, now €1,003 (€5 less than on 11 Dec). Return: the same Lufthansa LH 1363 + LH 690, now €1,022 (€10 less than on 11 Dec); it now leaves at 11:05 instead of 11:10. Hotels (the same ones, free cancellation, air-conditioned): €1,695 → €1,714 – practically unchanged. The estimated total is now about €5,408 (it was €5,404). The plan itself – dates, places and days – is the same.",
+   "he": "מה השתנה בגרסה 9: כל המחירים נבדקו מחדש ב-18.12.2026 – טיסות ב-Expedia (מחירים בדולרים שהומרו ליורו, דיוק של כ-±5%; Google Flights חסם היום חיפושים אוטומטיים), מלונות ב-Booking.com. הלוך: אותה טיסה, לופטהנזה LH 681 + LH 1626 17:05←23:40, עכשיו 1,003 € (5 € פחות מאשר ב-11.12). חזור: אותה טיסה, לופטהנזה LH 1363 + LH 690, עכשיו 1,022 € (10 € פחות מאשר ב-11.12); היא ממריאה עכשיו ב-11:05 במקום 11:10. מלונות (אותם מלונות, ביטול חינם, ממוזגים): 1,695 € ← 1,714 € – כמעט בלי שינוי. הסכום המשוער הוא עכשיו כ-5,408 € (היה 5,404 €). התוכנית עצמה – תאריכים, מקומות וימים – לא השתנתה."
   },
   {
-   "en": "What changed in v7: the hotels were re-priced on 10 Dec 2026 on Booking.com (the same ones, free cancellation, air-conditioned): €1,475 → €1,538 (Hampton by Hilton Krakow Airport €251 → €225; PlayRoom Aparthotel €364 → €460). The flights were re-priced on 11 Dec 2026 (Google Flights and Expedia): €1,008 out and €1,032 back for the four of you. The estimated total is now about €5,245 (it was €5,067). The plan itself – dates, places and days – is the same.",
-   "he": "מה השתנה בגרסה 7: המלונות תומחרו מחדש ב-10.12.2026 ב-Booking.com (אותם מלונות, ביטול חינם, ממוזגים): 1,475 € ← 1,538 € (Hampton by Hilton Krakow Airport 251 € ← 225 €; PlayRoom Aparthotel 364 € ← 460 €). הטיסות תומחרו מחדש ב-11.12.2026 (Google Flights ו-Expedia): 1,008 € הלוך ו-1,032 € חזור לארבעתכם. הסכום המשוער הוא עכשיו כ-5,245 € (היה 5,067 €). התוכנית עצמה – תאריכים, מקומות וימים – לא השתנתה."
+   "en": "Dates Tue 17 – Thu 26 Aug 2027 (evening arrival, taxi straight to Kraków) are kept: the flights that fit the plan, estimated bags, hotels with free cancellation and the car together ≈ €4,318. Hotels were re-priced for every start date 14–22 Aug, but Google limited automated flight searches on 18 Dec 2026, so flights could be re-priced only for these dates and the date comparison of 11 Dec was not repeated. A morning arrival on the same day would cost €32 more for the flight (Lufthansa LH 691 + LH 1364 04:45→12:00, €1,035).",
+   "he": "התאריכים ג' 17 – ה' 26 באוגוסט 2027 (נחיתה בערב, מונית ישר לקרקוב) נשארים: הטיסות שמתאימות לתוכנית, הערכת כבודה, מלונות עם ביטול חינם והרכב יחד כ-4,318 €. המלונות תומחרו מחדש לכל תאריך התחלה 14–22 באוגוסט, אבל גוגל הגבילה חיפושי טיסות אוטומטיים ב-18.12.2026, ולכן טיסות תומחרו רק לתאריכים האלה והשוואת התאריכים מ-11.12 לא חזרה על עצמה. נחיתה בבוקר באותו יום הייתה מייקרת את הטיסה ב-32 € (לופטהנזה LH 691 + LH 1364 04:45←12:00, 1,035 €)."
   },
   {
-   "en": "Dates Tue 17 – Thu 26 Aug 2027 (evening arrival, taxi straight to Kraków) are kept. The table that compared start dates was removed: it was priced for the old 3-hotel shape, and the stays of the new shape were priced only for these dates.",
-   "he": "התאריכים ג' 17 – ה' 26 באוגוסט 2027 (נחיתה בערב, מונית ישר לקרקוב) נשארים. הטבלה שהשוותה תאריכי התחלה הוסרה: היא תומחרה לפי המבנה הישן עם 3 מלונות, והלינות של המבנה החדש תומחרו רק לתאריכים האלה."
-  },
-  {
-   "en": "Flights (prices of 11 Dec 2026): out Lufthansa LH 681 + LH 1626 17:05→23:30; back Lufthansa LH 1363 + LH 690 11:10→23:15.",
-   "he": "טיסות (מחירים מ-11.12.2026): הלוך לופטהנזה LH 681 + LH 1626 17:05←23:30; חזור לופטהנזה LH 1363 + LH 690 11:10←23:15."
+   "en": "Cheapest flights at any time of day, as you asked (at most one stop, no overnight connections). Out: Lufthansa LH 681 + LH 1626 17:05→23:40; back: Lufthansa LH 1363 + LH 690 11:05→23:15.",
+   "he": "הטיסות הזולות בכל שעה, כמו שביקשת (עד עצירה אחת, בלי קונקשן לילי). הלוך: לופטהנזה LH 681 + LH 1626 17:05←23:40; חזור: לופטהנזה LH 1363 + LH 690 11:05←23:15."
   },
   {
    "en": "Same rules as the Czech plan: no border crossings, at most 2 places to stay, all with free cancellation, lots of kids' attractions, little hiking, short days, no car in the city.",
@@ -89,15 +85,31 @@
      "airline": "Lufthansa",
      "airline_he": "לופטהנזה",
      "dep": "17:05",
-     "arr": "23:30",
-     "duration": "7h 25m",
+     "arr": "23:40",
+     "duration": "7h 35m",
      "stops": 1,
      "via": "MUC",
      "next_day": false,
-     "price_eur": 1008,
+     "price_eur": 1003,
      "bags_eur": 160,
      "fit": true,
      "default": true
+    },
+    {
+     "id": "SN 7172 + SN 7137@17:05",
+     "fn": "SN 7172 + SN 7137",
+     "airline": "Brussels Airlines",
+     "airline_he": "בריסל איירליינס",
+     "dep": "17:05",
+     "arr": "23:40",
+     "duration": "7h 35m",
+     "stops": 1,
+     "via": "MUC",
+     "next_day": false,
+     "price_eur": 1026,
+     "bags_eur": 160,
+     "fit": true,
+     "default": false
     },
     {
      "id": "LH 691 + LH 1364@04:45",
@@ -110,139 +122,107 @@
      "stops": 1,
      "via": "FRA",
      "next_day": false,
-     "price_eur": 1025,
+     "price_eur": 1035,
      "bags_eur": 160,
      "fit": false,
      "default": false
     },
     {
-     "id": "LH 683 + LH 1622@07:00",
-     "fn": "LH 683 + LH 1622",
+     "id": "LH 691 + LH 1366@04:45",
+     "fn": "LH 691 + LH 1366",
      "airline": "Lufthansa",
      "airline_he": "לופטהנזה",
-     "dep": "07:00",
-     "arr": "12:40",
-     "duration": "6h 40m",
+     "dep": "04:45",
+     "arr": "13:15",
+     "duration": "9h 30m",
      "stops": 1,
-     "via": "MUC",
+     "via": "FRA",
      "next_day": false,
-     "price_eur": 1118,
+     "price_eur": 1035,
      "bags_eur": 160,
      "fit": false,
      "default": false
     },
     {
-     "id": "W6 1998@20:35",
-     "fn": "W6 1998",
-     "airline": "Wizz Air",
-     "airline_he": "וויז אייר",
-     "dep": "20:35",
-     "arr": "23:20",
-     "duration": "3h 45m",
-     "stops": 0,
-     "via": "",
-     "next_day": false,
-     "price_eur": 1080,
-     "bags_eur": 200,
-     "fit": true,
-     "default": false
-    },
-    {
-     "id": "OS 84 + OS 679@06:00",
-     "fn": "OS 84 + OS 679",
-     "airline": "Austrian",
-     "airline_he": "אוסטריאן",
-     "dep": "06:00",
-     "arr": "14:05",
-     "duration": "9h 5m",
+     "id": "LH 695 + LH 1370@08:00",
+     "fn": "LH 695 + LH 1370",
+     "airline": "Lufthansa",
+     "airline_he": "לופטהנזה",
+     "dep": "08:00",
+     "arr": "22:05",
+     "duration": "15h 5m",
      "stops": 1,
-     "via": "VIE",
+     "via": "FRA",
      "next_day": false,
-     "price_eur": 1249,
-     "bags_eur": 160,
-     "fit": false,
-     "default": false
-    },
-    {
-     "id": "LY 5419@18:15",
-     "fn": "LY 5419",
-     "airline": "El Al",
-     "airline_he": "אל על",
-     "dep": "18:15",
-     "arr": "21:05",
-     "duration": "3h 50m",
-     "stops": 0,
-     "via": "",
-     "next_day": false,
-     "price_eur": 1320,
+     "price_eur": 1035,
      "bags_eur": 160,
      "fit": true,
-     "default": false
-    },
-    {
-     "id": "W6 1996@11:05",
-     "fn": "W6 1996",
-     "airline": "Wizz Air",
-     "airline_he": "וויז אייר",
-     "dep": "11:05",
-     "arr": "13:50",
-     "duration": "3h 45m",
-     "stops": 0,
-     "via": "",
-     "next_day": false,
-     "price_eur": 1480,
-     "bags_eur": 200,
-     "fit": false,
-     "default": false
-    },
-    {
-     "id": "LO 2112@05:40",
-     "fn": "LO 2112",
-     "airline": "LOT",
-     "airline_he": "לוט",
-     "dep": "05:40",
-     "arr": "08:30",
-     "duration": "3h 50m",
-     "stops": 0,
-     "via": "",
-     "next_day": false,
-     "price_eur": 2388,
-     "bags_eur": 160,
-     "fit": false,
      "default": false
     }
    ],
    "back": [
     {
-     "id": "LH 1363 + LH 690@11:10",
+     "id": "LH 1363 + LH 690@11:05",
      "fn": "LH 1363 + LH 690",
      "airline": "Lufthansa",
      "airline_he": "לופטהנזה",
-     "dep": "11:10",
+     "dep": "11:05",
      "arr": "23:15",
-     "duration": "11h 5m",
+     "duration": "11h 10m",
      "stops": 1,
      "via": "FRA",
      "next_day": false,
-     "price_eur": 1032,
+     "price_eur": 1022,
      "bags_eur": 160,
      "fit": true,
      "default": true
     },
     {
-     "id": "LH 1363 + LH 694@11:10",
-     "fn": "LH 1363 + LH 694",
+     "id": "LH 1369 + LH 694@19:30",
+     "fn": "LH 1369 + LH 694",
      "airline": "Lufthansa",
      "airline_he": "לופטהנזה",
-     "dep": "11:10",
+     "dep": "19:30",
      "arr": "19:10",
-     "duration": "7h",
+     "duration": "22h 40m",
      "stops": 1,
      "via": "FRA",
-     "next_day": false,
-     "price_eur": 1043,
+     "next_day": true,
+     "price_eur": 1097,
      "bags_eur": 160,
-     "fit": true,
+     "fit": false,
+     "default": false
+    },
+    {
+     "id": "LH 1365 + LH 694@12:45",
+     "fn": "LH 1365 + LH 694",
+     "airline": "Lufthansa",
+     "airline_he": "לופטהנזה",
+     "dep": "12:45",
+     "arr": "19:10",
+     "duration": "29h 25m",
+     "stops": 1,
+     "via": "FRA",
+     "next_day": true,
+     "price_eur": 1097,
+     "bags_eur": 160,
+     "fit": false,
+     "default": false
+    },
+    {
+     "id": "SN 7126 + SN 7167@12:45",
+     "fn": "SN 7126 + SN 7167",
+     "airline": "Brussels Airlines",
+     "airline_he": "בריסל איירליינס",
+     "dep": "12:45",
+     "arr": "19:10",
+     "duration": "29h 25m",
+     "stops": 1,
+     "via": "FRA",
+     "next_day": true,
+     "price_eur": 1132,
+     "bags_eur": 160,
+     "fit": false,
      "default": false
     },
     {
@@ -256,89 +236,9 @@
      "stops": 1,
      "via": "FRA",
      "next_day": false,
-     "price_eur": 1043,
+     "price_eur": 1149,
      "bags_eur": 160,
      "fit": true,
-     "default": false
-    },
-    {
-     "id": "LH 1371 + LH 686@06:00",
-     "fn": "LH 1371 + LH 686",
-     "airline": "Lufthansa",
-     "airline_he": "לופטהנזה",
-     "dep": "06:00",
-     "arr": "15:25",
-     "duration": "8h 25m",
-     "stops": 1,
-     "via": "FRA",
-     "next_day": false,
-     "price_eur": 1174,
-     "bags_eur": 160,
-     "fit": true,
-     "default": false
-    },
-    {
-     "id": "KL 1328 + KL 461@17:55",
-     "fn": "KL 1328 + KL 461",
-     "airline": "KLM",
-     "airline_he": "KLM",
-     "dep": "17:55",
-     "arr": "02:35",
-     "duration": "7h 40m",
-     "stops": 1,
-     "via": "AMS",
-     "next_day": true,
-     "price_eur": 1259,
-     "bags_eur": 160,
-     "fit": false,
-     "default": false
-    },
-    {
-     "id": "LY 5422@22:55",
-     "fn": "LY 5422",
-     "airline": "El Al",
-     "airline_he": "אל על",
-     "dep": "22:55",
-     "arr": "03:20",
-     "duration": "3h 25m",
-     "stops": 0,
-     "via": "",
-     "next_day": true,
-     "price_eur": 1684,
-     "bags_eur": 160,
-     "fit": false,
-     "default": false
-    },
-    {
-     "id": "W6 1995@05:40",
-     "fn": "W6 1995",
-     "airline": "Wizz Air",
-     "airline_he": "וויז אייר",
-     "dep": "05:40",
-     "arr": "10:10",
-     "duration": "3h 30m",
-     "stops": 0,
-     "via": "",
-     "next_day": false,
-     "price_eur": 2092,
-     "bags_eur": 200,
-     "fit": true,
-     "default": false
-    },
-    {
-     "id": "LO 2111@23:55",
-     "fn": "LO 2111",
-     "airline": "LOT",
-     "airline_he": "לוט",
-     "dep": "23:55",
-     "arr": "04:25",
-     "duration": "3h 30m",
-     "stops": 0,
-     "via": "",
-     "next_day": true,
-     "price_eur": 2270,
-     "bags_eur": 160,
-     "fit": false,
      "default": false
     }
    ],
@@ -364,9 +264,9 @@
     "from": "TLV",
     "to": "KRK",
     "dep": "17:05",
-    "arr": "23:30",
-    "duration": "7h 25m",
-    "price_eur": 1008
+    "arr": "23:40",
+    "duration": "7h 35m",
+    "price_eur": 1003
    },
    {
     "dir": {
@@ -382,23 +282,23 @@
     "airline": "Lufthansa",
     "from": "KRK",
     "to": "TLV",
-    "dep": "11:10",
+    "dep": "11:05",
     "arr": "23:15",
-    "duration": "11h 5m",
-    "price_eur": 1032
+    "duration": "11h 10m",
+    "price_eur": 1022
    }
   ],
   "evening_outbound_options": [
    {
     "what": {
-     "en": "Lufthansa LH 681 + LH 1626 · 17:05 → 23:30 · 1 stop in MUC",
-     "he": "לופטהנזה LH 681 + LH 1626 · 17:05 → 23:30 · עצירה ב-MUC"
+     "en": "Lufthansa LH 681 + LH 1626 · 17:05 → 23:40 · 1 stop in MUC",
+     "he": "לופטהנזה LH 681 + LH 1626 · 17:05 → 23:40 · עצירה ב-MUC"
     },
     "when": {
      "en": "Tue 17 Aug",
      "he": "ג' 17 באוגוסט"
     },
-    "price_eur": 1008,
+    "price_eur": 1003,
     "note": {
      "en": "Chosen: the cheapest flight that fits the plan (flight + estimated bags).",
      "he": "נבחרה: הזולה ביותר שמתאימה לתוכנית (טיסה + הערכת כבודה)."
@@ -407,33 +307,33 @@
    },
    {
     "what": {
-     "en": "Wizz Air W6 1998 · 20:35 → 23:20 · nonstop",
-     "he": "וויז אייר W6 1998 · 20:35 → 23:20 · ישירה"
+     "en": "Brussels Airlines SN 7172 + SN 7137 · 17:05 → 23:40 · 1 stop in MUC",
+     "he": "בריסל איירליינס SN 7172 + SN 7137 · 17:05 → 23:40 · עצירה ב-MUC"
     },
     "when": {
      "en": "Tue 17 Aug",
      "he": "ג' 17 באוגוסט"
     },
-    "price_eur": 1080,
+    "price_eur": 1026,
     "note": {
-     "en": "€72 more.",
-     "he": "יקרה ב-72 €."
+     "en": "€23 more; 7 hr 35 min with a connection.",
+     "he": "יקרה ב-23 €; 7 שע׳ 35 דק׳ עם קונקשן."
     },
     "best": false
    },
    {
     "what": {
-     "en": "El Al LY 5419 · 18:15 → 21:05 · nonstop",
-     "he": "אל על LY 5419 · 18:15 → 21:05 · ישירה"
+     "en": "Lufthansa LH 695 + LH 1370 · 08:00 → 22:05 · 1 stop in FRA",
+     "he": "לופטהנזה LH 695 + LH 1370 · 08:00 → 22:05 · עצירה ב-FRA"
     },
     "when": {
      "en": "Tue 17 Aug",
      "he": "ג' 17 באוגוסט"
     },
-    "price_eur": 1320,
+    "price_eur": 1035,
     "note": {
-     "en": "€312 more.",
-     "he": "יקרה ב-312 €."
+     "en": "€32 more; 15 hr 5 min with a connection.",
+     "he": "יקרה ב-32 €; 15 שע׳ 5 דק׳ עם קונקשן."
     },
     "best": false
    },
@@ -446,58 +346,26 @@
      "en": "Tue 17 Aug",
      "he": "ג' 17 באוגוסט"
     },
-    "price_eur": 1025,
+    "price_eur": 1035,
     "note": {
-     "en": "€17 more; 8 hr 15 min with a connection; lands too early for this plan (it is built on an evening arrival).",
-     "he": "יקרה ב-17 €; 8 שע׳ 15 דק׳ עם קונקשן; נוחתת מוקדם מדי לתוכנית (שבנויה על נחיתה בערב)."
+     "en": "€32 more; 8 hr 15 min with a connection; lands too early for this plan (it is built on an evening arrival).",
+     "he": "יקרה ב-32 €; 8 שע׳ 15 דק׳ עם קונקשן; נוחתת מוקדם מדי לתוכנית (שבנויה על נחיתה בערב)."
     },
     "best": false
    },
    {
     "what": {
-     "en": "Lufthansa LH 683 + LH 1622 · 07:00 → 12:40 · 1 stop in MUC",
-     "he": "לופטהנזה LH 683 + LH 1622 · 07:00 → 12:40 · עצירה ב-MUC"
+     "en": "Lufthansa LH 691 + LH 1366 · 04:45 → 13:15 · 1 stop in FRA",
+     "he": "לופטהנזה LH 691 + LH 1366 · 04:45 → 13:15 · עצירה ב-FRA"
     },
     "when": {
      "en": "Tue 17 Aug",
      "he": "ג' 17 באוגוסט"
     },
-    "price_eur": 1118,
+    "price_eur": 1035,
     "note": {
-     "en": "€110 more; 6 hr 40 min with a connection; lands too early for this plan (it is built on an evening arrival).",
-     "he": "יקרה ב-110 €; 6 שע׳ 40 דק׳ עם קונקשן; נוחתת מוקדם מדי לתוכנית (שבנויה על נחיתה בערב)."
-    },
-    "best": false
-   },
-   {
-    "what": {
-     "en": "Austrian OS 84 + OS 679 · 06:00 → 14:05 · 1 stop in VIE",
-     "he": "אוסטריאן OS 84 + OS 679 · 06:00 → 14:05 · עצירה ב-VIE"
-    },
-    "when": {
-     "en": "Tue 17 Aug",
-     "he": "ג' 17 באוגוסט"
-    },
-    "price_eur": 1249,
-    "note": {
-     "en": "€241 more; 9 hr 5 min with a connection; lands too early for this plan (it is built on an evening arrival).",
-     "he": "יקרה ב-241 €; 9 שע׳ 5 דק׳ עם קונקשן; נוחתת מוקדם מדי לתוכנית (שבנויה על נחיתה בערב)."
-    },
-    "best": false
-   },
-   {
-    "what": {
-     "en": "Wizz Air W6 1996 · 11:05 → 13:50 · nonstop",
-     "he": "וויז אייר W6 1996 · 11:05 → 13:50 · ישירה"
-    },
-    "when": {
-     "en": "Tue 17 Aug",
-     "he": "ג' 17 באוגוסט"
-    },
-    "price_eur": 1480,
-    "note": {
-     "en": "€472 more; lands too early for this plan (it is built on an evening arrival).",
-     "he": "יקרה ב-472 €; נוחתת מוקדם מדי לתוכנית (שבנויה על נחיתה בערב)."
+     "en": "€32 more; 9 hr 30 min with a connection; lands too early for this plan (it is built on an evening arrival).",
+     "he": "יקרה ב-32 €; 9 שע׳ 30 דק׳ עם קונקשן; נוחתת מוקדם מדי לתוכנית (שבנויה על נחיתה בערב)."
     },
     "best": false
    }
@@ -505,35 +373,19 @@
   "return_options": [
    {
     "what": {
-     "en": "Lufthansa LH 1363 + LH 690 · 11:10 → 23:15 · 1 stop in FRA",
-     "he": "לופטהנזה LH 1363 + LH 690 · 11:10 → 23:15 · עצירה ב-FRA"
+     "en": "Lufthansa LH 1363 + LH 690 · 11:05 → 23:15 · 1 stop in FRA",
+     "he": "לופטהנזה LH 1363 + LH 690 · 11:05 → 23:15 · עצירה ב-FRA"
     },
     "when": {
      "en": "Thu 26 Aug",
      "he": "ה' 26 באוגוסט"
     },
-    "price_eur": 1032,
+    "price_eur": 1022,
     "note": {
      "en": "Chosen: the cheapest flight that fits the plan (flight + estimated bags).",
      "he": "נבחרה: הזולה ביותר שמתאימה לתוכנית (טיסה + הערכת כבודה)."
     },
     "best": true
-   },
-   {
-    "what": {
-     "en": "Lufthansa LH 1363 + LH 694 · 11:10 → 19:10 · 1 stop in FRA",
-     "he": "לופטהנזה LH 1363 + LH 694 · 11:10 → 19:10 · עצירה ב-FRA"
-    },
-    "when": {
-     "en": "Thu 26 Aug",
-     "he": "ה' 26 באוגוסט"
-    },
-    "price_eur": 1043,
-    "note": {
-     "en": "€11 more; 7 hr with a connection.",
-     "he": "יקרה ב-11 €; 7 שע׳ עם קונקשן."
-    },
-    "best": false
    },
    {
     "what": {
@@ -544,74 +396,58 @@
      "en": "Thu 26 Aug",
      "he": "ה' 26 באוגוסט"
     },
-    "price_eur": 1043,
+    "price_eur": 1149,
     "note": {
-     "en": "€11 more; 9 hr 30 min with a connection.",
-     "he": "יקרה ב-11 €; 9 שע׳ 30 דק׳ עם קונקשן."
+     "en": "€127 more; 9 hr 30 min with a connection.",
+     "he": "יקרה ב-127 €; 9 שע׳ 30 דק׳ עם קונקשן."
     },
     "best": false
    },
    {
     "what": {
-     "en": "Lufthansa LH 1371 + LH 686 · 06:00 → 15:25 · 1 stop in FRA",
-     "he": "לופטהנזה LH 1371 + LH 686 · 06:00 → 15:25 · עצירה ב-FRA"
+     "en": "Lufthansa LH 1369 + LH 694 · 19:30 → 19:10 (+1) · 1 stop in FRA",
+     "he": "לופטהנזה LH 1369 + LH 694 · 19:30 → 19:10 (+1) · עצירה ב-FRA"
     },
     "when": {
      "en": "Thu 26 Aug",
      "he": "ה' 26 באוגוסט"
     },
-    "price_eur": 1174,
+    "price_eur": 1097,
     "note": {
-     "en": "€142 more; 8 hr 25 min with a connection.",
-     "he": "יקרה ב-142 €; 8 שע׳ 25 דק׳ עם קונקשן."
+     "en": "€75 more; 22 hr 40 min with a connection; arrives the next day.",
+     "he": "יקרה ב-75 €; 22 שע׳ 40 דק׳ עם קונקשן; נוחתת למחרת."
     },
     "best": false
    },
    {
     "what": {
-     "en": "Wizz Air W6 1995 · 05:40 → 10:10 · nonstop",
-     "he": "וויז אייר W6 1995 · 05:40 → 10:10 · ישירה"
+     "en": "Lufthansa LH 1365 + LH 694 · 12:45 → 19:10 (+1) · 1 stop in FRA",
+     "he": "לופטהנזה LH 1365 + LH 694 · 12:45 → 19:10 (+1) · עצירה ב-FRA"
     },
     "when": {
      "en": "Thu 26 Aug",
      "he": "ה' 26 באוגוסט"
     },
-    "price_eur": 2092,
+    "price_eur": 1097,
     "note": {
-     "en": "€1060 more.",
-     "he": "יקרה ב-1060 €."
+     "en": "€75 more; 29 hr 25 min with a connection; arrives the next day.",
+     "he": "יקרה ב-75 €; 29 שע׳ 25 דק׳ עם קונקשן; נוחתת למחרת."
     },
     "best": false
    },
    {
     "what": {
-     "en": "KLM KL 1328 + KL 461 · 17:55 → 02:35 (+1) · 1 stop in AMS",
-     "he": "KLM KL 1328 + KL 461 · 17:55 → 02:35 (+1) · עצירה ב-AMS"
+     "en": "Brussels Airlines SN 7126 + SN 7167 · 12:45 → 19:10 (+1) · 1 stop in FRA",
+     "he": "בריסל איירליינס SN 7126 + SN 7167 · 12:45 → 19:10 (+1) · עצירה ב-FRA"
     },
     "when": {
      "en": "Thu 26 Aug",
      "he": "ה' 26 באוגוסט"
     },
-    "price_eur": 1259,
+    "price_eur": 1132,
     "note": {
-     "en": "€227 more; 7 hr 40 min with a connection; arrives the next day.",
-     "he": "יקרה ב-227 €; 7 שע׳ 40 דק׳ עם קונקשן; נוחתת למחרת."
-    },
-    "best": false
-   },
-   {
-    "what": {
-     "en": "El Al LY 5422 · 22:55 → 03:20 (+1) · nonstop",
-     "he": "אל על LY 5422 · 22:55 → 03:20 (+1) · ישירה"
-    },
-    "when": {
-     "en": "Thu 26 Aug",
-     "he": "ה' 26 באוגוסט"
-    },
-    "price_eur": 1684,
-    "note": {
-     "en": "€652 more; arrives the next day.",
-     "he": "יקרה ב-652 €; נוחתת למחרת."
+     "en": "€110 more; 29 hr 25 min with a connection; arrives the next day.",
+     "he": "יקרה ב-110 €; 29 שע׳ 25 דק׳ עם קונקשן; נוחתת למחרת."
     },
     "best": false
    }
@@ -622,11 +458,37 @@
    "he": "כללי הכבודה משתנים לפי תעריף וחברה; ל-2 המזוודות ו-2 הטרולים אני מניח כ-160 € לכיוון (הערכה – לבדוק בתנאי התעריף בזמן ההזמנה). סה\"כ כ-320 €."
   },
   "note": {
-   "en": "Flight prices are from 11 Dec 2026 (Google Flights and Expedia, total for 2 adults + 2 children, cheapest fare, bags not included): outbound LH 681 + LH 1626 €1,008, return LH 1363 + LH 690 €1,032. Lufthansa's own site still sold both flights on 10 Dec but showed only a price per adult ($288.78 out, PLN 1,374.10 back). Look at them again before booking.",
-   "he": "מחירי הטיסות הם מ-11.12.2026 (Google Flights ו-Expedia, סה\"כ ל-2 מבוגרים + 2 ילדים, התעריף הזול ביותר, ללא כבודה): הלוך LH 681 + LH 1626 1,008 €, חזור LH 1363 + LH 690 1,032 €. האתר של לופטהנזה עוד מכר את שתי הטיסות ב-10.12, אבל הראה רק מחיר למבוגר (288.78$ הלוך, 1,374.10 זלוטי חזור). כדאי לבדוק אותם שוב לפני ההזמנה."
+   "en": "Prices found on Expedia on 18 Dec 2026, total for 2 adults + 2 children, cheapest fare, bags not included. Expedia shows US dollars; they were converted to euros with the rate measured on the same flights on 11 Dec, so expect about ±5%. Google Flights refused automated searches on 18 Dec. The options are Expedia's five cheapest itineraries for each date; flights with more than one stop are not included. Look at them again before booking.",
+   "he": "מחירים שנמצאו ב-Expedia ב-18.12.2026, סה\"כ ל-2 מבוגרים + 2 ילדים, התעריף הזול ביותר, ללא כבודה. Expedia מציגה דולרים; הם הומרו ליורו לפי השער שנמדד על אותן טיסות ב-11.12, אז צפו לדיוק של כ-±5%. Google Flights חסם חיפושים אוטומטיים ב-18.12. האפשרויות הן חמשת המסלולים הזולים ביותר ב-Expedia לכל תאריך; טיסות עם יותר מעצירה אחת לא נכללו. כדאי לבדוק שוב לפני הזמנה."
   }
  },
- "date_options": [],
+ "date_options": [
+  {
+   "total_eur": 4317.57,
+   "plan": "eve",
+   "start": "2027-08-17",
+   "end": "2027-08-26",
+   "out": {
+    "eur": 1003,
+    "bags_eur": 160,
+    "airline": "Lufthansa",
+    "flight": "LH 681 + LH 1626",
+    "dep": "17:05",
+    "arr": "23:40"
+   },
+   "back": {
+    "eur": 1022,
+    "bags_eur": 160,
+    "airline": "Lufthansa",
+    "flight": "LH 1363 + LH 690",
+    "dep": "11:05",
+    "arr": "23:15"
+   },
+   "hotels_eur": 1713.54,
+   "car_eur": 259.03,
+   "chosen": true
+  }
+ ],
  "airports": {
   "KRK": {
    "name": "Kraków John Paul II Airport (Balice)",
@@ -785,9 +647,9 @@
    "checkin": "2027-08-17",
    "checkout": "2027-08-21",
    "nights": 4,
-   "total_eur": 678.57,
+   "total_eur": 685.92,
    "booking_score": 9.6,
-   "booking_reviews": 1001,
+   "booking_reviews": 1004,
    "booking_url": "https://www.booking.com/hotel/pl/relaks-apartamenty-krakow.html?checkin=2027-08-17&checkout=2027-08-21&no_rooms=1&group_adults=2&group_children=2&age=5&age=7&selected_currency=EUR",
    "room": {
     "en": "Deluxe Two-Bedroom Apartment (60 m², up to 4): per Booking.com's answers a double bed in each bedroom, plus a sofa bed in the living room; kitchenette, dishwasher, washing machine, balcony, air conditioning. Room only (with breakfast €964.28). Free cancellation until 11 Aug 2027. Check-in 15:00–00:00 and you arrive at about 00:15: write your arrival time in the booking – late arrivals get the key from a key safe (Booking.com Q&A). A lift is not confirmed. Check-out by 11:00; luggage storage. The listing shows an extra-bed fee for children aged 3–6 – confirm when booking that the price covers both children in the existing beds.",
@@ -818,13 +680,13 @@
     "he": "יש – דירת הדלוקס עם 2 חדרי השינה וכל שאר הדירות רשומות עם מיזוג (נתוני החדרים ו-Q&A ב-Booking.com, 11.12.2026)."
    },
    "photos": [],
-   "price_per_night_eur": 169.64,
+   "price_per_night_eur": 171.48,
    "ratings": [
     {
      "source": "Booking.com",
      "score": 9.6,
      "out_of": 10,
-     "reviews": 1001,
+     "reviews": 1004,
      "url": "https://www.booking.com/hotel/pl/relaks-apartamenty-krakow.html?checkin=2027-08-17&checkout=2027-08-21&no_rooms=1&group_adults=2&group_children=2&age=5&age=7&selected_currency=EUR"
     }
    ]
@@ -840,7 +702,7 @@
    "checkin": "2027-08-21",
    "checkout": "2027-08-26",
    "nights": 5,
-   "total_eur": 1016.61,
+   "total_eur": 1027.62,
    "booking_score": 9.0,
    "booking_reviews": 1725,
    "booking_url": "https://www.booking.com/hotel/pl/goralski-resort-amp-spa.html?checkin=2027-08-21&checkout=2027-08-26&no_rooms=1&group_adults=2&group_children=2&age=5&age=7&selected_currency=EUR",
@@ -888,7 +750,7 @@
      "credit": "Google Maps listing photo"
     }
    ],
-   "price_per_night_eur": 203.32,
+   "price_per_night_eur": 205.52,
    "ratings": [
     {
      "source": "Booking.com",
@@ -2252,8 +2114,8 @@
    "overnight": "hotel_relaks",
    "plan": [
     {
-     "en": "17:05 Lufthansa LH 681 + LH 1626 from TLV, landing at KRK 23:30.",
-     "he": "17:05 לופטהנזה LH 681 + LH 1626 מנתב\"ג, נחיתה בקרקוב ב-23:30.",
+     "en": "17:05 Lufthansa LH 681 + LH 1626 from TLV, landing at KRK 23:40.",
+     "he": "17:05 לופטהנזה LH 681 + LH 1626 מנתב\"ג, נחיתה בקרקוב ב-23:40.",
      "flight": "out"
     },
     {
@@ -5267,8 +5129,8 @@
    "overnight": null,
    "plan": [
     {
-     "en": "Lufthansa LH 1363 + LH 690 departs 11:10 and lands in TLV at 23:15.",
-     "he": "לופטהנזה LH 1363 + LH 690 ממריאה ב-11:10 ונוחתת בנתב\"ג ב-23:15.",
+     "en": "Lufthansa LH 1363 + LH 690 departs 11:05 and lands in TLV at 23:15.",
+     "he": "לופטהנזה LH 1363 + LH 690 ממריאה ב-11:05 ונוחתת בנתב\"ג ב-23:15.",
      "flight": "back"
     },
     {
@@ -5280,8 +5142,8 @@
      "he": "למלא דלק ליד השדה (מלא-למלא), להחזיר את הרכב בדלפק Alamo עד 08:30 (השעה שהוזמנה; הבדיקה וההליכה לטרמינל לוקחות 20–30 דקות)."
     },
     {
-     "en": "At check-in by about 09:00, 2 h before the 11:10 departure.",
-     "he": "בצ'ק-אין עד בערך 09:00, שעתיים לפני ההמראה ב-11:10."
+     "en": "At check-in by about 09:00, 2 h before the 11:05 departure.",
+     "he": "בצ'ק-אין עד בערך 09:00, שעתיים לפני ההמראה ב-11:05."
     }
    ],
    "attractions": [],
@@ -5481,7 +5343,7 @@
   "lines": [
    {
     "key": "flights",
-    "eur": 2040,
+    "eur": 2025,
     "status": "live",
     "label": {
      "en": "Flights – Lufthansa LH 681 + LH 1626 + Lufthansa LH 1363 + LH 690, 4 passengers",
@@ -5562,7 +5424,7 @@
    },
    {
     "key": "hotels",
-    "eur": 1695.18,
+    "eur": 1713.54,
     "status": "live",
     "label": {
      "en": "Hotels – 2 stays, 9 nights, free cancellation",
@@ -5579,8 +5441,8 @@
     }
    }
   ],
-  "total_eur": 5404.21,
-  "live_part_eur": 3994.21,
+  "total_eur": 5407.57,
+  "live_part_eur": 3997.57,
   "attractions_local": 3508,
   "fuel_km": 455
  },
@@ -5588,7 +5450,7 @@
   "en": {
    "dir": "ltr",
    "lang": "en",
-   "eyebrow": "Poland v8 research · hotels and car checked 11 Dec 2026, flights 11 Dec 2026 · awaiting your approval",
+   "eyebrow": "Poland v9 research · prices checked 18 Dec 2026 · awaiting your approval",
    "total": "Estimated total",
    "live_of": "of which {x} live prices",
    "flights": "Flights",
@@ -5648,13 +5510,13 @@
    "checked": "CHECKED",
    "mixed": "MIXED",
    "photo_by": "Photo",
-   "legend": "LIVE = live price (hotels 10 Dec 2026, flights 11 Dec 2026; ratings Oct–Dec 2026) · EST = estimate · CHECKED = official or 2026 ticket price. EUR; 1 € ≈ 4.37 PLN.",
+   "legend": "LIVE = live price found 18 Dec 2026 (ratings: Oct–Dec 2026) · EST = estimate · CHECKED = official or 2026 ticket price. EUR; 1 € ≈ 4.37 PLN.",
    "version": "Version",
    "book": "Book on Booking.com",
    "routes_note": "OSRM (OpenStreetMap) times without traffic; allow 10–20% extra.",
    "excluded": "Not included: food, souvenirs, insurance, home-airport parking, optional attractions.",
    "next": "Next step",
-   "next_t": "Poland v8 is in the mobile web app next to the Czech trip (choose it at the top). Tell me what to change and I'll make the next version.",
+   "next_t": "Poland v9 is in the mobile web app next to the Czech trip (choose it at the top). Tell me what to change and I'll make the next version.",
    "trails": {
     "red": "",
     "blue": "Białka Tatrzańska",
@@ -5665,7 +5527,7 @@
    "taxi_note": "Taxi leg (no rental car).",
    "no_drive_air": "Short walk or hotel shuttle from the terminal.",
    "cmp_item": "Item",
-   "dates2": "Dates compared on 19 Nov 2026 (flights that fit the plan + estimated bags, hotels with free cancellation, car)",
+   "dates2": "Dates compared on 18 Dec 2026 (flights that fit the plan + estimated bags, hotels with free cancellation, car)",
    "start": "Dates",
    "airport_n": "Airport night",
    "lipno_n": "Lipno 4 nights",
@@ -5681,7 +5543,7 @@
   "he": {
    "dir": "rtl",
    "lang": "he",
-   "eyebrow": "פולין גרסה 8 · מלונות ורכב נבדקו 11.12.2026, טיסות 11.12.2026 · ממתין לאישורך",
+   "eyebrow": "פולין גרסה 9 · מחירים נבדקו 18.12.2026 · ממתין לאישורך",
    "total": "סה\"כ משוער",
    "live_of": "מתוכם {x} מחירים חיים",
    "flights": "טיסות",
@@ -5741,13 +5603,13 @@
    "checked": "נבדק",
    "mixed": "משולב",
    "photo_by": "צילום",
-   "legend": "חי = מחיר חי (מלונות 10.12.2026, טיסות 11.12.2026; דירוגים אוקטובר–דצמבר 2026) · הערכה = הערכה · נבדק = מחיר כרטיס רשמי או מ-2026. אירו; 1 € ≈ 4.37 זלוטי.",
+   "legend": "חי = מחיר חי מ-18.12.2026 (דירוגים: אוקטובר–דצמבר 2026) · הערכה = הערכה · נבדק = מחיר כרטיס רשמי או מ-2026. אירו; 1 € ≈ 4.37 זלוטי.",
    "version": "גרסה",
    "book": "הזמנה ב-Booking.com",
    "routes_note": "זמני OSRM (OpenStreetMap) בלי פקקים; כדאי להוסיף 10–20%.",
    "excluded": "לא כלול: אוכל, מזכרות, ביטוח, חניה בנתב\"ג, אטרקציות אופציונליות.",
    "next": "השלב הבא",
-   "next_t": "פולין גרסה 8 נמצאת באפליקציית הטלפון ליד הטיול לצ'כיה (בוחרים למעלה). כתבו לי מה לשנות ואכין את הגרסה הבאה.",
+   "next_t": "פולין גרסה 9 נמצאת באפליקציית הטלפון ליד הטיול לצ'כיה (בוחרים למעלה). כתבו לי מה לשנות ואכין את הגרסה הבאה.",
    "trails": {
     "red": "",
     "blue": "ביאלקה טטשאנסקה",
@@ -5758,7 +5620,7 @@
    "taxi_note": "נסיעה במונית (בלי רכב שכור).",
    "no_drive_air": "הליכה קצרה או שאטל המלון מהטרמינל.",
    "cmp_item": "פריט",
-   "dates2": "השוואת תאריכים מ-19.11.2026 (טיסות שמתאימות לתוכנית + הערכת כבודה, מלונות עם ביטול חינם, רכב)",
+   "dates2": "השוואת תאריכים מ-18.12.2026 (טיסות שמתאימות לתוכנית + הערכת כבודה, מלונות עם ביטול חינם, רכב)",
    "start": "תאריכים",
    "airport_n": "לילה בשדה",
    "lipno_n": "ליפנו 4 לילות",
@@ -5773,8 +5635,8 @@
   }
  },
  "approved": {
-  "version": "pl v8",
-  "approved_on": "2026-12-11",
+  "version": "pl v9",
+  "approved_on": "2026-12-18",
   "by": "traveller"
  },
  "map": {

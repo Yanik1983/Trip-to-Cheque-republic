@@ -25,11 +25,11 @@
  },
  "variant": "eve",
  "version": {
-  "id": "v6",
-  "date": "2026-12-11",
+  "id": "v7",
+  "date": "2026-12-18",
   "label": {
-   "en": "Georgia v6",
-   "he": "גאורגיה גרסה 6"
+   "en": "Georgia v7",
+   "he": "גאורגיה גרסה 7"
   }
  },
  "taxi_days": [
@@ -38,32 +38,16 @@
  "car_km": 432.6,
  "changes": [
   {
-   "en": "What changed in v6 (11 Dec 2026): at most 2 places to stay, as you decided. v5 had 3 stays (Tbilisi night 1 → Borjomi 4 nights → back to Tbilisi 4 nights) and two hotel moves; v6 has one move: the Ramada in Tbilisi for nights 1–4 (the Tbilisi days now come first), then Steel Tower Borjomi for nights 5–8, and on the last evening you drive from Borjomi to Tbilisi Airport (about 2h36), return the car and fly home. The return flight changes with it: Israir 6H 898 at 00:20, home in TLV at 02:00 on Tue 24 Aug, instead of a 01:30 taxi to the Aegean 04:35 flight with a connection in Athens landing at 12:50. The new flight costs €162 more (€957 against €795, both Google Flights prices of 19 Nov, not re-checked), but saves a hotel night: 8 hotel nights instead of 9 (the 9th night is the flight home). Hotels re-priced on 11 Dec on Booking.com (free cancellation, A/C confirmed): Ramada family room 4 nights €749.29 + Steel Tower 4 nights €683.95 (breakfast included) = €1,433.24 (v5: €1,460.84 for 9 nights). Car: now Thu 19 – Mon 23 Aug, picked up in town and returned at the airport in the evening – Carwiz Toyota RAV4 or similar on DiscoverCars €288.55 + full coverage €80.28 + 2 boosters €50.04 (v5: an estimate of €340 with seats and hotel delivery). The Tbilisi days were re-ordered for the late landing: the zoo (opens 11:00) and Gino (12:00) on Monday, Lisi Lake and Mushtaidi on Tuesday, Vake Park and Mtatsminda on Wednesday – all weekdays now, so shorter queues. The estimated total is now about €4,442 (it was €4,236).",
-   "he": "מה השתנה בגרסה 6 (11.12.2026): לכל היותר 2 מקומות לינה, כפי שהחלטתם. בגרסה 5 היו 3 מקומות (לילה 1 בטביליסי ← 4 לילות בבורג'ומי ← חזרה ל-4 לילות בטביליסי) ושתי החלפות מלון; בגרסה 6 יש החלפה אחת: הרמדה בטביליסי ללילות 1–4 (ימי טביליסי עכשיו בהתחלה), ואז Steel Tower Borjomi ללילות 5–8, ובערב האחרון נוסעים מבורג'ומי לשדה התעופה של טביליסי (כ-2:36 שעות), מחזירים את הרכב וטסים הביתה. גם טיסת החזור משתנה: ישראייר 6H 898 ב-00:20, בבית בנתב\"ג ב-02:00 ביום ג' 24 באוגוסט, במקום מונית ב-01:30 לטיסה של אגיאן ב-04:35 עם קונקשן באתונה ונחיתה ב-12:50. הטיסה החדשה יקרה ב-162 € (957 € לעומת 795 €, שני המחירים מ-Google Flights מ-19.11, לא נבדקו מחדש), אבל חוסכת לילה במלון: 8 לילות במלון במקום 9 (הלילה התשיעי הוא הטיסה הביתה). המלונות תומחרו מחדש ב-11.12 ב-Booking.com (ביטול חינם, מיזוג מאושר): חדר משפחה ברמדה 4 לילות 749.29 € + Steel Tower 4 לילות 683.95 € (כולל ארוחת בוקר) = 1,433.24 € (בגרסה 5: 1,460.84 € ל-9 לילות). רכב: עכשיו ה' 19 – ב' 23 באוגוסט, איסוף בעיר והחזרה בשדה בערב – Carwiz טויוטה RAV4 או דומה ב-DiscoverCars ב-288.55 € + כיסוי מלא 80.28 € + 2 בוסטרים 50.04 € (בגרסה 5: הערכה של 340 € עם מושבים ומשלוח למלון). ימי טביליסי סודרו מחדש בגלל הנחיתה המאוחרת: גן החיות (נפתח ב-11:00) וג'ינו (12:00) ביום שני, אגם ליסי ומושטאידי ביום שלישי, פארק ואקה ומצמינדה ביום רביעי – כולם עכשיו ימי חול, ולכן תורים קצרים יותר. הסכום המשוער הוא עכשיו כ-4,442 € (היה 4,236 €)."
+   "en": "What changed in v7: every price was re-checked on 18 Dec 2026 – flights on Expedia (US-dollar prices converted to euros, about ±5%; Google Flights refused automated searches today), hotels on Booking.com. Outbound: the same Israir Airlines 6H 891 19:40→23:15, now €1,016 (€108 more than on 11 Dec). Return: the same Israir Airlines 6H 898 00:20→02:00, now €962 (€5 more than on 11 Dec). Hotels (the same ones, free cancellation, air-conditioned): €1,433 → €1,230 (Ramada by Wyndham Tbilisi Old City €749 → €578; Steel Tower Borjomi €684 → €652). The estimated total is now about €4,352 (it was €4,442). The plan itself – dates, places and days – is the same.",
+   "he": "מה השתנה בגרסה 7: כל המחירים נבדקו מחדש ב-18.12.2026 – טיסות ב-Expedia (מחירים בדולרים שהומרו ליורו, דיוק של כ-±5%; Google Flights חסם היום חיפושים אוטומטיים), מלונות ב-Booking.com. הלוך: אותה טיסה, ישראייר 6H 891 19:40←23:15, עכשיו 1,016 € (108 € יותר מאשר ב-11.12). חזור: אותה טיסה, ישראייר 6H 898 00:20←02:00, עכשיו 962 € (5 € יותר מאשר ב-11.12). מלונות (אותם מלונות, ביטול חינם, ממוזגים): 1,433 € ← 1,230 € (Ramada by Wyndham Tbilisi Old City 749 € ← 578 €; Steel Tower Borjomi 684 € ← 652 €). הסכום המשוער הוא עכשיו כ-4,352 € (היה 4,442 €). התוכנית עצמה – תאריכים, מקומות וימים – לא השתנתה."
   },
   {
-   "en": "Dates Sun 15 – Tue 24 Aug 2027 (evening arrival, Tbilisi first, Borjomi last) are kept. The date comparison table was removed: it priced the old 3-stay shape, and the new 2-stay shape was priced only for these dates.",
-   "he": "התאריכים א' 15 – ג' 24 באוגוסט 2027 (נחיתה בערב, קודם טביליסי, בורג'ומי בסוף) נשארים. טבלת השוואת התאריכים הוסרה: היא תמחרה את המבנה הישן עם 3 מקומות, והמבנה החדש עם 2 מקומות תומחר רק לתאריכים האלה."
+   "en": "Dates Sun 15 – Tue 24 Aug 2027 (evening arrival, Tbilisi first, Borjomi last) are kept: the flights that fit the plan, estimated bags, hotels with free cancellation and the car together ≈ €3,947. Hotels were re-priced for every start date 14–22 Aug, but Google limited automated flight searches on 18 Dec 2026, so flights could be re-priced only for these dates and the date comparison of 11 Dec was not repeated.",
+   "he": "התאריכים א' 15 – ג' 24 באוגוסט 2027 (נחיתה בערב, קודם טביליסי, בורג'ומי בסוף) נשארים: הטיסות שמתאימות לתוכנית, הערכת כבודה, מלונות עם ביטול חינם והרכב יחד כ-3,947 €. המלונות תומחרו מחדש לכל תאריך התחלה 14–22 באוגוסט, אבל גוגל הגבילה חיפושי טיסות אוטומטיים ב-18.12.2026, ולכן טיסות תומחרו רק לתאריכים האלה והשוואת התאריכים מ-11.12 לא חזרה על עצמה."
   },
   {
-   "en": "Flights (out 10 Dec 2026, back 19 Nov 2026 – not re-checked): out Israir Airlines 6H 891 19:40→23:15; back Israir Airlines 6H 898 00:20→02:00.",
-   "he": "טיסות (הלוך 10.12.2026, חזור 19.11.2026 – לא נבדק מחדש): הלוך ישראייר 6H 891 19:40←23:15; חזור ישראייר 6H 898 00:20←02:00."
-  },
-  {
-   "en": "What changed in v5: the hotels were re-priced on 10 Dec 2026 on Booking.com (the same ones, free cancellation, air-conditioned): €1,243 → €1,461 (Ramada by Wyndham Tbilisi Old City (night 1) €117 → €161; Ramada by Wyndham Tbilisi Old City (nights 6–9) €454 → €622). Flights: the outbound Israir 6H 891 was re-checked on 10 Dec 2026 on Israir's own site and now costs about €908 for the four of you (was €925 on 19 Nov); the return Aegean A3 897 + A3 924 keeps its 19 Nov price (€795), because Aegean's site turned the search away. The estimated total is now about €4,236 (it was €4,035). The plan itself – dates, places and days – is the same.",
-   "he": "מה השתנה בגרסה 5: המלונות תומחרו מחדש ב-10.12.2026 ב-Booking.com (אותם מלונות, ביטול חינם, ממוזגים): 1,243 € ← 1,461 € (Ramada by Wyndham Tbilisi Old City (night 1) 117 € ← 161 €; Ramada by Wyndham Tbilisi Old City (nights 6–9) 454 € ← 622 €). טיסות: ההלוך בישראייר 6H 891 נבדק מחדש ב-10.12.2026 באתר של ישראייר ועולה עכשיו כ-908 € לארבעתכם (היה 925 € ב-19.11); החזור באגיאן A3 897 + A3 924 נשאר במחיר של 19.11 (795 €), כי האתר של אגיאן חסם את החיפוש. הסכום המשוער הוא עכשיו כ-4,236 € (היה 4,035 €). התוכנית עצמה – תאריכים, מקומות וימים – לא השתנתה."
-  },
-  {
-   "en": "Dates Sun 15 – Tue 24 Aug 2027 (evening arrival, late drive to the base) are kept. Hotels were re-priced for every start date 14–22 Aug, but flights could not be priced for other dates, so the dates were not compared again.",
-   "he": "התאריכים א' 15 – ג' 24 באוגוסט 2027 (נחיתה בערב, נסיעה מאוחרת לבסיס) נשארים. המלונות תומחרו מחדש לכל תאריך התחלה 14–22 באוגוסט, אבל לא היה אפשר לתמחר טיסות לתאריכים אחרים, ולכן התאריכים לא הושוו מחדש."
-  },
-  {
-   "en": "Flights (out 10 Dec 2026, back 19 Nov 2026): out Israir Airlines 6H 891 19:40→23:15; back Aegean A3 897 + A3 924 04:35→12:50.",
-   "he": "טיסות (הלוך 10.12.2026, חזור 19.11.2026): הלוך ישראייר 6H 891 19:40←23:15; חזור אגיאן A3 897 + A3 924 04:35←12:50."
-  },
-  {
-   "en": "Hotel prices moved, worth a look: the Ramada in Tbilisi went up (night 1 €117 → €161, the last four nights €454 → €622), and Kindli Boutique Hotel (Booking 9.0, no pool) now costs €130 and €513, €139 less than the Ramada in total (on 19 Nov the gap was €189). I kept the Ramada for its two pools; tell me if you prefer the cheaper hotel.",
-   "he": "מחירי המלונות זזו, שווה בדיקה: הרמדה בטביליסי התייקרה (לילה 1 מ-117 € ל-161 €, ארבעת הלילות האחרונים מ-454 € ל-622 €), ו-Kindli Boutique Hotel (Booking 9.0, בלי בריכה) עולה עכשיו 130 € ו-513 €, 139 € פחות מהרמדה בסך הכול (ב-19.11 ההפרש היה 189 €). השארתי את הרמדה בגלל שתי הבריכות; כתבו לי אם אתם מעדיפים את המלון הזול יותר."
+   "en": "Cheapest flights at any time of day, as you asked (at most one stop, no overnight connections). Out: Israir Airlines 6H 891 19:40→23:15; back: Israir Airlines 6H 898 00:20→02:00.",
+   "he": "הטיסות הזולות בכל שעה, כמו שביקשת (עד עצירה אחת, בלי קונקשן לילי). הלוך: ישראייר 6H 891 19:40←23:15; חזור: ישראייר 6H 898 00:20←02:00."
   },
   {
    "en": "Same rules as the Czech plan: no border crossings, max 2 hotels (since v6), all with free cancellation, lots of kids' attractions, little hiking, short days, no car in the city.",
@@ -98,12 +82,28 @@
      "airline": "Israir Airlines",
      "airline_he": "ישראייר",
      "dep": "21:30",
-     "arr": "01:05",
-     "duration": "2h 35m",
+     "arr": "00:05",
+     "duration": "1h 35m",
      "stops": 0,
      "via": "",
      "next_day": true,
-     "price_eur": 830,
+     "price_eur": 868,
+     "bags_eur": 160,
+     "fit": false,
+     "default": false
+    },
+    {
+     "id": "OS 82 + OS 907@18:40",
+     "fn": "OS 82 + OS 907",
+     "airline": "Austrian",
+     "airline_he": "אוסטריאן",
+     "dep": "18:40",
+     "arr": "03:55",
+     "duration": "8h 15m",
+     "stops": 1,
+     "via": "VIE",
+     "next_day": true,
+     "price_eur": 981,
      "bags_eur": 160,
      "fit": false,
      "default": false
@@ -119,26 +119,10 @@
      "stops": 0,
      "via": "",
      "next_day": false,
-     "price_eur": 908,
+     "price_eur": 1016,
      "bags_eur": 160,
      "fit": true,
      "default": true
-    },
-    {
-     "id": "OS 82 + OS 907@18:40",
-     "fn": "OS 82 + OS 907",
-     "airline": "Austrian",
-     "airline_he": "אוסטריאן",
-     "dep": "18:40",
-     "arr": "03:55",
-     "duration": "8h 15m",
-     "stops": 1,
-     "via": "VIE",
-     "next_day": true,
-     "price_eur": 985,
-     "bags_eur": 160,
-     "fit": false,
-     "default": false
     },
     {
      "id": "A3 927 + A3 896@19:55",
@@ -151,7 +135,7 @@
      "stops": 1,
      "via": "ATH",
      "next_day": true,
-     "price_eur": 1021,
+     "price_eur": 1038,
      "bags_eur": 160,
      "fit": false,
      "default": false
@@ -167,173 +151,13 @@
      "stops": 0,
      "via": "",
      "next_day": true,
-     "price_eur": 1170,
-     "bags_eur": 160,
-     "fit": false,
-     "default": false
-    },
-    {
-     "id": "3F 3874 + 3F 3583@10:40",
-     "fn": "3F 3874 + 3F 3583",
-     "airline": "FLYONE Armenia",
-     "airline_he": "FLYONE Armenia",
-     "dep": "10:40",
-     "arr": "17:40",
-     "duration": "6h",
-     "stops": 1,
-     "via": "EVN",
-     "next_day": false,
-     "price_eur": 1205,
-     "bags_eur": 160,
-     "fit": true,
-     "default": false
-    },
-    {
-     "id": "3F 3874 + 3F 3583@10:40→09:40+1",
-     "fn": "3F 3874 + 3F 3583",
-     "airline": "FLYONE Armenia",
-     "airline_he": "FLYONE Armenia",
-     "dep": "10:40",
-     "arr": "09:40",
-     "duration": "22h",
-     "stops": 1,
-     "via": "EVN",
-     "next_day": true,
-     "price_eur": 1205,
-     "bags_eur": 160,
-     "fit": false,
-     "default": false
-    },
-    {
-     "id": "OS 80 + OS 907@15:30",
-     "fn": "OS 80 + OS 907",
-     "airline": "Austrian",
-     "airline_he": "אוסטריאן",
-     "dep": "15:30",
-     "arr": "03:55",
-     "duration": "11h 25m",
-     "stops": 1,
-     "via": "VIE",
-     "next_day": true,
-     "price_eur": 1249,
-     "bags_eur": 160,
-     "fit": false,
-     "default": false
-    },
-    {
-     "id": "LH 681 + LH 2558@17:05",
-     "fn": "LH 681 + LH 2558",
-     "airline": "Lufthansa",
-     "airline_he": "לופטהנזה",
-     "dep": "17:05",
-     "arr": "03:55",
-     "duration": "9h 50m",
-     "stops": 1,
-     "via": "MUC",
-     "next_day": true,
-     "price_eur": 1263,
-     "bags_eur": 160,
-     "fit": false,
-     "default": false
-    },
-    {
-     "id": "LH 683 + LH 2558@07:00",
-     "fn": "LH 683 + LH 2558",
-     "airline": "Lufthansa",
-     "airline_he": "לופטהנזה",
-     "dep": "07:00",
-     "arr": "03:55",
-     "duration": "19h 55m",
-     "stops": 1,
-     "via": "MUC",
-     "next_day": true,
-     "price_eur": 1263,
-     "bags_eur": 160,
-     "fit": false,
-     "default": false
-    },
-    {
-     "id": "5F 5510 + 5F 5581@19:30",
-     "fn": "5F 5510 + 5F 5581",
-     "airline": "FLYONE",
-     "airline_he": "FLYONE",
-     "dep": "19:30",
-     "arr": "01:10",
-     "duration": "28h 40m",
-     "stops": 1,
-     "via": "RMO",
-     "next_day": true,
-     "price_eur": 1278,
-     "bags_eur": 160,
-     "fit": false,
-     "default": false
-    },
-    {
-     "id": "J2 270 + J2 409@14:40",
-     "fn": "J2 270 + J2 409",
-     "airline": "Azerbaijan Airlines",
-     "airline_he": "Azerbaijan Airlines",
-     "dep": "14:40",
-     "arr": "01:00",
-     "duration": "9h 20m",
-     "stops": 1,
-     "via": "GYD",
-     "next_day": true,
-     "price_eur": 1390,
-     "bags_eur": 160,
-     "fit": false,
-     "default": false
-    },
-    {
-     "id": "J2 270 + J2 405@14:40",
-     "fn": "J2 270 + J2 405",
-     "airline": "Azerbaijan Airlines",
-     "airline_he": "Azerbaijan Airlines",
-     "dep": "14:40",
-     "arr": "08:40",
-     "duration": "17h",
-     "stops": 1,
-     "via": "GYD",
-     "next_day": true,
-     "price_eur": 1390,
-     "bags_eur": 160,
-     "fit": false,
-     "default": false
-    },
-    {
-     "id": "J2 270 + J2 401@14:40",
-     "fn": "J2 270 + J2 401",
-     "airline": "Azerbaijan Airlines",
-     "airline_he": "Azerbaijan Airlines",
-     "dep": "14:40",
-     "arr": "10:40",
-     "duration": "19h",
-     "stops": 1,
-     "via": "GYD",
-     "next_day": true,
-     "price_eur": 1390,
+     "price_eur": 1149,
      "bags_eur": 160,
      "fit": false,
      "default": false
     }
    ],
    "back": [
-    {
-     "id": "6H 898@00:20",
-     "fn": "6H 898",
-     "airline": "Israir Airlines",
-     "airline_he": "ישראייר",
-     "dep": "00:20",
-     "arr": "02:00",
-     "duration": "2h 40m",
-     "stops": 0,
-     "via": "",
-     "next_day": false,
-     "price_eur": 957,
-     "bags_eur": 160,
-     "fit": true,
-     "default": true
-    },
     {
      "id": "A3 897 + A3 924@04:35",
      "fn": "A3 897 + A3 924",
@@ -345,7 +169,55 @@
      "stops": 1,
      "via": "ATH",
      "next_day": false,
-     "price_eur": 795,
+     "price_eur": 943,
+     "bags_eur": 160,
+     "fit": false,
+     "default": false
+    },
+    {
+     "id": "6H 898@00:20",
+     "fn": "6H 898",
+     "airline": "Israir Airlines",
+     "airline_he": "ישראייר",
+     "dep": "00:20",
+     "arr": "02:00",
+     "duration": "2h 40m",
+     "stops": 0,
+     "via": "",
+     "next_day": false,
+     "price_eur": 962,
+     "bags_eur": 160,
+     "fit": true,
+     "default": true
+    },
+    {
+     "id": "W1 3960@02:00",
+     "fn": "W1 3960",
+     "airline": "World2fly",
+     "airline_he": "World2fly",
+     "dep": "02:00",
+     "arr": "03:30",
+     "duration": "2h 30m",
+     "stops": 0,
+     "via": "",
+     "next_day": false,
+     "price_eur": 1193,
+     "bags_eur": 160,
+     "fit": true,
+     "default": false
+    },
+    {
+     "id": "IZ 418@13:10",
+     "fn": "IZ 418",
+     "airline": "Arkia",
+     "airline_he": "ארקיע",
+     "dep": "13:10",
+     "arr": "15:00",
+     "duration": "2h 50m",
+     "stops": 0,
+     "via": "",
+     "next_day": false,
+     "price_eur": 1201,
      "bags_eur": 160,
      "fit": false,
      "default": false
@@ -361,73 +233,9 @@
      "stops": 0,
      "via": "",
      "next_day": false,
-     "price_eur": 1297,
+     "price_eur": 1249,
      "bags_eur": 160,
      "fit": true,
-     "default": false
-    },
-    {
-     "id": "LY 5108@10:10",
-     "fn": "LY 5108",
-     "airline": "El Al",
-     "airline_he": "אל על",
-     "dep": "10:10",
-     "arr": "11:50",
-     "duration": "2h 40m",
-     "stops": 0,
-     "via": "",
-     "next_day": false,
-     "price_eur": 1297,
-     "bags_eur": 160,
-     "fit": false,
-     "default": false
-    },
-    {
-     "id": "3F 3584 + 3F 3873@10:40",
-     "fn": "3F 3584 + 3F 3873",
-     "airline": "FLYONE Armenia",
-     "airline_he": "FLYONE Armenia",
-     "dep": "10:40",
-     "arr": "09:40",
-     "duration": "24h",
-     "stops": 1,
-     "via": "EVN",
-     "next_day": true,
-     "price_eur": 1361,
-     "bags_eur": 160,
-     "fit": false,
-     "default": false
-    },
-    {
-     "id": "J2 404 + J2 269@21:20",
-     "fn": "J2 404 + J2 269",
-     "airline": "Azerbaijan Airlines",
-     "airline_he": "Azerbaijan Airlines",
-     "dep": "21:20",
-     "arr": "11:55",
-     "duration": "15h 35m",
-     "stops": 1,
-     "via": "GYD",
-     "next_day": true,
-     "price_eur": 2362,
-     "bags_eur": 160,
-     "fit": false,
-     "default": false
-    },
-    {
-     "id": "LH 2697 + LH 680@18:15",
-     "fn": "LH 2697 + LH 680",
-     "airline": "Lufthansa",
-     "airline_he": "לופטהנזה",
-     "dep": "18:15",
-     "arr": "16:00",
-     "duration": "22h 45m",
-     "stops": 1,
-     "via": "MUC",
-     "next_day": true,
-     "price_eur": 2646,
-     "bags_eur": 160,
-     "fit": false,
      "default": false
     }
    ],
@@ -455,7 +263,7 @@
     "dep": "19:40",
     "arr": "23:15",
     "duration": "2h 35m",
-    "price_eur": 908
+    "price_eur": 1016
    },
    {
     "dir": {
@@ -474,7 +282,7 @@
     "dep": "00:20",
     "arr": "02:00",
     "duration": "2h 40m",
-    "price_eur": 957
+    "price_eur": 962
    }
   ],
   "evening_outbound_options": [
@@ -487,7 +295,7 @@
      "en": "Sun 15 Aug",
      "he": "א' 15 באוגוסט"
     },
-    "price_eur": 908,
+    "price_eur": 1016,
     "note": {
      "en": "Chosen: the cheapest flight that fits the plan (flight + estimated bags).",
      "he": "נבחרה: הזולה ביותר שמתאימה לתוכנית (טיסה + הערכת כבודה)."
@@ -496,33 +304,17 @@
    },
    {
     "what": {
-     "en": "FLYONE Armenia 3F 3874 + 3F 3583 · 10:40 → 17:40 · 1 stop in EVN",
-     "he": "FLYONE Armenia 3F 3874 + 3F 3583 · 10:40 → 17:40 · עצירה ב-EVN"
+     "en": "Israir Airlines 6H 895 · 21:30 → 00:05 (+1) · nonstop",
+     "he": "ישראייר 6H 895 · 21:30 → 00:05 (+1) · ישירה"
     },
     "when": {
      "en": "Sun 15 Aug",
      "he": "א' 15 באוגוסט"
     },
-    "price_eur": 1205,
+    "price_eur": 868,
     "note": {
-     "en": "€297 more; 6 hr with a connection.",
-     "he": "יקרה ב-297 €; 6 שע׳ עם קונקשן."
-    },
-    "best": false
-   },
-   {
-    "what": {
-     "en": "Israir Airlines 6H 895 · 21:30 → 01:05 (+1) · nonstop",
-     "he": "ישראייר 6H 895 · 21:30 → 01:05 (+1) · ישירה"
-    },
-    "when": {
-     "en": "Sun 15 Aug",
-     "he": "א' 15 באוגוסט"
-    },
-    "price_eur": 830,
-    "note": {
-     "en": "€78 cheaper; arrives the next day.",
-     "he": "זולה ב-78 €; נוחתת למחרת."
+     "en": "€148 cheaper; arrives the next day.",
+     "he": "זולה ב-148 €; נוחתת למחרת."
     },
     "best": false
    },
@@ -535,10 +327,10 @@
      "en": "Sun 15 Aug",
      "he": "א' 15 באוגוסט"
     },
-    "price_eur": 985,
+    "price_eur": 981,
     "note": {
-     "en": "€77 more; 8 hr 15 min with a connection; arrives the next day.",
-     "he": "יקרה ב-77 €; 8 שע׳ 15 דק׳ עם קונקשן; נוחתת למחרת."
+     "en": "€35 cheaper; 8 hr 15 min with a connection; arrives the next day.",
+     "he": "זולה ב-35 €; 8 שע׳ 15 דק׳ עם קונקשן; נוחתת למחרת."
     },
     "best": false
    },
@@ -551,10 +343,10 @@
      "en": "Sun 15 Aug",
      "he": "א' 15 באוגוסט"
     },
-    "price_eur": 1021,
+    "price_eur": 1038,
     "note": {
-     "en": "€113 more; 6 hr 50 min with a connection; arrives the next day.",
-     "he": "יקרה ב-113 €; 6 שע׳ 50 דק׳ עם קונקשן; נוחתת למחרת."
+     "en": "€22 more; 6 hr 50 min with a connection; arrives the next day.",
+     "he": "יקרה ב-22 €; 6 שע׳ 50 דק׳ עם קונקשן; נוחתת למחרת."
     },
     "best": false
    },
@@ -567,26 +359,10 @@
      "en": "Sun 15 Aug",
      "he": "א' 15 באוגוסט"
     },
-    "price_eur": 1170,
+    "price_eur": 1149,
     "note": {
-     "en": "€262 more; arrives the next day.",
-     "he": "יקרה ב-262 €; נוחתת למחרת."
-    },
-    "best": false
-   },
-   {
-    "what": {
-     "en": "FLYONE Armenia 3F 3874 + 3F 3583 · 10:40 → 09:40 (+1) · 1 stop in EVN",
-     "he": "FLYONE Armenia 3F 3874 + 3F 3583 · 10:40 → 09:40 (+1) · עצירה ב-EVN"
-    },
-    "when": {
-     "en": "Sun 15 Aug",
-     "he": "א' 15 באוגוסט"
-    },
-    "price_eur": 1205,
-    "note": {
-     "en": "€297 more; 22 hr with a connection; arrives the next day.",
-     "he": "יקרה ב-297 €; 22 שע׳ עם קונקשן; נוחתת למחרת."
+     "en": "€133 more; arrives the next day.",
+     "he": "יקרה ב-133 €; נוחתת למחרת."
     },
     "best": false
    }
@@ -601,26 +377,26 @@
      "en": "Tue 24 Aug",
      "he": "ג' 24 באוגוסט"
     },
-    "price_eur": 957,
+    "price_eur": 962,
     "note": {
-     "en": "Chosen: nonstop at 00:20 on the night of Mon 23 → Tue 24, the latest flight that fits a last evening in Borjomi (price of 19 Nov 2026, not re-checked).",
-     "he": "נבחרה: ישירה ב-00:20 בלילה שבין יום ב' 23 ליום ג' 24, הטיסה המאוחרת ביותר שמתאימה לערב אחרון בבורג'ומי (מחיר מ-19.11.2026, לא נבדק מחדש)."
+     "en": "Chosen: the cheapest flight that fits the plan (flight + estimated bags).",
+     "he": "נבחרה: הזולה ביותר שמתאימה לתוכנית (טיסה + הערכת כבודה)."
     },
     "best": true
    },
    {
     "what": {
-     "en": "Aegean A3 897 + A3 924 · 04:35 → 12:50 · 1 stop in ATH",
-     "he": "אגיאן A3 897 + A3 924 · 04:35 → 12:50 · עצירה ב-ATH"
+     "en": "World2fly W1 3960 · 02:00 → 03:30 · nonstop",
+     "he": "World2fly W1 3960 · 02:00 → 03:30 · ישירה"
     },
     "when": {
      "en": "Tue 24 Aug",
      "he": "ג' 24 באוגוסט"
     },
-    "price_eur": 795,
+    "price_eur": 1193,
     "note": {
-     "en": "€162 less, but it leaves at 04:35 via Athens: you would leave Borjomi at about 01:00 – no longer fits the plan.",
-     "he": "זולה ב-162 €, אבל ממריאה ב-04:35 דרך אתונה: הייתם צריכים לצאת מבורג'ומי בסביבות 01:00 – כבר לא מתאימה לתוכנית."
+     "en": "€231 more.",
+     "he": "יקרה ב-231 €."
     },
     "best": false
    },
@@ -633,89 +409,83 @@
      "en": "Tue 24 Aug",
      "he": "ג' 24 באוגוסט"
     },
-    "price_eur": 1297,
+    "price_eur": 1249,
     "note": {
-     "en": "€340 more; leaves at 01:30, lands 03:10.",
-     "he": "יקרה ב-340 €; ממריאה ב-01:30, נוחתת ב-03:10."
+     "en": "€287 more.",
+     "he": "יקרה ב-287 €."
     },
     "best": false
    },
    {
     "what": {
-     "en": "El Al LY 5108 · 10:10 → 11:50 · nonstop",
-     "he": "אל על LY 5108 · 10:10 → 11:50 · ישירה"
+     "en": "Aegean A3 897 + A3 924 · 04:35 → 12:50 · 1 stop in ATH",
+     "he": "אגיאן A3 897 + A3 924 · 04:35 → 12:50 · עצירה ב-ATH"
     },
     "when": {
      "en": "Tue 24 Aug",
      "he": "ג' 24 באוגוסט"
     },
-    "price_eur": 1297,
+    "price_eur": 943,
     "note": {
-     "en": "€340 more; leaves at 10:10 – it would need one more hotel night near the airport, so it does not fit.",
-     "he": "יקרה ב-340 €; ממריאה ב-10:10 – הייתה דורשת עוד לילה במלון ליד השדה, ולכן לא מתאימה."
+     "en": "€19 cheaper; 9 hr 15 min with a connection.",
+     "he": "זולה ב-19 €; 9 שע׳ 15 דק׳ עם קונקשן."
     },
     "best": false
    },
    {
     "what": {
-     "en": "FLYONE Armenia 3F 3584 + 3F 3873 · 10:40 → 09:40 (+1) · 1 stop in EVN",
-     "he": "FLYONE Armenia 3F 3584 + 3F 3873 · 10:40 → 09:40 (+1) · עצירה ב-EVN"
+     "en": "Arkia IZ 418 · 13:10 → 15:00 · nonstop",
+     "he": "ארקיע IZ 418 · 13:10 → 15:00 · ישירה"
     },
     "when": {
      "en": "Tue 24 Aug",
      "he": "ג' 24 באוגוסט"
     },
-    "price_eur": 1361,
+    "price_eur": 1201,
     "note": {
-     "en": "€404 more; 24 hr with a connection; arrives the next day.",
-     "he": "יקרה ב-404 €; 24 שע׳ עם קונקשן; נוחתת למחרת."
-    },
-    "best": false
-   },
-   {
-    "what": {
-     "en": "Azerbaijan Airlines J2 404 + J2 269 · 21:20 → 11:55 (+1) · 1 stop in GYD",
-     "he": "Azerbaijan Airlines J2 404 + J2 269 · 21:20 → 11:55 (+1) · עצירה ב-GYD"
-    },
-    "when": {
-     "en": "Tue 24 Aug",
-     "he": "ג' 24 באוגוסט"
-    },
-    "price_eur": 2362,
-    "note": {
-     "en": "€1405 more; 15 hr 35 min with a connection; arrives the next day.",
-     "he": "יקרה ב-1405 €; 15 שע׳ 35 דק׳ עם קונקשן; נוחתת למחרת."
-    },
-    "best": false
-   },
-   {
-    "what": {
-     "en": "Lufthansa LH 2697 + LH 680 · 18:15 → 16:00 (+1) · 1 stop in MUC",
-     "he": "לופטהנזה LH 2697 + LH 680 · 18:15 → 16:00 (+1) · עצירה ב-MUC"
-    },
-    "when": {
-     "en": "Tue 24 Aug",
-     "he": "ג' 24 באוגוסט"
-    },
-    "price_eur": 2646,
-    "note": {
-     "en": "€1689 more; 22 hr 45 min with a connection; arrives the next day.",
-     "he": "יקרה ב-1689 €; 22 שע׳ 45 דק׳ עם קונקשן; נוחתת למחרת."
+     "en": "€239 more.",
+     "he": "יקרה ב-239 €."
     },
     "best": false
    }
   ],
   "baggage_eur": 320,
   "baggage_text": {
-   "en": "Israir both ways. Checked-bag rules differ by fare; for the 2 suitcases and 2 cabin trolleys I assume about €160 per direction (estimate – check the fare conditions when booking). Total ≈ €320.",
-   "he": "ישראייר בשני הכיוונים. כללי הכבודה משתנים לפי תעריף; ל-2 המזוודות ו-2 הטרולים אני מניח כ-160 € לכיוון (הערכה – לבדוק בתנאי התעריף בזמן ההזמנה). סה\"כ כ-320 €."
+   "en": "Checked-bag rules differ by fare and airline; for the 2 suitcases and 2 cabin trolleys I assume about €160 per direction (estimate – check the fare conditions when booking). Total ≈ €320.",
+   "he": "כללי הכבודה משתנים לפי תעריף וחברה; ל-2 המזוודות ו-2 הטרולים אני מניח כ-160 € לכיוון (הערכה – לבדוק בתנאי התעריף בזמן ההזמנה). סה\"כ כ-320 €."
   },
   "note": {
-   "en": "Flight prices are totals for 2 adults + 2 children, cheapest fare, bags not included. Outbound Israir 6H 891: $988 (about €908), re-checked on 10 Dec 2026 on Israir's own site at $247 per person. Return Israir 6H 898 (TBS 00:20 → TLV 02:00, in the night of Mon 23 → Tue 24 Aug): €957 from Google Flights on 19 Nov 2026 – NOT re-checked: on 11 Dec 2026 Google Flights gave no result for this route and Israir's site could not be reached from here, so check this price before booking. The Aegean A3 897 + A3 924 of v5 (04:35 via Athens, €795 on 19 Nov) no longer fits: with Borjomi as the last base it would mean leaving Borjomi at about 01:00.",
-   "he": "מחירי הטיסות הם סה\"כ ל-2 מבוגרים + 2 ילדים, התעריף הזול ביותר, ללא כבודה. הלוך ישראייר 6H 891: 988$ (כ-908 €), נבדק מחדש ב-10.12.2026 באתר של ישראייר, 247$ לנוסע. חזור ישראייר 6H 898 (טביליסי 00:20 ← נתב\"ג 02:00, בלילה שבין יום ב' 23 ליום ג' 24 באוגוסט): 957 € מ-Google Flights מ-19.11.2026 – לא נבדק מחדש: ב-11.12.2026 גוגל לא החזירה תוצאה לקו הזה ולאתר של ישראייר לא היה אפשר להגיע מכאן, ולכן חובה לבדוק את המחיר לפני ההזמנה. אגיאן A3 897 + A3 924 מגרסה 5 (04:35 דרך אתונה, 795 € ב-19.11) כבר לא מתאימה: כשבורג'ומי היא הבסיס האחרון, היה צריך לצאת מבורג'ומי בסביבות 01:00."
+   "en": "Prices found on Expedia on 18 Dec 2026, total for 2 adults + 2 children, cheapest fare, bags not included. Expedia shows US dollars; they were converted to euros with the rate measured on the same flights on 11 Dec, so expect about ±5%. Google Flights refused automated searches on 18 Dec. The options are Expedia's five cheapest itineraries for each date; flights with more than one stop are not included. Look at them again before booking.",
+   "he": "מחירים שנמצאו ב-Expedia ב-18.12.2026, סה\"כ ל-2 מבוגרים + 2 ילדים, התעריף הזול ביותר, ללא כבודה. Expedia מציגה דולרים; הם הומרו ליורו לפי השער שנמדד על אותן טיסות ב-11.12, אז צפו לדיוק של כ-±5%. Google Flights חסם חיפושים אוטומטיים ב-18.12. האפשרויות הן חמשת המסלולים הזולים ביותר ב-Expedia לכל תאריך; טיסות עם יותר מעצירה אחת לא נכללו. כדאי לבדוק שוב לפני הזמנה."
   }
  },
- "date_options": [],
+ "date_options": [
+  {
+   "total_eur": 3946.75,
+   "plan": "eve",
+   "start": "2027-08-15",
+   "end": "2027-08-24",
+   "out": {
+    "eur": 1016,
+    "bags_eur": 160,
+    "airline": "Israir Airlines",
+    "flight": "6H 891",
+    "dep": "19:40",
+    "arr": "23:15"
+   },
+   "back": {
+    "eur": 962,
+    "bags_eur": 160,
+    "airline": "Israir Airlines",
+    "flight": "6H 898",
+    "dep": "00:20",
+    "arr": "02:00"
+   },
+   "hotels_eur": 1229.88,
+   "car_eur": 418.87,
+   "chosen": true
+  }
+ ],
  "airports": {
   "TBS": {
    "name": "Tbilisi Shota Rustaveli International Airport",
@@ -906,9 +676,9 @@
    "checkin": "2027-08-15",
    "checkout": "2027-08-19",
    "nights": 4,
-   "total_eur": 749.29,
+   "total_eur": 577.58,
    "booking_score": 8.4,
-   "booking_reviews": 2083,
+   "booking_reviews": 2082,
    "booking_url": "https://www.booking.com/hotel/ge/ramada-by-wyndham-tbilisi-old-city.html?checkin=2027-08-15&checkout=2027-08-19&no_rooms=1&group_adults=2&group_children=2&age=5&age=7&selected_currency=EUR",
    "room": {
     "en": "Family room for 4 (king bed + two twin beds, 45 m²), fridge, indoor pool (all year) + outdoor pool (seasonal), sauna, free parking, 24-hour front desk, kid-friendly buffet; free cancellation until 13 Aug 2027. One stay of 4 nights, Sun 15 → Thu 19 Aug: you land at 23:15 and reach the hotel about 00:15 – tell the 24-hour front desk your landing time and ask for a quiet room. No kitchen; lots of cheap cafés nearby. Hotel pool for the hot afternoons (13:00–17:00). On Thu 19 Aug check out about 09:00 and take a 4-minute taxi to the car desk at Freedom Square. The price is the family room, room only, with free cancellation (Booking's headline price of €638.01 is for a room with a king bed and only one twin bed).",
@@ -954,13 +724,13 @@
      "credit": "Google Maps listing photo"
     }
    ],
-   "price_per_night_eur": 187.32,
+   "price_per_night_eur": 144.4,
    "ratings": [
     {
      "source": "Booking.com",
      "score": 8.4,
      "out_of": 10,
-     "reviews": 2083,
+     "reviews": 2082,
      "url": "https://www.booking.com/hotel/ge/ramada-by-wyndham-tbilisi-old-city.html?checkin=2027-08-15&checkout=2027-08-19&no_rooms=1&group_adults=2&group_children=2&age=5&age=7&selected_currency=EUR"
     },
     {
@@ -983,9 +753,9 @@
    "checkin": "2027-08-19",
    "checkout": "2027-08-23",
    "nights": 4,
-   "total_eur": 683.95,
+   "total_eur": 652.3,
    "booking_score": 9.7,
-   "booking_reviews": 604,
+   "booking_reviews": 611,
    "booking_url": "https://www.booking.com/hotel/ge/steeltower-borjomi.html?checkin=2027-08-19&checkout=2027-08-23&no_rooms=1&group_adults=2&group_children=2&age=5&age=7&selected_currency=EUR",
    "room": {
     "en": "Quadruple room (one king bed + two sofa beds, 29 m²; mountain view or balcony), breakfast included in this rate, fridge, free private parking, lift, kids' meals, board games and badminton equipment; free cancellation until the day of arrival (19 Aug 2027, 14:00 UTC). Four nights, Thu 19 → Mon 23 Aug. On Mon 23 you leave for the airport at about 18:30: ask for a late check-out when you book and again at check-in. If the hotel cannot give one, the night of the 23rd can be added (19→24 Aug costs €854.93, about €171 more) so the room stays yours until the evening. No pool: the cool forest air and the mineral-spring park are the heat answer; for a pool see the Borjomi Palace alternative.",
@@ -1031,13 +801,13 @@
      "credit": "Google Maps listing photo"
     }
    ],
-   "price_per_night_eur": 170.99,
+   "price_per_night_eur": 163.07,
    "ratings": [
     {
      "source": "Booking.com",
      "score": 9.7,
      "out_of": 10,
-     "reviews": 604,
+     "reviews": 611,
      "url": "https://www.booking.com/hotel/ge/steeltower-borjomi.html?checkin=2027-08-19&checkout=2027-08-23&no_rooms=1&group_adults=2&group_children=2&age=5&age=7&selected_currency=EUR"
     },
     {
@@ -4321,7 +4091,7 @@
   "lines": [
    {
     "key": "flights",
-    "eur": 1865,
+    "eur": 1978,
     "status": "live",
     "label": {
      "en": "Flights – Israir Airlines 6H 891 + Israir Airlines 6H 898, 4 passengers",
@@ -4402,7 +4172,7 @@
    },
    {
     "key": "hotels",
-    "eur": 1433.24,
+    "eur": 1229.88,
     "status": "live",
     "label": {
      "en": "Hotels – 2 stays, 8 nights, free cancellation",
@@ -4419,8 +4189,8 @@
     }
    }
   ],
-  "total_eur": 4442.11,
-  "live_part_eur": 3717.11,
+  "total_eur": 4351.75,
+  "live_part_eur": 3626.75,
   "attractions_local": 835,
   "fuel_km": 467
  },
@@ -4428,7 +4198,7 @@
   "en": {
    "dir": "ltr",
    "lang": "en",
-   "eyebrow": "Georgia v6 research · hotels and car checked 11 Dec 2026, flights 19 Nov / 10 Dec 2026 · awaiting your approval",
+   "eyebrow": "Georgia v7 research · prices checked 18 Dec 2026 · awaiting your approval",
    "total": "Estimated total",
    "live_of": "of which {x} live prices",
    "flights": "Flights",
@@ -4488,13 +4258,13 @@
    "checked": "CHECKED",
    "mixed": "MIXED",
    "photo_by": "Photo",
-   "legend": "LIVE = live price (hotels and car 11 Dec 2026, flights 19 Nov / 10 Dec 2026; ratings Oct–Dec 2026) · EST = estimate · CHECKED = official or 2026 ticket price. EUR; 1 € ≈ 3.03 GEL.",
+   "legend": "LIVE = live price found 18 Dec 2026 (ratings: Oct–Dec 2026) · EST = estimate · CHECKED = official or 2026 ticket price. EUR; 1 € ≈ 3.03 GEL.",
    "version": "Version",
    "book": "Book on Booking.com",
    "routes_note": "OSRM (OpenStreetMap) times without traffic; allow 10–20% extra.",
    "excluded": "Not included: food, souvenirs, insurance, home-airport parking, optional attractions.",
    "next": "Next step",
-   "next_t": "Georgia v6 is in the mobile web app next to the Czech trip (choose it at the top). Tell me what to change and I'll make the next version.",
+   "next_t": "Georgia v7 is in the mobile web app next to the Czech trip (choose it at the top). Tell me what to change and I'll make the next version.",
    "trails": {
     "red": "",
     "blue": "Borjomi",
@@ -4505,7 +4275,7 @@
    "taxi_note": "Taxi leg (no rental car).",
    "no_drive_air": "Short walk or hotel shuttle from the terminal.",
    "cmp_item": "Item",
-   "dates2": "Dates compared on 19 Nov 2026 (flights that fit the plan + estimated bags, hotels with free cancellation, car)",
+   "dates2": "Dates compared on 18 Dec 2026 (flights that fit the plan + estimated bags, hotels with free cancellation, car)",
    "start": "Dates",
    "airport_n": "Airport night",
    "lipno_n": "Lipno 4 nights",
@@ -4521,7 +4291,7 @@
   "he": {
    "dir": "rtl",
    "lang": "he",
-   "eyebrow": "גאורגיה גרסה 6 · מלונות ורכב נבדקו 11.12.2026, טיסות 19.11 / 10.12.2026 · ממתין לאישורך",
+   "eyebrow": "גאורגיה גרסה 7 · מחירים נבדקו 18.12.2026 · ממתין לאישורך",
    "total": "סה\"כ משוער",
    "live_of": "מתוכם {x} מחירים חיים",
    "flights": "טיסות",
@@ -4581,13 +4351,13 @@
    "checked": "נבדק",
    "mixed": "משולב",
    "photo_by": "צילום",
-   "legend": "חי = מחיר חי (מלונות ורכב 11.12.2026, טיסות 19.11 / 10.12.2026; דירוגים אוקטובר–דצמבר 2026) · הערכה = הערכה · נבדק = מחיר כרטיס רשמי או מ-2026. אירו; 1 € ≈ 3.03 GEL.",
+   "legend": "חי = מחיר חי מ-18.12.2026 (דירוגים: אוקטובר–דצמבר 2026) · הערכה = הערכה · נבדק = מחיר כרטיס רשמי או מ-2026. אירו; 1 € ≈ 3.03 GEL.",
    "version": "גרסה",
    "book": "הזמנה ב-Booking.com",
    "routes_note": "זמני OSRM (OpenStreetMap) בלי פקקים; כדאי להוסיף 10–20%.",
    "excluded": "לא כלול: אוכל, מזכרות, ביטוח, חניה בנתב\"ג, אטרקציות אופציונליות.",
    "next": "השלב הבא",
-   "next_t": "גאורגיה גרסה 6 נמצאת באפליקציית הטלפון ליד הטיול לצ'כיה (בוחרים למעלה). כתבו לי מה לשנות ואכין את הגרסה הבאה.",
+   "next_t": "גאורגיה גרסה 7 נמצאת באפליקציית הטלפון ליד הטיול לצ'כיה (בוחרים למעלה). כתבו לי מה לשנות ואכין את הגרסה הבאה.",
    "trails": {
     "red": "",
     "blue": "בורג'ומי",
@@ -4598,7 +4368,7 @@
    "taxi_note": "נסיעה במונית (בלי רכב שכור).",
    "no_drive_air": "הליכה קצרה או שאטל המלון מהטרמינל.",
    "cmp_item": "פריט",
-   "dates2": "השוואת תאריכים מ-19.11.2026 (טיסות שמתאימות לתוכנית + הערכת כבודה, מלונות עם ביטול חינם, רכב)",
+   "dates2": "השוואת תאריכים מ-18.12.2026 (טיסות שמתאימות לתוכנית + הערכת כבודה, מלונות עם ביטול חינם, רכב)",
    "start": "תאריכים",
    "airport_n": "לילה בשדה",
    "lipno_n": "ליפנו 4 לילות",
@@ -4613,8 +4383,8 @@
   }
  },
  "approved": {
-  "version": "ge v6",
-  "approved_on": "2026-12-11",
+  "version": "ge v7",
+  "approved_on": "2026-12-18",
   "by": "traveller"
  },
  "map": {

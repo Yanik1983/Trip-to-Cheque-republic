@@ -73,6 +73,24 @@ Also new in these versions: the taxi notes follow the real car days (the Black F
 
 Older versions stay in their folders (`cz/v7`, `cz/v8`, `v2`…`v6/`, `hu/v1`…`v3`, `pl/v1`…`v5`, `ro/v1`…`v4`, `si/v1`…`v3`, `ge/v1`…`v3`, `de/v1`, `de/v2`).
 
+## Price update, 18 Dec 2026 (five trips in the app; Czechia and Black Forest not final)
+
+On 18 Dec 2026 every planned hotel was checked again on Booking.com (cheapest free-cancellation rate of the planned unit, A/C looked up in the room's facility list), and every flight on Expedia, on the current dates. Google Flights refused automated searches that day (home page instead of results, then HTTP 429), so flight prices are Expedia's US-dollar totals for the four travellers, converted with the rate measured on the same flights on 11 Dec (÷1.077 from Tel Aviv, ÷1.088 from Europe), about ±5%. Snapshot: `tools/data/2026-12-18/`.
+
+Engine changes: a Day-1 taxi of up to 35 min into the city now counts as "near the airport" (latest landing 23:59), so Hungary keeps the Wizz Air evening flight; Georgia's return must leave by 02:00 (`back_latest_dep`), because the last evening is the drive from Borjomi.
+
+| Destination | Version | Dates | Folder | Flights (out · back) | Estimated total | Before |
+|---|---|---|---|---|---|---|
+| Hungary | v7 | Tue 17 – Thu 26 Aug 2027 | `hu/v7/` | W6 2306 20:55 €663 · 6H 728 11:40 €1,161 | about €4,837 | v6: €4,812 |
+| Poland | v9 | Tue 17 – Thu 26 Aug 2027 | `pl/v9/` | LH 681 + LH 1626 17:05 €1,003 · LH 1363 + LH 690 11:05 €1,022 | about €5,408 | v8: €5,404 |
+| Romania | v7 | Thu 19 – Sat 28 Aug 2027 | `ro/v7/` | W4 3254 16:45 €804 · H4 237 20:00 €919 (new, HiSky nonstop) | about €4,949 | v6: €4,774 |
+| Slovenia | v6 | Sun 15 – Tue 24 Aug 2027 | `si/v6/` | LH 695 + LH 1462 08:00 €1,306 · LH 1459 + LH 694 10:15 €1,239 (new) | about €6,054 | v5: €5,835 |
+| Georgia | v7 | Sun 15 – Tue 24 Aug 2027 | `ge/v7/` | 6H 891 19:40 €1,016 · 6H 898 00:20 €962 | about €4,352 | v6: €4,442 |
+
+Not final, unchanged in the app: **Czechia v11** – Smartwings is not sold on Expedia and Google was blocked, so the QS 1285 / QS 1284 prices could not be confirmed; Jedeme Lipno's room facility list does not show A/C (property level only) and its unit now costs €615 (was €523). **Black Forest v4** – Haus Schluchsee's room facility list shows a fan and no A/C, and the outbound is still open (the cheapest that fits the evening shape is Iberia IB 1874 + IB 631 05:30→19:00, about €1,028).
+
+Romania: the same two-bedroom flat at Maison rose by €348 (€970); a one-bedroom flat for 4 with A/C there costs €576.80 with free cancellation, mentioned on the page and not swapped in.
+
 ## Price update, 10–11 Dec 2026 (all in the app)
 
 On 10 Dec 2026 the hotels were checked again on Booking.com for every start date 14–22 Aug (free cancellation, air-conditioned), together with the alternatives of every hotel. Google Flights could not be reached from the environment used that day, so flights were checked one by one on the airlines' own sites (and Kayak for one leg). Four legs were re-priced as totals for the four travellers: Hungary out (Wizz Air €594, Kayak) and back (Israir about €1,118, Israir's site), Romania back (TAROM €1,174, TAROM's site) and Georgia out (Israir about €908, Israir's site). The other legs keep their 19 Nov prices (Slovenia: 9 Nov): Wizz Air does not sell August 2027 yet, Smartwings stopped at a human check, Lufthansa shows only a price per adult, Aegean's site turned the search away and Iberia's site showed an error. Each page says which leg was checked where (`tools/data/2026-12-10/airline_prices.json`, applied with `tools/trip/airline_prices.py`; USD at 1.0880 and PLN at 4.4325 per euro, ECB). Without flight prices for other dates no trip was moved; each page names the start date that is cheapest for the hotels alone. Plans, places and dates did not change.
@@ -93,7 +111,7 @@ Hotel decisions that changed since 19 Nov: Louren Apartments (Prague) is no long
 
 Tools: `update.py` legend rewrite now matches every earlier wording (known issue a), the previous-check date can be passed (`--prev-checked`, issue b), and a hotels-only update takes `--flights-checked` for the date of the kept flight prices. Snapshot: `tools/data/2026-12-10/`.
 
-Older versions stay in their folders (`cz/v7`…`cz/v10`, `v2`…`v6/`, `hu/v1`…`v5`, `pl/v1`…`v7`, `ro/v1`…`v5`, `si/v1`…`v4`, `ge/v1`…`v5`, `de/v1`…`v3`).
+Older versions stay in their folders (`cz/v7`…`cz/v10`, `v2`…`v6/`, `hu/v1`…`v6`, `pl/v1`…`v8`, `ro/v1`…`v6`, `si/v1`…`v5`, `ge/v1`…`v6`, `de/v1`…`v3`).
 
 ## Trip app (Phase 2)
 

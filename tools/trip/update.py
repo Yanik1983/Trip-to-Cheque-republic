@@ -274,7 +274,7 @@ def apply(t, checked, ver, start=None, prev_checked=None):
         raise SystemExit(f"{t.cc}: no complete price set for {start}")
     o, b, end = opt["out"], opt["back"], opt["end"]
     lo, lb = t.lists(start)
-    fit_o, fit_b = (lambda f: engine.fit_out(f, t.latest)), engine.fit_back
+    fit_o, fit_b = (lambda f: engine.fit_out(f, t.latest)), (lambda f: engine.fit_back(f, t.cfg.get("back_latest_dep")))
     ap, name = t.cfg["airport"], D["country"]["name"]
     old_o, old_b = D0["flights"]["chosen"]
     rep = []
