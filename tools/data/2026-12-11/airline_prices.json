@@ -1,0 +1,59 @@
+{
+ "_checked": "2026-12-11",
+ "cz": {
+  "legs": {"0": {"flight": "QS 1285", "eur": 722}, "1": {"flight": "QS 1284", "eur": 914}},
+  "note": {
+   "en": "Flight prices are from 11 Dec 2026 (Google Flights and Expedia, total for 2 adults + 2 children, cheapest fare, bags not included): outbound QS 1285 €722, return QS 1284 €914. They were not confirmed on Smartwings' own site, which stopped the search at a human check on 10 Dec – look at them again before booking.",
+   "he": "מחירי הטיסות הם מ-11.12.2026 (Google Flights ו-Expedia, סה\"כ ל-2 מבוגרים + 2 ילדים, התעריף הזול ביותר, ללא כבודה): הלוך QS 1285 722 €, חזור QS 1284 914 €. הם לא אומתו באתר של סמארטווינגס, שעצר את החיפוש בבדיקת אנושיות ב-10.12 – כדאי לבדוק אותם שוב לפני ההזמנה."
+  },
+  "change_old_en": "The flights are the ones priced on 19 Nov 2026: on 10 Dec 2026 neither Google Flights nor Smartwings' own site could be searched, so their prices could not be re-checked.",
+  "change_old_he": "הטיסות הן אלה שתומחרו ב-19.11.2026: ב-10.12.2026 לא היה אפשר לחפש לא ב-Google Flights ולא באתר של סמארטווינגס, ולכן המחירים שלהן לא נבדקו מחדש.",
+  "change_en": "The flights were re-priced on 11 Dec 2026 (Google Flights and Expedia): €722 out and €914 back for the four of you.",
+  "change_he": "הטיסות תומחרו מחדש ב-11.12.2026 (Google Flights ו-Expedia): 722 € הלוך ו-914 € חזור לארבעתכם.",
+  "prices_of": {"en": "prices of 11 Dec 2026", "he": "מחירים מ-11.12.2026"},
+  "eyebrow_from": {"en": "flights 19 Nov 2026", "he": "טיסות 19.11.2026"},
+  "eyebrow_to": {"en": "flights 11 Dec 2026", "he": "טיסות 11.12.2026"}
+ },
+ "pl": {
+  "legs": {"0": {"flight": "LH 681 + LH 1626", "eur": 1008}, "1": {"flight": "LH 1363 + LH 690", "eur": 1032}},
+  "note": {
+   "en": "Flight prices are from 11 Dec 2026 (Google Flights and Expedia, total for 2 adults + 2 children, cheapest fare, bags not included): outbound LH 681 + LH 1626 €1,008, return LH 1363 + LH 690 €1,032. Lufthansa's own site still sold both flights on 10 Dec but showed only a price per adult ($288.78 out, PLN 1,374.10 back). Look at them again before booking.",
+   "he": "מחירי הטיסות הם מ-11.12.2026 (Google Flights ו-Expedia, סה\"כ ל-2 מבוגרים + 2 ילדים, התעריף הזול ביותר, ללא כבודה): הלוך LH 681 + LH 1626 1,008 €, חזור LH 1363 + LH 690 1,032 €. האתר של לופטהנזה עוד מכר את שתי הטיסות ב-10.12, אבל הראה רק מחיר למבוגר (288.78$ הלוך, 1,374.10 זלוטי חזור). כדאי לבדוק אותם שוב לפני ההזמנה."
+  },
+  "change_old_en": "The flights are the ones priced on 19 Nov 2026: on 10 Dec 2026 Lufthansa's own site still sold both flights, but it shows only a price per adult, so the totals for the four of you could not be re-checked.",
+  "change_old_he": "הטיסות הן אלה שתומחרו ב-19.11.2026: ב-10.12.2026 האתר של לופטהנזה עוד מכר את שתי הטיסות, אבל הוא מראה רק מחיר למבוגר, ולכן לא היה אפשר לבדוק מחדש את הסכום לארבעתכם.",
+  "change_en": "The flights were re-priced on 11 Dec 2026 (Google Flights and Expedia): €1,008 out and €1,032 back for the four of you.",
+  "change_he": "הטיסות תומחרו מחדש ב-11.12.2026 (Google Flights ו-Expedia): 1,008 € הלוך ו-1,032 € חזור לארבעתכם.",
+  "prices_of": {"en": "prices of 11 Dec 2026", "he": "מחירים מ-11.12.2026"},
+  "eyebrow_from": {"en": "flights 19 Nov 2026", "he": "טיסות 19.11.2026"},
+  "eyebrow_to": {"en": "flights 11 Dec 2026", "he": "טיסות 11.12.2026"}
+ },
+ "si": {
+  "legs": {"0": {"flight": "LH 695 + LH 1462", "eur": 1312}},
+  "note": {
+   "en": "The outbound price is from 11 Dec 2026 (Expedia, total for 2 adults + 2 children, cheapest fare, bags not included): LH 695 + LH 1462 about €1,312. The return A3 791 + A3 926 keeps its 9 Nov 2026 price of €984, because it could not be re-checked; the cheapest return found on 11 Dec was LH 1459 + LH 694 at about €1,254, so the total may be about €270 higher. Starting on 17 or 21 Aug was about €420 cheaper for the flights. Look at them again before booking.",
+   "he": "מחיר ההלוך הוא מ-11.12.2026 (Expedia, סה\"כ ל-2 מבוגרים + 2 ילדים, התעריף הזול ביותר, ללא כבודה): LH 695 + LH 1462 כ-1,312 €. החזור A3 791 + A3 926 נשאר במחיר של 9.11.2026, 984 €, כי לא היה אפשר לבדוק אותו מחדש; החזור הזול ביותר שנמצא ב-11.12 היה LH 1459 + LH 694 בכ-1,254 €, כך שהסכום עשוי להיות גבוה בכ-270 €. יציאה ב-17 או ב-21 באוגוסט הייתה זולה בכ-420 € בטיסות. כדאי לבדוק אותן שוב לפני ההזמנה."
+  },
+  "change_old_en": "The flights are the ones priced on 9 Nov 2026: on 10 Dec 2026 Lufthansa no longer offered the 08:00 outbound via Munich, and Aegean's site turned the return search away, so their prices could not be re-checked.",
+  "change_old_he": "הטיסות הן אלה שתומחרו ב-9.11.2026: ב-10.12.2026 לופטהנזה כבר לא הציעה את טיסת ההלוך של 08:00 דרך מינכן, והאתר של אגיאן חסם את חיפוש החזור, ולכן המחירים שלהן לא נבדקו מחדש.",
+  "change_en": "The outbound flight was re-priced on 11 Dec 2026 (Expedia, about €1,312 for the four of you). The Aegean return keeps its 9 Nov price of €984; the cheapest return found that day was about €1,254.",
+  "change_he": "טיסת ההלוך תומחרה מחדש ב-11.12.2026 (Expedia, כ-1,312 € לארבעתכם). החזור של אגיאן נשאר במחיר של 9.11, 984 €; החזור הזול ביותר שנמצא באותו יום עלה כ-1,254 €.",
+  "prices_of": {"en": "prices of 11 Dec 2026 out, 9 Nov 2026 back", "he": "מחירים מ-11.12.2026 הלוך, 9.11.2026 חזור"},
+  "eyebrow_from": {"en": "flights 9 Nov 2026", "he": "טיסות 9.11.2026"},
+  "eyebrow_to": {"en": "flights 11 Dec / 9 Nov 2026", "he": "טיסות 11.12 / 9.11.2026"}
+ },
+ "de": {
+  "legs": {"1": {"flight": "IB 628 + IB 1873", "eur": 1070}},
+  "note": {
+   "en": "On 11 Dec 2026 (Google Flights and Expedia, totals for 2 adults + 2 children, cheapest fare, bags not included) the planned outbound A3 459 + A3 448 on Sun 15 Aug was no longer sold. The cheapest outbound that day was Iberia IB 1874 + IB 629 at €944, €126 more than the €818 still counted here. The return IB 628 + IB 1873 was about €1,050 to €1,090 (€1,070 used here); the cheapest return was IB 634 + IB 1873 at €912. Flying 21 to 30 Aug was about €136 cheaper. Choose the outbound again before booking.",
+   "he": "ב-11.12.2026 (Google Flights ו-Expedia, סה\"כ ל-2 מבוגרים + 2 ילדים, התעריף הזול ביותר, ללא כבודה) טיסת ההלוך המתוכננת A3 459 + A3 448 ביום א' 15 באוגוסט כבר לא נמכרה. ההלוך הזול ביותר באותו יום היה איבריה IB 1874 + IB 629 ב-944 €, 126 € יותר מ-818 € שעדיין נספרים כאן. החזור IB 628 + IB 1873 עלה כ-1,050 עד 1,090 € (כאן 1,070 €); החזור הזול ביותר היה IB 634 + IB 1873 ב-912 €. טיסה ב-21 עד 30 באוגוסט הייתה זולה בכ-136 €. כדאי לבחור שוב את טיסת ההלוך לפני ההזמנה."
+  },
+  "change_old_en": "The flights are the ones priced on 19 Nov 2026: on 10 Dec 2026 neither Google Flights nor the Aegean and Iberia sites could be searched, so their prices could not be re-checked.",
+  "change_old_he": "הטיסות הן אלה שתומחרו ב-19.11.2026: ב-10.12.2026 לא היה אפשר לחפש לא ב-Google Flights ולא באתרים של אגיאן ואיבריה, ולכן המחירים שלהן לא נבדקו מחדש.",
+  "change_en": "On 11 Dec 2026 the planned Aegean outbound was no longer sold (the cheapest Iberia outbound was €944, €126 more), and the Iberia return was about €1,070 for the four of you (Google Flights and Expedia).",
+  "change_he": "ב-11.12.2026 טיסת ההלוך המתוכננת של אגיאן כבר לא נמכרה (ההלוך הזול ביותר של איבריה עלה 944 €, 126 € יותר), והחזור של איבריה עלה כ-1,070 € לארבעתכם (Google Flights ו-Expedia).",
+  "prices_of": {"en": "prices of 19 Nov 2026 out, 11 Dec 2026 back", "he": "מחירים מ-19.11.2026 הלוך, 11.12.2026 חזור"},
+  "eyebrow_from": {"en": "flights 19 Nov 2026", "he": "טיסות 19.11.2026"},
+  "eyebrow_to": {"en": "flights 19 Nov / 11 Dec 2026", "he": "טיסות 19.11 / 11.12.2026"}
+ }
+}
