@@ -73,6 +73,12 @@ Also new in these versions: the taxi notes follow the real car days (the Black F
 
 Older versions stay in their folders (`cz/v7`, `cz/v8`, `v2`…`v6/`, `hu/v1`…`v3`, `pl/v1`…`v5`, `ro/v1`…`v4`, `si/v1`…`v3`, `ge/v1`…`v3`, `de/v1`, `de/v2`).
 
+## Slovenia v7, 20 Dec 2026 (in the app)
+
+- Flights re-checked on Kiwi.com and Expedia: Lufthansa round trip as one ticket €2,213 for 4 (Expedia ≈€2,205), was €2,545.
+- Return now LH 1461 + LH 690, leaving Ljubljana 14:20 (was 10:15), 2h15 in Frankfurt, lands TLV 23:15. Day 10 rewritten for the relaxed morning.
+- Hotels unchanged (prices from 18 Dec). Total €6,054 → €5,722. Book: https://kiwi.com/u/793rf8yu2z
+
 ## Price update, 18 Dec 2026 (five trips in the app; Czechia and Black Forest not final)
 
 On 18 Dec 2026 every planned hotel was checked again on Booking.com (cheapest free-cancellation rate of the planned unit, A/C looked up in the room's facility list), and every flight on Expedia, on the current dates. Google Flights refused automated searches that day (home page instead of results, then HTTP 429), so flight prices are Expedia's US-dollar totals for the four travellers, converted with the rate measured on the same flights on 11 Dec (÷1.077 from Tel Aviv, ÷1.088 from Europe), about ±5%. Snapshot: `tools/data/2026-12-18/`.
