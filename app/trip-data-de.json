@@ -23,33 +23,33 @@
    "he": "רוסט (אירופה-פארק)"
   },
   "base": {
-   "en": "Lake Schluchsee (southern Black Forest)",
-   "he": "אגם שלוכזה (דרום היער השחור)"
+   "en": "Freiburg (southern Black Forest)",
+   "he": "פרייבורג (דרום היער השחור)"
   }
  },
  "variant": "eve",
  "version": {
-  "id": "v4",
-  "date": "2026-12-10",
+  "id": "v5",
+  "date": "2026-12-26",
   "label": {
-   "en": "Germany – Black Forest v4",
-   "he": "גרמניה – היער השחור גרסה 4"
+   "en": "Germany – Black Forest v5",
+   "he": "גרמניה – היער השחור גרסה 5"
   }
  },
  "taxi_days": [],
- "car_km": 690.2,
+ "car_km": 852.0,
  "changes": [
   {
-   "en": "What changed in v4: the hotels were re-priced on 10 Dec 2026 on Booking.com (the same ones, free cancellation, air-conditioned): €2,057 → €2,057 – practically unchanged. On 11 Dec 2026 the planned Aegean outbound was no longer sold (the cheapest Iberia outbound was €944, €126 more), and the Iberia return was about €1,070 for the four of you (Google Flights and Expedia). The estimated total is now about €5,980 (it was €5,706). The plan itself – dates, places and days – is the same.",
-   "he": "מה השתנה בגרסה 4: המלונות תומחרו מחדש ב-10.12.2026 ב-Booking.com (אותם מלונות, ביטול חינם, ממוזגים): 2,057 € ← 2,057 € – כמעט בלי שינוי. ב-11.12.2026 טיסת ההלוך המתוכננת של אגיאן כבר לא נמכרה (ההלוך הזול ביותר של איבריה עלה 944 €, 126 € יותר), והחזור של איבריה עלה כ-1,070 € לארבעתכם (Google Flights ו-Expedia). הסכום המשוער הוא עכשיו כ-5,980 € (היה 5,706 €). התוכנית עצמה – תאריכים, מקומות וימים – לא השתנתה."
+   "en": "What changed in v5: every price was re-checked on 26 Dec 2026 – flights on Kiwi.com + Skiplagged, hotels on Booking.com. Your choice 'Freiburg + water park' is now the plan: Schönhier in Schluchsee turned out to have a fan, not air conditioning, so the first 5 nights move to Zum Rebberg in Freiburg-Waltershofen – a two-bedroom apartment with a garden, A/C in the room, free cancellation, €828 instead of €1,298 – and the Badeparadies water world becomes a planned day. Days 1–7 were re-planned around the new base (drive times from OSRM); days 8–10 in Rust stay as they were. Outbound: the Aegean A3 459 + A3 448 of the previous version (€818) is no longer in the Kiwi.com + Skiplagged results, so the cheapest flight that fits is now Iberia IB 1874 + IB 631 05:30→19:00 for €1,035. Return: the Iberia IB 628 + IB 1873 of the previous version now costs €1,103 (was €1,070), so the cheapest flight that fits is now Lufthansa LH 1187 + LH 694 11:20→19:10 for €1,087. Same price, other times: Iberia IB 1874 + IB 629 lands at 14:00 (easier for the 17:00–22:00 check-in) and Lufthansa LH 1191 + LH 690 leaves at 14:35 (a relaxed last morning). Hotels €2,057 → €1,601 (Busch's in Rust €760 → €773). The estimated total is now about €5,885 (it was €5,980).",
+   "he": "מה השתנה בגרסה 5: כל המחירים נבדקו מחדש ב-26.12.2026 – טיסות ב-Kiwi.com + Skiplagged, מלונות ב-Booking.com. הבחירה שלכם 'פרייבורג + פארק מים' היא עכשיו התוכנית: התברר שב-Schönhier בשלוכזה יש מאוורר ולא מיזוג, ולכן 5 הלילות הראשונים עוברים ל-Zum Rebberg בפרייבורג-ולטרסהופן – דירה עם שני חדרי שינה וגינה, מיזוג בחדר, ביטול חינם, 828 € במקום 1,298 € – ועולם המים באדפרדיז נכנס כיום מתוכנן. ימים 1–7 תוכננו מחדש סביב הבסיס החדש (זמני נסיעה לפי OSRM); ימים 8–10 ברוסט נשארו כמו שהיו. הלוך: הטיסה מהגרסה הקודמת, אגיאן A3 459 + A3 448 (818 €), כבר לא מופיעה בתוצאות של Kiwi.com + Skiplagged, ולכן הזולה ביותר שמתאימה היא עכשיו איבריה IB 1874 + IB 631 05:30←19:00 ב-1,035 €. חזור: הטיסה מהגרסה הקודמת, איבריה IB 628 + IB 1873, עולה עכשיו 1,103 € (הייתה 1,070 €), ולכן הזולה ביותר שמתאימה היא עכשיו לופטהנזה LH 1187 + LH 694 11:20←19:10 ב-1,087 €. באותו מחיר בשעות אחרות: איבריה IB 1874 + IB 629 נוחתת ב-14:00 (נוח יותר לצ'ק-אין 17:00–22:00), ולופטהנזה LH 1191 + LH 690 ממריאה ב-14:35 (בוקר אחרון רגוע). מלונות: 2,057 € ← 1,601 € (Busch's ברוסט 760 € ← 773 €). הסכום המשוער הוא עכשיו כ-5,885 € (היה 5,980 €)."
   },
   {
-   "en": "Dates Sun 15 – Tue 24 Aug 2027 (evening arrival, late drive to the base) are kept. Hotels were re-priced for every start date 14–22 Aug, but flights could not be priced for other dates, so the dates were not compared again.",
-   "he": "התאריכים א' 15 – ג' 24 באוגוסט 2027 (נחיתה בערב, נסיעה מאוחרת לבסיס) נשארים. המלונות תומחרו מחדש לכל תאריך התחלה 14–22 באוגוסט, אבל לא היה אפשר לתמחר טיסות לתאריכים אחרים, ולכן התאריכים לא הושוו מחדש."
+   "en": "Dates Sun 15 – Tue 24 Aug 2027 (evening arrival, late drive to the base) are kept: the flights that fit the plan, estimated bags, hotels with free cancellation and the car together ≈ €4,771. Only these dates were re-priced on 26 Dec 2026 (flights on Kiwi.com + Skiplagged), so the date comparison of 10 Dec was not repeated.",
+   "he": "התאריכים א' 15 – ג' 24 באוגוסט 2027 (נחיתה בערב, נסיעה מאוחרת לבסיס) נשארים: הטיסות שמתאימות לתוכנית, הערכת כבודה, מלונות עם ביטול חינם והרכב יחד כ-4,771 €. ב-26.12.2026 תומחרו מחדש רק התאריכים האלה (טיסות ב-Kiwi.com + Skiplagged), ולכן השוואת התאריכים מ-10.12 לא חזרה על עצמה."
   },
   {
-   "en": "Flights (prices of 19 Nov 2026 out, 11 Dec 2026 back): out Aegean A3 459 + A3 448 07:15→19:45; back Iberia IB 628 + IB 1873 11:55→23:20.",
-   "he": "טיסות (מחירים מ-19.11.2026 הלוך, 11.12.2026 חזור): הלוך אגיאן A3 459 + A3 448 07:15←19:45; חזור איבריה IB 628 + IB 1873 11:55←23:20."
+   "en": "Cheapest flights at any time of day, as you asked (at most one stop, no overnight connections). Out: Iberia IB 1874 + IB 631 05:30→19:00; back: Lufthansa LH 1187 + LH 694 11:20→19:10.",
+   "he": "הטיסות הזולות בכל שעה, כמו שביקשת (עד עצירה אחת, בלי קונקשן לילי). הלוך: איבריה IB 1874 + IB 631 05:30←19:00; חזור: לופטהנזה LH 1187 + LH 694 11:20←19:10."
   },
   {
    "en": "Same rules as the Czech plan: no border crossings, max 3 hotels, all with free cancellation, lots of kids' attractions, little hiking, short days, no car in the city.",
@@ -64,12 +64,12 @@
    "nights": 9
   },
   "title": {
-   "en": "Black Forest Family Trip: Schluchsee, Titisee, Feldberg, Triberg & Europa-Park",
-   "he": "טיול משפחתי ביער השחור: שלוכזה, טיטיזה, פלדברג, טריברג ואירופה-פארק"
+   "en": "Black Forest Family Trip: Freiburg, Titisee, Todtnau, Triberg & Europa-Park",
+   "he": "טיול משפחתי ביער השחור: פרייבורג, טיטיזה, טודטנאו, טריברג ואירופה-פארק"
   },
   "lede": {
-   "en": "Sun 15 – Tue 24 August 2027 · 10 days / 9 nights · 2 adults + 2 children (5 & 7) · from Tel Aviv. Fly to Zurich (evening landing), pick up a car and cross straight into Germany (the only border crossing is the airport drive): 5 nights in an air-conditioned apartment with a private indoor pool 1.2 km from Lake Schluchsee (lake lido, Titisee boats, Feldberg cable car, Steinwasen-Park, Todtnau waterfall and the Hasenhorn coaster), then 4 nights in an air-conditioned apartment in Rust, a 10-minute walk from Europa-Park (Freiburg's Bächle and the Mundenhof animal park, Rulantica water world, and Europa-Park on a Monday), with Triberg's waterfalls and the Black Forest farm museum on the way.",
-   "he": "ראשון 15 – שלישי 24 באוגוסט 2027 · 10 ימים / 9 לילות · 2 מבוגרים + 2 ילדים (5 ו-7) · מתל אביב. טסים לציריך (נחיתה בערב), אוספים רכב ועוברים ישר לגרמניה (מעבר הגבול היחיד הוא הנסיעה מהשדה ואליו): 5 לילות בדירה ממוזגת עם בריכה פנימית פרטית, 1.2 ק״מ מאגם שלוכזה (חוף רחצה באגם, סירות בטיטיזה, רכבל פלדברג, פארק שטיינוואזן, מפל טודטנאו ומגלשת ההרים בהזנהורן), ואחר כך 4 לילות בדירה ממוזגת ברוסט, 10 דקות הליכה מאירופה-פארק (תעלות הבֶּכְלֶה בפרייבורג וחוות החיות מונדנהוף, עולם המים רולנטיקה ואירופה-פארק ביום שני), עם מפלי טריברג ומוזיאון החוות של היער השחור בדרך."
+   "en": "Sun 15 – Tue 24 August 2027 · 10 days / 9 nights · 2 adults + 2 children (5 & 7) · from Tel Aviv. Fly to Zurich (evening landing), pick up a car and cross straight into Germany (the only border crossing is the airport drive): 5 nights in an air-conditioned two-bedroom apartment with a garden on the edge of Freiburg (the Mundenhof animal park, the Badeparadies water world and a Titisee boat, Steinwasen-Park, Todtnau waterfall and the Hasenhorn coaster), then 4 nights in an air-conditioned apartment in Rust, a 10-minute walk from Europa-Park (Freiburg's Bächle and the Schauinsland gondola, Rulantica water world, and Europa-Park on a Monday), with Triberg's waterfalls and the Black Forest farm museum on the way.",
+   "he": "ראשון 15 – שלישי 24 באוגוסט 2027 · 10 ימים / 9 לילות · 2 מבוגרים + 2 ילדים (5 ו-7) · מתל אביב. טסים לציריך (נחיתה בערב), אוספים רכב ועוברים ישר לגרמניה (מעבר הגבול היחיד הוא הנסיעה מהשדה ואליו): 5 לילות בדירה ממוזגת עם שני חדרי שינה וגינה בקצה פרייבורג (פארק החיות מונדנהוף, עולם המים באדפרדיז ושיט בטיטיזה, פארק שטיינוואזן, מפל טודטנאו ומגלשת ההרים בהזנהורן), ואחר כך 4 לילות בדירה ממוזגת ברוסט, 10 דקות הליכה מאירופה-פארק (תעלות הבֶּכְלֶה בפרייבורג ורכבל שאואינסלנד, עולם המים רולנטיקה ואירופה-פארק ביום שני), עם מפלי טריברג ומוזיאון החוות של היער השחור בדרך."
   }
  },
  "currency": "EUR",
@@ -78,38 +78,6 @@
  "flights": {
   "choices": {
    "out": [
-    {
-     "id": "A3 459 + A3 448@07:15",
-     "fn": "A3 459 + A3 448",
-     "airline": "Aegean",
-     "airline_he": "אגיאן",
-     "dep": "07:15",
-     "arr": "19:45",
-     "duration": "13h 30m",
-     "stops": 1,
-     "via": "HER",
-     "next_day": false,
-     "price_eur": 818,
-     "bags_eur": 160,
-     "fit": true,
-     "default": true
-    },
-    {
-     "id": "AZ 807 + AZ 572@14:30",
-     "fn": "AZ 807 + AZ 572",
-     "airline": "ITA",
-     "airline_he": "ITA",
-     "dep": "14:30",
-     "arr": "10:05",
-     "duration": "20h 35m",
-     "stops": 1,
-     "via": "FCO",
-     "next_day": true,
-     "price_eur": 833,
-     "bags_eur": 160,
-     "fit": false,
-     "default": false
-    },
     {
      "id": "IB 1874 + IB 629@05:30",
      "fn": "IB 1874 + IB 629",
@@ -121,25 +89,41 @@
      "stops": 1,
      "via": "MAD",
      "next_day": false,
-     "price_eur": 889,
+     "price_eur": 1035,
      "bags_eur": 160,
      "fit": false,
      "default": false
     },
     {
-     "id": "A3 929 + A3 850@05:00",
-     "fn": "A3 929 + A3 850",
-     "airline": "Aegean",
-     "airline_he": "אגיאן",
-     "dep": "05:00",
-     "arr": "10:20",
-     "duration": "6h 20m",
+     "id": "IB 1874 + IB 631@05:30",
+     "fn": "IB 1874 + IB 631",
+     "airline": "Iberia",
+     "airline_he": "איבריה",
+     "dep": "05:30",
+     "arr": "19:00",
+     "duration": "14h 30m",
      "stops": 1,
-     "via": "ATH",
+     "via": "MAD",
      "next_day": false,
-     "price_eur": 1192,
+     "price_eur": 1035,
      "bags_eur": 160,
-     "fit": false,
+     "fit": true,
+     "default": true
+    },
+    {
+     "id": "LH 695 + LH 1194@08:00",
+     "fn": "LH 695 + LH 1194",
+     "airline": "Lufthansa",
+     "airline_he": "לופטהנזה",
+     "dep": "08:00",
+     "arr": "17:25",
+     "duration": "10h 25m",
+     "stops": 1,
+     "via": "FRA",
+     "next_day": false,
+     "price_eur": 1180,
+     "bags_eur": 160,
+     "fit": true,
      "default": false
     },
     {
@@ -153,7 +137,7 @@
      "stops": 1,
      "via": "FRA",
      "next_day": false,
-     "price_eur": 1360,
+     "price_eur": 1189,
      "bags_eur": 160,
      "fit": false,
      "default": false
@@ -169,87 +153,151 @@
      "stops": 1,
      "via": "FRA",
      "next_day": false,
-     "price_eur": 1360,
+     "price_eur": 1189,
      "bags_eur": 160,
      "fit": false,
      "default": false
     },
     {
-     "id": "LX 257@04:50",
-     "fn": "LX 257",
-     "airline": "SWISS",
-     "airline_he": "סוויס",
-     "dep": "04:50",
-     "arr": "08:10",
-     "duration": "4h 20m",
-     "stops": 0,
-     "via": "",
+     "id": "LH 691 + LH 1188@04:45",
+     "fn": "LH 691 + LH 1188",
+     "airline": "Lufthansa",
+     "airline_he": "לופטהנזה",
+     "dep": "04:45",
+     "arr": "12:25",
+     "duration": "8h 40m",
+     "stops": 1,
+     "via": "FRA",
      "next_day": false,
-     "price_eur": 1565,
+     "price_eur": 1189,
      "bags_eur": 160,
      "fit": false,
      "default": false
     },
     {
-     "id": "LX 253@18:15",
-     "fn": "LX 253",
-     "airline": "SWISS",
-     "airline_he": "סוויס",
-     "dep": "18:15",
-     "arr": "21:35",
-     "duration": "4h 20m",
-     "stops": 0,
-     "via": "",
+     "id": "LH 691 + LH 1190@04:45",
+     "fn": "LH 691 + LH 1190",
+     "airline": "Lufthansa",
+     "airline_he": "לופטהנזה",
+     "dep": "04:45",
+     "arr": "13:55",
+     "duration": "10h 10m",
+     "stops": 1,
+     "via": "FRA",
      "next_day": false,
-     "price_eur": 1565,
+     "price_eur": 1189,
+     "bags_eur": 160,
+     "fit": false,
+     "default": false
+    },
+    {
+     "id": "LH 691 + LH 1194@04:45",
+     "fn": "LH 691 + LH 1194",
+     "airline": "Lufthansa",
+     "airline_he": "לופטהנזה",
+     "dep": "04:45",
+     "arr": "17:25",
+     "duration": "13h 40m",
+     "stops": 1,
+     "via": "FRA",
+     "next_day": false,
+     "price_eur": 1189,
      "bags_eur": 160,
      "fit": true,
      "default": false
     },
     {
-     "id": "OS 84 + OS 135@06:00",
-     "fn": "OS 84 + OS 135",
+     "id": "OS 84 + OS 137@06:00",
+     "fn": "OS 84 + OS 137",
      "airline": "Austrian",
      "airline_he": "אוסטריאן",
      "dep": "06:00",
-     "arr": "11:00",
-     "duration": "6h",
+     "arr": "12:15",
+     "duration": "7h 15m",
      "stops": 1,
      "via": "VIE",
      "next_day": false,
-     "price_eur": 1847,
+     "price_eur": 1362,
      "bags_eur": 160,
      "fit": false,
      "default": false
     },
     {
-     "id": "LY 343@16:35",
-     "fn": "LY 343",
-     "airline": "El Al",
-     "airline_he": "אל על",
-     "dep": "16:35",
-     "arr": "19:55",
-     "duration": "4h 20m",
-     "stops": 0,
-     "via": "",
+     "id": "LH 695 + LH 1196@08:00",
+     "fn": "LH 695 + LH 1196",
+     "airline": "Lufthansa",
+     "airline_he": "לופטהנזה",
+     "dep": "08:00",
+     "arr": "19:10",
+     "duration": "12h 10m",
+     "stops": 1,
+     "via": "FRA",
      "next_day": false,
-     "price_eur": 2410,
+     "price_eur": 1385,
      "bags_eur": 160,
      "fit": true,
      "default": false
     },
     {
-     "id": "LY 347@08:00",
-     "fn": "LY 347",
-     "airline": "El Al",
-     "airline_he": "אל על",
+     "id": "LH 695 + LH 1198@08:00",
+     "fn": "LH 695 + LH 1198",
+     "airline": "Lufthansa",
+     "airline_he": "לופטהנזה",
      "dep": "08:00",
-     "arr": "11:20",
-     "duration": "4h 20m",
-     "stops": 0,
-     "via": "",
+     "arr": "21:40",
+     "duration": "14h 40m",
+     "stops": 1,
+     "via": "FRA",
      "next_day": false,
-     "price_eur": 3130,
+     "price_eur": 1385,
+     "bags_eur": 160,
+     "fit": false,
+     "default": false
+    },
+    {
+     "id": "DE 4309 + DE 4410@06:10",
+     "fn": "DE 4309 + DE 4410",
+     "airline": "Condor",
+     "airline_he": "קונדור",
+     "dep": "06:10",
+     "arr": "21:10",
+     "duration": "16h",
+     "stops": 1,
+     "via": "FRA",
+     "next_day": false,
+     "price_eur": 1397,
+     "bags_eur": 160,
+     "fit": false,
+     "default": false
+    },
+    {
+     "id": "A3 929 + A3 850@05:00",
+     "fn": "A3 929 + A3 850",
+     "airline": "Aegean",
+     "airline_he": "אגיאן",
+     "dep": "05:00",
+     "arr": "10:20",
+     "duration": "6h 20m",
+     "stops": 1,
+     "via": "ATH",
+     "next_day": false,
+     "price_eur": 1412,
+     "bags_eur": 160,
+     "fit": false,
+     "default": false
+    },
+    {
+     "id": "SN 3294 + SN 5103@04:45",
+     "fn": "SN 3294 + SN 5103",
+     "airline": "Brussels Airlines",
+     "airline_he": "בריסל איירליינס",
+     "dep": "04:45",
+     "arr": "10:55",
+     "duration": "7h 10m",
+     "stops": 1,
+     "via": "BRU",
+     "next_day": false,
+     "price_eur": 1428,
      "bags_eur": 160,
      "fit": false,
      "default": false
@@ -257,97 +305,65 @@
    ],
    "back": [
     {
-     "id": "IB 628 + IB 1873@11:55",
-     "fn": "IB 628 + IB 1873",
-     "airline": "Iberia",
-     "airline_he": "איבריה",
-     "dep": "11:55",
-     "arr": "23:20",
-     "duration": "10h 25m",
-     "stops": 1,
-     "via": "MAD",
-     "next_day": false,
-     "price_eur": 1070,
-     "bags_eur": 160,
-     "fit": true,
-     "default": true
-    },
-    {
-     "id": "A3 853 + A3 928@19:00",
-     "fn": "A3 853 + A3 928",
-     "airline": "Aegean",
-     "airline_he": "אגיאן",
-     "dep": "19:00",
-     "arr": "02:45",
-     "duration": "6h 45m",
-     "stops": 1,
-     "via": "ATH",
-     "next_day": true,
-     "price_eur": 961,
-     "bags_eur": 160,
-     "fit": false,
-     "default": false
-    },
-    {
-     "id": "A3 851 + A3 926@11:15",
-     "fn": "A3 851 + A3 926",
-     "airline": "Aegean",
-     "airline_he": "אגיאן",
-     "dep": "11:15",
-     "arr": "19:00",
-     "duration": "6h 45m",
-     "stops": 1,
-     "via": "ATH",
-     "next_day": false,
-     "price_eur": 961,
-     "bags_eur": 160,
-     "fit": true,
-     "default": false
-    },
-    {
-     "id": "LX 256@22:40",
-     "fn": "LX 256",
-     "airline": "SWISS",
-     "airline_he": "סוויס",
-     "dep": "22:40",
-     "arr": "03:35",
-     "duration": "3h 55m",
-     "stops": 0,
-     "via": "",
-     "next_day": true,
-     "price_eur": 1034,
-     "bags_eur": 160,
-     "fit": false,
-     "default": false
-    },
-    {
-     "id": "AZ 573 + AZ 810@19:05",
-     "fn": "AZ 573 + AZ 810",
-     "airline": "ITA",
-     "airline_he": "ITA",
-     "dep": "19:05",
-     "arr": "03:10",
-     "duration": "7h 5m",
-     "stops": 1,
-     "via": "FCO",
-     "next_day": true,
-     "price_eur": 1039,
-     "bags_eur": 160,
-     "fit": false,
-     "default": false
-    },
-    {
-     "id": "LX 788 + SN 3293@17:15",
+     "id": "LX 788 + SN 3293@17:30",
      "fn": "LX 788 + SN 3293",
      "airline": "SWISS and Brussels Airlines",
      "airline_he": "SWISS and Brussels Airlines",
-     "dep": "17:15",
-     "arr": "01:55",
-     "duration": "7h 40m",
+     "dep": "17:30",
+     "arr": "02:40",
+     "duration": "8h 10m",
+     "stops": 1,
+     "via": "BRU",
+     "next_day": true,
+     "price_eur": 1037,
+     "bags_eur": 160,
+     "fit": false,
+     "default": false
+    },
+    {
+     "id": "SN 2730 + SN 3293@09:00",
+     "fn": "SN 2730 + SN 3293",
+     "airline": "Brussels Airlines",
+     "airline_he": "בריסל איירליינס",
+     "dep": "09:00",
+     "arr": "02:40",
+     "duration": "16h 40m",
      "stops": 1,
      "via": "BRU",
      "next_day": true,
      "price_eur": 1041,
+     "bags_eur": 160,
+     "fit": false,
+     "default": false
+    },
+    {
+     "id": "LX 786 + SN 3293@07:20",
+     "fn": "LX 786 + SN 3293",
+     "airline": "SWISS and Brussels Airlines",
+     "airline_he": "SWISS and Brussels Airlines",
+     "dep": "07:20",
+     "arr": "02:40",
+     "duration": "18h 20m",
+     "stops": 1,
+     "via": "BRU",
+     "next_day": true,
+     "price_eur": 1041,
+     "bags_eur": 160,
+     "fit": false,
+     "default": false
+    },
+    {
+     "id": "SN 5114 + SN 3293@17:30",
+     "fn": "SN 5114 + SN 3293",
+     "airline": "Brussels Airlines",
+     "airline_he": "בריסל איירליינס",
+     "dep": "17:30",
+     "arr": "02:40",
+     "duration": "8h 10m",
+     "stops": 1,
+     "via": "BRU",
+     "next_day": true,
+     "price_eur": 1070,
      "bags_eur": 160,
      "fit": false,
      "default": false
@@ -363,73 +379,153 @@
      "stops": 1,
      "via": "FRA",
      "next_day": false,
-     "price_eur": 1088,
+     "price_eur": 1087,
      "bags_eur": 160,
      "fit": true,
-     "default": false
+     "default": true
     },
     {
-     "id": "LX 252@11:50",
-     "fn": "LX 252",
-     "airline": "SWISS",
-     "airline_he": "סוויס",
-     "dep": "11:50",
-     "arr": "17:00",
-     "duration": "4h 10m",
-     "stops": 0,
-     "via": "",
+     "id": "LH 1191 + LH 690@14:35",
+     "fn": "LH 1191 + LH 690",
+     "airline": "Lufthansa",
+     "airline_he": "לופטהנזה",
+     "dep": "14:35",
+     "arr": "23:15",
+     "duration": "7h 40m",
+     "stops": 1,
+     "via": "FRA",
      "next_day": false,
-     "price_eur": 1386,
+     "price_eur": 1087,
      "bags_eur": 160,
      "fit": true,
      "default": false
     },
     {
-     "id": "LH 2367 + LH 680@09:25",
-     "fn": "LH 2367 + LH 680",
+     "id": "LH 1183 + LH 694@09:25",
+     "fn": "LH 1183 + LH 694",
      "airline": "Lufthansa",
      "airline_he": "לופטהנזה",
      "dep": "09:25",
-     "arr": "16:00",
-     "duration": "5h 35m",
+     "arr": "19:10",
+     "duration": "8h 45m",
      "stops": 1,
-     "via": "MUC",
+     "via": "FRA",
      "next_day": false,
-     "price_eur": 1412,
+     "price_eur": 1087,
      "bags_eur": 160,
      "fit": true,
      "default": false
     },
     {
-     "id": "LY 348@12:30",
-     "fn": "LY 348",
-     "airline": "El Al",
-     "airline_he": "אל על",
-     "dep": "12:30",
-     "arr": "17:25",
-     "duration": "3h 55m",
-     "stops": 0,
-     "via": "",
+     "id": "LH 1181 + LH 694@08:15",
+     "fn": "LH 1181 + LH 694",
+     "airline": "Lufthansa",
+     "airline_he": "לופטהנזה",
+     "dep": "08:15",
+     "arr": "19:10",
+     "duration": "9h 55m",
+     "stops": 1,
+     "via": "FRA",
      "next_day": false,
-     "price_eur": 2443,
+     "price_eur": 1087,
      "bags_eur": 160,
      "fit": true,
      "default": false
     },
     {
-     "id": "LY 344@21:15",
-     "fn": "LY 344",
-     "airline": "El Al",
-     "airline_he": "אל על",
-     "dep": "21:15",
-     "arr": "02:10",
-     "duration": "3h 55m",
-     "stops": 0,
-     "via": "",
-     "next_day": true,
-     "price_eur": 2443,
+     "id": "LH 1187 + LH 690@11:20",
+     "fn": "LH 1187 + LH 690",
+     "airline": "Lufthansa",
+     "airline_he": "לופטהנזה",
+     "dep": "11:20",
+     "arr": "23:15",
+     "duration": "10h 55m",
+     "stops": 1,
+     "via": "FRA",
+     "next_day": false,
+     "price_eur": 1087,
      "bags_eur": 160,
-     "fit": false,
+     "fit": true,
+     "default": false
+    },
+    {
+     "id": "LH 1199 + LH 694@06:55",
+     "fn": "LH 1199 + LH 694",
+     "airline": "Lufthansa",
+     "airline_he": "לופטהנזה",
+     "dep": "06:55",
+     "arr": "19:10",
+     "duration": "11h 15m",
+     "stops": 1,
+     "via": "FRA",
+     "next_day": false,
+     "price_eur": 1087,
+     "bags_eur": 160,
+     "fit": true,
+     "default": false
+    },
+    {
+     "id": "LH 1183 + LH 690@09:25",
+     "fn": "LH 1183 + LH 690",
+     "airline": "Lufthansa",
+     "airline_he": "לופטהנזה",
+     "dep": "09:25",
+     "arr": "23:15",
+     "duration": "12h 50m",
+     "stops": 1,
+     "via": "FRA",
+     "next_day": false,
+     "price_eur": 1087,
+     "bags_eur": 160,
+     "fit": true,
+     "default": false
+    },
+    {
+     "id": "LH 1181 + LH 690@08:15",
+     "fn": "LH 1181 + LH 690",
+     "airline": "Lufthansa",
+     "airline_he": "לופטהנזה",
+     "dep": "08:15",
+     "arr": "23:15",
+     "duration": "14h",
+     "stops": 1,
+     "via": "FRA",
+     "next_day": false,
+     "price_eur": 1087,
+     "bags_eur": 160,
+     "fit": true,
+     "default": false
+    },
+    {
+     "id": "LH 1199 + LH 690@06:55",
+     "fn": "LH 1199 + LH 690",
+     "airline": "Lufthansa",
+     "airline_he": "לופטהנזה",
+     "dep": "06:55",
+     "arr": "23:15",
+     "duration": "15h 20m",
+     "stops": 1,
+     "via": "FRA",
+     "next_day": false,
+     "price_eur": 1087,
+     "bags_eur": 160,
+     "fit": true,
+     "default": false
+    },
+    {
+     "id": "IB 628 + IB 1873@11:55",
+     "fn": "IB 628 + IB 1873",
+     "airline": "Iberia",
+     "airline_he": "איבריה",
+     "dep": "11:55",
+     "arr": "23:20",
+     "duration": "10h 25m",
+     "stops": 1,
+     "via": "MAD",
+     "next_day": false,
+     "price_eur": 1103,
+     "bags_eur": 160,
+     "fit": true,
      "default": false
     }
    ],
@@ -450,14 +546,14 @@
      "en": "Sun",
      "he": "א'"
     },
-    "flight": "A3 459 + A3 448",
-    "airline": "Aegean",
+    "flight": "IB 1874 + IB 631",
+    "airline": "Iberia",
     "from": "TLV",
     "to": "ZRH",
-    "dep": "07:15",
-    "arr": "19:45",
-    "duration": "13h 30m",
-    "price_eur": 818
+    "dep": "05:30",
+    "arr": "19:00",
+    "duration": "14h 30m",
+    "price_eur": 1035
    },
    {
     "dir": {
@@ -469,27 +565,27 @@
      "en": "Tue",
      "he": "ג'"
     },
-    "flight": "IB 628 + IB 1873",
-    "airline": "Iberia",
+    "flight": "LH 1187 + LH 694",
+    "airline": "Lufthansa",
     "from": "ZRH",
     "to": "TLV",
-    "dep": "11:55",
-    "arr": "23:20",
-    "duration": "10h 25m",
-    "price_eur": 1070
+    "dep": "11:20",
+    "arr": "19:10",
+    "duration": "6h 50m",
+    "price_eur": 1087
    }
   ],
   "evening_outbound_options": [
    {
     "what": {
-     "en": "Aegean A3 459 + A3 448 · 07:15 → 19:45 · 1 stop in HER",
-     "he": "אגיאן A3 459 + A3 448 · 07:15 → 19:45 · עצירה ב-HER"
+     "en": "Iberia IB 1874 + IB 631 · 05:30 → 19:00 · 1 stop in MAD",
+     "he": "איבריה IB 1874 + IB 631 · 05:30 → 19:00 · עצירה ב-MAD"
     },
     "when": {
      "en": "Sun 15 Aug",
      "he": "א' 15 באוגוסט"
     },
-    "price_eur": 818,
+    "price_eur": 1035,
     "note": {
      "en": "Chosen: the cheapest flight that fits the plan (flight + estimated bags).",
      "he": "נבחרה: הזולה ביותר שמתאימה לתוכנית (טיסה + הערכת כבודה)."
@@ -498,49 +594,81 @@
    },
    {
     "what": {
-     "en": "SWISS LX 253 · 18:15 → 21:35 · nonstop",
-     "he": "סוויס LX 253 · 18:15 → 21:35 · ישירה"
+     "en": "Lufthansa LH 695 + LH 1194 · 08:00 → 17:25 · 1 stop in FRA",
+     "he": "לופטהנזה LH 695 + LH 1194 · 08:00 → 17:25 · עצירה ב-FRA"
     },
     "when": {
      "en": "Sun 15 Aug",
      "he": "א' 15 באוגוסט"
     },
-    "price_eur": 1565,
+    "price_eur": 1180,
     "note": {
-     "en": "€747 more.",
-     "he": "יקרה ב-747 €."
+     "en": "€145 more; 10 hr 25 min with a connection.",
+     "he": "יקרה ב-145 €; 10 שע׳ 25 דק׳ עם קונקשן."
     },
     "best": false
    },
    {
     "what": {
-     "en": "El Al LY 343 · 16:35 → 19:55 · nonstop",
-     "he": "אל על LY 343 · 16:35 → 19:55 · ישירה"
+     "en": "Lufthansa LH 691 + LH 1194 · 04:45 → 17:25 · 1 stop in FRA",
+     "he": "לופטהנזה LH 691 + LH 1194 · 04:45 → 17:25 · עצירה ב-FRA"
     },
     "when": {
      "en": "Sun 15 Aug",
      "he": "א' 15 באוגוסט"
     },
-    "price_eur": 2410,
+    "price_eur": 1189,
     "note": {
-     "en": "€1592 more.",
-     "he": "יקרה ב-1592 €."
+     "en": "€154 more; 13 hr 40 min with a connection.",
+     "he": "יקרה ב-154 €; 13 שע׳ 40 דק׳ עם קונקשן."
     },
     "best": false
    },
    {
     "what": {
-     "en": "ITA AZ 807 + AZ 572 · 14:30 → 10:05 (+1) · 1 stop in FCO",
-     "he": "ITA AZ 807 + AZ 572 · 14:30 → 10:05 (+1) · עצירה ב-FCO"
+     "en": "Lufthansa LH 695 + LH 1196 · 08:00 → 19:10 · 1 stop in FRA",
+     "he": "לופטהנזה LH 695 + LH 1196 · 08:00 → 19:10 · עצירה ב-FRA"
     },
     "when": {
      "en": "Sun 15 Aug",
      "he": "א' 15 באוגוסט"
     },
-    "price_eur": 833,
+    "price_eur": 1385,
     "note": {
-     "en": "€15 more; 20 hr 35 min with a connection; arrives the next day.",
-     "he": "יקרה ב-15 €; 20 שע׳ 35 דק׳ עם קונקשן; נוחתת למחרת."
+     "en": "€350 more; 12 hr 10 min with a connection.",
+     "he": "יקרה ב-350 €; 12 שע׳ 10 דק׳ עם קונקשן."
+    },
+    "best": false
+   },
+   {
+    "what": {
+     "en": "Austrian OS 84 + OS 141 · 06:00 → 16:20 · 1 stop in VIE",
+     "he": "אוסטריאן OS 84 + OS 141 · 06:00 → 16:20 · עצירה ב-VIE"
+    },
+    "when": {
+     "en": "Sun 15 Aug",
+     "he": "א' 15 באוגוסט"
+    },
+    "price_eur": 1529,
+    "note": {
+     "en": "€494 more; 11 hr 20 min with a connection.",
+     "he": "יקרה ב-494 €; 11 שע׳ 20 דק׳ עם קונקשן."
+    },
+    "best": false
+   },
+   {
+    "what": {
+     "en": "Austrian OS 84 + OS 143 · 06:00 → 18:10 · 1 stop in VIE",
+     "he": "אוסטריאן OS 84 + OS 143 · 06:00 → 18:10 · עצירה ב-VIE"
+    },
+    "when": {
+     "en": "Sun 15 Aug",
+     "he": "א' 15 באוגוסט"
+    },
+    "price_eur": 1570,
+    "note": {
+     "en": "€535 more; 13 hr 10 min with a connection.",
+     "he": "יקרה ב-535 €; 13 שע׳ 10 דק׳ עם קונקשן."
     },
     "best": false
    },
@@ -553,79 +681,15 @@
      "en": "Sun 15 Aug",
      "he": "א' 15 באוגוסט"
     },
-    "price_eur": 889,
+    "price_eur": 1035,
     "note": {
-     "en": "€71 more; 9 hr 30 min with a connection; lands too early for this plan (it is built on an evening arrival).",
-     "he": "יקרה ב-71 €; 9 שע׳ 30 דק׳ עם קונקשן; נוחתת מוקדם מדי לתוכנית (שבנויה על נחיתה בערב)."
-    },
-    "best": false
-   },
-   {
-    "what": {
-     "en": "Aegean A3 929 + A3 850 · 05:00 → 10:20 · 1 stop in ATH",
-     "he": "אגיאן A3 929 + A3 850 · 05:00 → 10:20 · עצירה ב-ATH"
-    },
-    "when": {
-     "en": "Sun 15 Aug",
-     "he": "א' 15 באוגוסט"
-    },
-    "price_eur": 1192,
-    "note": {
-     "en": "€374 more; 6 hr 20 min with a connection; lands too early for this plan (it is built on an evening arrival).",
-     "he": "יקרה ב-374 €; 6 שע׳ 20 דק׳ עם קונקשן; נוחתת מוקדם מדי לתוכנית (שבנויה על נחיתה בערב)."
-    },
-    "best": false
-   },
-   {
-    "what": {
-     "en": "Lufthansa LH 691 + LH 1186 · 04:45 → 10:35 · 1 stop in FRA",
-     "he": "לופטהנזה LH 691 + LH 1186 · 04:45 → 10:35 · עצירה ב-FRA"
-    },
-    "when": {
-     "en": "Sun 15 Aug",
-     "he": "א' 15 באוגוסט"
-    },
-    "price_eur": 1360,
-    "note": {
-     "en": "€542 more; 6 hr 50 min with a connection; lands too early for this plan (it is built on an evening arrival).",
-     "he": "יקרה ב-542 €; 6 שע׳ 50 דק׳ עם קונקשן; נוחתת מוקדם מדי לתוכנית (שבנויה על נחיתה בערב)."
+     "en": "Same price; 9 hr 30 min with a connection; lands too early for this plan (it is built on an evening arrival).",
+     "he": "אותו מחיר; 9 שע׳ 30 דק׳ עם קונקשן; נוחתת מוקדם מדי לתוכנית (שבנויה על נחיתה בערב)."
     },
     "best": false
    }
   ],
   "return_options": [
-   {
-    "what": {
-     "en": "Iberia IB 628 + IB 1873 · 11:55 → 23:20 · 1 stop in MAD",
-     "he": "איבריה IB 628 + IB 1873 · 11:55 → 23:20 · עצירה ב-MAD"
-    },
-    "when": {
-     "en": "Tue 24 Aug",
-     "he": "ג' 24 באוגוסט"
-    },
-    "price_eur": 1070,
-    "note": {
-     "en": "Chosen: the cheapest flight that fits the plan (flight + estimated bags).",
-     "he": "נבחרה: הזולה ביותר שמתאימה לתוכנית (טיסה + הערכת כבודה)."
-    },
-    "best": true
-   },
-   {
-    "what": {
-     "en": "Aegean A3 851 + A3 926 · 11:15 → 19:00 · 1 stop in ATH",
-     "he": "אגיאן A3 851 + A3 926 · 11:15 → 19:00 · עצירה ב-ATH"
-    },
-    "when": {
-     "en": "Tue 24 Aug",
-     "he": "ג' 24 באוגוסט"
-    },
-    "price_eur": 961,
-    "note": {
-     "en": "€109 cheaper; 6 hr 45 min with a connection.",
-     "he": "זולה ב-109 €; 6 שע׳ 45 דק׳ עם קונקשן."
-    },
-    "best": false
-   },
    {
     "what": {
      "en": "Lufthansa LH 1187 + LH 694 · 11:20 → 19:10 · 1 stop in FRA",
@@ -635,74 +699,106 @@
      "en": "Tue 24 Aug",
      "he": "ג' 24 באוגוסט"
     },
-    "price_eur": 1088,
+    "price_eur": 1087,
     "note": {
-     "en": "€18 more; 6 hr 50 min with a connection.",
-     "he": "יקרה ב-18 €; 6 שע׳ 50 דק׳ עם קונקשן."
+     "en": "Chosen: the cheapest flight that fits the plan (flight + estimated bags).",
+     "he": "נבחרה: הזולה ביותר שמתאימה לתוכנית (טיסה + הערכת כבודה)."
     },
-    "best": false
+    "best": true
    },
    {
     "what": {
-     "en": "SWISS LX 252 · 11:50 → 17:00 · nonstop",
-     "he": "סוויס LX 252 · 11:50 → 17:00 · ישירה"
+     "en": "Lufthansa LH 1191 + LH 690 · 14:35 → 23:15 · 1 stop in FRA",
+     "he": "לופטהנזה LH 1191 + LH 690 · 14:35 → 23:15 · עצירה ב-FRA"
     },
     "when": {
      "en": "Tue 24 Aug",
      "he": "ג' 24 באוגוסט"
     },
-    "price_eur": 1386,
+    "price_eur": 1087,
     "note": {
-     "en": "€316 more.",
-     "he": "יקרה ב-316 €."
+     "en": "Same price; 7 hr 40 min with a connection.",
+     "he": "אותו מחיר; 7 שע׳ 40 דק׳ עם קונקשן."
     },
     "best": false
    },
    {
     "what": {
-     "en": "Lufthansa LH 2367 + LH 680 · 09:25 → 16:00 · 1 stop in MUC",
-     "he": "לופטהנזה LH 2367 + LH 680 · 09:25 → 16:00 · עצירה ב-MUC"
+     "en": "Lufthansa LH 1183 + LH 694 · 09:25 → 19:10 · 1 stop in FRA",
+     "he": "לופטהנזה LH 1183 + LH 694 · 09:25 → 19:10 · עצירה ב-FRA"
     },
     "when": {
      "en": "Tue 24 Aug",
      "he": "ג' 24 באוגוסט"
     },
-    "price_eur": 1412,
+    "price_eur": 1087,
     "note": {
-     "en": "€342 more; 5 hr 35 min with a connection.",
-     "he": "יקרה ב-342 €; 5 שע׳ 35 דק׳ עם קונקשן."
+     "en": "Same price; 8 hr 45 min with a connection.",
+     "he": "אותו מחיר; 8 שע׳ 45 דק׳ עם קונקשן."
     },
     "best": false
    },
    {
     "what": {
-     "en": "El Al LY 348 · 12:30 → 17:25 · nonstop",
-     "he": "אל על LY 348 · 12:30 → 17:25 · ישירה"
+     "en": "Lufthansa LH 1181 + LH 694 · 08:15 → 19:10 · 1 stop in FRA",
+     "he": "לופטהנזה LH 1181 + LH 694 · 08:15 → 19:10 · עצירה ב-FRA"
     },
     "when": {
      "en": "Tue 24 Aug",
      "he": "ג' 24 באוגוסט"
     },
-    "price_eur": 2443,
+    "price_eur": 1087,
     "note": {
-     "en": "€1373 more.",
-     "he": "יקרה ב-1373 €."
+     "en": "Same price; 9 hr 55 min with a connection.",
+     "he": "אותו מחיר; 9 שע׳ 55 דק׳ עם קונקשן."
     },
     "best": false
    },
    {
     "what": {
-     "en": "Aegean A3 853 + A3 928 · 19:00 → 02:45 (+1) · 1 stop in ATH",
-     "he": "אגיאן A3 853 + A3 928 · 19:00 → 02:45 (+1) · עצירה ב-ATH"
+     "en": "Lufthansa LH 1187 + LH 690 · 11:20 → 23:15 · 1 stop in FRA",
+     "he": "לופטהנזה LH 1187 + LH 690 · 11:20 → 23:15 · עצירה ב-FRA"
     },
     "when": {
      "en": "Tue 24 Aug",
      "he": "ג' 24 באוגוסט"
     },
-    "price_eur": 961,
+    "price_eur": 1087,
     "note": {
-     "en": "€109 cheaper; 6 hr 45 min with a connection; arrives the next day.",
-     "he": "זולה ב-109 €; 6 שע׳ 45 דק׳ עם קונקשן; נוחתת למחרת."
+     "en": "Same price; 10 hr 55 min with a connection.",
+     "he": "אותו מחיר; 10 שע׳ 55 דק׳ עם קונקשן."
+    },
+    "best": false
+   },
+   {
+    "what": {
+     "en": "Lufthansa LH 1199 + LH 694 · 06:55 → 19:10 · 1 stop in FRA",
+     "he": "לופטהנזה LH 1199 + LH 694 · 06:55 → 19:10 · עצירה ב-FRA"
+    },
+    "when": {
+     "en": "Tue 24 Aug",
+     "he": "ג' 24 באוגוסט"
+    },
+    "price_eur": 1087,
+    "note": {
+     "en": "Same price; 11 hr 15 min with a connection.",
+     "he": "אותו מחיר; 11 שע׳ 15 דק׳ עם קונקשן."
+    },
+    "best": false
+   },
+   {
+    "what": {
+     "en": "Lufthansa LH 1183 + LH 690 · 09:25 → 23:15 · 1 stop in FRA",
+     "he": "לופטהנזה LH 1183 + LH 690 · 09:25 → 23:15 · עצירה ב-FRA"
+    },
+    "when": {
+     "en": "Tue 24 Aug",
+     "he": "ג' 24 באוגוסט"
+    },
+    "price_eur": 1087,
+    "note": {
+     "en": "Same price; 12 hr 50 min with a connection.",
+     "he": "אותו מחיר; 12 שע׳ 50 דק׳ עם קונקשן."
     },
     "best": false
    }
@@ -713,11 +809,37 @@
    "he": "כללי הכבודה משתנים לפי תעריף וחברה; ל-2 המזוודות ו-2 הטרולים אני מניח כ-160 € לכיוון (הערכה – לבדוק בתנאי התעריף בזמן ההזמנה). סה\"כ כ-320 €."
   },
   "note": {
-   "en": "On 11 Dec 2026 (Google Flights and Expedia, totals for 2 adults + 2 children, cheapest fare, bags not included) the planned outbound A3 459 + A3 448 on Sun 15 Aug was no longer sold. The cheapest outbound that day was Iberia IB 1874 + IB 629 at €944, €126 more than the €818 still counted here. The return IB 628 + IB 1873 was about €1,050 to €1,090 (€1,070 used here); the cheapest return was IB 634 + IB 1873 at €912. Flying 21 to 30 Aug was about €136 cheaper. Choose the outbound again before booking.",
-   "he": "ב-11.12.2026 (Google Flights ו-Expedia, סה\"כ ל-2 מבוגרים + 2 ילדים, התעריף הזול ביותר, ללא כבודה) טיסת ההלוך המתוכננת A3 459 + A3 448 ביום א' 15 באוגוסט כבר לא נמכרה. ההלוך הזול ביותר באותו יום היה איבריה IB 1874 + IB 629 ב-944 €, 126 € יותר מ-818 € שעדיין נספרים כאן. החזור IB 628 + IB 1873 עלה כ-1,050 עד 1,090 € (כאן 1,070 €); החזור הזול ביותר היה IB 634 + IB 1873 ב-912 €. טיסה ב-21 עד 30 באוגוסט הייתה זולה בכ-136 €. כדאי לבחור שוב את טיסת ההלוך לפני ההזמנה."
+   "en": "Live Kiwi.com + Skiplagged prices found 26 Dec 2026, total for 2 adults + 2 children, cheapest fare, bags not included. The options are the ones Kiwi.com + Skiplagged returned for each date; flights with more than one stop are left out.",
+   "he": "מחירים חיים מ-Kiwi.com + Skiplagged מ-26.12.2026, סה\"כ ל-2 מבוגרים + 2 ילדים, התעריף הזול ביותר, ללא כבודה. האפשרויות הן אלה שנמצאו ב-Kiwi.com + Skiplagged לכל תאריך; טיסות עם יותר מעצירה אחת לא נכללו."
   }
  },
- "date_options": [],
+ "date_options": [
+  {
+   "total_eur": 4771.22,
+   "plan": "eve",
+   "start": "2027-08-15",
+   "end": "2027-08-24",
+   "out": {
+    "eur": 1035,
+    "bags_eur": 160,
+    "airline": "Iberia",
+    "flight": "IB 1874 + IB 631",
+    "dep": "05:30",
+    "arr": "19:00"
+   },
+   "back": {
+    "eur": 1087,
+    "bags_eur": 160,
+    "airline": "Lufthansa",
+    "flight": "LH 1187 + LH 694",
+    "dep": "11:20",
+    "arr": "19:10"
+   },
+   "hotels_eur": 1601.22,
+   "car_eur": 728,
+   "chosen": true
+  }
+ ],
  "airports": {
   "ZRH": {
    "name": "Zurich Airport",
@@ -884,8 +1006,8 @@
    ]
   ],
   "text": {
-   "en": "Pick-up at the Zurich Airport car rental centre after the 19:45 landing on Sun 15 Aug (about 20:30); return there on Tue 24 Aug by about 09:30 = 9 rental days. Desk hours found: Sixt and Enterprise 06:00–23:30 daily, Avis and Hertz listed 06:00/06:30–23:30 (third-party) – book a supplier that confirms the pick-up against your flight number. The car is needed for the whole stay (Schluchsee base, move day, Freiburg, and the 2-hour airport drive). Swiss rental cars normally carry the vignette; check at pick-up. Use in Germany: Enterprise/National say no cross-border charge; Sixt allows Germany ('Zone 1') with a possible fee; Europcar's terms were not found. Category: compact estate or small SUV (e.g. Škoda Octavia Combi automatic) for 2 large suitcases + 2 trolleys and 2 boosters. The price is an estimate: Zurich airport rentals carry an airport surcharge (≈ 20%) and August is peak season; no quote for August 2027 was available. Fuel: Germany is the cheaper place to fill up (Super E10 about €2.03–2.13/l in October 2026, ADAC); fill up on Sunday 22 Aug, before the early start.",
-   "he": "איסוף במרכז השכרת הרכב בשדה ציריך אחרי הנחיתה ב-19:45 ביום א' 15 באוגוסט (בסביבות 20:30); החזרה שם ביום ג' 24 באוגוסט עד כ-09:30 = 9 ימי השכרה. שעות דלפק שנמצאו: Sixt ו-Enterprise 06:00–23:30 מדי יום, Avis ו-Hertz רשומים 06:00/06:30–23:30 (צד שלישי) – להזמין אצל ספק שמאשר את האיסוף לפי מספר הטיסה. הרכב נחוץ לכל השהות (הבסיס בשלוכזה, יום המעבר, פרייבורג והנסיעה של שעתיים לשדה). ברכב שכור בשווייץ בדרך כלל כבר יש וינייטה; לבדוק באיסוף. שימוש בגרמניה: Enterprise/National – ללא עמלת מעבר גבול; Sixt מתירה גרמניה ('אזור 1') עם עמלה אפשרית; תנאי Europcar לא נמצאו. קטגוריה: סטיישן קומפקטי או קרוסאובר קטן (למשל שקודה אוקטביה קומבי אוטומטית) ל-2 מזוודות גדולות, 2 טרולי ו-2 בוסטרים. המחיר הוא הערכה: בהשכרה בשדה ציריך יש תוספת שדה (כ-20%) ואוגוסט עונת שיא; הצעת מחיר לאוגוסט 2027 לא הייתה זמינה. דלק: בגרמניה זול יותר לתדלק (Super E10 כ-2.03–2.13 € לליטר באוקטובר 2026, ADAC); לתדלק ביום ראשון 22 באוגוסט, לפני היציאה המוקדמת."
+   "en": "Pick-up at the Zurich Airport car rental centre after the evening landing on Sun 15 Aug (allow about 45 minutes); return there on Tue 24 Aug about 2 hours before the flight = 9 rental days. Desk hours found: Sixt and Enterprise 06:00–23:30 daily, Avis and Hertz listed 06:00/06:30–23:30 (third-party) – book a supplier that confirms the pick-up against your flight number. The car is needed for the whole stay (Freiburg base, move day, and the 2-hour airport drive). Swiss rental cars normally carry the vignette; check at pick-up. Use in Germany: Enterprise/National say no cross-border charge; Sixt allows Germany ('Zone 1') with a possible fee; Europcar's terms were not found. Category: compact estate or small SUV (e.g. Škoda Octavia Combi automatic) for 2 large suitcases + 2 trolleys and 2 boosters. The price is an estimate: Zurich airport rentals carry an airport surcharge (≈ 20%) and August is peak season; no quote for August 2027 was available. Fuel: Germany is the cheaper place to fill up (Super E10 about €2.03–2.13/l in October 2026, ADAC); fill up on Sunday 22 Aug, before the early start.",
+   "he": "איסוף במרכז השכרת הרכב בשדה ציריך אחרי נחיתת הערב ביום א' 15 באוגוסט (להקצות כ-45 דקות); החזרה שם ביום ג' 24 באוגוסט כשעתיים לפני הטיסה = 9 ימי השכרה. שעות דלפק שנמצאו: Sixt ו-Enterprise 06:00–23:30 מדי יום, Avis ו-Hertz רשומים 06:00/06:30–23:30 (צד שלישי) – להזמין אצל ספק שמאשר את האיסוף לפי מספר הטיסה. הרכב נחוץ לכל השהות (הבסיס בפרייבורג, יום המעבר והנסיעה של שעתיים לשדה). ברכב שכור בשווייץ בדרך כלל כבר יש וינייטה; לבדוק באיסוף. שימוש בגרמניה: Enterprise/National – ללא עמלת מעבר גבול; Sixt מתירה גרמניה ('אזור 1') עם עמלה אפשרית; תנאי Europcar לא נמצאו. קטגוריה: סטיישן קומפקטי או קרוסאובר קטן (למשל שקודה אוקטביה קומבי אוטומטית) ל-2 מזוודות גדולות, 2 טרולי ו-2 בוסטרים. המחיר הוא הערכה: בהשכרה בשדה ציריך יש תוספת שדה (כ-20%) ואוגוסט עונת שיא; הצעת מחיר לאוגוסט 2027 לא הייתה זמינה. דלק: בגרמניה זול יותר לתדלק (Super E10 כ-2.03–2.13 € לליטר באוקטובר 2026, ADAC); לתדלק ביום ראשון 22 באוגוסט, לפני היציאה המוקדמת."
   },
   "pickup": {
    "place": "Zurich Airport",
@@ -904,8 +1026,8 @@
  },
  "driving_notes": [
   {
-   "en": "Border: the only crossings are the airport drives. In: Zurich Airport → Swiss A51 (Kloten–Bülach) and main road 4 → Rafz, into Germany at Rafz–Lottstetten (Solgen) and through the Jestetten–Wutach area to Schluchsee (70 km / 1h11). Out: Rust → German A5 and A98 → Rheinfelden motorway border (A861/A3) → Swiss A3/A1/A11 to the airport (182 km / 2h00). Waldshut–Koblenz is the other nearby crossing if traffic is bad. Germany has run temporary checks at its land borders since 2023–24: carry passports and expect short delays.",
-   "he": "גבול: המעברים היחידים הם הנסיעות מהשדה ואליו. בהלוך: שדה ציריך ← A51 השווייצרי (קלוטן–בילאך) וכביש 4 ← רפץ, כניסה לגרמניה ברפץ–לוטשטטן (זולגן) ודרך אזור יסטטן–ווּטאך לשלוכזה (70 ק״מ / 1:11). בחזור: רוסט ← A5 ו-A98 הגרמניים ← מעבר הגבול בכביש המהיר בריינפלדן (A861/A3) ← A3/A1/A11 השווייצריים לשדה (182 ק״מ / 2:00). ולדסהוט–קובלנץ הוא מעבר קרוב נוסף אם יש עומס. גרמניה מקיימת בדיקות זמניות בגבולות היבשה מאז 2023–24: לקחת דרכונים ולצפות לעיכוב קצר."
+   "en": "Border: the only crossings are the airport drives, both at the Rheinfelden motorway border. In: Zurich Airport → Swiss A1/A3 (Baden–Brugg–Frick) → Rheinfelden, into Germany on the A861 → A98 → A5 north to Freiburg (150 km / 1h53). Out: Rust → German A5 and A98 → Rheinfelden (A861/A3) → Swiss A3/A1/A11 to the airport (182 km / 2h00). Basel–Weil am Rhein (A5/A2) is the other nearby crossing if traffic is bad. Germany has run temporary checks at its land borders since 2023–24: carry passports and expect short delays.",
+   "he": "גבול: המעברים היחידים הם הנסיעות מהשדה ואליו, שתיהן במעבר הכביש המהיר בריינפלדן. בהלוך: שדה ציריך ← A1/A3 השווייצרי (באדן–ברוג–פריק) ← ריינפלדן, כניסה לגרמניה ב-A861 ← A98 ← A5 צפונה לפרייבורג (150 ק״מ / 1:53). בחזור: רוסט ← A5 ו-A98 הגרמני ← ריינפלדן (A861/A3) ← A3/A1/A11 השווייצרי לשדה (182 ק״מ / 2:00). בזל–וייל אם ריין (A5/A2) הוא המעבר הקרוב האחר אם יש עומס. גרמניה מפעילה בדיקות זמניות בגבולות היבשה מאז 2023–24: לשאת דרכונים ולצפות לעיכובים קצרים."
   },
   {
    "en": "Switzerland (short airport legs): motorway vignette required on the A51, A3, A1 and A11 (CHF 40, fine CHF 200 without it); speed limits 50 km/h in towns, 80 outside, 100 on expressways, 120 on motorways – cameras are everywhere and fines are steep (radar detectors are illegal). Dipped headlights or daytime running lights at all times; alcohol limit 0.5‰ (0.1‰ for new drivers – in practice, do not drink); children under 12 and under 150 cm in an approved child seat or booster; phones hands-free only; warning triangle in the car.",
@@ -924,85 +1046,59 @@
    "he": "אזור פליטה נמוכה בפרייבורג: ב-2024 החלה הרשות האזורית בתהליך לביטולו; מדבקות ירוקות גרמניות ומדבקות Crit'Air צרפתיות (ירוקה, 1–3) מוכרות, אבל לרכב שכור שווייצרי בדרך כלל אין אף אחת מהן – לשאול באיסוף אם יש לרכב מדבקה ירוקה גרמנית; כל עוד האזור לא בוטל רשמית ואין מדבקה, לחנות בשוליים (למשל חניון Park+Ride). חניה: חניונים בתשלום בטיטיזה, פלדברג, טריברג, פרייבורג (חניונים עירוניים) ומונדנהוף (כ-5 €); לאירופה-פארק ולרולנטיקה לא צריך רכב מהדירה ברוסט."
   },
   {
-   "en": "Longest drives: Day 6 (Fri 20, move day) 2h26 in total, split into 1h04 + 6 min + 18 min + 58 min with stops; Day 10 (Tue 24) 2h00 straight to Zurich Airport in the early morning. On other days the driving is 1h06–1h22 in total, mostly on winding mountain roads; the Sunday-evening arrival drive is 1h11.",
-   "he": "הנסיעות הארוכות: יום 6 (ו' 20, יום המעבר) 2:26 שעות בסך הכול, מחולקות ל-1:04 + 6 דק' + 18 דק' + 58 דק' עם עצירות; יום 10 (ג' 24) שעתיים ישר לשדה ציריך מוקדם בבוקר. בשאר הימים 1:06–1:22 שעות נסיעה בסך הכול, בעיקר בכבישי הרים מתפתלים; הנסיעה בערב יום ראשון מהשדה היא 1:11."
+   "en": "Longest drives: Day 6 (Fri 20, move day) 2h34 in total, split into 1h10 + 7 min + 18 min + 59 min with stops; Day 10 (Tue 24) 2h00 straight to Zurich Airport in the early morning; the Sunday-evening arrival drive is 1h53. On other days the driving is 40 min–1h54 in total (2h11 on Day 5 with the optional Feldberg).",
+   "he": "הנסיעות הארוכות: יום 6 (ו' 20, יום המעבר) 2:34 שעות בסך הכול, מחולקות ל-1:10 + 7 דק' + 18 דק' + 59 דק' עם עצירות; יום 10 (ג' 24) שעתיים ישר לשדה ציריך מוקדם בבוקר; הנסיעה בערב יום ראשון מהשדה היא 1:53. בשאר הימים 40 דקות עד 1:54 שעות נסיעה בסך הכול (2:11 ביום 5 עם פלדברג האופציונלי)."
   }
  ],
  "hotels": [
   {
-   "id": "hotel_schluchsee",
-   "gkey": "hotel_schluchsee",
-   "name": "Schönhier - Design Apartment mit Pool, Sauna",
+   "id": "hotel_freiburg",
+   "gkey": "hotel_freiburg",
+   "name": "Zum Rebberg Ferienwohnungen",
    "area": {
-    "en": "Schluchsee village, Am Riesenbühl 3 (about 1.2 km to the lake, the Aqua Fun lido and the boat pier; Titisee 22 km, Feldberg 17 km; 70 km / 1h11 from Zurich Airport)",
-    "he": "הכפר שלוכזה, Am Riesenbühl 3 (כ-1.2 ק״מ לאגם, לחוף אקווה-פאן ולמזח הסירה; טיטיזה 22 ק״מ, פלדברג 17 ק״מ; 70 ק״מ / 1:11 משדה התעופה של ציריך)"
+    "en": "Freiburg-Waltershofen, Zum Rebberg 1 (a quiet wine village on the western edge of Freiburg: 14 km / 22 min to the old town, 10 km to the Mundenhof animal park, 45 km / 57 min to Lake Titisee; 150 km / 1h53 from Zurich Airport)",
+    "he": "פרייבורג-ולטרסהופן, Zum Rebberg 1 (כפר יין שקט בקצה המערבי של פרייבורג: 14 ק״מ / 22 דק' לעיר העתיקה, 10 ק״מ לפארק החיות מונדנהוף, 45 ק״מ / 57 דק' לאגם טיטיזה; 150 ק״מ / 1:53 משדה התעופה של ציריך)"
    },
    "checkin": "2027-08-15",
    "checkout": "2027-08-20",
    "nights": 5,
-   "total_eur": 1297.75,
-   "booking_score": 8.6,
-   "booking_reviews": 5,
-   "booking_url": "https://www.booking.com/hotel/de/schonhier-design-apartment-mit-pool-sauna.html?checkin=2027-08-15&checkout=2027-08-20&no_rooms=1&group_adults=2&group_children=2&age=5&age=7&selected_currency=EUR",
+   "total_eur": 828.42,
+   "booking_score": 9.4,
+   "booking_reviews": 89,
+   "booking_url": "https://www.booking.com/hotel/de/zum-rebberg-ferienwohnungen.html?checkin=2027-08-15&checkout=2027-08-20&no_rooms=1&group_adults=2&group_children=2&age=5&age=7&selected_currency=EUR",
    "room": {
-    "en": "One-bedroom design apartment for up to 4 (bedroom + sofa bed) with a fully equipped kitchen, a private heated indoor pool and sauna (not shared, per Booking Q&A), lift, free private parking; free cancellation. Check-in from 16:00, check-out by 10:00. LATE ARRIVAL: you land at 19:45 and arrive at about 22:00 on Sunday evening. Booking's listing and Q&A (25 Oct 2026) give no latest check-in time and no key-box/self check-in information – the only advice is to contact the property in advance. Get written late-arrival instructions (key box or code) with your flight number before you fly, and ask whether a late fee applies. Only 5 Booking reviews so far – the weak point of this choice.",
-    "he": "דירת מעצבים עם חדר שינה אחד עד 4 אנשים (חדר שינה + ספה נפתחת) עם מטבח מאובזר, בריכה פנימית מחוממת פרטית וסאונה (לא משותפות, לפי שאלות ותשובות ב-Booking), מעלית וחניה פרטית חינם; ביטול חינם. צ'ק-אין מ-16:00, צ'ק-אאוט עד 10:00. הגעה מאוחרת: נוחתים ב-19:45 ומגיעים בסביבות 22:00 בערב יום ראשון. בדף הנכס ובשאלות ותשובות של Booking (25.10.2026) אין שעת צ'ק-אין אחרונה ואין מידע על כספת מפתחות או צ'ק-אין עצמי – ההמלצה היחידה היא לפנות לנכס מראש. לקבל בכתב הוראות הגעה מאוחרת (כספת מפתחות או קוד) עם מספר הטיסה לפני הטיסה, ולשאול אם יש תוספת תשלום. רק 5 ביקורות ב-Booking עד עכשיו – זו נקודת החולשה של הבחירה."
+    "en": "Two-bedroom deluxe apartment with garden view, 55 m², for up to 4: fully equipped kitchen (dishwasher, oven), patio, garden and barbecue, free private parking; cots and a high chair. Free cancellation until 15 Jul 2027 (the price includes the €59 cleaning fee). Check-in 17:00–22:00, check-out by 10:00. LATE ARRIVAL: with the evening landing you arrive at about 21:45, just inside the 22:00 limit, and the host asks to be told your arrival time in advance – send the flight number and ETA right after booking and agree in writing what happens if the flight is late (key box or a later handover).",
+    "he": "דירת דלוקס עם שני חדרי שינה ונוף לגינה, 55 מ״ר, עד 4 אנשים: מטבח מאובזר (מדיח, תנור), פטיו, גינה ומנגל, חניה פרטית חינם; עריסה וכיסא תינוק. ביטול חינם עד 15.7.2027 (המחיר כולל דמי ניקיון של 59 €). צ'ק-אין 17:00–22:00, צ'ק-אאוט עד 10:00. הגעה מאוחרת: עם נחיתת הערב מגיעים בסביבות 21:45, ממש לפני הגבול של 22:00, והמארח מבקש לדעת מראש את שעת ההגעה – לשלוח את מספר הטיסה ושעת ההגעה מיד אחרי ההזמנה ולסכם בכתב מה קורה אם הטיסה מתעכבת (כספת מפתחות או מסירה מאוחרת)."
    },
    "ac": {
-    "en": "Air conditioning confirmed (Booking facility filter and Booking property Q&A, 25 Oct 2026): the one-bedroom apartment for 4 has air conditioning at no extra charge.",
-    "he": "מיזוג אוויר מאושר (סינון המתקנים של Booking ושאלות ותשובות על הנכס, 25.10.2026): דירת חדר השינה ל-4 ממוזגת והמיזוג בלי תוספת תשלום."
+    "en": "Air conditioning confirmed at room level (Booking room list, 26 Dec 2026: the two-bedroom apartment lists 'Air conditioning').",
+    "he": "מיזוג אוויר מאושר ברמת החדר (רשימת החדרים ב-Booking, 26.12.2026: בדירת שני חדרי השינה מופיע 'מיזוג אוויר')."
    },
    "alt": {
-    "en": "Re-checked 10 Dec 2026 for 15–20 Aug (free cancellation, A/C): Ferienhaus Haus Herzog, Titisee-Neustadt (price for 15–20 Aug €2,167.50; Booking 8.0, 8 reviews; three-bedroom apartment for up to 6 with kitchen, A/C free of charge per Booking Q&A, about 7 km from Lake Titisee). Das Waldhotel – Spa & Wellness Resort, Notschrei pass (Todtnau) (price for 15–20 Aug €1,883.35; Booking 9.0, 45 reviews; family room with balcony for up to 6, A/C free per Booking Q&A, indoor and outdoor pool, playground; no kitchen). Checked and rejected: Schwarzwald-Hotel Kraeutle, Feldberg (price for 15–20 Aug €1,603; Booking 9.4, 632 reviews) – A/C appears in the facility list but Booking Q&A could not confirm it in the apartments.",
-    "he": "נבדק שוב ב-10.12.2026 ל-15–20 באוגוסט (ביטול חינם, מיזוג): Ferienhaus Haus Herzog, טיטיזה-נוישטאדט (מחיר ל-15–20 באוגוסט 2,167.50 €; Booking 8.0, 8 ביקורות; דירת 3 חדרי שינה עד 6 אנשים עם מטבח, מיזוג חינם לפי שאלות ותשובות ב-Booking, כ-7 ק״מ מאגם טיטיזה). Das Waldhotel – Spa & Wellness Resort, מעבר נוטשריי (טודטנאו) (מחיר ל-15–20 באוגוסט 1,883.35 €; Booking 9.0, 45 ביקורות; חדר משפחה עם מרפסת עד 6, מיזוג חינם לפי שאלות ותשובות, בריכה פנימית וחיצונית, מגרש משחקים; בלי מטבח). נבדק ונפסל: Schwarzwald-Hotel Kraeutle, פלדברג (מחיר ל-15–20 באוגוסט 1,603 €; Booking 9.4, 632 ביקורות) – מיזוג מופיע ברשימת המתקנים, אבל שאלות ותשובות של Booking לא אישרו מיזוג בדירות."
+    "en": "Checked 26–27 Dec 2026 for 15–20 Aug (free cancellation, A/C in the room, price for 2 adults + 2 children): B&B Hotel Freiburg-Süd family room 19 m² €597.24 (Booking 8.0, 685 reviews; a hotel room, no kitchen). Aparthotel Adagio Access Freiburg family studio 27 m² with kitchenette €972.90 (Booking 7.9, 4,379 reviews). Hotel Zum Schiff family room 26 m² €1,045 (Booking 8.4, 5,124 reviews). Rejected: Das Waldhotel at the Notschrei pass – its family rooms have no A/C (only a suite for 2 does); Schönhier in Schluchsee (the v4 choice) – a fan, not air conditioning.",
+    "he": "נבדק ב-26–27.12.2026 ל-15–20 באוגוסט (ביטול חינם, מיזוג בחדר, מחיר ל-2 מבוגרים + 2 ילדים): B&B Hotel Freiburg-Süd, חדר משפחה 19 מ״ר, 597.24 € (Booking 8.0, 685 ביקורות; חדר מלון בלי מטבח). Aparthotel Adagio Access Freiburg, סטודיו משפחתי 27 מ״ר עם מטבחון, 972.90 € (Booking 7.9, 4,379 ביקורות). Hotel Zum Schiff, חדר משפחה 26 מ״ר, 1,045 € (Booking 8.4, 5,124 ביקורות). נפסלו: Das Waldhotel במעבר נוטשריי – בחדרי המשפחה אין מיזוג (רק בסוויטה לזוג); Schönhier בשלוכזה (הבחירה בגרסה 4) – מאוורר ולא מיזוג."
    },
    "google_note": {
     "en": "Google: 4.3 from only 5 reviews; Booking.com 8.6 from 5 reviews.",
     "he": "בגוגל: 4.3 מתוך 5 ביקורות בלבד; ב-Booking.com 8.6 מתוך 5 ביקורות."
    },
    "google": {
-    "name": "Schönhier - Design Apartment mit Pool, Sauna",
-    "rating": 4.3,
-    "reviews": 5,
-    "lat": 47.823318,
-    "lng": 8.181737,
-    "address": "79859 Schluchsee, Germany",
-    "website": "https://www.booking.com/hotel/de/schonhier-design-apartment-mit-pool-sauna.en-gb.html?aid=2068758&utm_source=seogooglelocal&utm_medium=description&utm_term=hotel-13512968&utm_campaign=en-gb&label=seogooglelocal-link-imagesaow-hotel-13512968_grp-0_gendate-20261020",
-    "place_id": "ChIJpZfvTXn2kEcRJEIwnsqL88c",
-    "maps_url": "https://www.google.com/maps/search/?api=1&query=Sch%C3%B6nhier%20-%20Design%20Apartment%20mit%20Pool%2C%20Sauna&query_place_id=ChIJpZfvTXn2kEcRJEIwnsqL88c",
-    "nav_url": "https://www.google.com/maps/dir/?api=1&destination=47.823318,8.181737&travelmode=driving"
+    "name": "Zum Rebberg Ferienwohnungen",
+    "lat": 48.02667,
+    "lng": 7.7172,
+    "address": "Zum Rebberg 1, 79112 Freiburg im Breisgau, Germany",
+    "maps_url": "https://www.google.com/maps/search/?api=1&query=Zum%20Rebberg%20Ferienwohnungen%2C%20Zum%20Rebberg%201%2C%20Freiburg",
+    "nav_url": "https://www.google.com/maps/dir/?api=1&destination=48.02667,7.7172&travelmode=driving"
    },
-   "photos": [
-    {
-     "file": "img/de/hotel_schluchsee-1.jpg",
-     "w": 748,
-     "h": 410,
-     "source_page": "https://www.google.com/maps/search/?api=1&query=Sch%C3%B6nhier%20-%20Design%20Apartment%20mit%20Pool%2C%20Sauna&query_place_id=ChIJpZfvTXn2kEcRJEIwnsqL88c",
-     "credit": "Google Maps listing photo"
-    },
-    {
-     "file": "img/de/hotel_schluchsee-2.jpg",
-     "w": 748,
-     "h": 410,
-     "source_page": "https://www.google.com/maps/search/?api=1&query=Sch%C3%B6nhier%20-%20Design%20Apartment%20mit%20Pool%2C%20Sauna&query_place_id=ChIJpZfvTXn2kEcRJEIwnsqL88c",
-     "credit": "Google Maps listing photo"
-    }
-   ],
-   "price_per_night_eur": 259.55,
+   "photos": [],
+   "price_per_night_eur": 165.68,
    "ratings": [
     {
      "source": "Booking.com",
-     "score": 8.6,
+     "score": 9.4,
      "out_of": 10,
-     "reviews": 5,
-     "url": "https://www.booking.com/hotel/de/schonhier-design-apartment-mit-pool-sauna.html?checkin=2027-08-15&checkout=2027-08-20&no_rooms=1&group_adults=2&group_children=2&age=5&age=7&selected_currency=EUR"
-    },
-    {
-     "source": "Google Maps",
-     "score": 4.3,
-     "out_of": 5,
-     "reviews": 5,
-     "url": "https://www.google.com/maps/search/?api=1&query=Sch%C3%B6nhier%20-%20Design%20Apartment%20mit%20Pool%2C%20Sauna&query_place_id=ChIJpZfvTXn2kEcRJEIwnsqL88c"
+     "reviews": 89,
+     "url": "https://www.booking.com/hotel/de/zum-rebberg-ferienwohnungen.html?checkin=2027-08-15&checkout=2027-08-20&no_rooms=1&group_adults=2&group_children=2&age=5&age=7&selected_currency=EUR"
     }
    ]
   },
@@ -1017,9 +1113,9 @@
    "checkin": "2027-08-20",
    "checkout": "2027-08-24",
    "nights": 4,
-   "total_eur": 759.6,
+   "total_eur": 772.8,
    "booking_score": 8.7,
-   "booking_reviews": 154,
+   "booking_reviews": 152,
    "booking_url": "https://www.booking.com/hotel/de/ferienwohnung-busch-rust1.html?checkin=2027-08-20&checkout=2027-08-24&no_rooms=1&group_adults=2&group_children=2&age=5&age=7&selected_currency=EUR",
    "room": {
     "en": "One-bedroom apartment for up to 4 (bedroom + sofa bed) with a kitchenette (stove and fridge), outdoor furniture and free parking; free cancellation. Check-in from 16:00 on Fri 20 Aug (self check-in available). Check-out is by 10:00, but you leave at about 07:30 on Tue 24 Aug: Booking's Q&A says private check-out exists but does not describe a key drop – tell the host in advance and agree where to leave the key. No pool – Rulantica and Europa-Park are next door.",
@@ -1065,13 +1161,13 @@
      "credit": "Google Maps listing photo"
     }
    ],
-   "price_per_night_eur": 189.9,
+   "price_per_night_eur": 193.2,
    "ratings": [
     {
      "source": "Booking.com",
      "score": 8.7,
      "out_of": 10,
-     "reviews": 154,
+     "reviews": 152,
      "url": "https://www.booking.com/hotel/de/ferienwohnung-busch-rust1.html?checkin=2027-08-20&checkout=2027-08-24&no_rooms=1&group_adults=2&group_children=2&age=5&age=7&selected_currency=EUR"
     },
     {
@@ -1085,136 +1181,6 @@
   }
  ],
  "attractions": {
-  "schluchsee_lido": {
-   "id": "schluchsee_lido",
-   "name": {
-    "en": "Aqua Fun lido on Lake Schluchsee",
-    "he": "חוף הרחצה אקווה-פאן באגם שלוכזה"
-   },
-   "hours": {
-    "en": "May–September daily 9:00–19:00 (bathing-guide listings; reduced entry after 17:00). Check schluchsee.de before going.",
-    "he": "מאי–ספטמבר מדי יום 9:00–19:00 (לפי אתרי מדריכי רחצה; כניסה מוזלת אחרי 17:00). לבדוק ב-schluchsee.de לפני ההגעה."
-   },
-   "price_text": {
-    "en": "≈ €15 estimate: listings give about €4–4.50 per adult and €2.70–3 per child (undated) → 2 × 4.50 + 2 × 3. Free with the Hochschwarzwald Card if your host issues it.",
-    "he": "כ-15 € הערכה: ברשימות מופיע כ-4–4.50 € למבוגר ו-2.70–3 € לילד (ללא תאריך) → 2 × 4.50 + 2 × 3. חינם עם כרטיס Hochschwarzwald אם המארח מנפיק אותו."
-   },
-   "price_czk": 15,
-   "price_eur": 15.0,
-   "estimate": true,
-   "time": {
-    "en": "3 h",
-    "he": "3 שעות"
-   },
-   "kids": {
-    "en": "A heated outdoor pool right on the lake shore with a 105 m giant slide, a kids' pool, an adventure playground and a sandy lake beach – 1.2 km from the apartment. Google 4.2 (1,119). Planned on Mon 16 Aug – a weekday, calmer than the weekend; still go at the 9:00 opening or after 16:00, and swim in the apartment's pool at midday.",
-    "he": "בריכה חיצונית מחוממת על שפת האגם עם מגלשת ענק של 105 מ', בריכת פעוטות, מגרש הרפתקאות וחוף אגם – 1.2 ק״מ מהדירה. בגוגל 4.2 (1,119). מתוכנן ליום שני 16 באוגוסט – יום חול, רגוע יותר מסוף שבוע; בכל זאת להגיע בפתיחה ב-9:00 או אחרי 16:00, ובצהריים לשחות בבריכה של הדירה."
-   },
-   "optional": false,
-   "google": {
-    "name": "Aqua Fun",
-    "rating": 4.2,
-    "reviews": 1119,
-    "lat": 47.81406,
-    "lng": 8.17903,
-    "address": "Freiburger Str. 16, 79859 Schluchsee, Germany",
-    "website": "http://www.gemeinde-schluchsee.de/",
-    "place_id": "ChIJQd8jpnb2kEcRL8Ho2XnzOGc",
-    "maps_url": "https://www.google.com/maps/search/?api=1&query=Aqua%20Fun&query_place_id=ChIJQd8jpnb2kEcRL8Ho2XnzOGc",
-    "nav_url": "https://www.google.com/maps/dir/?api=1&destination=47.814060,8.179030&travelmode=driving"
-   },
-   "rating": {
-    "source": "Google Maps",
-    "score": 4.2,
-    "out_of": 5,
-    "reviews": 1119,
-    "url": "https://www.google.com/maps/search/?api=1&query=Aqua%20Fun&query_place_id=ChIJQd8jpnb2kEcRL8Ho2XnzOGc"
-   },
-   "photo": {
-    "file": "img/de/schluchsee_lido-1.jpg",
-    "w": 1000,
-    "h": 750,
-    "source_page": "https://www.google.com/maps/search/?api=1&query=Aqua%20Fun&query_place_id=ChIJQd8jpnb2kEcRL8Ho2XnzOGc",
-    "credit": "Google Maps listing photo"
-   },
-   "sources": [
-    [
-     "Hochschwarzwald – aqua fun Schluchsee",
-     "https://mein.hochschwarzwald.de/en/products/aqua-fun-schluchsee"
-    ],
-    [
-     "ab-ins-schwimmbad – Freibad Aqua Fun",
-     "https://www.ab-ins-schwimmbad.de/Schluchsee/Freibad-Aqua-Fun.html"
-    ],
-    [
-     "Wikivoyage – Schluchsee",
-     "https://de.wikivoyage.org/wiki/Schluchsee"
-    ]
-   ]
-  },
-  "schluchsee_boat": {
-   "id": "schluchsee_boat",
-   "name": {
-    "en": "MS Schluchsee lake cruise (optional)",
-    "he": "שייט באגם שלוכזה ב-MS Schluchsee (אופציונלי)"
-   },
-   "hours": {
-    "en": "May–October, several round trips a day from the lido pier (stops at Aha, Unterkrummenhof and the dam); about 60–70 min. Timetable on the operator's site.",
-    "he": "מאי–אוקטובר, כמה הפלגות ביום ממזח החוף (עצירות באהא, אונטרקרומנהוף והסכר); כ-60–70 דקות. לוח זמנים באתר המפעיל."
-   },
-   "price_text": {
-    "en": "≈ €30 estimate (about €10 per adult and €5 per child) – no published price was found.",
-    "he": "כ-30 € הערכה (כ-10 € למבוגר ו-5 € לילד) – לא נמצא מחיר מפורסם."
-   },
-   "price_czk": 30,
-   "price_eur": 30.0,
-   "estimate": true,
-   "time": {
-    "en": "1.5 h",
-    "he": "שעה וחצי"
-   },
-   "kids": {
-    "en": "A relaxed hour on the biggest lake of the Black Forest, boarding at the lido; get off at the dam or Aha and walk a short stretch of the flat shore path if the kids want. Google 4.6 (93).",
-    "he": "שעה רגועה על האגם הגדול ביער השחור, עולים במזח שליד החוף; אפשר לרדת בסכר או באהא וללכת קטע קצר בשביל החוף השטוח אם הילדים רוצים. בגוגל 4.6 (93)."
-   },
-   "optional": true,
-   "google": {
-    "name": "MS Schluchsee Anlegestelle",
-    "rating": 4.6,
-    "reviews": 93,
-    "lat": 47.814889,
-    "lng": 8.17847,
-    "address": "Unnamed Road, 79859 Schluchsee, Germany",
-    "website": "http://www.seerundfahrten.de/",
-    "place_id": "ChIJ7WZRg2n3kEcRUgxxwp5_a6M",
-    "maps_url": "https://www.google.com/maps/search/?api=1&query=MS%20Schluchsee%20Anlegestelle&query_place_id=ChIJ7WZRg2n3kEcRUgxxwp5_a6M",
-    "nav_url": "https://www.google.com/maps/dir/?api=1&destination=47.814889,8.178470&travelmode=driving"
-   },
-   "rating": {
-    "source": "Google Maps",
-    "score": 4.6,
-    "out_of": 5,
-    "reviews": 93,
-    "url": "https://www.google.com/maps/search/?api=1&query=MS%20Schluchsee%20Anlegestelle&query_place_id=ChIJ7WZRg2n3kEcRUgxxwp5_a6M"
-   },
-   "photo": {
-    "file": "img/de/schluchsee_boat-1.jpg",
-    "w": 1000,
-    "h": 660,
-    "source_page": "https://commons.wikimedia.org/wiki/File:Blick_auf_den_Schluchsee_-_panoramio.jpg",
-    "credit": "Michael Overmeyer · CC BY-SA 3.0 · Wikimedia Commons"
-   },
-   "sources": [
-    [
-     "Schwarzwald Tourismus – Seerundfahrten Schluchsee",
-     "https://www.schwarzwald-tourismus.info/attraktionen/seerundfahrten-auf-dem-schluchsee-5703fae3db"
-    ],
-    [
-     "Wikivoyage – Schluchsee",
-     "https://de.wikivoyage.org/wiki/Schluchsee"
-    ]
-   ]
-  },
   "titisee": {
    "id": "titisee",
    "name": {
@@ -1281,8 +1247,8 @@
   "feldbergbahn": {
    "id": "feldbergbahn",
    "name": {
-    "en": "Feldbergbahn cable car and Feldberg tower (1,493 m)",
-    "he": "רכבל פלדברג ומגדל פלדברג (1,493 מ')"
+    "en": "Feldbergbahn cable car and Feldberg tower, 1,493 m (optional)",
+    "he": "רכבל פלדברג ומגדל פלדברג, 1,493 מ' (אופציונלי)"
    },
    "hours": {
     "en": "Summer season from 1 May 2026; daily about 9:00–17:00 in July–September (2024 listing; 2026 hours not published). Weather-dependent.",
@@ -1300,10 +1266,10 @@
     "he": "2.5 שעות"
    },
    "kids": {
-    "en": "A 6-seat gondola up to the Seebuck summit, then a flat 5-minute walk to the Feldberg tower with views to the Alps on clear days, and the cows on the meadows. Take jackets – it is 8–10 °C cooler. Google 4.2 (393).",
-    "he": "גונדולה ל-6 אנשים לפסגת זֶבּוּק, ואז הליכה שטוחה של 5 דקות למגדל פלדברג עם נוף עד האלפים ביום בהיר, ופרות באחו. לקחת ג'קטים – קר יותר ב-8–10 מעלות. בגוגל 4.2 (393)."
+    "en": "A 6-seat gondola up to the Seebuck summit, then a flat 5-minute walk to the Feldberg tower with views to the Alps on clear days, and the cows on the meadows. Take jackets – it is 8–10 °C cooler. Google 4.2 (393). Optional on Day 5, 12 km / 14 min from the Hasenhorn.",
+    "he": "גונדולה ל-6 אנשים לפסגת זֶבּוּק, ואז הליכה שטוחה של 5 דקות למגדל פלדברג עם נוף עד האלפים ביום בהיר, ופרות באחו. לקחת ג'קטים – קר יותר ב-8–10 מעלות. בגוגל 4.2 (393). אופציונלי ביום 5, 12 ק״מ / 14 דק' מהזנהורן."
    },
-   "optional": false,
+   "optional": true,
    "google": {
     "name": "Feldbergbahn",
     "rating": 4.2,
@@ -1541,12 +1507,12 @@
   "schauinsland": {
    "id": "schauinsland",
    "name": {
-    "en": "Schauinslandbahn gondola (optional, add to the Steinwasen day)",
-    "he": "רכבל שאואינסלנד (אופציונלי, בתוספת ליום שטיינוואזן)"
+    "en": "Schauinslandbahn gondola",
+    "he": "רכבל שאואינסלנד"
    },
    "hours": {
-    "en": "Daily 9:00–17:00, in the school summer holidays until 18:00 (bahndampf.de, undated). The top station is 6 km / 19 min from Steinwasen-Park.",
-    "he": "מדי יום 9:00–17:00, בחופשת הקיץ עד 18:00 (bahndampf.de, ללא תאריך). התחנה העליונה במרחק 6 ק״מ / 19 דק' משטיינוואזן."
+    "en": "Daily 9:00–17:00, in the school summer holidays until 18:00 (bahndampf.de, undated). The valley station in Horben is 8 km / 16 min from Freiburg's old town.",
+    "he": "מדי יום 9:00–17:00, בחופשת הקיץ עד 18:00 (bahndampf.de, ללא תאריך). תחנת העמק בהורבן במרחק 8 ק״מ / 16 דק' מהעיר העתיקה של פרייבורג."
    },
    "price_text": {
     "en": "≈ €48 estimate: €15 return per adult (undated) and about €9 per child (child fare not found) → 2 × 15 + 2 × 9.",
@@ -1560,10 +1526,10 @@
     "he": "שעה וחצי"
    },
    "kids": {
-    "en": "Germany's longest circulating gondola (3.6 km, 20 min) from Freiburg-Horben up to the Schauinsland, with a lookout tower and wide meadows on top. Driving adds about 35 min to Day 4, so only if the kids still have energy after Steinwasen. Google (Schauinsland summit) 4.7 (1,253).",
-    "he": "רכבל הגונדולות המעגלי הארוך בגרמניה (3.6 ק״מ, 20 דקות) מפרייבורג-הורבן לפסגת שאואינסלנד, עם מגדל תצפית ואחו רחב למעלה. הנסיעה מוסיפה כ-35 דקות ליום 4, לכן רק אם לילדים נשאר כוח אחרי שטיינוואזן. בגוגל (פסגת שאואינסלנד) 4.7 (1,253)."
+    "en": "Germany's longest circulating gondola (3.6 km, 20 min) from Freiburg-Horben up to the Schauinsland, with a lookout tower and wide meadows on top. Planned for Sat 21 Aug, after the old town. Google (Schauinsland summit) 4.7 (1,253).",
+    "he": "רכבל הגונדולות המעגלי הארוך בגרמניה (3.6 ק״מ, 20 דקות) מפרייבורג-הורבן לפסגת שאואינסלנד, עם מגדל תצפית ואחו רחב למעלה. מתוכנן לשבת 21 באוגוסט, אחרי העיר העתיקה. בגוגל (פסגת שאואינסלנד) 4.7 (1,253)."
    },
-   "optional": true,
+   "optional": false,
    "google": {
     "name": "Schauinsland",
     "rating": 4.7,
@@ -1604,12 +1570,12 @@
   "badeparadies": {
    "id": "badeparadies",
    "name": {
-    "en": "Badeparadies Schwarzwald, Titisee (rainy-day option)",
-    "he": "באדפרדיז שוורצוואלד, טיטיזה (אופציה ליום גשום)"
+    "en": "Badeparadies Schwarzwald, Titisee",
+    "he": "באדפרדיז שוורצוואלד, טיטיזה"
    },
    "hours": {
-    "en": "Daily 9:00–22:00 (Google). Age rules: the Galaxy slide world has no age limit (under 4 free); the Palmenoase palm-tree lagoon is 16+ on weekdays and open to families only on Saturdays and Sundays ('Familientag'); the Palais Vital sauna is 16+ only. As the rain option on a weekday (Mon 16 – Thu 19 Aug) the kids can use the Galaxy only.",
-    "he": "מדי יום 9:00–22:00 (גוגל). כללי גיל: עולם המגלשות Galaxy בלי הגבלת גיל (מתחת לגיל 4 חינם); לגונת הדקלים Palmenoase מגיל 16 בימי חול ופתוחה למשפחות רק בשבת ובראשון ('יום משפחה'); הסאונה Palais Vital מגיל 16 בלבד. כאופציה ליום גשום באמצע השבוע (ב' 16 – ה' 19 באוגוסט) הילדים יכולים להיכנס רק ל-Galaxy."
+    "en": "Daily 9:00–22:00 (Google). Age rules: the Galaxy slide world has no age limit (under 4 free); the Palmenoase palm-tree lagoon is 16+ on weekdays and open to families only on Saturdays and Sundays ('Familientag'); the Palais Vital sauna is 16+ only. Planned on Tue 17 Aug, a weekday, so the kids can use the Galaxy only.",
+    "he": "מדי יום 9:00–22:00 (גוגל). כללי גיל: עולם המגלשות Galaxy בלי הגבלת גיל (מתחת לגיל 4 חינם); לגונת הדקלים Palmenoase מגיל 16 בימי חול ופתוחה למשפחות רק בשבת ובראשון ('יום משפחה'); הסאונה Palais Vital מגיל 16 בלבד. מתוכנן ליום ג' 17 באוגוסט, יום חול, ולכן הילדים יכולים להיכנס רק ל-Galaxy."
    },
    "price_text": {
     "en": "≈ €128 estimate: dynamic prices; Galaxy half-day about €32 per person from age 4 (listing 03/2026; Galaxy + Palmenoase day ticket from €41) → 4 × 32.",
@@ -1623,10 +1589,10 @@
     "he": "4 שעות"
    },
    "kids": {
-    "en": "An indoor water world under a glass roof with 23 slides (some have height minimums – check at each slide), wave pool and kids' area; 18 min from the apartment. Rain option for a weekday at the Schluchsee base (Mon 16 – Thu 19 Aug; Galaxy only on a weekday); on the weekend (Sat 21 / Sun 22 Aug) families may also use the palm lagoon, but then it is a long drive from Rust and Rulantica is the better rain plan. Google 4.2 (22,905).",
-    "he": "עולם מים מקורה תחת גג זכוכית עם 23 מגלשות (בחלקן גובה מינימלי – לבדוק בכל מגלשה), בריכת גלים ואזור ילדים; 18 דקות מהדירה. אופציה ליום גשום באמצע השבוע בבסיס שלוכזה (ב' 16 – ה' 19 באוגוסט; ביום חול רק Galaxy); בסוף השבוע (ש' 21 / א' 22 באוגוסט) משפחות יכולות להיכנס גם ללגונת הדקלים, אבל אז זו נסיעה ארוכה מרוסט ורולנטיקה היא תוכנית הגשם הטובה יותר. בגוגל 4.2 (22,905)."
+    "en": "An indoor water world under a glass roof with 23 slides (some have height minimums – check at each slide), wave pool and kids' area; 48 min from the apartment. Planned for the morning of Tue 17 Aug (Galaxy only on a weekday); on a rainy day it swaps easily with Steinwasen or Todtnau. Google 4.2 (22,905).",
+    "he": "עולם מים מקורה תחת גג זכוכית עם 23 מגלשות (בחלקן גובה מינימלי – לבדוק בכל מגלשה), בריכת גלים ואזור ילדים; 48 דקות מהדירה. מתוכנן לבוקר יום ג' 17 באוגוסט (ביום חול רק Galaxy); ביום גשום קל להחליף אותו עם שטיינוואזן או טודטנאו. בגוגל 4.2 (22,905)."
    },
-   "optional": true,
+   "optional": false,
    "google": {
     "name": "Badeparadies Schwarzwald",
     "rating": 4.2,
@@ -2140,8 +2106,8 @@
     "he": "פארק החיות והטבע מונדנהוף, פרייבורג (חינם)"
    },
    "hours": {
-    "en": "Open every day, all year, at any time (City of Freiburg; Google: 24 hours). On Saturday 21 Aug the car park fills in the afternoon – go straight after lunch.",
-    "he": "פתוח כל יום, כל השנה, בכל שעה (עיריית פרייבורג; גוגל: 24 שעות). בשבת 21 באוגוסט החניון מתמלא אחר הצהריים – להגיע מיד אחרי ארוחת הצהריים."
+    "en": "Open every day, all year, at any time (City of Freiburg; Google: 24 hours). Planned for Mon 16 Aug, a quiet weekday.",
+    "he": "פתוח כל יום, כל השנה, בכל שעה (עיריית פרייבורג; גוגל: 24 שעות). מתוכנן ליום ב' 16 באוגוסט, יום חול שקט."
    },
    "price_text": {
     "en": "Free entry (city-run since 1968); paid parking about €5 (alpen-guide, undated) – in the parking budget.",
@@ -2206,36 +2172,36 @@
     "he": "א'"
    },
    "title": {
-    "en": "Evening flight to Zurich, car pick-up, night drive to Schluchsee",
-    "he": "טיסת ערב לציריך, איסוף רכב ונסיעת לילה לשלוכזה"
+    "en": "Flight to Zurich, car pick-up, evening drive to Freiburg",
+    "he": "טיסה לציריך, איסוף רכב ונסיעת ערב לפרייבורג"
    },
    "trail": "green",
-   "overnight": "hotel_schluchsee",
+   "overnight": "hotel_freiburg",
    "plan": [
     {
-     "en": "07:15 Aegean A3 459 + A3 448 from TLV, landing at ZRH 19:45.",
-     "he": "07:15 אגיאן A3 459 + A3 448 מנתב\"ג, נחיתה בציריך ב-19:45.",
+     "en": "05:30 Iberia IB 1874 + IB 631 from TLV, landing at ZRH 19:00.",
+     "he": "05:30 איבריה IB 1874 + IB 631 מנתב\"ג, נחיתה בציריך ב-19:00.",
      "flight": "out"
     },
     {
-     "en": "Pick up the car at the ZRH car rental centre at about 20:30 (allow 45–60 min after landing; the desks are open until about 23:30 per the earlier check – re-verify and book with the flight number) with 2 boosters. Check the Swiss vignette is on the car and that the contract allows Germany. Sunday tip: German shops are closed all day, so buy breakfast and snacks at the airport shops before leaving (opening hours not verified); the first proper grocery shop is on Monday.",
-     "he": "איסוף הרכב במרכז השכרת הרכב בשדה ציריך בסביבות 20:30 (להקצות 45–60 דקות אחרי הנחיתה; הדלפקים פתוחים עד כ-23:30 לפי הבדיקה הקודמת – לאמת שוב ולהזמין עם מספר הטיסה) עם 2 בוסטרים. לוודא שהוינייטה השווייצרית על הרכב ושהחוזה מתיר נסיעה לגרמניה. טיפ ליום ראשון: החנויות בגרמניה סגורות כל היום, אז לקנות ארוחת בוקר וחטיפים בחנויות השדה לפני היציאה (שעות הפתיחה לא אומתו); הקנייה הגדולה הראשונה ביום שני."
+     "en": "Pick up the car at the ZRH car rental centre at about 19:45 (allow 45 min after landing; the desks are open until about 23:30 per the earlier check – re-verify and book with the flight number) with 2 boosters. Check the Swiss vignette is on the car and that the contract allows Germany. Sunday tip: German shops are closed all day, so buy breakfast and snacks at the airport shops before leaving (opening hours not verified); the first proper grocery shop is on Monday. Same price, earlier: Iberia IB 1874 + IB 629 lands at 14:00 (26 Dec check) – you would reach the apartment at about 17:00, when check-in opens, and drive in daylight; worth considering when you book.",
+     "he": "איסוף הרכב במרכז השכרת הרכב בשדה ציריך בסביבות 19:45 (להקצות 45 דקות אחרי הנחיתה; הדלפקים פתוחים עד כ-23:30 לפי הבדיקה הקודמת – לאמת שוב ולהזמין עם מספר הטיסה) עם 2 בוסטרים. לוודא שהוינייטה השווייצרית על הרכב ושהחוזה מתיר נסיעה לגרמניה. טיפ ליום ראשון: החנויות בגרמניה סגורות כל היום, אז לקנות ארוחת בוקר וחטיפים בחנויות השדה לפני היציאה (שעות הפתיחה לא אומתו); הקנייה הגדולה הראשונה ביום שני. באותו מחיר ומוקדם יותר: איבריה IB 1874 + IB 629 נוחתת ב-14:00 (בדיקה מ-26.12) – מגיעים לדירה בסביבות 17:00, כשהצ'ק-אין נפתח, ונוסעים באור יום; כדאי לשקול בזמן ההזמנה."
     },
     {
-     "en": "Drive 70 km / 1h11 (allow about 1h15 at night): Swiss A51 and road 4 to Rafz, into Germany at Rafz–Lottstetten, then through the Wutach area to Schluchsee. Arrive about 22:00 – use the late-arrival instructions agreed in writing with Schönhier (Booking gives no latest check-in time or key-box details). The kids sleep in the car.",
-     "he": "נסיעה של 70 ק״מ / 1:11 (בלילה כ-1:15): A51 וכביש 4 בשווייץ עד רפץ, כניסה לגרמניה ברפץ–לוטשטטן, ואז דרך אזור הווּטאך לשלוכזה. מגיעים בסביבות 22:00 – משתמשים בהוראות ההגעה המאוחרת שסוכמו בכתב עם Schönhier (ב-Booking אין שעת צ'ק-אין אחרונה ואין פרטים על כספת מפתחות). הילדים ישנים ברכב."
+     "en": "Drive 150 km / 1h53 (allow about 2 hours at night): Swiss A1 and A3 to Rheinfelden, into Germany there, then the A98 and A5 north to Freiburg and the last minutes to Waltershofen. Arrive about 21:45 – Zum Rebberg's check-in runs 17:00–22:00 and the host asks for your arrival time in advance: send the flight number and ETA right after booking and agree in writing what happens if the flight is late. The kids sleep in the car.",
+     "he": "נסיעה של 150 ק״מ / 1:53 (בלילה כשעתיים): A1 ו-A3 בשווייץ עד ריינפלדן, כניסה לגרמניה שם, ואז A98 ו-A5 צפונה לפרייבורג והדקות האחרונות לוולטרסהופן. מגיעים בסביבות 21:45 – הצ'ק-אין ב-Zum Rebberg בין 17:00 ל-22:00 והמארח מבקש לדעת מראש את שעת ההגעה: לשלוח את מספר הטיסה ושעת ההגעה מיד אחרי ההזמנה ולסכם בכתב מה קורה אם הטיסה מתעכבת. הילדים ישנים ברכב."
     }
    ],
    "attractions": [],
    "route": {
-    "km": 69.8,
-    "minutes": 71,
+    "km": 150.1,
+    "minutes": 113,
     "legs": [
      {
       "from": "Zurich Airport (ZRH) – car",
-      "to": "Schönhier apartment, Schluchsee",
-      "km": 69.8,
-      "min": 71
+      "to": "Zum Rebberg apartment, Freiburg-Waltershofen",
+      "km": 150.1,
+      "min": 113
      }
     ],
     "points": [
@@ -2245,149 +2211,137 @@
       "lng": 8.5622
      },
      {
-      "name": "Schönhier apartment, Schluchsee",
-      "lat": 47.823318,
-      "lng": 8.181737
+      "name": "Zum Rebberg apartment, Freiburg-Waltershofen",
+      "lat": 48.02667,
+      "lng": 7.7172
      }
     ],
     "geometry": {
+     "type": "LineString",
      "coordinates": [
       [
        8.561892,
        47.450222
       ],
       [
-       8.568653,
-       47.448546
+       8.569558,
+       47.442428
       ],
       [
-       8.578848,
-       47.456406
+       8.550122,
+       47.430942
       ],
       [
-       8.553334,
-       47.476402
+       8.523637,
+       47.43334
       ],
       [
-       8.525804,
-       47.514244
+       8.428107,
+       47.412162
       ],
       [
-       8.534249,
-       47.53172
+       8.363125,
+       47.430875
       ],
       [
-       8.529557,
-       47.552977
+       8.333837,
+       47.453944
       ],
       [
-       8.522141,
-       47.559636
+       8.311929,
+       47.453191
       ],
       [
-       8.522026,
-       47.576171
+       8.301574,
+       47.460074
       ],
       [
-       8.486568,
-       47.598075
+       8.246216,
+       47.446965
       ],
       [
-       8.494803,
-       47.605417
+       8.192853,
+       47.451797
       ],
       [
-       8.487185,
-       47.603721
+       8.168535,
+       47.4631
       ],
       [
-       8.474067,
-       47.614944
+       8.140749,
+       47.456315
       ],
       [
-       8.440226,
-       47.626568
+       8.074987,
+       47.497997
       ],
       [
-       8.441063,
-       47.633835
+       8.031987,
+       47.504975
       ],
       [
-       8.419949,
-       47.66221
+       7.980773,
+       47.541613
       ],
       [
-       8.397296,
-       47.663984
+       7.893223,
+       47.551169
       ],
       [
-       8.378362,
-       47.670205
+       7.760436,
+       47.541318
       ],
       [
-       8.382887,
-       47.683862
+       7.757281,
+       47.586761
       ],
       [
-       8.39879,
-       47.696057
+       7.712325,
+       47.596336
       ],
       [
-       8.387774,
-       47.700127
+       7.669872,
+       47.633182
       ],
       [
-       8.3814,
-       47.708527
+       7.580046,
+       47.620702
       ],
       [
-       8.381941,
-       47.721501
+       7.524459,
+       47.667664
       ],
       [
-       8.39159,
-       47.736065
+       7.52214,
+       47.701968
       ],
       [
-       8.387883,
-       47.757703
+       7.552459,
+       47.737117
       ],
       [
-       8.361454,
-       47.773367
+       7.537387,
+       47.787289
       ],
       [
-       8.34572,
-       47.803401
+       7.600697,
+       47.925964
       ],
       [
-       8.344871,
-       47.818959
+       7.735791,
+       47.979877
       ],
       [
-       8.299015,
-       47.820782
+       7.714519,
+       47.982403
       ],
       [
-       8.277743,
-       47.829433
-      ],
-      [
-       8.255866,
-       47.828768
-      ],
-      [
-       8.231297,
-       47.833254
-      ],
-      [
-       8.181737,
-       47.823381
+       7.717293,
+       48.026524
       ]
-     ],
-     "type": "LineString"
+     ]
     },
-    "google_maps_url": "https://www.google.com/maps/dir/?api=1&origin=47.4502,8.5622&destination=47.823318,8.181737&travelmode=driving"
+    "google_maps_url": "https://www.google.com/maps/dir/?api=1&origin=47.4502,8.5622&destination=48.02667,7.7172&travelmode=driving"
    }
   },
   {
@@ -2398,265 +2352,456 @@
     "he": "ב'"
    },
    "title": {
-    "en": "Lake Schluchsee on a Monday: lido, groceries and an (optional) boat",
-    "he": "יום שני באגם שלוכזה: חוף רחצה, קניות וסירה (אופציונלי)"
+    "en": "Slow start: groceries and the Mundenhof animal park",
+    "he": "בוקר רגוע: קניות ופארק החיות מונדנהוף"
    },
-   "trail": "green",
-   "overnight": "hotel_schluchsee",
+   "trail": "blue",
+   "overnight": "hotel_freiburg",
    "plan": [
     {
-     "en": "Sleep in after the late arrival; breakfast from the airport shopping. Shops were closed on Sunday, so do the first grocery shop today (Mon 16) at a Schluchsee supermarket (opening hours not verified). Swim in the apartment's private indoor pool.",
-     "he": "ישנים עד מאוחר אחרי ההגעה בערב; ארוחת בוקר ממה שנקנה בשדה. החנויות היו סגורות ביום ראשון, ולכן הקנייה הגדולה הראשונה היום (ב' 16) בסופרמרקט בשלוכזה (שעות הפתיחה לא אומתו). שחייה בבריכה הפנימית הפרטית של הדירה."
+     "en": "Sleep in after the late arrival; breakfast from the airport shopping. Shops were closed on Sunday, so do the first grocery shop today (Mon 16) at a supermarket on the way (opening hours not verified).",
+     "he": "שינה ארוכה אחרי ההגעה המאוחרת; ארוחת בוקר מהקניות בשדה. החנויות היו סגורות ביום ראשון, אז הקנייה הגדולה הראשונה היום (ב' 16) בסופרמרקט בדרך (שעות הפתיחה לא אומתו)."
     },
     {
-     "en": "Aqua Fun lido on the lake (2.7 km / 7 min, or walk 1.2 km): the 105 m slide, kids' pool, playground and lake beach. A Monday is calmer than the weekend – go at the 9:00 opening or in the late afternoon.",
-     "he": "חוף אקווה-פאן על האגם (2.7 ק״מ / 7 דק', או הליכה של 1.2 ק״מ): המגלשה של 105 מ', בריכת ילדים, מגרש משחקים וחוף אגם. יום שני רגוע יותר מסוף שבוע – להגיע בפתיחה ב-9:00 או בסוף אחר הצהריים."
-    },
-    {
-     "en": "Optional: the MS Schluchsee round trip from the lido pier (≈ 1 hour). Total driving 11 min.",
-     "he": "אופציונלי: הפלגה ב-MS Schluchsee ממזח החוף (כשעה). בסך הכול 11 דקות נסיעה."
+     "en": "The Mundenhof animal park (10 km / 19 min, free, open all day): bison, camels, the monkey and meerkat house, playgrounds and the kiosk – calm on a Monday. Afternoon rest and the garden at the apartment. Total driving 40 min.",
+     "he": "פארק החיות מונדנהוף (10 ק״מ / 19 דק', חינם, פתוח כל היום): ביזונים, גמלים, בית הקופים והמירקטים, מגרשי משחקים והקיוסק – רגוע ביום שני. אחר הצהריים מנוחה וגינה בדירה. סך הכול 40 דקות נסיעה."
     }
    ],
    "attractions": [
-    "schluchsee_lido",
-    "schluchsee_boat"
+    "mundenhof"
    ],
    "route": {
-    "km": 4.4,
-    "minutes": 11,
+    "km": 21.3,
+    "minutes": 40,
     "legs": [
      {
-      "from": "Schönhier apartment, Schluchsee",
-      "to": "Aqua Fun lido and MS Schluchsee pier, Schluchsee",
-      "km": 2.7,
-      "min": 7
+      "from": "Zum Rebberg apartment, Freiburg-Waltershofen",
+      "to": "Mundenhof animal park",
+      "km": 10.2,
+      "min": 19
      },
      {
-      "from": "Aqua Fun lido and MS Schluchsee pier, Schluchsee",
-      "to": "Schönhier apartment, Schluchsee",
-      "km": 1.7,
-      "min": 4
+      "from": "Mundenhof animal park",
+      "to": "Zum Rebberg apartment, Freiburg-Waltershofen",
+      "km": 11.1,
+      "min": 21
      }
     ],
     "points": [
      {
-      "name": "Schönhier apartment, Schluchsee",
-      "lat": 47.823318,
-      "lng": 8.181737
+      "name": "Zum Rebberg apartment, Freiburg-Waltershofen",
+      "lat": 48.02667,
+      "lng": 7.7172
      },
      {
-      "name": "Aqua Fun lido and MS Schluchsee pier, Schluchsee",
-      "lat": 47.81406,
-      "lng": 8.17903
+      "name": "Mundenhof animal park",
+      "lat": 48.0164472,
+      "lng": 7.7780524
      },
      {
-      "name": "Schönhier apartment, Schluchsee",
-      "lat": 47.823318,
-      "lng": 8.181737
+      "name": "Zum Rebberg apartment, Freiburg-Waltershofen",
+      "lat": 48.02667,
+      "lng": 7.7172
      }
     ],
     "geometry": {
+     "type": "LineString",
      "coordinates": [
       [
-       8.181737,
-       47.823381
+       7.717293,
+       48.026524
       ],
       [
-       8.181096,
-       47.823371
+       7.717859,
+       48.026557
       ],
       [
-       8.181048,
-       47.82308
+       7.718116,
+       48.026174
       ],
       [
-       8.179453,
-       47.823132
+       7.71789,
+       48.025869
       ],
       [
-       8.178771,
-       47.822965
+       7.715631,
+       48.025079
       ],
       [
-       8.177766,
-       47.822501
+       7.71617,
+       48.023951
       ],
       [
-       8.176989,
-       47.823009
+       7.719367,
+       48.024294
       ],
       [
-       8.17546,
-       47.823681
+       7.720833,
+       48.023895
       ],
       [
-       8.174691,
-       47.82452
+       7.722461,
+       48.023981
       ],
       [
-       8.1741,
-       47.824638
+       7.727827,
+       48.023578
       ],
       [
-       8.174201,
-       47.82351
+       7.73083,
+       48.024377
       ],
       [
-       8.174084,
-       47.822947
+       7.736396,
+       48.025072
       ],
       [
-       8.17348,
-       47.822222
+       7.740189,
+       48.025293
       ],
       [
-       8.172645,
-       47.821796
+       7.741914,
+       48.024841
       ],
       [
-       8.173935,
-       47.819849
+       7.743648,
+       48.024896
       ],
       [
-       8.174543,
-       47.818346
+       7.748497,
+       48.025702
       ],
       [
-       8.178442,
-       47.816555
+       7.752822,
+       48.027259
       ],
       [
-       8.179479,
-       47.815511
+       7.753844,
+       48.027865
       ],
       [
-       8.179572,
-       47.81535
+       7.75897,
+       48.029017
       ],
       [
-       8.179382,
-       47.815183
+       7.760828,
+       48.030051
       ],
       [
-       8.179553,
-       47.814642
+       7.761784,
+       48.032119
       ],
       [
-       8.179057,
-       47.814383
+       7.764322,
+       48.031198
       ],
       [
-       8.179678,
-       47.811704
+       7.765961,
+       48.031023
       ],
       [
-       8.179152,
-       47.814134
+       7.767342,
+       48.031162
       ],
       [
-       8.179057,
-       47.814383
+       7.768213,
+       48.030946
       ],
       [
-       8.179553,
-       47.814642
+       7.770109,
+       48.029655
       ],
       [
-       8.179377,
-       47.815252
+       7.772367,
+       48.029093
       ],
       [
-       8.179572,
-       47.81535
+       7.77669,
+       48.027396
       ],
       [
-       8.178442,
-       47.816555
+       7.778106,
+       48.027898
       ],
       [
-       8.178755,
-       47.816689
+       7.779003,
+       48.027821
       ],
       [
-       8.179334,
-       47.816717
+       7.78136,
+       48.025161
       ],
       [
-       8.179452,
-       47.816908
+       7.786756,
+       48.0219
       ],
       [
-       8.179228,
-       47.817035
+       7.791586,
+       48.018144
       ],
       [
-       8.178047,
-       47.817123
+       7.792238,
+       48.016358
       ],
       [
-       8.177102,
-       47.817611
+       7.793491,
+       48.015104
       ],
       [
-       8.176974,
-       47.817879
+       7.790457,
+       48.012131
       ],
       [
-       8.177199,
-       47.818456
+       7.782907,
+       48.00973
       ],
       [
-       8.177121,
-       47.818703
+       7.78221,
+       48.009306
       ],
       [
-       8.17542,
-       47.819822
+       7.781929,
+       48.008416
       ],
       [
-       8.175209,
-       47.820378
+       7.780762,
+       48.007735
       ],
       [
-       8.17567,
-       47.82086
+       7.776676,
+       48.00951
       ],
       [
-       8.177663,
-       47.82167
+       7.778512,
+       48.014146
       ],
       [
-       8.17795,
-       47.82202
+       7.776207,
+       48.014725
       ],
       [
-       8.177766,
-       47.822501
+       7.776808,
+       48.015832
       ],
       [
-       8.178439,
-       47.822814
+       7.776208,
+       48.016111
       ],
       [
-       8.17955,
-       47.823149
+       7.776883,
+       48.016616
       ],
       [
-       8.181048,
-       47.82308
+       7.77775,
+       48.017035
       ],
       [
-       8.181096,
-       47.823371
+       7.777387,
+       48.017123
       ],
       [
-       8.181737,
-       47.823381
+       7.776208,
+       48.016111
+      ],
+      [
+       7.776808,
+       48.015832
+      ],
+      [
+       7.776207,
+       48.014725
+      ],
+      [
+       7.778512,
+       48.014146
+      ],
+      [
+       7.776676,
+       48.00951
+      ],
+      [
+       7.780762,
+       48.007735
+      ],
+      [
+       7.781929,
+       48.008416
+      ],
+      [
+       7.78221,
+       48.009306
+      ],
+      [
+       7.782907,
+       48.00973
+      ],
+      [
+       7.790457,
+       48.012131
+      ],
+      [
+       7.793764,
+       48.015337
+      ],
+      [
+       7.795392,
+       48.016265
+      ],
+      [
+       7.794256,
+       48.017206
+      ],
+      [
+       7.791704,
+       48.018209
+      ],
+      [
+       7.787077,
+       48.021834
+      ],
+      [
+       7.781127,
+       48.025521
+      ],
+      [
+       7.779998,
+       48.026767
+      ],
+      [
+       7.779316,
+       48.028103
+      ],
+      [
+       7.779047,
+       48.029567
+      ],
+      [
+       7.779341,
+       48.029894
+      ],
+      [
+       7.779798,
+       48.029938
+      ],
+      [
+       7.780184,
+       48.029608
+      ],
+      [
+       7.779721,
+       48.028817
+      ],
+      [
+       7.777229,
+       48.027574
+      ],
+      [
+       7.776467,
+       48.027569
+      ],
+      [
+       7.772367,
+       48.029093
+      ],
+      [
+       7.770109,
+       48.029655
+      ],
+      [
+       7.768144,
+       48.030989
+      ],
+      [
+       7.764322,
+       48.031198
+      ],
+      [
+       7.761784,
+       48.032119
+      ],
+      [
+       7.760873,
+       48.030153
+      ],
+      [
+       7.75897,
+       48.029017
+      ],
+      [
+       7.753844,
+       48.027865
+      ],
+      [
+       7.752822,
+       48.027259
+      ],
+      [
+       7.748183,
+       48.025622
+      ],
+      [
+       7.742681,
+       48.024799
+      ],
+      [
+       7.740189,
+       48.025293
+      ],
+      [
+       7.736396,
+       48.025072
+      ],
+      [
+       7.73083,
+       48.024377
+      ],
+      [
+       7.727649,
+       48.023589
+      ],
+      [
+       7.722461,
+       48.023981
+      ],
+      [
+       7.720833,
+       48.023895
+      ],
+      [
+       7.719367,
+       48.024294
+      ],
+      [
+       7.717778,
+       48.0241
+      ],
+      [
+       7.716724,
+       48.025333
+      ],
+      [
+       7.715631,
+       48.025079
+      ],
+      [
+       7.71789,
+       48.025869
+      ],
+      [
+       7.718116,
+       48.026174
+      ],
+      [
+       7.717859,
+       48.026557
+      ],
+      [
+       7.717293,
+       48.026524
       ]
-     ],
-     "type": "LineString"
+     ]
     },
-    "google_maps_url": "https://www.google.com/maps/dir/?api=1&origin=47.823318,8.181737&destination=47.823318,8.181737&travelmode=driving&waypoints=47.81406%2C8.17903"
+    "google_maps_url": "https://www.google.com/maps/dir/?api=1&origin=48.02667,7.7172&destination=48.02667,7.7172&travelmode=driving&waypoints=48.0164472%2C7.7780524"
    }
   },
   {
@@ -2667,347 +2812,220 @@
     "he": "ג'"
    },
    "title": {
-    "en": "Feldberg cable car, Lake Titisee and groceries",
-    "he": "רכבל פלדברג, אגם טיטיזה וקניות"
+    "en": "Badeparadies water world and a Titisee boat",
+    "he": "עולם המים באדפרדיז ושיט בטיטיזה"
    },
    "trail": "blue",
-   "overnight": "hotel_schluchsee",
+   "overnight": "hotel_freiburg",
    "plan": [
     {
-     "en": "Drive 17 km / 17 min to the Feldbergbahn (daily); gondola up, a flat 5-minute walk to the Feldberg tower and the view (take jackets).",
-     "he": "נסיעה של 17 ק״מ / 17 דק' לרכבל פלדברג (פועל מדי יום); גונדולה למעלה, הליכה שטוחה של 5 דקות למגדל פלדברג ולנוף (לקחת ג'קטים)."
+     "en": "Drive 42 km / 48 min to Badeparadies Schwarzwald in Titisee (daily 9:00–22:00) for the morning: on a weekday the children can use only the Galaxy slide world (23 slides, wave pool and kids' area).",
+     "he": "נסיעה של 42 ק״מ / 48 דק' לבאדפרדיז שוורצוואלד בטיטיזה (מדי יום 9:00–22:00) לשעות הבוקר: ביום חול הילדים יכולים להיכנס רק לעולם המגלשות Galaxy (23 מגלשות, בריכת גלים ואזור ילדים)."
     },
     {
-     "en": "Lunch, then 17.5 km / 23 min to Titisee: the 25-minute boat round trip, the promenade and an ice cream; supermarket shopping in Titisee-Neustadt on the way back.",
-     "he": "ארוחת צהריים, ואז 17.5 ק״מ / 23 דק' לטיטיזה: הפלגה של 25 דקות, הטיילת וגלידה; קניות בסופרמרקט בטיטיזה-נוישטאדט בדרך חזרה."
-    },
-    {
-     "en": "Back to Schluchsee (26 min) for the pool. Total driving 1h06.",
-     "he": "חזרה לשלוכזה (26 דק') לבריכה. בסך הכול 1:06 שעות נסיעה."
+     "en": "Late lunch, then 3 km / 10 min to the Titisee pier: the 25-minute boat round trip, the promenade and an ice cream. Back to Freiburg (57 min). Total driving 1h54.",
+     "he": "ארוחת צהריים מאוחרת, ואז 3 ק״מ / 10 דק' למזח בטיטיזה: שיט סיבוב של 25 דקות, הטיילת וגלידה. חזרה לפרייבורג (57 דק'). סך הכול 1:54 שעות נסיעה."
     }
    ],
    "attractions": [
-    "feldbergbahn",
+    "badeparadies",
     "titisee"
    ],
    "route": {
-    "km": 56.1,
-    "minutes": 66,
+    "km": 91.2,
+    "minutes": 114,
     "legs": [
      {
-      "from": "Schönhier apartment, Schluchsee",
-      "to": "Feldbergbahn valley station, Feldberg",
-      "km": 16.5,
-      "min": 17
+      "from": "Zum Rebberg apartment, Freiburg-Waltershofen",
+      "to": "Badeparadies Schwarzwald, Titisee",
+      "km": 42.4,
+      "min": 48
      },
      {
-      "from": "Feldbergbahn valley station, Feldberg",
-      "to": "Titisee lakeside (Drubba boat pier)",
-      "km": 17.5,
-      "min": 23
+      "from": "Badeparadies Schwarzwald, Titisee",
+      "to": "Titisee boat pier",
+      "km": 3.3,
+      "min": 10
      },
      {
-      "from": "Titisee lakeside (Drubba boat pier)",
-      "to": "Schönhier apartment, Schluchsee",
-      "km": 22.1,
-      "min": 26
+      "from": "Titisee boat pier",
+      "to": "Zum Rebberg apartment, Freiburg-Waltershofen",
+      "km": 45.5,
+      "min": 57
      }
     ],
     "points": [
      {
-      "name": "Schönhier apartment, Schluchsee",
-      "lat": 47.823318,
-      "lng": 8.181737
+      "name": "Zum Rebberg apartment, Freiburg-Waltershofen",
+      "lat": 48.02667,
+      "lng": 7.7172
      },
      {
-      "name": "Feldbergbahn valley station, Feldberg",
-      "lat": 47.8623655,
-      "lng": 8.036322
+      "name": "Badeparadies Schwarzwald, Titisee",
+      "lat": 47.906964,
+      "lng": 8.159151
      },
      {
-      "name": "Titisee lakeside (Drubba boat pier)",
+      "name": "Titisee boat pier",
       "lat": 47.8986741,
       "lng": 8.1539724
      },
      {
-      "name": "Schönhier apartment, Schluchsee",
-      "lat": 47.823318,
-      "lng": 8.181737
+      "name": "Zum Rebberg apartment, Freiburg-Waltershofen",
+      "lat": 48.02667,
+      "lng": 7.7172
      }
     ],
     "geometry": {
+     "type": "LineString",
      "coordinates": [
       [
-       8.181737,
-       47.823381
+       7.717293,
+       48.026524
       ],
       [
-       8.177766,
-       47.822501
+       7.71617,
+       48.023951
       ],
       [
-       8.1741,
-       47.824638
+       7.742976,
+       48.024818
       ],
       [
-       8.172645,
-       47.821796
+       7.75897,
+       48.029017
       ],
       [
-       8.170089,
-       47.82284
+       7.761784,
+       48.032119
       ],
       [
-       8.157219,
-       47.823276
+       7.768213,
+       48.030946
       ],
       [
-       8.142026,
-       47.830284
+       7.779092,
+       48.027766
       ],
       [
-       8.13334,
-       47.833047
+       7.80676,
+       48.003498
       ],
       [
-       8.128599,
-       47.837351
+       7.836118,
+       47.992146
       ],
       [
-       8.129071,
-       47.839847
+       7.846119,
+       47.989906
       ],
       [
-       8.123756,
-       47.847342
+       7.854762,
+       47.990512
       ],
       [
-       8.123862,
-       47.850433
+       7.912587,
+       47.978929
       ],
       [
-       8.121369,
-       47.853609
+       7.927331,
+       47.973578
       ],
       [
-       8.116507,
-       47.856039
+       7.961371,
+       47.972063
       ],
       [
-       8.109215,
-       47.854165
+       7.981539,
+       47.968067
       ],
       [
-       8.110287,
-       47.858418
+       7.988568,
+       47.962825
       ],
       [
-       8.101516,
-       47.860702
+       7.993482,
+       47.948899
       ],
       [
-       8.100375,
-       47.863167
+       8.029431,
+       47.934254
       ],
       [
-       8.096439,
-       47.865597
+       8.031861,
+       47.931459
       ],
       [
-       8.095642,
-       47.869674
+       8.031329,
+       47.925285
       ],
       [
-       8.088329,
-       47.870174
+       8.054565,
+       47.921638
       ],
       [
-       8.080656,
-       47.865606
+       8.080435,
+       47.91222
       ],
       [
-       8.069053,
-       47.862037
+       8.076878,
+       47.91487
       ],
       [
-       8.066093,
-       47.859626
+       8.079224,
+       47.915367
       ],
       [
-       8.062534,
-       47.859738
+       8.078163,
+       47.918628
       ],
       [
-       8.061346,
-       47.862959
+       8.080637,
+       47.914118
       ],
       [
-       8.057741,
-       47.863569
+       8.108549,
+       47.912054
       ],
       [
-       8.052249,
-       47.8582
+       8.126167,
+       47.905325
       ],
       [
-       8.041977,
-       47.856441
+       8.142083,
+       47.906415
       ],
       [
-       8.037811,
-       47.858222
+       8.155318,
+       47.909759
       ],
       [
-       8.035854,
-       47.860374
+       8.161053,
+       47.909038
       ],
       [
-       8.036342,
-       47.861964
-      ],
-      [
-       8.036964,
-       47.858819
-      ],
-      [
-       8.0411,
-       47.856408
-      ],
-      [
-       8.051948,
-       47.858068
-      ],
-      [
-       8.057939,
-       47.863606
-      ],
-      [
-       8.061346,
-       47.862959
-      ],
-      [
-       8.062534,
-       47.859738
-      ],
-      [
-       8.06629,
-       47.859662
-      ],
-      [
-       8.069053,
-       47.862037
-      ],
-      [
-       8.080656,
-       47.865606
-      ],
-      [
-       8.088172,
-       47.870115
-      ],
-      [
-       8.097403,
-       47.869745
-      ],
-      [
-       8.101205,
-       47.872759
-      ],
-      [
-       8.109996,
-       47.874522
-      ],
-      [
-       8.123146,
-       47.881098
-      ],
-      [
-       8.128023,
-       47.878957
-      ],
-      [
-       8.13324,
-       47.88308
-      ],
-      [
-       8.140901,
-       47.884847
-      ],
-      [
-       8.145892,
-       47.887564
-      ],
-      [
-       8.168462,
-       47.904245
-      ],
-      [
-       8.169897,
-       47.906447
-      ],
-      [
-       8.16874,
-       47.908449
-      ],
-      [
-       8.164037,
-       47.908255
-      ],
-      [
-       8.160768,
-       47.909262
-      ],
-      [
-       8.160936,
-       47.910038
+       8.15907,
+       47.907333
       ],
       [
        8.164445,
        47.911674
       ],
       [
-       8.168687,
-       47.908917
-      ],
-      [
-       8.170332,
-       47.909697
-      ],
-      [
-       8.170087,
-       47.906861
-      ],
-      [
-       8.166356,
-       47.904102
+       8.17071,
+       47.909331
       ],
       [
        8.16617,
        47.902719
-      ],
-      [
-       8.163663,
-       47.901178
       ],
       [
        8.154597,
        47.898862
       ],
       [
-       8.163663,
-       47.901178
-      ],
-      [
        8.16617,
        47.902719
-      ],
-      [
-       8.166356,
-       47.904102
-      ],
-      [
-       8.170087,
-       47.906861
       ],
       [
        8.170332,
@@ -3022,137 +3040,140 @@
        47.911674
       ],
       [
-       8.159437,
-       47.908178
+       8.142757,
+       47.906522
       ],
       [
-       8.161736,
-       47.908845
+       8.126553,
+       47.905277
       ],
       [
-       8.168628,
-       47.90807
+       8.108549,
+       47.912054
       ],
       [
-       8.169524,
-       47.905405
+       8.080637,
+       47.914118
       ],
       [
-       8.145372,
-       47.887245
+       8.078163,
+       47.918628
       ],
       [
-       8.140494,
-       47.884705
+       8.079224,
+       47.915367
       ],
       [
-       8.13324,
-       47.88308
+       8.076878,
+       47.91487
       ],
       [
-       8.128023,
-       47.878957
+       8.080435,
+       47.91222
       ],
       [
-       8.123351,
-       47.881153
+       8.054565,
+       47.921638
       ],
       [
-       8.110141,
-       47.874577
+       8.031391,
+       47.925369
       ],
       [
-       8.101768,
-       47.873003
+       8.031861,
+       47.931459
       ],
       [
-       8.0979,
-       47.869962
+       8.029431,
+       47.934254
       ],
       [
-       8.095521,
-       47.869594
+       7.993654,
+       47.948753
       ],
       [
-       8.096275,
-       47.866006
+       7.988122,
+       47.963462
       ],
       [
-       8.100375,
-       47.863167
+       7.978806,
+       47.968998
       ],
       [
-       8.101918,
-       47.860458
+       7.959146,
+       47.972281
       ],
       [
-       8.110287,
-       47.858418
+       7.927078,
+       47.97372
       ],
       [
-       8.109355,
-       47.854086
+       7.913284,
+       47.978871
       ],
       [
-       8.11627,
-       47.856045
+       7.872359,
+       47.986109
       ],
       [
-       8.120937,
-       47.854011
+       7.856131,
+       47.991022
       ],
       [
-       8.123862,
-       47.850433
+       7.844585,
+       47.990822
       ],
       [
-       8.123756,
-       47.847342
+       7.834704,
+       47.993149
       ],
       [
-       8.129071,
-       47.839847
+       7.804538,
+       48.005526
       ],
       [
-       8.128599,
-       47.837351
+       7.7809,
+       48.025731
       ],
       [
-       8.133557,
-       47.832936
+       7.779798,
+       48.029938
       ],
       [
-       8.142026,
-       47.830284
+       7.776467,
+       48.027569
       ],
       [
-       8.157219,
-       47.823276
+       7.761784,
+       48.032119
       ],
       [
-       8.170089,
-       47.82284
+       7.75897,
+       48.029017
       ],
       [
-       8.172709,
-       47.82173
+       7.748183,
+       48.025622
       ],
       [
-       8.1741,
-       47.824638
+       7.727649,
+       48.023589
       ],
       [
-       8.177766,
-       47.822501
+       7.717778,
+       48.0241
       ],
       [
-       8.181737,
-       47.823381
+       7.715631,
+       48.025079
+      ],
+      [
+       7.717293,
+       48.026524
       ]
-     ],
-     "type": "LineString"
+     ]
     },
-    "google_maps_url": "https://www.google.com/maps/dir/?api=1&origin=47.823318,8.181737&destination=47.823318,8.181737&travelmode=driving&waypoints=47.8623655%2C8.036322%7C47.8986741%2C8.1539724"
+    "google_maps_url": "https://www.google.com/maps/dir/?api=1&origin=48.02667,7.7172&destination=48.02667,7.7172&travelmode=driving&waypoints=47.906964%2C8.159151%7C47.8986741%2C8.1539724"
    }
   },
   {
@@ -3167,637 +3188,392 @@
     "he": "פארק שטיינוואזן: חיות, גשר תלוי ומתקנים"
    },
    "trail": "blue",
-   "overnight": "hotel_schluchsee",
+   "overnight": "hotel_freiburg",
    "plan": [
     {
-     "en": "Drive 39 km / 41 min over the Feldberg to Steinwasen-Park near Oberried (open daily); arrive at the 10:00 opening – a Wednesday is calmer than a weekend.",
-     "he": "נסיעה של 39 ק״מ / 41 דק' דרך הפלדברג לפארק שטיינוואזן ליד אוברריד (פתוח מדי יום); להגיע לפתיחה ב-10:00 – יום רביעי רגוע יותר מסוף שבוע."
+     "en": "Drive 30 km / 36 min to Steinwasen-Park near Oberried (open daily) for the 10:00 opening – a Wednesday is calmer than a weekend.",
+     "he": "נסיעה של 30 ק״מ / 36 דק' לפארק שטיינוואזן ליד אוברריד (פתוח מדי יום) לפתיחה ב-10:00 – יום רביעי רגוע יותר מסוף שבוע."
     },
     {
-     "en": "4–5 hours: the mountain animals, the 218 m suspension bridge, the toboggan and the family rides; lunch in the park.",
-     "he": "4–5 שעות: חיות ההרים, הגשר התלוי של 218 מ', מגלשת הקיץ והמתקנים המשפחתיים; ארוחת צהריים בפארק."
-    },
-    {
-     "en": "Optional if energy is left: the Schauinsland gondola top station (6 km / 19 min). Back to Schluchsee (42 min). Driving 1h22 (about 1h56 with Schauinsland).",
-     "he": "אופציונלי אם נשאר כוח: התחנה העליונה של רכבל שאואינסלנד (6 ק״מ / 19 דק'). חזרה לשלוכזה (42 דק'). 1:22 שעות נסיעה (כ-1:56 עם שאואינסלנד)."
+     "en": "4–5 hours: the mountain animals, the 218 m suspension bridge, the toboggan and the family rides; lunch in the park. Back to the apartment (37 min). Total driving 1h14.",
+     "he": "4–5 שעות: חיות ההרים, הגשר התלוי באורך 218 מ', מגלשת המזחלות והמתקנים המשפחתיים; ארוחת צהריים בפארק. חזרה לדירה (37 דק'). סך הכול 1:14 שעות נסיעה."
     }
    ],
    "attractions": [
-    "steinwasen",
-    "schauinsland"
+    "steinwasen"
    ],
    "route": {
-    "km": 78.1,
-    "minutes": 82,
+    "km": 62.1,
+    "minutes": 74,
     "legs": [
      {
-      "from": "Schönhier apartment, Schluchsee",
-      "to": "Steinwasen-Park, Oberried",
-      "km": 39.0,
-      "min": 41
+      "from": "Zum Rebberg apartment, Freiburg-Waltershofen",
+      "to": "Steinwasen-Park",
+      "km": 30.5,
+      "min": 36
      },
      {
-      "from": "Steinwasen-Park, Oberried",
-      "to": "Schönhier apartment, Schluchsee",
-      "km": 39.0,
-      "min": 42
+      "from": "Steinwasen-Park",
+      "to": "Zum Rebberg apartment, Freiburg-Waltershofen",
+      "km": 31.6,
+      "min": 37
      }
     ],
     "points": [
      {
-      "name": "Schönhier apartment, Schluchsee",
-      "lat": 47.823318,
-      "lng": 8.181737
+      "name": "Zum Rebberg apartment, Freiburg-Waltershofen",
+      "lat": 48.02667,
+      "lng": 7.7172
      },
      {
-      "name": "Steinwasen-Park, Oberried",
+      "name": "Steinwasen-Park",
       "lat": 47.899763,
       "lng": 7.922365
      },
      {
-      "name": "Schönhier apartment, Schluchsee",
-      "lat": 47.823318,
-      "lng": 8.181737
+      "name": "Zum Rebberg apartment, Freiburg-Waltershofen",
+      "lat": 48.02667,
+      "lng": 7.7172
      }
     ],
     "geometry": {
+     "type": "LineString",
      "coordinates": [
       [
-       8.181737,
-       47.823381
+       7.717293,
+       48.026524
       ],
       [
-       8.177766,
-       47.822501
+       7.71789,
+       48.025869
       ],
       [
-       8.1741,
-       47.824638
+       7.715631,
+       48.025079
       ],
       [
-       8.172645,
-       47.821796
+       7.71617,
+       48.023951
       ],
       [
-       8.170089,
-       47.82284
+       7.727827,
+       48.023578
       ],
       [
-       8.157219,
-       47.823276
+       7.736396,
+       48.025072
       ],
       [
-       8.142026,
-       47.830284
+       7.742976,
+       48.024818
       ],
       [
-       8.13334,
-       47.833047
+       7.75897,
+       48.029017
       ],
       [
-       8.128599,
-       47.837351
+       7.761784,
+       48.032119
       ],
       [
-       8.129071,
-       47.839847
+       7.767542,
+       48.031124
       ],
       [
-       8.123756,
-       47.847342
+       7.776671,
+       48.027402
       ],
       [
-       8.123862,
-       47.850433
+       7.779092,
+       48.027766
       ],
       [
-       8.120937,
-       47.854011
+       7.793719,
+       48.016279
       ],
       [
-       8.11627,
-       47.856045
+       7.80676,
+       48.003498
       ],
       [
-       8.109355,
-       47.854086
+       7.835949,
+       47.992197
       ],
       [
-       8.110287,
-       47.858418
+       7.846119,
+       47.989906
       ],
       [
-       8.101656,
-       47.860604
+       7.854762,
+       47.990512
       ],
       [
-       8.100375,
-       47.863167
+       7.872311,
+       47.985985
       ],
       [
-       8.096439,
-       47.865597
+       7.913093,
+       47.978817
       ],
       [
-       8.095642,
-       47.869674
+       7.92548,
+       47.97392
       ],
       [
-       8.091117,
-       47.870489
+       7.943432,
+       47.972815
       ],
       [
-       8.086943,
-       47.869577
+       7.945878,
+       47.971645
       ],
       [
-       8.07764,
-       47.86441
+       7.94641,
+       47.963391
       ],
       [
-       8.069312,
-       47.862158
+       7.952977,
+       47.953757
       ],
       [
-       8.06649,
-       47.859711
+       7.952391,
+       47.948947
       ],
       [
-       8.062534,
-       47.859738
+       7.954434,
+       47.940769
       ],
       [
-       8.061346,
-       47.862959
+       7.951458,
+       47.937331
       ],
       [
-       8.057939,
-       47.863606
+       7.951811,
+       47.934302
       ],
       [
-       8.052249,
-       47.8582
+       7.945862,
+       47.932434
       ],
       [
-       8.041277,
-       47.856021
+       7.941187,
+       47.929472
       ],
       [
-       8.037943,
-       47.856549
+       7.93065,
+       47.907347
       ],
       [
-       8.034391,
-       47.855811
+       7.932152,
+       47.904917
       ],
       [
-       8.018668,
-       47.85794
+       7.931472,
+       47.902671
       ],
       [
-       8.013027,
-       47.859642
+       7.928567,
+       47.902791
       ],
       [
-       8.011832,
-       47.86171
+       7.930574,
+       47.903533
       ],
       [
-       8.007087,
-       47.861563
+       7.926362,
+       47.903228
       ],
       [
-       8.006711,
-       47.8599
-      ],
-      [
-       8.004679,
-       47.859067
-      ],
-      [
-       7.997547,
-       47.858968
-      ],
-      [
-       8.006772,
-       47.857212
-      ],
-      [
-       7.997465,
-       47.853652
-      ],
-      [
-       7.986393,
-       47.845814
-      ],
-      [
-       7.975454,
-       47.843608
-      ],
-      [
-       7.970972,
-       47.833741
-      ],
-      [
-       7.963859,
-       47.830869
-      ],
-      [
-       7.957313,
-       47.832797
-      ],
-      [
-       7.942443,
-       47.827209
-      ],
-      [
-       7.938952,
-       47.831384
-      ],
-      [
-       7.93674,
-       47.837214
-      ],
-      [
-       7.937563,
-       47.839672
-      ],
-      [
-       7.92842,
-       47.842879
-      ],
-      [
-       7.933925,
-       47.842243
-      ],
-      [
-       7.925854,
-       47.845373
-      ],
-      [
-       7.923292,
-       47.851013
-      ],
-      [
-       7.918063,
-       47.854218
-      ],
-      [
-       7.917189,
-       47.856721
-      ],
-      [
-       7.919565,
-       47.861426
-      ],
-      [
-       7.916926,
-       47.863976
-      ],
-      [
-       7.916494,
-       47.869469
-      ],
-      [
-       7.912643,
-       47.87261
-      ],
-      [
-       7.911316,
-       47.875276
-      ],
-      [
-       7.906184,
-       47.87824
-      ],
-      [
-       7.906956,
-       47.883742
-      ],
-      [
-       7.912515,
-       47.88421
-      ],
-      [
-       7.916463,
-       47.886572
-      ],
-      [
-       7.916868,
-       47.885043
-      ],
-      [
-       7.919008,
-       47.884642
-      ],
-      [
-       7.919609,
-       47.892748
-      ],
-      [
-       7.921349,
-       47.890914
-      ],
-      [
-       7.922181,
-       47.898012
-      ],
-      [
-       7.923329,
-       47.897218
+       7.92282,
+       47.898417
       ],
       [
        7.922126,
        47.899639
       ],
       [
-       7.923329,
-       47.897218
+       7.923028,
+       47.898258
       ],
       [
-       7.922181,
-       47.898012
+       7.926362,
+       47.903228
       ],
       [
-       7.921349,
-       47.890914
+       7.930574,
+       47.903533
       ],
       [
-       7.919609,
-       47.892748
+       7.928567,
+       47.902791
       ],
       [
-       7.919008,
-       47.884642
+       7.931472,
+       47.902671
       ],
       [
-       7.916868,
-       47.885043
+       7.932152,
+       47.904917
       ],
       [
-       7.916463,
-       47.886572
+       7.93065,
+       47.907347
       ],
       [
-       7.912515,
-       47.88421
+       7.941187,
+       47.929472
       ],
       [
-       7.906956,
-       47.883742
+       7.945862,
+       47.932434
       ],
       [
-       7.906184,
-       47.87824
+       7.951811,
+       47.934302
       ],
       [
-       7.911316,
-       47.875276
+       7.951458,
+       47.937331
       ],
       [
-       7.912643,
-       47.87261
+       7.954434,
+       47.940769
       ],
       [
-       7.916494,
-       47.869469
+       7.952391,
+       47.948947
       ],
       [
-       7.916926,
-       47.863976
+       7.952977,
+       47.953757
       ],
       [
-       7.919565,
-       47.861426
+       7.947689,
+       47.96084
       ],
       [
-       7.917189,
-       47.856721
+       7.945668,
+       47.96593
       ],
       [
-       7.918063,
-       47.854218
+       7.945983,
+       47.972017
       ],
       [
-       7.923292,
-       47.851013
+       7.948431,
+       47.973768
       ],
       [
-       7.925854,
-       47.845373
+       7.948129,
+       47.972876
       ],
       [
-       7.933925,
-       47.842243
+       7.927078,
+       47.97372
       ],
       [
-       7.92842,
-       47.842879
+       7.921461,
+       47.975134
       ],
       [
-       7.937563,
-       47.839672
+       7.913284,
+       47.978871
       ],
       [
-       7.93674,
-       47.837214
+       7.872359,
+       47.986109
       ],
       [
-       7.938952,
-       47.831384
+       7.859202,
+       47.989277
       ],
       [
-       7.942389,
-       47.827061
+       7.856131,
+       47.991022
       ],
       [
-       7.957313,
-       47.832797
+       7.844585,
+       47.990822
       ],
       [
-       7.963859,
-       47.830869
+       7.834704,
+       47.993149
       ],
       [
-       7.970972,
-       47.833741
+       7.804538,
+       48.005526
       ],
       [
-       7.975454,
-       47.843608
+       7.791045,
+       48.018776
       ],
       [
-       7.986393,
-       47.845814
+       7.7809,
+       48.025731
       ],
       [
-       7.997465,
-       47.853652
+       7.779211,
+       48.02847
       ],
       [
-       8.006772,
-       47.857212
+       7.779798,
+       48.029938
       ],
       [
-       7.997547,
-       47.858968
+       7.779721,
+       48.028817
       ],
       [
-       8.004679,
-       47.859067
+       7.776467,
+       48.027569
       ],
       [
-       8.006711,
-       47.8599
+       7.768144,
+       48.030989
       ],
       [
-       8.007087,
-       47.861563
+       7.761784,
+       48.032119
       ],
       [
-       8.011832,
-       47.86171
+       7.75897,
+       48.029017
       ],
       [
-       8.013027,
-       47.859642
+       7.748183,
+       48.025622
       ],
       [
-       8.018423,
-       47.857987
+       7.736396,
+       48.025072
       ],
       [
-       8.034391,
-       47.855811
+       7.727649,
+       48.023589
       ],
       [
-       8.037943,
-       47.856549
+       7.717778,
+       48.0241
       ],
       [
-       8.041277,
-       47.856021
+       7.716724,
+       48.025333
       ],
       [
-       8.052249,
-       47.8582
+       7.715631,
+       48.025079
       ],
       [
-       8.057939,
-       47.863606
+       7.71789,
+       48.025869
       ],
       [
-       8.061346,
-       47.862959
-      ],
-      [
-       8.062534,
-       47.859738
-      ],
-      [
-       8.06649,
-       47.859711
-      ],
-      [
-       8.069312,
-       47.862158
-      ],
-      [
-       8.07764,
-       47.86441
-      ],
-      [
-       8.086943,
-       47.869577
-      ],
-      [
-       8.091117,
-       47.870489
-      ],
-      [
-       8.09526,
-       47.869762
-      ],
-      [
-       8.096439,
-       47.865597
-      ],
-      [
-       8.100375,
-       47.863167
-      ],
-      [
-       8.101656,
-       47.860604
-      ],
-      [
-       8.110287,
-       47.858418
-      ],
-      [
-       8.109355,
-       47.854086
-      ],
-      [
-       8.11627,
-       47.856045
-      ],
-      [
-       8.120937,
-       47.854011
-      ],
-      [
-       8.123862,
-       47.850433
-      ],
-      [
-       8.123756,
-       47.847342
-      ],
-      [
-       8.129071,
-       47.839847
-      ],
-      [
-       8.128599,
-       47.837351
-      ],
-      [
-       8.13334,
-       47.833047
-      ],
-      [
-       8.142026,
-       47.830284
-      ],
-      [
-       8.157219,
-       47.823276
-      ],
-      [
-       8.170089,
-       47.82284
-      ],
-      [
-       8.172709,
-       47.82173
-      ],
-      [
-       8.1741,
-       47.824638
-      ],
-      [
-       8.177766,
-       47.822501
-      ],
-      [
-       8.181737,
-       47.823381
+       7.717293,
+       48.026524
       ]
-     ],
-     "type": "LineString"
+     ]
     },
-    "google_maps_url": "https://www.google.com/maps/dir/?api=1&origin=47.823318,8.181737&destination=47.823318,8.181737&travelmode=driving&waypoints=47.899763%2C7.922365"
+    "google_maps_url": "https://www.google.com/maps/dir/?api=1&origin=48.02667,7.7172&destination=48.02667,7.7172&travelmode=driving&waypoints=47.899763%2C7.922365"
    }
   },
   {
@@ -3808,39 +3584,39 @@
     "he": "ה'"
    },
    "title": {
-    "en": "Todtnau: waterfall and the Hasenhorn mountain coaster",
-    "he": "טודטנאו: המפל ומגלשת ההרים בהזנהורן"
+    "en": "Todtnau waterfall and the Hasenhorn coaster (Feldberg optional)",
+    "he": "מפל טודטנאו ומגלשת ההרים בהזנהורן (פלדברג אופציונלי)"
    },
    "trail": "blue",
-   "overnight": "hotel_schluchsee",
+   "overnight": "hotel_freiburg",
    "plan": [
     {
-     "en": "Drive 32.5 km / 34 min to the Todtnau waterfall car park; the 15-minute easy path to the main fall and back (stop at the main fall).",
-     "he": "נסיעה של 32.5 ק״מ / 34 דק' לחניון מפל טודטנאו; השביל הקל של 15 דקות למפל הראשי וחזרה (לעצור במפל הראשי)."
+     "en": "Drive 40 km / 46 min to the Todtnau waterfall car park; the 15-minute easy path to the main fall and back.",
+     "he": "נסיעה של 40 ק״מ / 46 דק' לחניון מפל טודטנאו; שביל קל של 15 דקות עד המפל הראשי וחזרה."
     },
     {
      "en": "6.6 km / 11 min to the Hasenhorn Coaster (daily 10:00–16:30): chairlift up and 2.9 km down – each child rides with a parent; a Thursday has shorter queues than a weekend.",
-     "he": "6.6 ק״מ / 11 דק' להזנהורן קוסטר (מדי יום 10:00–16:30): רכבל כיסאות למעלה ו-2.9 ק״מ למטה – כל ילד נוסע עם הורה; ביום חמישי התורים קצרים יותר מבסוף שבוע."
+     "he": "6.6 ק״מ / 11 דק' למגלשת ההרים בהזנהורן (מדי יום 10:00–16:30): רכבל כיסאות למעלה ו-2.9 ק״מ למטה – כל ילד עם הורה; ביום חמישי התורים קצרים יותר מבסוף השבוע."
     },
     {
-     "en": "Back to Schluchsee (27 min). Rain plan: Badeparadies Schwarzwald in Titisee (18 min) – on a weekday only the Galaxy slide world is open to children. Driving 1h12. Pack tonight.",
-     "he": "חזרה לשלוכזה (27 דק'). תוכנית לגשם: באדפרדיז שוורצוואלד בטיטיזה (18 דק') – ביום חול הילדים יכולים להיכנס רק לעולם המגלשות Galaxy. 1:12 שעות נסיעה. אורזים הערב."
+     "en": "Optional: the Feldbergbahn gondola (12 km / 14 min further) for the view – then the day's driving is 2h11 instead of 1h47. Back to the apartment (50 min). Pack tonight.",
+     "he": "אופציונלי: רכבל פלדברג (עוד 12 ק״מ / 14 דק') לנוף – ואז הנסיעה היומית 2:11 במקום 1:47. חזרה לדירה (50 דק'). לארוז בערב."
     }
    ],
    "attractions": [
     "todtnau_falls",
     "hasenhorn",
-    "badeparadies"
+    "feldbergbahn"
    ],
    "route": {
-    "km": 65.6,
-    "minutes": 72,
+    "km": 90.3,
+    "minutes": 107,
     "legs": [
      {
-      "from": "Schönhier apartment, Schluchsee",
+      "from": "Zum Rebberg apartment, Freiburg-Waltershofen",
       "to": "Todtnau waterfall car park",
-      "km": 32.5,
-      "min": 34
+      "km": 39.7,
+      "min": 46
      },
      {
       "from": "Todtnau waterfall car park",
@@ -3850,16 +3626,16 @@
      },
      {
       "from": "Hasenhorn Coaster, Todtnau",
-      "to": "Schönhier apartment, Schluchsee",
-      "km": 26.5,
-      "min": 27
+      "to": "Zum Rebberg apartment, Freiburg-Waltershofen",
+      "km": 44.0,
+      "min": 50
      }
     ],
     "points": [
      {
-      "name": "Schönhier apartment, Schluchsee",
-      "lat": 47.823318,
-      "lng": 8.181737
+      "name": "Zum Rebberg apartment, Freiburg-Waltershofen",
+      "lat": 48.02667,
+      "lng": 7.7172
      },
      {
       "name": "Todtnau waterfall car park",
@@ -3872,248 +3648,141 @@
       "lng": 7.9490315
      },
      {
-      "name": "Schönhier apartment, Schluchsee",
-      "lat": 47.823318,
-      "lng": 8.181737
+      "name": "Zum Rebberg apartment, Freiburg-Waltershofen",
+      "lat": 48.02667,
+      "lng": 7.7172
      }
     ],
     "geometry": {
+     "type": "LineString",
      "coordinates": [
       [
-       8.181737,
-       47.823381
+       7.717293,
+       48.026524
       ],
       [
-       8.177766,
-       47.822501
+       7.71617,
+       48.023951
       ],
       [
-       8.1741,
-       47.824638
+       7.742976,
+       48.024818
       ],
       [
-       8.172645,
-       47.821796
+       7.75897,
+       48.029017
       ],
       [
-       8.170089,
-       47.82284
+       7.761784,
+       48.032119
       ],
       [
-       8.157219,
-       47.823276
+       7.767542,
+       48.031124
       ],
       [
-       8.142026,
-       47.830284
+       7.779092,
+       48.027766
       ],
       [
-       8.13334,
-       47.833047
+       7.80676,
+       48.003498
       ],
       [
-       8.128599,
-       47.837351
+       7.835949,
+       47.992197
       ],
       [
-       8.129071,
-       47.839847
+       7.846119,
+       47.989906
       ],
       [
-       8.123756,
-       47.847342
+       7.854762,
+       47.990512
       ],
       [
-       8.123862,
-       47.850433
+       7.913093,
+       47.978817
       ],
       [
-       8.120937,
-       47.854011
+       7.92548,
+       47.97392
       ],
       [
-       8.11627,
-       47.856045
+       7.945878,
+       47.971645
       ],
       [
-       8.109355,
-       47.854086
+       7.94641,
+       47.963391
       ],
       [
-       8.110287,
-       47.858418
+       7.953082,
+       47.953299
       ],
       [
-       8.101656,
-       47.860604
+       7.954552,
+       47.941528
       ],
       [
-       8.100375,
-       47.863167
+       7.952047,
+       47.934631
       ],
       [
-       8.096439,
-       47.865597
+       7.941187,
+       47.929472
       ],
       [
-       8.095642,
-       47.869674
+       7.93065,
+       47.907347
       ],
       [
-       8.091356,
-       47.870475
+       7.931494,
+       47.902703
       ],
       [
-       8.086943,
-       47.869577
+       7.926362,
+       47.903228
       ],
       [
-       8.07764,
-       47.86441
+       7.923471,
+       47.900066
       ],
       [
-       8.069312,
-       47.862158
+       7.919008,
+       47.884642
       ],
       [
-       8.06649,
-       47.859711
+       7.916463,
+       47.886572
       ],
       [
-       8.062534,
-       47.859738
+       7.906956,
+       47.883742
       ],
       [
-       8.061346,
-       47.862959
+       7.906175,
+       47.878314
       ],
       [
-       8.057939,
-       47.863606
+       7.916471,
+       47.869514
       ],
       [
-       8.052249,
-       47.8582
+       7.919565,
+       47.861426
       ],
       [
-       8.041277,
-       47.856021
-      ],
-      [
-       8.037943,
-       47.856549
-      ],
-      [
-       8.034391,
-       47.855811
-      ],
-      [
-       8.018668,
-       47.85794
-      ],
-      [
-       8.013027,
-       47.859642
-      ],
-      [
-       8.011832,
-       47.86171
-      ],
-      [
-       8.007087,
-       47.861563
-      ],
-      [
-       8.006711,
-       47.8599
-      ],
-      [
-       8.004679,
-       47.859067
-      ],
-      [
-       7.997547,
-       47.858968
-      ],
-      [
-       8.006772,
-       47.857212
-      ],
-      [
-       7.997465,
-       47.853652
-      ],
-      [
-       7.986393,
-       47.845814
-      ],
-      [
-       7.975454,
-       47.843608
-      ],
-      [
-       7.970972,
-       47.833741
-      ],
-      [
-       7.963859,
-       47.830869
-      ],
-      [
-       7.957313,
-       47.832797
-      ],
-      [
-       7.942755,
-       47.827151
-      ],
-      [
-       7.938952,
-       47.831384
-      ],
-      [
-       7.93674,
-       47.837214
-      ],
-      [
-       7.937598,
-       47.839629
-      ],
-      [
-       7.92842,
-       47.842879
-      ],
-      [
-       7.933925,
-       47.842243
-      ],
-      [
-       7.925854,
-       47.845373
-      ],
-      [
-       7.923027,
-       47.851283
+       7.918297,
+       47.853916
       ],
       [
        7.927004,
        47.846424
       ],
       [
-       7.935868,
-       47.844078
-      ],
-      [
        7.93717,
        47.844799
-      ],
-      [
-       7.937488,
-       47.845514
-      ],
-      [
-       7.935868,
-       47.844078
       ],
       [
        7.927004,
@@ -4140,217 +3809,184 @@
        47.839672
       ],
       [
-       7.936761,
-       47.837152
-      ],
-      [
-       7.938952,
-       47.831384
-      ],
-      [
        7.942193,
        47.82723
-      ],
-      [
-       7.947421,
-       47.829523
       ],
       [
        7.948454,
        47.82904
       ],
       [
-       7.947421,
-       47.829523
+       7.942358,
+       47.827237
       ],
       [
-       7.957313,
-       47.832797
+       7.938952,
+       47.831384
       ],
       [
-       7.963859,
-       47.830869
+       7.937563,
+       47.839672
       ],
       [
-       7.970972,
-       47.833741
+       7.92842,
+       47.842879
       ],
       [
-       7.975454,
-       47.843608
+       7.933925,
+       47.842243
       ],
       [
-       7.986393,
-       47.845814
+       7.925854,
+       47.845373
       ],
       [
-       7.997465,
-       47.853652
+       7.923292,
+       47.851013
       ],
       [
-       8.006772,
-       47.857212
+       7.918297,
+       47.853916
       ],
       [
-       7.997547,
-       47.858968
+       7.919565,
+       47.861426
       ],
       [
-       8.004679,
-       47.859067
+       7.916494,
+       47.869469
       ],
       [
-       8.006711,
-       47.8599
+       7.906175,
+       47.878314
       ],
       [
-       8.007087,
-       47.861563
+       7.906956,
+       47.883742
       ],
       [
-       8.011832,
-       47.86171
+       7.916463,
+       47.886572
       ],
       [
-       8.013027,
-       47.859642
+       7.919008,
+       47.884642
       ],
       [
-       8.018423,
-       47.857987
+       7.923471,
+       47.900066
       ],
       [
-       8.034391,
-       47.855811
+       7.926362,
+       47.903228
       ],
       [
-       8.037943,
-       47.856549
+       7.931494,
+       47.902703
       ],
       [
-       8.041277,
-       47.856021
+       7.93065,
+       47.907347
       ],
       [
-       8.052249,
-       47.8582
+       7.941187,
+       47.929472
       ],
       [
-       8.057939,
-       47.863606
+       7.952047,
+       47.934631
       ],
       [
-       8.061346,
-       47.862959
+       7.954542,
+       47.941337
       ],
       [
-       8.062534,
-       47.859738
+       7.953043,
+       47.953512
       ],
       [
-       8.06649,
-       47.859711
+       7.945526,
+       47.966947
       ],
       [
-       8.069312,
-       47.862158
+       7.946073,
+       47.972246
       ],
       [
-       8.07764,
-       47.86441
+       7.948788,
+       47.973519
       ],
       [
-       8.086943,
-       47.869577
+       7.927078,
+       47.97372
       ],
       [
-       8.091117,
-       47.870489
+       7.913284,
+       47.978871
       ],
       [
-       8.09526,
-       47.869762
+       7.872359,
+       47.986109
       ],
       [
-       8.096439,
-       47.865597
+       7.856131,
+       47.991022
       ],
       [
-       8.100375,
-       47.863167
+       7.844585,
+       47.990822
       ],
       [
-       8.101656,
-       47.860604
+       7.834704,
+       47.993149
       ],
       [
-       8.110287,
-       47.858418
+       7.804538,
+       48.005526
       ],
       [
-       8.109355,
-       47.854086
+       7.7809,
+       48.025731
       ],
       [
-       8.11627,
-       47.856045
+       7.779798,
+       48.029938
       ],
       [
-       8.120937,
-       47.854011
+       7.776467,
+       48.027569
       ],
       [
-       8.123862,
-       47.850433
+       7.761784,
+       48.032119
       ],
       [
-       8.123756,
-       47.847342
+       7.75897,
+       48.029017
       ],
       [
-       8.129071,
-       47.839847
+       7.748183,
+       48.025622
       ],
       [
-       8.128599,
-       47.837351
+       7.727649,
+       48.023589
       ],
       [
-       8.13334,
-       47.833047
+       7.717778,
+       48.0241
       ],
       [
-       8.142026,
-       47.830284
+       7.715631,
+       48.025079
       ],
       [
-       8.157219,
-       47.823276
-      ],
-      [
-       8.170089,
-       47.82284
-      ],
-      [
-       8.172709,
-       47.82173
-      ],
-      [
-       8.1741,
-       47.824638
-      ],
-      [
-       8.177766,
-       47.822501
-      ],
-      [
-       8.181737,
-       47.823381
+       7.717293,
+       48.026524
       ]
-     ],
-     "type": "LineString"
+     ]
     },
-    "google_maps_url": "https://www.google.com/maps/dir/?api=1&origin=47.823318,8.181737&destination=47.823318,8.181737&travelmode=driving&waypoints=47.8440161%2C7.9390748%7C47.8288434%2C7.9490315"
+    "google_maps_url": "https://www.google.com/maps/dir/?api=1&origin=48.02667,7.7172&destination=48.02667,7.7172&travelmode=driving&waypoints=47.8440161%2C7.9390748%7C47.8288434%2C7.9490315"
    }
   },
   {
@@ -4368,16 +4004,16 @@
    "overnight": "hotel_rust",
    "plan": [
     {
-     "en": "Check out by 10:00 and drive 60 km / 1h04 to Triberg: the lower part of the waterfalls and the squirrels (1 h).",
-     "he": "צ'ק-אאוט עד 10:00 ונסיעה של 60 ק״מ / 1:04 לטריברג: החלק התחתון של המפלים והסנאים (שעה)."
+     "en": "Check out by 10:00 and drive 68.5 km / 1h10 to Triberg: the lower part of the waterfalls and the squirrels (1 h).",
+     "he": "צ'ק-אאוט עד 10:00 ונסיעה של 68.5 ק״מ / 1:10 לטריברג: החלק התחתון של המפלים והסנאים (שעה)."
     },
     {
-     "en": "3 km / 6 min to the Eble Uhren-Park giant cuckoo clock (arrive on the hour or half hour), then 15 km / 18 min to Gutach: the Vogtsbauernhof open-air museum (children's workshops run in the school holidays) and the summer toboggan next door.",
-     "he": "3 ק״מ / 6 דק' לשעון הקוקייה הענק באבלה אורן-פארק (להגיע בשעה עגולה או בחצי), ואז 15 ק״מ / 18 דק' לגוטאך: מוזיאון פוגטסבאוארנהוף (סדנאות ילדים בחופשת הקיץ) ומגלשת הקיץ הסמוכה."
+     "en": "3 km / 7 min to the Eble Uhren-Park giant cuckoo clock (arrive on the hour or half hour), then 15 km / 18 min to Gutach: the Vogtsbauernhof open-air museum (children's workshops run in the school holidays) and the summer toboggan next door.",
+     "he": "3 ק״מ / 7 דק' לשעון הקוקייה הענק באאבלה אוהרן-פארק (להגיע בשעה עגולה או בחצי שעה), ואז 15 ק״מ / 18 דק' לגוטאך: מוזיאון החוות הפתוח פוגטסבאוארנהוף (סדנאות לילדים בחופשת בית הספר) ומגלשת הקיץ הסמוכה."
     },
     {
-     "en": "71 km / 58 min to Rust; check-in from 16:00 (self check-in); supermarket in Rust or Ringsheim. Total driving 2h26 – the longest day. Optional: Rulantica evening ticket (17:00–22:00) if the kids still have energy.",
-     "he": "71 ק״מ / 58 דק' לרוסט; צ'ק-אין מ-16:00 (צ'ק-אין עצמי); סופרמרקט ברוסט או ברינגסהיים. בסך הכול 2:26 שעות נסיעה – היום הארוך ביותר. אופציונלי: כרטיס ערב לרולנטיקה (17:00–22:00) אם לילדים עוד יש כוח."
+     "en": "71 km / 59 min to Rust; check-in from 16:00 (self check-in); supermarket in Rust or Ringsheim. Total driving 2h34 – the longest day. Optional: Rulantica evening ticket (17:00–22:00) if the kids still have energy.",
+     "he": "71 ק״מ / 59 דק' לרוסט; צ'ק-אין מ-16:00 (צ'ק-אין עצמי); סופרמרקט ברוסט או ברינגסהיים. סך הכול 2:34 שעות נסיעה – היום הארוך ביותר. אופציונלי: כרטיס ערב לרולנטיקה (17:00–22:00) אם לילדים נשאר כוח."
     }
    ],
    "attractions": [
@@ -4387,52 +4023,52 @@
     "gutach_bob"
    ],
    "route": {
-    "km": 148.7,
-    "minutes": 146,
+    "km": 157.5,
+    "minutes": 154,
     "legs": [
      {
-      "from": "Schönhier apartment, Schluchsee",
-      "to": "Triberg waterfalls (lower entrance)",
-      "km": 59.8,
-      "min": 64
+      "from": "Zum Rebberg apartment, Freiburg-Waltershofen",
+      "to": "Triberg waterfalls",
+      "km": 68.5,
+      "min": 70
      },
      {
-      "from": "Triberg waterfalls (lower entrance)",
-      "to": "Eble Uhren-Park (giant cuckoo clock), Triberg",
-      "km": 2.9,
-      "min": 6
+      "from": "Triberg waterfalls",
+      "to": "Eble Uhren-Park (giant cuckoo clock)",
+      "km": 3.0,
+      "min": 7
      },
      {
-      "from": "Eble Uhren-Park (giant cuckoo clock), Triberg",
-      "to": "Vogtsbauernhof open-air museum, Gutach",
+      "from": "Eble Uhren-Park (giant cuckoo clock)",
+      "to": "Vogtsbauernhof, Gutach",
       "km": 15.1,
       "min": 18
      },
      {
-      "from": "Vogtsbauernhof open-air museum, Gutach",
+      "from": "Vogtsbauernhof, Gutach",
       "to": "Busch's Gästehaus, Rust",
       "km": 70.8,
-      "min": 58
+      "min": 59
      }
     ],
     "points": [
      {
-      "name": "Schönhier apartment, Schluchsee",
-      "lat": 47.823318,
-      "lng": 8.181737
+      "name": "Zum Rebberg apartment, Freiburg-Waltershofen",
+      "lat": 48.02667,
+      "lng": 7.7172
      },
      {
-      "name": "Triberg waterfalls (lower entrance)",
+      "name": "Triberg waterfalls",
       "lat": 48.1283833,
       "lng": 8.2301745
      },
      {
-      "name": "Eble Uhren-Park (giant cuckoo clock), Triberg",
+      "name": "Eble Uhren-Park (giant cuckoo clock)",
       "lat": 48.1475498,
       "lng": 8.2410928
      },
      {
-      "name": "Vogtsbauernhof open-air museum, Gutach",
+      "name": "Vogtsbauernhof, Gutach",
       "lat": 48.2702497,
       "lng": 8.2009171
      },
@@ -4443,118 +4079,171 @@
      }
     ],
     "geometry": {
+     "type": "LineString",
      "coordinates": [
       [
-       8.181737,
-       47.823381
+       7.717293,
+       48.026524
       ],
       [
-       8.157219,
-       47.823276
+       7.71617,
+       48.023951
       ],
       [
-       8.13334,
-       47.833047
+       7.743648,
+       48.024896
       ],
       [
-       8.121369,
-       47.853609
+       7.761784,
+       48.032119
       ],
       [
-       8.109215,
-       47.854165
+       7.778891,
+       48.027872
       ],
       [
-       8.095642,
-       47.869674
+       7.784379,
+       48.02228
       ],
       [
-       8.145372,
-       47.887245
+       7.806725,
+       48.040917
       ],
       [
-       8.169524,
-       47.905405
+       7.813165,
+       48.062778
       ],
       [
-       8.160773,
-       47.909915
+       7.858331,
+       48.046049
       ],
       [
-       8.189263,
-       47.92421
+       7.873386,
+       48.05853
       ],
       [
-       8.141899,
-       47.980847
+       7.897601,
+       48.061071
       ],
       [
-       8.154864,
-       47.991562
+       7.928059,
+       48.077637
       ],
       [
-       8.184803,
-       47.994262
+       7.967645,
+       48.089033
       ],
       [
-       8.202689,
-       48.005063
+       7.994565,
+       48.11332
       ],
       [
-       8.195407,
-       48.025749
+       7.999215,
+       48.126139
       ],
       [
-       8.179839,
-       48.020986
+       8.009992,
+       48.136166
       ],
       [
-       8.174627,
-       48.038733
+       8.020733,
+       48.137781
       ],
       [
-       8.205726,
-       48.050697
+       8.029868,
+       48.148444
       ],
       [
-       8.203164,
-       48.079135
+       8.072145,
+       48.171674
       ],
       [
-       8.211115,
-       48.079692
+       8.100948,
+       48.196459
       ],
       [
-       8.197765,
-       48.088436
+       8.141551,
+       48.213325
       ],
       [
-       8.210682,
-       48.098273
+       8.152929,
+       48.225837
       ],
       [
-       8.201157,
-       48.102704
+       8.167881,
+       48.227821
       ],
       [
-       8.222199,
-       48.133139
+       8.176413,
+       48.237897
+      ],
+      [
+       8.180532,
+       48.232685
+      ],
+      [
+       8.197092,
+       48.237516
+      ],
+      [
+       8.204261,
+       48.231768
+      ],
+      [
+       8.21473,
+       48.234368
+      ],
+      [
+       8.222463,
+       48.224922
+      ],
+      [
+       8.225489,
+       48.209819
+      ],
+      [
+       8.234313,
+       48.204741
+      ],
+      [
+       8.230633,
+       48.179272
+      ],
+      [
+       8.241033,
+       48.146291
       ],
       [
        8.229861,
        48.128501
       ],
       [
+       8.240016,
+       48.138768
+      ],
+      [
        8.241066,
        48.147762
+      ],
+      [
+       8.230633,
+       48.179272
       ],
       [
        8.234355,
        48.20464
       ],
       [
+       8.225146,
+       48.210406
+      ],
+      [
        8.200781,
        48.270209
+      ],
+      [
+       8.196659,
+       48.281754
       ],
       [
        8.183298,
@@ -4569,12 +4258,40 @@
        48.283463
       ],
       [
+       8.075831,
+       48.287401
+      ],
+      [
+       8.064446,
+       48.293383
+      ],
+      [
+       8.059253,
+       48.306524
+      ],
+      [
+       8.046613,
+       48.311368
+      ],
+      [
        8.02022,
        48.336957
       ],
       [
+       8.017152,
+       48.355115
+      ],
+      [
+       8.028777,
+       48.379713
+      ],
+      [
        8.024386,
        48.388518
+      ],
+      [
+       7.963781,
+       48.431536
       ],
       [
        7.954025,
@@ -4601,8 +4318,20 @@
        48.425378
       ],
       [
+       7.867171,
+       48.409447
+      ],
+      [
+       7.822371,
+       48.382627
+      ],
+      [
        7.794344,
        48.357711
+      ],
+      [
+       7.7887,
+       48.342953
       ],
       [
        7.787706,
@@ -4613,13 +4342,16 @@
        48.254443
       ],
       [
-       7.730845,
-       48.267347
+       7.758229,
+       48.253436
+      ],
+      [
+       7.73075,
+       48.267334
       ]
-     ],
-     "type": "LineString"
+     ]
     },
-    "google_maps_url": "https://www.google.com/maps/dir/?api=1&origin=47.823318,8.181737&destination=48.267369,7.730772&travelmode=driving&waypoints=48.1283833%2C8.2301745%7C48.1475498%2C8.2410928%7C48.2702497%2C8.2009171"
+    "google_maps_url": "https://www.google.com/maps/dir/?api=1&origin=48.02667,7.7172&destination=48.267369,7.730772&travelmode=driving&waypoints=48.1283833%2C8.2301745%7C48.1475498%2C8.2410928%7C48.2702497%2C8.2009171"
    }
   },
   {
@@ -4630,46 +4362,46 @@
     "he": "ש'"
    },
    "title": {
-    "en": "Freiburg: the Bächle, the Saturday cathedral market and the Mundenhof animals",
-    "he": "פרייבורג: תעלות הבֶּכְלֶה, שוק הקתדרלה של שבת וחיות מונדנהוף"
+    "en": "Freiburg: the Bächle, the Saturday cathedral market and the Schauinsland gondola",
+    "he": "פרייבורג: תעלות הבֶּכְלֶה, שוק השבת ליד הקתדרלה ורכבל שאואינסלנד"
    },
    "trail": "blue",
    "overnight": "hotel_rust",
    "plan": [
     {
-     "en": "Drive 40 min to Freiburg by 10:00 (park in a central garage – Saturday is busy); the Bächle with a little wooden boat, the Münstermarkt (Sat 7:30–14:00) and a 'Lange Rote' sausage; organ music in the cathedral at 11:30 on many Saturdays.",
-     "he": "נסיעה של 40 דקות לפרייבורג עד 10:00 (חניון מרכזי – בשבת עמוס); תעלות הבֶּכְלֶה עם סירת עץ קטנה, שוק המינסטר (שבת 7:30–14:00) ונקניקיית 'לנגה רוטה'; בשבתות רבות מוזיקת עוגב בקתדרלה ב-11:30."
+     "en": "Drive 30 min to Freiburg by 10:00 (park in a central garage – Saturday is busy); the Bächle with a little wooden boat, the Münstermarkt (Sat 7:30–14:00) and a 'Lange Rote' sausage; organ music in the cathedral at 11:30 on many Saturdays.",
+     "he": "נסיעה של 30 דק' לפרייבורג עד 10:00 (חניון מרכזי – בשבת עמוס); תעלות הבֶּכְלֶה עם סירת עץ קטנה, שוק המינסטר (שבת 7:30–14:00) ונקניקיית 'לנגה רוטה'; מוזיקת עוגב בקתדרלה ב-11:30 בהרבה שבתות."
     },
     {
-     "en": "Early afternoon at the free Mundenhof animal park (15 min west of the centre). Back to Rust (about 35 min). Total driving 1h17. Shops are open until about 20:00 – stock up for Sunday.",
-     "he": "מוקדם אחר הצהריים בפארק החיות מונדנהוף (חינם, 15 דקות מערבית למרכז). חזרה לרוסט (כ-35 דק'). בסך הכול 1:17 שעות נסיעה. החנויות פתוחות עד כ-20:00 – לקנות ליום ראשון."
+     "en": "After lunch, 8 km / 16 min to the Schauinsland gondola valley station in Horben: 20 minutes up, the lookout tower and the meadows on top. Back to Rust (45 min). Total driving 1h31. Shops are open until about 20:00 – stock up for Sunday.",
+     "he": "אחרי ארוחת הצהריים, 8 ק״מ / 16 דק' לתחנת העמק של רכבל שאואינסלנד בהורבן: 20 דקות עלייה, מגדל התצפית והאחו למעלה. חזרה לרוסט (45 דק'). סך הכול 1:31 שעות נסיעה. החנויות פתוחות עד כ-20:00 – להצטייד ליום ראשון."
     }
    ],
    "attractions": [
     "freiburg_old",
-    "mundenhof"
+    "schauinsland"
    ],
    "route": {
-    "km": 80.4,
-    "minutes": 77,
+    "km": 92.4,
+    "minutes": 91,
     "legs": [
      {
       "from": "Busch's Gästehaus, Rust",
       "to": "Freiburg old town (Münsterplatz)",
-      "km": 35.7,
+      "km": 35.8,
       "min": 30
      },
      {
       "from": "Freiburg old town (Münsterplatz)",
-      "to": "Mundenhof animal park, Freiburg",
-      "km": 9.8,
-      "min": 17
+      "to": "Schauinsland gondola valley station, Horben",
+      "km": 8.1,
+      "min": 16
      },
      {
-      "from": "Mundenhof animal park, Freiburg",
+      "from": "Schauinsland gondola valley station, Horben",
       "to": "Busch's Gästehaus, Rust",
-      "km": 34.8,
-      "min": 30
+      "km": 48.5,
+      "min": 45
      }
     ],
     "points": [
@@ -4684,9 +4416,9 @@
       "lng": 7.8527895
      },
      {
-      "name": "Mundenhof animal park, Freiburg",
-      "lat": 48.0164472,
-      "lng": 7.7780524
+      "name": "Schauinsland gondola valley station, Horben",
+      "lat": 47.9393,
+      "lng": 7.8724
      },
      {
       "name": "Busch's Gästehaus, Rust",
@@ -4695,38 +4427,19 @@
      }
     ],
     "geometry": {
+     "type": "LineString",
      "coordinates": [
       [
-       7.730845,
-       48.267347
-      ],
-      [
-       7.735608,
-       48.267179
-      ],
-      [
-       7.747928,
-       48.258197
-      ],
-      [
-       7.759315,
-       48.252608
+       7.73075,
+       48.267334
       ],
       [
        7.761369,
        48.253178
       ],
       [
-       7.751693,
-       48.234219
-      ],
-      [
        7.747092,
        48.218184
-      ],
-      [
-       7.745659,
-       48.19895
       ],
       [
        7.748245,
@@ -4741,20 +4454,8 @@
        48.123528
       ],
       [
-       7.795295,
-       48.092874
-      ],
-      [
-       7.810324,
-       48.069985
-      ],
-      [
        7.811041,
        48.061421
-      ],
-      [
-       7.824016,
-       48.059341
       ],
       [
        7.856742,
@@ -4769,96 +4470,88 @@
        48.016603
       ],
       [
-       7.854656,
-       48.011765
-      ],
-      [
        7.854248,
        47.996218
       ],
       [
-       7.856109,
-       47.997343
+       7.857927,
+       47.996506
       ],
       [
-       7.843882,
-       47.999573
+       7.847889,
+       47.989431
       ],
       [
-       7.839755,
-       47.992142
+       7.847553,
+       47.972214
       ],
       [
-       7.835757,
-       47.99284
+       7.863068,
+       47.960848
       ],
       [
-       7.805785,
-       48.004716
+       7.867935,
+       47.940421
       ],
       [
-       7.79406,
-       48.017307
+       7.872364,
+       47.939341
       ],
       [
-       7.790734,
-       48.012313
+       7.878159,
+       47.939645
       ],
       [
-       7.780762,
-       48.007735
+       7.872145,
+       47.935973
       ],
       [
-       7.776676,
-       48.00951
+       7.874173,
+       47.932785
       ],
       [
-       7.776883,
-       48.016616
+       7.885808,
+       47.930891
       ],
       [
-       7.776676,
-       48.00951
+       7.873976,
+       47.932975
       ],
       [
-       7.780762,
-       48.007735
+       7.878159,
+       47.939645
       ],
       [
-       7.795392,
-       48.016265
+       7.868177,
+       47.940088
       ],
       [
-       7.787077,
-       48.021834
+       7.863068,
+       47.960848
       ],
       [
-       7.786704,
-       48.024346
+       7.848204,
+       47.970907
       ],
       [
-       7.8007,
-       48.034333
+       7.848299,
+       47.990588
       ],
       [
-       7.807706,
-       48.042325
+       7.806529,
+       48.004309
       ],
       [
-       7.812254,
-       48.052972
+       7.78671,
+       48.022368
       ],
       [
-       7.812339,
-       48.064189
+       7.808756,
+       48.044013
       ],
       [
-       7.808703,
-       48.073547
-      ],
-      [
-       7.7952,
-       48.09343
+       7.8122,
+       48.064817
       ],
       [
        7.783781,
@@ -4873,41 +4566,20 @@
        48.181364
       ],
       [
-       7.745782,
-       48.201319
-      ],
-      [
        7.747547,
        48.219593
-      ],
-      [
-       7.754733,
-       48.240725
       ],
       [
        7.763024,
        48.252755
       ],
       [
-       7.76239,
-       48.251433
-      ],
-      [
-       7.746244,
-       48.259258
-      ],
-      [
-       7.735608,
-       48.267179
-      ],
-      [
-       7.730845,
-       48.267347
+       7.73075,
+       48.267334
       ]
-     ],
-     "type": "LineString"
+     ]
     },
-    "google_maps_url": "https://www.google.com/maps/dir/?api=1&origin=48.267369,7.730772&destination=48.267369,7.730772&travelmode=driving&waypoints=47.9955824%2C7.8527895%7C48.0164472%2C7.7780524"
+    "google_maps_url": "https://www.google.com/maps/dir/?api=1&origin=48.267369,7.730772&destination=48.267369,7.730772&travelmode=driving&waypoints=47.9955824%2C7.8527895%7C47.9393%2C7.8724"
    }
   },
   {
@@ -5165,8 +4837,8 @@
      "he": "מתחילים במתקני הילדים הפופולריים כשהתורים קצרים; מנוחה בצהריים בדירה הממוזגת קלה כי היא כל כך קרובה."
     },
     {
-     "en": "Back by about 18:00: pack, agree the 07:30 key drop with the host, and an early night.",
-     "he": "חוזרים בסביבות 18:00: אריזה, סיכום עם המארח על השארת המפתח ב-07:30, ולישון מוקדם."
+     "en": "Back by about 18:00: pack, agree the 06:45 key drop with the host, and an early night.",
+     "he": "חוזרים בסביבות 18:00: אריזה, סיכום עם המארח על השארת המפתח ב-06:45, ולישון מוקדם."
     }
    ],
    "attractions": [
@@ -5361,17 +5033,17 @@
    "overnight": null,
    "plan": [
     {
-     "en": "Iberia IB 628 + IB 1873 departs 11:55 and lands in TLV at 23:20.",
-     "he": "איבריה IB 628 + IB 1873 ממריאה ב-11:55 ונוחתת בנתב\"ג ב-23:20.",
+     "en": "Lufthansa LH 1187 + LH 694 departs 11:20 and lands in TLV at 19:10.",
+     "he": "לופטהנזה LH 1187 + LH 694 ממריאה ב-11:20 ונוחתת בנתב\"ג ב-19:10.",
      "flight": "back"
     },
     {
-     "en": "Leave Rust at about 07:30 at the latest (07:00 gives a buffer for Tuesday-morning traffic around Basel and Zurich): self check-out with the key left as agreed (official check-out is by 10:00). Drive 182 km / 2h00: A5 and A98 to Rheinfelden, into Switzerland, Swiss A3/A1/A11 to Zurich Airport.",
-     "he": "יוצאים מרוסט לכל המאוחר בסביבות 07:30 (07:00 נותן מרווח לתנועת בוקר של יום שלישי סביב בזל וציריך): צ'ק-אאוט עצמי והשארת המפתח כפי שסוכם (הצ'ק-אאוט הרשמי עד 10:00). נסיעה של 182 ק״מ / 2:00: A5 ו-A98 עד ריינפלדן, כניסה לשווייץ, ואז A3/A1/A11 לשדה התעופה של ציריך."
+     "en": "Leave Rust at about 06:45 (07:00 at the latest – allow for Tuesday-morning traffic around Basel and Zurich): self check-out with the key left as agreed (official check-out is by 10:00). Drive 182 km / 2h00: A5 and A98 to Rheinfelden, into Switzerland, Swiss A3/A1/A11 to Zurich Airport.",
+     "he": "יוצאים מרוסט בסביבות 06:45 (לכל המאוחר 07:00 – לתנועת בוקר של יום שלישי סביב בזל וציריך): צ'ק-אאוט עצמי והשארת המפתח כפי שסוכם (הצ'ק-אאוט הרשמי עד 10:00). נסיעה של 182 ק״מ / 2:00: A5 ו-A98 עד ריינפלדן, כניסה לשווייץ, ואז A3/A1/A11 לשדה התעופה של ציריך."
     },
     {
-     "en": "Return the car at the rental centre and be at the airport by about 09:30 (allow 15–20 min for the car), then check in for the flight.",
-     "he": "החזרת הרכב במרכז ההשכרה והגעה לשדה עד כ-09:30 (להקצות 15–20 דקות לרכב), ואז צ'ק-אין לטיסה."
+     "en": "Return the car at the rental centre and be at the terminal by about 09:15 (allow 15–20 min for the car), then check in. For a relaxed morning: Lufthansa LH 1191 + LH 690 at 14:35 (lands 23:15) cost the same on 26 Dec (€1,087) – then leave Rust at about 10:00.",
+     "he": "החזרת הרכב במרכז ההשכרה והגעה לטרמינל עד כ-09:15 (להקצות 15–20 דקות לרכב), ואז צ'ק-אין. לבוקר רגוע: לופטהנזה LH 1191 + LH 690 ב-14:35 (נחיתה ב-23:15) עלתה אותו דבר ב-26.12 (1,087 €) – ואז יוצאים מרוסט בסביבות 10:00."
     }
    ],
    "attractions": [],
@@ -5560,18 +5232,18 @@
   }
  ],
  "routes_total": {
-  "km": 690.2,
-  "minutes": 658
+  "km": 852.0,
+  "minutes": 826
  },
  "budget": {
   "lines": [
    {
     "key": "flights",
-    "eur": 1888,
+    "eur": 2122,
     "status": "live",
     "label": {
-     "en": "Flights – Aegean A3 459 + A3 448 + Iberia IB 628 + IB 1873, 4 passengers",
-     "he": "טיסות – אגיאן A3 459 + A3 448 + איבריה IB 628 + IB 1873, 4 נוסעים"
+     "en": "Flights – Iberia IB 1874 + IB 631 + Lufthansa LH 1187 + LH 694, 4 passengers",
+     "he": "טיסות – איבריה IB 1874 + IB 631 + לופטהנזה LH 1187 + LH 694, 4 נוסעים"
     }
    },
    {
@@ -5630,11 +5302,11 @@
    },
    {
     "key": "fuel",
-    "eur": 102,
+    "eur": 126,
     "status": "estimate",
     "label": {
-     "en": "Fuel – ≈ 745 km",
-     "he": "דלק – כ-745 ק\"מ"
+     "en": "Fuel – ≈ 920 km",
+     "he": "דלק – כ-920 ק\"מ"
     }
    },
    {
@@ -5648,7 +5320,7 @@
    },
    {
     "key": "hotels",
-    "eur": 2057.35,
+    "eur": 1601.22,
     "status": "live",
     "label": {
      "en": "Hotels – 2 stays, 9 nights, free cancellation",
@@ -5657,30 +5329,30 @@
    },
    {
     "key": "att",
-    "eur": 840,
+    "eur": 943.0,
     "status": "mixed",
     "label": {
-     "en": "Attractions & Rust (Europa-Park) public transport (840.0 EUR)",
-     "he": "אטרקציות ותחבורה ציבורית ברוסט (אירופה-פארק) (840.0 EUR)"
+     "en": "Attractions & Rust (Europa-Park) public transport (943.0 EUR)",
+     "he": "אטרקציות ותחבורה ציבורית ברוסט (אירופה-פארק) (943.0 EUR)"
     }
    }
   ],
-  "total_eur": 5980.35,
-  "live_part_eur": 3945.35,
-  "attractions_local": 840.0,
-  "fuel_km": 745
+  "total_eur": 5885.22,
+  "live_part_eur": 3723.22,
+  "attractions_local": 943.0,
+  "fuel_km": 920
  },
  "ui": {
   "en": {
    "dir": "ltr",
    "lang": "en",
-   "eyebrow": "Germany – Black Forest v4 research · hotels checked 10 Dec 2026, flights 19 Nov / 11 Dec 2026 · awaiting your approval",
+   "eyebrow": "Germany – Black Forest v5 research · prices checked 26 Dec 2026 · awaiting your approval",
    "total": "Estimated total",
    "live_of": "of which {x} live prices",
    "flights": "Flights",
    "bases": "Bases",
    "bases_v": "2 places",
-   "bases_s": "Lake Schluchsee 5 + Rust (Europa-Park) apartment 4 nights",
+   "bases_s": "Freiburg apartment 5 + Rust (Europa-Park) apartment 4 nights",
    "driving": "Driving",
    "drive_s": "car all 10 days",
    "changes": "How this plan was chosen",
@@ -5727,23 +5399,23 @@
    "gmaps": "Google Maps",
    "open_route": "Open route in Google Maps",
    "overnight": "Overnight",
-   "home": "Home: TLV 23:20",
+   "home": "Home: TLV 19:10",
    "optional": "OPTIONAL",
    "live": "LIVE",
    "est": "EST",
    "checked": "CHECKED",
    "mixed": "MIXED",
    "photo_by": "Photo",
-   "legend": "LIVE = live price (hotels 10 Dec 2026, flights 19 Nov / 11 Dec 2026; ratings Oct–Dec 2026) · EST = estimate · CHECKED = official or 2026 ticket price. EUR.",
+   "legend": "LIVE = live price found 26 Dec 2026 (ratings: Oct–Dec 2026) · EST = estimate · CHECKED = official or 2026 ticket price. EUR.",
    "version": "Version",
    "book": "Book on Booking.com",
    "routes_note": "OSRM (OpenStreetMap) times without traffic; allow 10–20% extra.",
    "excluded": "Not included: food, souvenirs, insurance, home-airport parking, optional attractions.",
    "next": "Next step",
-   "next_t": "Germany – Black Forest v4 is in the mobile web app next to the Czech trip (choose it at the top). Tell me what to change and I'll make the next version.",
+   "next_t": "Germany – Black Forest v5 is in the mobile web app next to the Czech trip (choose it at the top). Tell me what to change and I'll make the next version.",
    "trails": {
     "red": "",
-    "blue": "Lake Schluchsee",
+    "blue": "Freiburg base",
     "green": "Travel day",
     "yellow": "Rust (Europa-Park)"
    },
@@ -5751,7 +5423,7 @@
    "taxi_note": "Taxi leg (no rental car).",
    "no_drive_air": "Short walk or hotel shuttle from the terminal.",
    "cmp_item": "Item",
-   "dates2": "Dates compared on 19 Nov 2026 (flights that fit the plan + estimated bags, hotels with free cancellation, car)",
+   "dates2": "Dates compared on 26 Dec 2026 (flights that fit the plan + estimated bags, hotels with free cancellation, car)",
    "start": "Dates",
    "airport_n": "Airport night",
    "lipno_n": "Lipno 4 nights",
@@ -5767,13 +5439,13 @@
   "he": {
    "dir": "rtl",
    "lang": "he",
-   "eyebrow": "גרמניה – היער השחור גרסה 4 · מלונות נבדקו 10.12.2026, טיסות 19.11 / 11.12.2026 · ממתין לאישורך",
+   "eyebrow": "גרמניה – היער השחור גרסה 5 · מחירים נבדקו 26.12.2026 · ממתין לאישורך",
    "total": "סה\"כ משוער",
    "live_of": "מתוכם {x} מחירים חיים",
    "flights": "טיסות",
    "bases": "בסיסים",
    "bases_v": "2 מקומות",
-   "bases_s": "אגם שלוכזה 5 + דירה ברוסט (אירופה-פארק) 4 לילות",
+   "bases_s": "דירה בפרייבורג 5 + דירה ברוסט (אירופה-פארק) 4 לילות",
    "driving": "נהיגה",
    "drive_s": "רכב בכל 10 הימים",
    "changes": "איך נבחרה התוכנית",
@@ -5820,23 +5492,23 @@
    "gmaps": "Google Maps",
    "open_route": "פתח מסלול ב-Google Maps",
    "overnight": "לינה",
-   "home": "בבית: נתב\"ג 23:20",
+   "home": "בבית: נתב\"ג 19:10",
    "optional": "אופציונלי",
    "live": "חי",
    "est": "הערכה",
    "checked": "נבדק",
    "mixed": "משולב",
    "photo_by": "צילום",
-   "legend": "חי = מחיר חי (מלונות 10.12.2026, טיסות 19.11 / 11.12.2026; דירוגים אוקטובר–דצמבר 2026) · הערכה = הערכה · נבדק = מחיר כרטיס רשמי או מ-2026. אירו.",
+   "legend": "חי = מחיר חי מ-26.12.2026 (דירוגים: אוקטובר–דצמבר 2026) · הערכה = הערכה · נבדק = מחיר כרטיס רשמי או מ-2026. אירו.",
    "version": "גרסה",
    "book": "הזמנה ב-Booking.com",
    "routes_note": "זמני OSRM (OpenStreetMap) בלי פקקים; כדאי להוסיף 10–20%.",
    "excluded": "לא כלול: אוכל, מזכרות, ביטוח, חניה בנתב\"ג, אטרקציות אופציונליות.",
    "next": "השלב הבא",
-   "next_t": "גרמניה – היער השחור גרסה 4 נמצאת באפליקציית הטלפון ליד הטיול לצ'כיה (בוחרים למעלה). כתבו לי מה לשנות ואכין את הגרסה הבאה.",
+   "next_t": "גרמניה – היער השחור גרסה 5 נמצאת באפליקציית הטלפון ליד הטיול לצ'כיה (בוחרים למעלה). כתבו לי מה לשנות ואכין את הגרסה הבאה.",
    "trails": {
     "red": "",
-    "blue": "אגם שלוכזה",
+    "blue": "בסיס פרייבורג",
     "green": "יום נסיעה",
     "yellow": "רוסט (אירופה-פארק)"
    },
@@ -5844,7 +5516,7 @@
    "taxi_note": "נסיעה במונית (בלי רכב שכור).",
    "no_drive_air": "הליכה קצרה או שאטל המלון מהטרמינל.",
    "cmp_item": "פריט",
-   "dates2": "השוואת תאריכים מ-19.11.2026 (טיסות שמתאימות לתוכנית + הערכת כבודה, מלונות עם ביטול חינם, רכב)",
+   "dates2": "השוואת תאריכים מ-26.12.2026 (טיסות שמתאימות לתוכנית + הערכת כבודה, מלונות עם ביטול חינם, רכב)",
    "start": "תאריכים",
    "airport_n": "לילה בשדה",
    "lipno_n": "ליפנו 4 לילות",
@@ -5859,16 +5531,16 @@
   }
  },
  "approved": {
-  "version": "de v4",
-  "approved_on": "2026-12-10",
+  "version": "de v5",
+  "approved_on": "2026-12-26",
   "by": "traveller"
  },
  "map": {
   "country_outline_file": "germany.geojson",
   "outline_source": "Natural Earth (public domain) via world-atlas 2.0.2",
   "center": [
-   47.95,
-   8.1
+   47.98,
+   7.95
   ],
   "zoom": 8,
   "tiles_online": {

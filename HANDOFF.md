@@ -27,6 +27,19 @@ new Claude session) continues the work. Read this first, then `VERSIONS.md` (his
 > outbound must be chosen (cheapest evening-shape fit IB 1874 + IB 631 05:30→19:00 ≈ €1,028). Engine: Day-1 taxi ≤ 35 min
 > counts as near the airport; ge `back_latest_dep` 02:00. See `VERSIONS.md`.
 
+> **Update 26 Dec 2026.** All seven trips were re-priced and published (`tools/data/2026-12-26/`): cz v12 €4,492,
+> hu v8 €4,958, pl v10 €5,583, ro v8 €4,956, si v8 €5,758, ge v8 €4,405, de v5 €5,885. Google Flights returned HTTP 429
+> on the first search, so flight lists come from the Kiwi.com and Skiplagged search servers via the new
+> `tools/flights/agg.py` (usage in its docstring; it writes `flights.json` in the usual format, so `update.py` runs
+> unchanged; the change notes now name the source from each list's `source`). Slovenia: one Lufthansa round trip on
+> Expedia, split by leg. Structural changes, each from a script in the snapshot folder that rebuilds `base/`:
+> **Black Forest** moved to Freiburg (Zum Rebberg, room A/C) with the Badeparadies day (`de_v5.py`), which closes the
+> Schluchsee fan problem; **Czechia** swapped Jedeme Lipno for Apartmán PŘÍRODNÍ (`cz_v12.py`) – **my pick, the owner
+> has not chosen it**. Hand-written change notes: `notes.py` → `patch_<cc>.json`. Drive times: `osrm_get.py` (OSRM).
+> 18 Dec hotel prices for WestSide, Muznik, Ramada and Steel Tower were lower-occupancy rates; corrected. Open: the
+> owner's OK on PŘÍRODNÍ; the Black Forest late check-in (lands 19:00, about 21:45 at the flat; the 14:00 IB 629
+> landing costs the same but the engine's evening shape skips it); alternatives under unchanged hotels not re-priced.
+
 ---
 
 ## 1. What this project is

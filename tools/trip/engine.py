@@ -23,13 +23,13 @@ ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__)
 # stays (at most 2 since 11 Dec 2026: city first, then the base; ge flies home at 00:20 after 8 nights)
 # stays of the evening-arrival shape: (hotel id, first night offset, check-out offset) counted from the start date
 TRIPS = {
-    "cz": dict(airport="PRG", stays=[("hotel_nova", 0, 4), ("hotel_jedeme", 4, 9)]),
+    "cz": dict(airport="PRG", stays=[("hotel_nova", 0, 4), ("hotel_prirodni", 4, 9)]),
     "hu": dict(airport="BUD", stays=[("hotel_westside", 0, 4), ("hotel_forras", 4, 9)]),
     "pl": dict(airport="KRK", stays=[("hotel_relaks", 0, 4), ("hotel_goralski", 4, 9)]),
     "ro": dict(airport="OTP", stays=[("hotel_carpathia", 0, 5), ("hotel_maison", 5, 9)]),
     "si": dict(airport="LJU", stays=[("hotel_bled", 0, 5), ("hotel_lj", 5, 9)]),
     "ge": dict(airport="TBS", stays=[("hotel_tb1", 0, 4), ("hotel_bj", 4, 8)], back_latest_dep=2 * 60),   # night flight after the evening drive from Borjomi
-    "de": dict(airport="ZRH", stays=[("hotel_schluchsee", 0, 5), ("hotel_rust", 5, 9)]),
+    "de": dict(airport="ZRH", stays=[("hotel_freiburg", 0, 5), ("hotel_rust", 5, 9)]),
 }
 START_DAYS = range(14, 23)                      # start dates 14-22 Aug 2027 (the trip ends 23-31 Aug)
 WIZZ = {"W6", "W4", "W9", "5W"}

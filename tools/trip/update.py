@@ -153,6 +153,11 @@ def baggage_text(o, b):
     return {"en": " ".join(parts_en) + f" Total ≈ €{total}.", "he": " ".join(parts_he) + f" סה\"כ כ-{total} €."}
 
 
+def src_name(*lists):
+    """Short flight-price source of the snapshot lists, e.g. 'Kiwi.com + Skiplagged' (older snapshots have no 'source': Google Flights)."""
+    return " / ".join(dict.fromkeys(l.get("source", "Google Flights").split(" (")[0] for l in lists))
+
+
 def find(flights, fn):
     return next((f for f in flights if f["fn"] == fn), None)
 
@@ -172,6 +177,7 @@ def change_notes(t, D0, D, opt, rows, checked, ver, start, prev_checked="2026-11
     o, b = opt["out"], opt["back"]
     old_o, old_b = D0["flights"]["chosen"]
     lo, lb = t.lists(start)
+    src = src_name(lo, lb)
     c, pc = dmy(checked), dmy(prev_checked)
     pc = {"en": pc["en"].rsplit(" ", 1)[0], "he": pc["he"].rsplit(".", 1)[0]}          # "9 Nov" / "9.11"
     n = int(ver.lstrip("v"))
@@ -188,9 +194,9 @@ def change_notes(t, D0, D, opt, rows, checked, ver, start, prev_checked="2026-11
                     f"{kind_he}: אותה טיסה, {fl_short(f, 'he')}, עכשיו {f['price']:,} € ({how_he}).")
         now = find(lst["flights"], old["flight"])
         was_en = (f"the {old['airline']} {old['flight']} of the previous version now costs {money(now['price'])} (was {money(old['price_eur'])})" if now
-                  else f"the {old['airline']} {old['flight']} of the previous version ({money(old['price_eur'])}) is no longer on Google's first results page")
+                  else f"the {old['airline']} {old['flight']} of the previous version ({money(old['price_eur'])}) is no longer in the {src} results")
         was_he = (f"הטיסה מהגרסה הקודמת, {he_air(old['airline'])} {old['flight']}, עולה עכשיו {now['price']:,} € (הייתה {old['price_eur']:,} €)" if now
-                  else f"הטיסה מהגרסה הקודמת, {he_air(old['airline'])} {old['flight']} ({old['price_eur']:,} €), כבר לא מופיעה בעמוד התוצאות הראשון של גוגל")
+                  else f"הטיסה מהגרסה הקודמת, {he_air(old['airline'])} {old['flight']} ({old['price_eur']:,} €), כבר לא מופיעה בתוצאות של {src}")
         return (f"{kind_en}: {was_en}, so the cheapest flight that fits is now {fl_short(f, 'en')} for {money(f['price'])}"
                 + (" – a nonstop." if not f["stops"] else "."),
                 f"{kind_he}: {was_he}, ולכן הזולה ביותר שמתאימה היא עכשיו {fl_short(f, 'he')} ב-{f['price']:,} €" + (" – טיסה ישירה." if not f["stops"] else "."))
@@ -204,9 +210,9 @@ def change_notes(t, D0, D, opt, rows, checked, ver, start, prev_checked="2026-11
     hot_en = (f"Hotels (the same ones, free cancellation, air-conditioned): {money(h_old)} → {money(h_new)}" + (f" ({det_en})." if moved else " – practically unchanged."))
     hot_he = (f"מלונות (אותם מלונות, ביטול חינם, ממוזגים): {h_old:,.0f} € ← {h_new:,.0f} €" + (f" ({det_he})." if moved else " – כמעט בלי שינוי."))
     tot_old, tot_new = D0["budget"]["total_eur"], D["budget"]["total_eur"]
-    en.append(f"What changed in {ver}: every price was re-checked on {c['en']} – flights on Google Flights, hotels on Booking.com. {' '.join(le)} {hot_en} "
+    en.append(f"What changed in {ver}: every price was re-checked on {c['en']} – flights on {src}, hotels on Booking.com. {' '.join(le)} {hot_en} "
               f"The estimated total is now about {money(tot_new)} (it was {money(tot_old)}). The plan itself – dates, places and days – is the same.")
-    he.append(f"מה השתנה בגרסה {n}: כל המחירים נבדקו מחדש ב-{c['he']} – טיסות ב-Google Flights, מלונות ב-Booking.com. {' '.join(lh)} {hot_he} "
+    he.append(f"מה השתנה בגרסה {n}: כל המחירים נבדקו מחדש ב-{c['he']} – טיסות ב-{src}, מלונות ב-Booking.com. {' '.join(lh)} {hot_he} "
               f"הסכום המשוער הוא עכשיו כ-{tot_new:,.0f} € (היה {tot_old:,.0f} €). התוכנית עצמה – תאריכים, מקומות וימים – לא השתנתה.")
 
     # dates
@@ -231,11 +237,9 @@ def change_notes(t, D0, D, opt, rows, checked, ver, start, prev_checked="2026-11
                   f"הערכת כבודה, מלונות עם ביטול חינם והרכב יחד כ-{four:,.0f} €. המלונות תומחרו מחדש לכל תאריך התחלה 14–22 באוגוסט.{morn_he}")
     else:
         en.append(f"Dates {sp['en']} ({sh['en']}) are kept: the flights that fit the plan, estimated bags, hotels with free cancellation and the car together ≈ {money(four)}. "
-                  f"Hotels were re-priced for every start date 14–22 Aug, but Google limited automated flight searches on {c['en']}, so flights could be re-priced only for "
-                  f"these dates and the date comparison of {pc['en']} was not repeated.{morn_en}")
+                  f"Only these dates were re-priced on {c['en']} (flights on {src}), so the date comparison of {pc['en']} was not repeated.{morn_en}")
         he.append(f"התאריכים {sp['he']} ({sh['he']}) נשארים: הטיסות שמתאימות לתוכנית, הערכת כבודה, מלונות עם ביטול חינם והרכב יחד כ-{four:,.0f} €. "
-                  f"המלונות תומחרו מחדש לכל תאריך התחלה 14–22 באוגוסט, אבל גוגל הגבילה חיפושי טיסות אוטומטיים ב-{c['he']}, ולכן טיסות תומחרו רק לתאריכים האלה "
-                  f"והשוואת התאריכים מ-{pc['he']} לא חזרה על עצמה.{morn_he}")
+                  f"ב-{c['he']} תומחרו מחדש רק התאריכים האלה (טיסות ב-{src}), ולכן השוואת התאריכים מ-{pc['he']} לא חזרה על עצמה.{morn_he}")
     en.append(f"Cheapest flights at any time of day, as you asked (at most one stop, no overnight connections). Out: {fl_short(o, 'en')}; back: {fl_short(b, 'en')}.")
     he.append(f"הטיסות הזולות בכל שעה, כמו שביקשת (עד עצירה אחת, בלי קונקשן לילי). הלוך: {fl_short(o, 'he')}; חזור: {fl_short(b, 'he')}.")
     for r in sorted(others, key=lambda r: r["total"])[:2]:
@@ -296,11 +300,12 @@ def apply(t, checked, ver, start=None, prev_checked=None):
     D["flights"]["baggage_eur"] = engine.bags(o) + engine.bags(b)
     D["flights"]["baggage_text"] = baggage_text(o, b)
     c_en, c_he = dmy(checked)["en"], dmy(checked)["he"]
+    src = src_name(lo, lb)
     D["flights"]["note"] = {
-        "en": f"Live Google Flights prices found {c_en}, total for 2 adults + 2 children, cheapest fare, bags not included. The options are the ones "
-              f"on Google's first results page for each date; flights with more than one stop are left out.",
-        "he": f"מחירים חיים מ-Google Flights מ-{c_he}, סה\"כ ל-2 מבוגרים + 2 ילדים, התעריף הזול ביותר, ללא כבודה. האפשרויות הן אלה שמופיעות "
-              f"בעמוד התוצאות הראשון של גוגל לכל תאריך; טיסות עם יותר מעצירה אחת לא נכללו."}
+        "en": f"Live {src} prices found {c_en}, total for 2 adults + 2 children, cheapest fare, bags not included. The options are the ones "
+              f"{src} returned for each date; flights with more than one stop are left out.",
+        "he": f"מחירים חיים מ-{src} מ-{c_he}, סה\"כ ל-2 מבוגרים + 2 ילדים, התעריף הזול ביותר, ללא כבודה. האפשרויות הן אלה "
+              f"שנמצאו ב-{src} לכל תאריך; טיסות עם יותר מעצירה אחת לא נכללו."}
     flight_lines(D, o, b)
 
     # ---- hotels

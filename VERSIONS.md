@@ -73,6 +73,25 @@ Also new in these versions: the taxi notes follow the real car days (the Black F
 
 Older versions stay in their folders (`cz/v7`, `cz/v8`, `v2`…`v6/`, `hu/v1`…`v3`, `pl/v1`…`v5`, `ro/v1`…`v4`, `si/v1`…`v3`, `ge/v1`…`v3`, `de/v1`, `de/v2`).
 
+## Price update, 26 Dec 2026 (all seven in the app)
+
+On 26–27 Dec 2026 every flight and every planned hotel was checked again on the current dates. Google Flights refused the first search (HTTP 429), so flights come from the Kiwi.com and Skiplagged search servers (`tools/flights/agg.py`: one ticket per direction, at most one stop, no overnight connection, EUR totals for 2 adults + 2 children, bags not included); Slovenia's two flights are one Lufthansa round-trip ticket on Expedia ($2,355.12 ≈ €2,199), split by the one-way prices. Hotels: Booking.com, the price Booking shows for 2 adults + 2 children, free cancellation, A/C in the room's own facility list. Snapshot: `tools/data/2026-12-26/`.
+
+| Destination | Version | Dates | Folder | Flights (out · back) | Hotels | Estimated total | Before |
+|---|---|---|---|---|---|---|---|
+| Czechia | v12 | Sat 21 – Mon 30 Aug 2027 | `cz/v12/` | QS 1285 18:25 €708 · QS 1284 12:45 €917 | €1,352 | about €4,492 | v11: €4,396 |
+| Hungary | v8 | Tue 17 – Thu 26 Aug 2027 | `hu/v8/` | W6 2306 20:55 €704 · 6H 728 11:40 €1,154 | €1,803 | about €4,958 | v7: €4,837 |
+| Poland | v10 | Tue 17 – Thu 26 Aug 2027 | `pl/v10/` | LH 681 + LH 1626 17:05 €1,008 · LH 1363 + LH 694 11:05 €1,170 (new, lands 19:10) | €1,735 | about €5,583 | v9: €5,408 |
+| Romania | v8 | Thu 19 – Sat 28 Aug 2027 | `ro/v8/` | W4 3254 16:45 €800 · H4 237 20:00 €933 | €1,746 | about €4,956 | v7: €4,949 |
+| Slovenia | v8 | Sun 15 – Tue 24 Aug 2027 | `si/v8/` | LH 695 + LH 1462 08:00 €1,108 · LH 1459 + LH 694 10:15 €1,091 (back to the early return) | €2,011 | about €5,758 | v7: €5,722 |
+| Georgia | v8 | Sun 15 – Tue 24 Aug 2027 | `ge/v8/` | 6H 891 19:40 €979 · 6H 898 00:20 €982 | €1,300 | about €4,405 | v7: €4,352 |
+| Black Forest | v5 | Sun 15 – Tue 24 Aug 2027 | `de/v5/` | IB 1874 + IB 631 05:30 €1,035 · LH 1187 + LH 694 11:20 €1,087 (both new) | €1,601 | about €5,885 | v4: €5,980 |
+
+- **Black Forest v5 – "Freiburg + water park".** Schönhier (Schluchsee) has a fan, not A/C, so nights 1–5 move to Zum Rebberg Ferienwohnungen, Freiburg-Waltershofen (two bedrooms, room A/C, €828, check-in 17:00–22:00), and the Badeparadies water world is a planned day. Days 1–7 re-planned with OSRM drive times (`de_v5.py`); Rust days 8–10 unchanged. Same price, other times: IB 1874 + IB 629 lands at 14:00; LH 1191 + LH 690 leaves at 14:35.
+- **Czechia v12.** Jedeme Lipno's room list shows no A/C, so Lake Lipno is now Apartmán PŘÍRODNÍ, Slupečná (two bedrooms, room A/C, €665) – my pick, not yet chosen by the owner. Days 5–10 re-routed from the new apartment (`cz_v12.py`).
+- **Price corrections.** The 18 Dec prices of WestSide (Budapest), Muznik (Bled), Ramada and Steel Tower (Georgia) were the cheapest occupancy variant, a rate for fewer guests; v8 uses Booking's price for this family. Busch's (Rust) is the One-Bedroom 4-guest rate €772.80.
+- Alternatives listed under the unchanged hotels keep their 10–11 Dec texts (not re-priced); the new Freiburg and Lipno alternatives were checked on 26–27 Dec.
+
 ## Slovenia v7, 20 Dec 2026 (in the app)
 
 - Flights re-checked on Kiwi.com and Expedia: Lufthansa round trip as one ticket €2,213 for 4 (Expedia ≈€2,205), was €2,545.
