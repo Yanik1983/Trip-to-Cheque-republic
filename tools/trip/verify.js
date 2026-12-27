@@ -57,6 +57,8 @@ const pages = args.filter(a => /^[a-z]{2}:v\d+$/.test(a));
     const want = JSON.parse(fs.readFileSync(`${__dirname}/../../app/${file}`, 'utf8'));
     const o = want.flights.choices.out.filter(c => c.default)[0], b = want.flights.choices.back.filter(c => c.default)[0];
     await page.click(`#dsel [data-dest="${id}"]`);
+    // the app marks the destination pressed only once its data file has loaded (slow on the live site)
+    await page.waitForSelector(`#dsel [data-dest="${id}"][aria-pressed="true"]`, { timeout: 15000 }).catch(() => {});
     await page.waitForTimeout(700);
     await page.click('[data-tab="flights"]');
     await page.waitForTimeout(500);
