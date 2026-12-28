@@ -22,9 +22,10 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import render  # noqa: E402
 
 ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
-ORDER = ["cz", "hu", "pl", "ro", "si", "ge", "de"]
+ORDER = ["cz", "hu", "pl", "ro", "si", "ge", "de", "sk"]
 TAB = {"cz": ("צ'כיה", "Czechia"), "hu": ("הונגריה", "Hungary"), "pl": ("פולין", "Poland"), "ro": ("רומניה", "Romania"),
-       "si": ("סלובניה", "Slovenia"), "ge": ("גאורגיה", "Georgia"), "de": ("היער השחור", "Black Forest")}
+       "si": ("סלובניה", "Slovenia"), "ge": ("גאורגיה", "Georgia"), "de": ("היער השחור", "Black Forest"),
+       "sk": ("סלובקיה", "Slovakia")}
 APP_ONLY = ("approved", "map", "points_of_interest_types", "route_modes", "ui")
 
 

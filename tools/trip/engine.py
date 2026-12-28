@@ -30,6 +30,8 @@ TRIPS = {
     "si": dict(airport="LJU", stays=[("hotel_bled", 0, 5), ("hotel_lj", 5, 9)]),
     "ge": dict(airport="TBS", stays=[("hotel_tb1", 0, 4), ("hotel_bj", 4, 8)], back_latest_dep=2 * 60),   # night flight after the evening drive from Borjomi
     "de": dict(airport="ZRH", stays=[("hotel_freiburg", 0, 5), ("hotel_rust", 5, 9)]),
+    # last morning: about 2h05 from Banská Bystrica to the car return at Bratislava airport, then a 50-min taxi to Vienna airport
+    "sk": dict(airport="VIE", stays=[("hotel_ba", 0, 4), ("hotel_bb", 4, 9)], back_earliest_dep=13 * 60 + 30),
 }
 START_DAYS = range(14, 23)                      # start dates 14-22 Aug 2027 (the trip ends 23-31 Aug)
 WIZZ = {"W6", "W4", "W9", "5W"}
@@ -74,9 +76,10 @@ def fit_out(f, latest, shape="eve"):
     return 16 * 60 <= a <= latest if shape == "eve" else 7 * 60 <= a <= 14 * 60 + 30
 
 
-def fit_back(f, latest_dep=None):
-    """latest_dep (minutes): for a trip whose last night is far from the airport and flies home in the night (ge)."""
-    return basic(f) and not f["plus"] and (latest_dep is None or hm(f["dep"]) <= latest_dep)
+def fit_back(f, latest_dep=None, earliest_dep=None):
+    """latest_dep / earliest_dep (minutes): for a trip whose last night is far from the airport – ge flies home in the night,
+    sk needs the morning for the drive and the taxi to the airport."""
+    return basic(f) and not f["plus"] and (latest_dep is None or hm(f["dep"]) <= latest_dep) and (earliest_dep is None or hm(f["dep"]) >= earliest_dep)
 
 
 def cheapest(flights, pred):
@@ -115,7 +118,7 @@ class Trip:
         stays = self.stays(start)
         if not lo or not lb:
             return None
-        o, b = cheapest(lo["flights"], lambda f: fit_out(f, self.latest)), cheapest(lb["flights"], lambda f: fit_back(f, self.cfg.get("back_latest_dep")))
+        o, b = cheapest(lo["flights"], lambda f: fit_out(f, self.latest)), cheapest(lb["flights"], lambda f: fit_back(f, self.cfg.get("back_latest_dep"), self.cfg.get("back_earliest_dep")))
         missing = [s[0] for s in stays if not s[3] or s[3]["price"] is None]
         if not o or not b or missing:
             return dict(start=start, out=o, back=b, missing=missing, total=None)

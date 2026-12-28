@@ -35,7 +35,7 @@ const pages = args.filter(a => /^[a-z]{2}:v\d+$/.test(a));
                  tabs: document.querySelectorAll('.dbar .dest').length, total: (block.querySelector('.facts b') || {}).textContent, h1: block.querySelector('h1').textContent,
                  days: block.querySelectorAll('section.day').length, wide: document.documentElement.scrollWidth > window.innerWidth + 2 };
       }, lang);
-      note(!errs.length && r.shown && r.otherHidden && !r.broken.length && r.days === 10 && r.tabs === 7 && !r.wide,
+      note(!errs.length && r.shown && r.otherHidden && !r.broken.length && r.days === 10 && r.tabs === 8 && !r.wide,
         `${cc}/${ver} [${lang}] total ${r.total} · ${r.days} days · ${r.imgs} photos (${r.broken.length} broken) · tabs ${r.tabs} (${r.cur}) · versions ${r.opts.length}` +
         (errs.length ? ' · errors: ' + errs.join('; ') : '') + (r.broken.length ? ' · broken: ' + r.broken.join(',') : '') + (r.wide ? ' · page scrolls sideways' : ''));
       if (lang === 'en') console.log('       ' + r.opts.slice(0, 4).join('  ||  '));

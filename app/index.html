@@ -854,7 +854,8 @@ var DESTS=[{id:'cz',he:"צ'כיה",en:'Czechia',data:'trip-data-cz.json',total:4
  {id:'ro',he:'רומניה',en:'Romania',data:'trip-data-ro.json',total:4978.65,outline:'romania.geojson',report:'../ro/v9/index.html'},
  {id:'si',he:'סלובניה',en:'Slovenia',data:'trip-data-si.json',total:5789.45,outline:'slovenia.geojson',report:'../si/v9/index.html'},
  {id:'ge',he:'גאורגיה',en:'Georgia',data:'trip-data-ge.json',total:4406.65,outline:'georgia.geojson',report:'../ge/v9/index.html'},
- {id:'de',he:'היער השחור',en:'Black Forest',data:'trip-data-de.json',total:5947.01,outline:'germany.geojson',report:'../de/v6/index.html'}];
+ {id:'de',he:'היער השחור',en:'Black Forest',data:'trip-data-de.json',total:5947.01,outline:'germany.geojson',report:'../de/v6/index.html'},
+ {id:'sk',he:'סלובקיה',en:'Slovakia',data:'trip-data-sk.json',total:4087.1,outline:'slovakia.geojson',report:'../sk/v1/index.html'}];
 var CACHE={};
 var FX={rate:null,date:null,live:false};
 var DATA0=null;
@@ -954,7 +955,7 @@ function hotelById(id){return DATA.hotels.filter(function(h){return h.id===id})[
 function dayOfAttr(id){var r=null;DATA.days.forEach(function(d){if((d.attractions||[]).indexOf(id)>-1&&r==null)r=d.day});return r}
 function modeOf(day){return (DATA.route_modes||{})['D'+day]||''}
 function tableWrap(h){return '<div class="tbl-wrap" tabindex="0">'+h+'</div>'}
-function ratingHtml(r){if(!r||r.score==null)return '';var t='★ '+r.score+'/'+r.out_of+' ('+num(r.reviews)+')';return '<span class="rating">'+(r.url?ext(r.url,esc(t)):esc(t))+'</span>'}
+function ratingHtml(r){if(!r||r.score==null)return '';var t='★ '+r.score+'/'+r.out_of+(r.reviews==null?'':' ('+num(r.reviews)+')');return '<span class="rating">'+(r.url?ext(r.url,esc(t)):esc(t))+'</span>'}
 
 function renderTabbar(){
   $('#tabbarIn').innerHTML=TABS.map(function(k){
@@ -1051,7 +1052,7 @@ function vHotels(){
     '<h3>'+esc(x.name)+'</h3><div class="muted">'+esc(T(x.area))+'</div>'+
     '<dl class="dl"><dt>'+esc(ST('checkin'))+'</dt><dd>'+esc(fdate(x.checkin))+'</dd><dt>'+esc(ST('checkout'))+'</dt><dd>'+esc(fdate(x.checkout))+'</dd>'+
     '<dt>'+esc(U('nights'))+'</dt><dd>'+x.nights+'</dd><dt>'+esc(U('per_night'))+'</dt><dd>'+eur(x.price_per_night_eur)+'</dd><dt>'+esc(ST('book_total'))+'</dt><dd><b>'+eur(x.total_eur)+'</b></dd>'+
-    '<dt>'+esc(U('rating'))+'</dt><dd>'+x.ratings.map(function(r){return '<div class="rating">'+ext(r.url,esc(r.source+' '+r.score+'/'+r.out_of+' ('+num(r.reviews)+')'))+'</div>'}).join('')+(x.google_note?'<div class="muted">'+esc(T(x.google_note))+'</div>':'')+'</dd></dl>'+
+    '<dt>'+esc(U('rating'))+'</dt><dd>'+x.ratings.map(function(r){return '<div class="rating">'+ext(r.url,esc(r.source+' '+r.score+'/'+r.out_of+(r.reviews==null?'':' ('+num(r.reviews)+')')))+'</div>'}).join('')+(x.google_note?'<div class="muted">'+esc(T(x.google_note))+'</div>':'')+'</dd></dl>'+
     '<div><b>'+esc(ST('room'))+':</b> '+esc(T(x.room))+'</div>'+(x.ac?'<div class="ac-line">❄ <b>'+esc(U('ac'))+':</b> '+esc(T(x.ac))+'</div>':'')+'<details class="alts alt-h"><summary>'+esc(ST('alt'))+'</summary><p>'+esc(T(x.alt))+'</p></details>'+
     '<div class="links">'+ext(x.booking_url,esc(U('book')),'btn primary')+ext(x.google.nav_url,esc(U('nav')),'btn')+ext(x.google.maps_url,esc(U('gmaps')),'btn')+'</div></div>';
   });
@@ -1167,10 +1168,11 @@ function attrMarker(a){
   if(a.optional)opt={radius:9,color:col,weight:2,dashArray:'3 3',fillColor:col,fillOpacity:.25};
   return L.circleMarker([g.lat,g.lng],opt).bindPopup(popup({name:T(a.name),sub:(dn?U('day')+' '+dn:'')+(a.optional?' · '+U('optional'):''),rating:a.rating,photo:a.photo&&a.photo.file,nav:g.nav_url}));
 }
-function airMarker(){
-  var A=AIRP(),C=DATA.car;
-  var ic=L.divIcon({className:'',html:'<div class="mk air">'+esc(AIRK())+'</div>',iconSize:[46,24],iconAnchor:[23,12],popupAnchor:[0,-12]});
-  var sub=ST('arr_dep')+' · '+ST('pickup')+': '+fdt(C.pickup.when)+' · '+ST('dropoff')+': '+fdt(C.dropoff.when);
+function airMarker(k){
+  k=k||AIRK();var A=DATA.airports[k],C=DATA.car,at=function(p){return near([A.lat,A.lng],[p.lat,p.lng])};
+  var ic=L.divIcon({className:'',html:'<div class="mk air">'+esc(k)+'</div>',iconSize:[46,24],iconAnchor:[23,12],popupAnchor:[0,-12]});
+  // sk lands at VIE and hires the car at BTS: each airport lists only what happens there
+  var sub=[k===AIRK()?ST('arr_dep'):'',at(C.pickup)?ST('pickup')+': '+fdt(C.pickup.when):'',at(C.dropoff)?ST('dropoff')+': '+fdt(C.dropoff.when):''].filter(Boolean).join(' · ');
   return L.marker([A.lat,A.lng],{icon:ic,title:A.name,zIndexOffset:600}).bindPopup(popup({name:A.name,sub:sub,nav:A.nav_url}));
 }
 function segments(d){
@@ -1178,7 +1180,7 @@ function segments(d){
   var ll=d.route.geometry.coordinates.map(function(c){return [c[1],c[0]]}),m=modeOf(d.day);
   if(m==='taxi')return [{ll:ll,taxi:true}];
   if(m.indexOf('taxi')>=0){
-    var A=AIRP(),bi=0,bd=1e9,first=m.indexOf('taxi')===0;
+    var first=m.indexOf('taxi')===0,A=first?DATA.car.pickup:DATA.car.dropoff,bi=0,bd=1e9;
     ll.forEach(function(p,i){var dd=(p[0]-A.lat)*(p[0]-A.lat)+(p[1]-A.lng)*(p[1]-A.lng);if(dd<bd){bd=dd;bi=i}});
     return [{ll:ll.slice(0,bi+1),taxi:first},{ll:ll.slice(bi),taxi:!first}];
   }
@@ -1199,7 +1201,7 @@ function buildMain(){
   var ov=L.layerGroup().addTo(m);
   DATA.hotels.forEach(function(x){hotelMarker(x).addTo(ov)});
   Object.keys(DATA.attractions).forEach(function(k){attrMarker(DATA.attractions[k]).addTo(ov)});
-  airMarker().addTo(ov);
+  Object.keys(DATA.airports).forEach(function(k){airMarker(k).addTo(ov)});
   m._routes=L.layerGroup().addTo(m);
   drawMainRoutes();
 }
@@ -1233,18 +1235,18 @@ function buildDay(){
   if(d.route){var g=L.layerGroup().addTo(m);drawRoute(g,d,{w:5,op:.95});segments(d).forEach(function(s){pts=pts.concat(s.ll)})}
   var ho=d.overnight&&hotelById(d.overnight),hs={};
   if(ho)hs[ho.id]=ho;
-  var showAir=false;
+  var showAir={};
   if(d.route){
     d.route.points.forEach(function(p){
       var pp=[p.lat,p.lng];
       DATA.hotels.forEach(function(x){if(near(pp,[x.google.lat,x.google.lng]))hs[x.id]=x});
-      if(near(pp,[AIRP().lat,AIRP().lng]))showAir=true;
+      Object.keys(DATA.airports).forEach(function(k){var A=DATA.airports[k];if(near(pp,[A.lat,A.lng]))showAir[k]=1});
       pts.push(pp);
     });
   }
   Object.keys(hs).forEach(function(k){hotelMarker(hs[k]).addTo(m);pts.push([hs[k].google.lat,hs[k].google.lng])});
   (d.attractions||[]).forEach(function(id){var a=DATA.attractions[id];if(a){attrMarker(a).addTo(m);pts.push([a.google.lat,a.google.lng])}});
-  if(showAir)airMarker().addTo(m);
+  Object.keys(showAir).forEach(function(k){airMarker(k).addTo(m)});
   if(pts.length)try{m.fitBounds(L.latLngBounds(pts),{padding:[28,28],maxZoom:14,animate:false})}catch(e){console.log('FB',e.message)}
 }
 

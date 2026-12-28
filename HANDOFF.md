@@ -49,16 +49,29 @@ new Claude session) continues the work. Read this first, then `VERSIONS.md` (his
 > for the 22:30 Sunday pick-up in Ljubljana; Georgia's full-cover price is still the 11 Dec one; Poland, Habitat vs
 > Relaks (the owner's call).
 
+> **Slovakia v1, 28 Dec 2026** (the owner asked to add Slovakia): `sk/v1/`, about €4,087, Sun 22 – Tue 31 Aug.
+> Flights to Vienna (OS 82 out, SKY express via Athens back); 4 nights in a Bratislava old-town flat without a car,
+> then an Alamo Octavia from Bratislava Airport (BTS) and 5 nights at Banská Bystrica (the Tatras are over 3 h from
+> Bratislava); car back to BTS and a taxi to VIE on the last morning. Built from scratch by
+> `tools/data/2026-12-28/sk/sk_v1.py` (its own snapshot folder: `flights.json`, `hotel_matrix_sk.jsonl`, `osrm/`,
+> `base/`). Tool changes for it: `engine.TRIPS["sk"]` with `back_earliest_dep` 13:30 (new, the mirror of
+> `back_latest_dep`); `build.py` ORDER/TAB and `verify.js` expect 8 tabs; the app's map shows every airport in
+> `airports` with only what happens there, and splits taxi/car legs at the car pick-up/return point (the same place
+> as the airport in the other seven); the page's taxi-leg label names the airport from the route mode
+> (`car to BTS, then taxi`); a Google rating with no review count (Google's limited view) shows the score alone.
+> Open: Devín castle, Habakuky, the Donovaly bobsled and the mining museum have no 2026 official price (EST); the Kamzík
+> bobsled's weekday hours are unclear (optional); Apartmán Danka wants a bank transfer before arrival.
+
 ---
 
 ## 1. What this project is
 
-Seven alternative plans for **one** family trip, so the family can compare them and pick one:
+Eight alternative plans for **one** family trip, so the family can compare them and pick one:
 
 - 2 adults + 2 children aged **5 and 7**, flying from **Tel Aviv (TLV)**.
 - **10 days / 9 nights in the second half of August 2027.**
 - Destinations: Czechia (`cz`), Hungary (`hu`), Poland (`pl`), Romania (`ro`), Slovenia (`si`), Georgia (`ge`),
-  Black Forest in Germany via Zurich (`de`).
+  Black Forest in Germany via Zurich (`de`), Slovakia via Vienna (`sk`, from 28 Dec 2026).
 
 Each plan exists as a bilingual page (Hebrew + English) and inside a mobile web app. Nothing has been booked.
 
@@ -273,7 +286,9 @@ checked against them. **Keep every script and every data snapshot in the reposit
 - At most 1 stop; with a connection, no departure before 04:00; the flight must land on the day it leaves.
 - Outbound, evening shape (all seven plans): lands 16:00 or later, and early enough to be in bed by about midnight
   (landing + 1 h + the Day 1 drive; no limit when the first bed is at or near the airport). Latest landing:
-  `ro` 21:16, `si` 22:27, `de` 21:49, the others 23:59.
+  `ro` 21:16, `si` 22:27, `de` 21:49, `sk` 22:09, the others 23:59.
+- Return: `ge` must leave by 02:00 (`back_latest_dep`), `sk` at 13:30 or later (`back_earliest_dep`: the drive to BTS and
+  the taxi to VIE come first).
 - Cheapest = flight price + bag estimate; ties go to the shorter journey.
 - The app's flight drop-down lists up to 14 options per direction; the default is the cheapest that fits, the others
   are marked ⚠ when they do not fit.

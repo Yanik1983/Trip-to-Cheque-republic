@@ -5,6 +5,7 @@ static bilingual plan page. page_head.html / page_tail.html hold the fixed shell
 import datetime
 import html
 import os
+import re
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 E = lambda s: html.escape(str(s), quote=True)
@@ -55,8 +56,10 @@ def fig(photo, alt, cls="ph"):
 
 
 def stars(sc, out, rev, src, url):
-    if sc is None or rev is None:
+    if sc is None:
         return f'<a class="rating" href="{E(url)}" target="_blank" rel="noopener"><span>{src}</span></a>'
+    if rev is None:                     # Google's limited view (Dec 2026) shows the score but not the count
+        return f'<a class="rating" href="{E(url)}" target="_blank" rel="noopener"><b>{sc}</b>/{out} <span>{src}</span></a>'
     return f'<a class="rating" href="{E(url)}" target="_blank" rel="noopener"><b>{sc}</b>/{out} <span>{src} · {rev:,}</span></a>'
 
 
@@ -147,7 +150,8 @@ def render_lang(D, L, legacy=False):
             if mode == "all":
                 tn = f' <small>{U["taxi_note"]}</small>'
             elif mode == "last":
-                tn = f' <small>{ap} → {E(r["legs"][-1]["to"])}: {U["taxi_note"]}</small>'
+                via = re.match(r"car to (\w+), then taxi", (D.get("route_modes") or {}).get(f'D{d["day"]}', ""))   # sk returns the car at BTS, not at VIE
+                tn = f' <small>{via.group(1) if via else ap} → {E(r["legs"][-1]["to"])}: {U["taxi_note"]}</small>'
             route = (f'<p class="route"><b>{r["km"]:.0f} {U["km"]} · {hm(r["minutes"], L)}</b> <span>{E(names)}</span> '
                      f'{ext(U["open_route"], r["google_maps_url"])}{tn}</p>')
         else:

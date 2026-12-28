@@ -33,7 +33,7 @@ Current state, open items and how to continue: `HANDOFF.md`.
 
 | Black Forest (Germany) | v1 (approved, in the app) | 25 Oct 2026 | `de/v1/` | Sat 14 – Mon 23 Aug 2027: fly to Zurich (cheapest of ZRH/FRA/BSL/STR/SXB; only the airport drive crosses a border), 2 air-conditioned apartments – Schluchsee 5 nights (private indoor pool), Rust next to Europa-Park 4 nights; car all 10 days. About €5,613. Data: `de/v1/trip-research-de-v1.json`. |
 
-Every plan page has destination tabs at the top (Czechia · Hungary · Poland · Romania · Slovenia · Georgia · Black Forest).
+Every plan page has destination tabs at the top (Czechia · Hungary · Poland · Romania · Slovenia · Georgia · Black Forest · Slovakia).
 
 Pages: https://yanik1983.github.io/Trip-to-Cheque-republic/ opens the latest Czech version.
 
@@ -72,6 +72,17 @@ On 19 Nov 2026 every price was checked again: hotels on Booking.com for every st
 Also new in these versions: the taxi notes follow the real car days (the Black Forest page no longer shows "taxi" on days with the rental car), the Black Forest flight line names Zurich as the landing city, and the pages are now produced by the scripts in `tools/` (see `tools/README.md`); the price snapshot is in `tools/data/2026-11-19/`.
 
 Older versions stay in their folders (`cz/v7`, `cz/v8`, `v2`…`v6/`, `hu/v1`…`v3`, `pl/v1`…`v5`, `ro/v1`…`v4`, `si/v1`…`v3`, `ge/v1`…`v3`, `de/v1`, `de/v2`).
+
+## Slovakia v1, 28 Dec 2026 (new, in the app)
+
+| Destination | Version | Dates | Folder | Flights (out · back) | Hotels | Estimated total |
+|---|---|---|---|---|---|---|
+| Slovakia | v1 | Sun 22 – Tue 31 Aug 2027 | `sk/v1/` | OS 82 18:40 €749 · GQ 841 + GQ 720 14:00 €766 (to and from Vienna) | Home in the heart of the City, Bratislava €404 + Apartmán Danka, Banská Bystrica €690 | about €4,087 |
+
+- Flights to Vienna (VIE); 4 nights in a Bratislava old-town flat without a car (taxis), then an Alamo Škoda Octavia from Bratislava Airport (BTS) for 5 days (€147.92 + 2 boosters €212.18) and 5 nights at Banská Bystrica; on the last morning the car goes back to BTS and a taxi takes you to VIE. The High Tatras / Liptov are over 3 h from Bratislava, more than the 2.5-hour rule.
+- Cheapest of the 7 start dates with fitting flights (14 and 18 Aug have no return late enough: the last morning needs the drive and the taxi, so returns must leave VIE at 13:30 or later). Hotel prices were the same on every date.
+- Ticket prices from the official 2026 price lists where found (zoo, UFO, Bojnice castle and zoo, LOD boat, forest railway, Bystrianska cave, Senec, Tatralandia); Devín castle, Habakuky, the Donovaly bobsled and the mining museum are estimates.
+- Built by `tools/data/2026-12-28/sk/sk_v1.py` (flights `sk/flights.json`, hotels `sk/hotel_matrix_sk.jsonl`, routes `sk/osrm/`).
 
 ## Car hire, hotel alternatives, fuel and tickets, 28 Dec 2026 (all seven in the app)
 
