@@ -73,6 +73,26 @@ Also new in these versions: the taxi notes follow the real car days (the Black F
 
 Older versions stay in their folders (`cz/v7`, `cz/v8`, `v2`…`v6/`, `hu/v1`…`v3`, `pl/v1`…`v5`, `ro/v1`…`v4`, `si/v1`…`v3`, `ge/v1`…`v3`, `de/v1`, `de/v2`).
 
+## Car hire, hotel alternatives, fuel and tickets, 28 Dec 2026 (all seven in the app)
+
+On 28 Dec 2026 car hire was re-priced on DiscoverCars for every trip (`tools/cars/dc.js`: plain headless Chromium and the site's own search, residence Israel, driver 35, EUR; the chosen offers and every big-brand automatic offer in the class are in `tools/data/2026-12-28/car_quotes.json`). The alternatives listed under every hotel were re-checked on Booking.com (2 adults + 2 children, free cancellation, A/C). Fuel was re-estimated from the EU Weekly Oil Bulletin of 21 Dec 2026 (Georgia: GlobalPetrolPrices), and each trip's biggest ticket was searched for 2027 prices. Flights and the chosen hotels keep their 26 Dec prices. `tools/data/2026-12-28/cars_alts.py` rebuilds all seven from commit cb52472.
+
+| Destination | Version | Folder | Car (car section total, new ← old) | Fuel | Estimated total | Before |
+|---|---|---|---|---|---|---|
+| Czechia | v13 | `cz/v13/` | Alamo Hyundai i30 Wagon €192.69 (€374 ← €370) | €59 (was €72) | about €4,483 | v12: €4,492 |
+| Hungary | v9 | `hu/v9/` | Enterprise KIA Ceed SW €237.03 (€295 ← €297) | €49 (was €55) | about €4,951 | v8: €4,958 |
+| Poland | v11 | `pl/v11/` | Alamo Toyota Corolla Touring Sports €185.24 (€257 ← €259) | €39 (was €47) | about €5,573 | v10: €5,583 |
+| Romania | v9 | `ro/v9/` | Alamo Ford Focus Estate €259.67, 24-hour desk – was an estimate (€320 ← €290) | €54 (was €62) | about €4,979 | v8: €4,956 |
+| Slovenia | v9 | `si/v9/` | Thrifty Ford Focus Estate €413.65 incl. €45 night pick-up fee – was an estimate (€467 ← €431) | €38 (was €43) | about €5,789 | v8: €5,758 |
+| Georgia | v9 | `ge/v9/` | Carwiz Toyota RAV4 €285.58 + full cover €80.28 (€416 ← €419) | €44 (was €39) | about €4,407 | v8: €4,405 |
+| Black Forest | v6 | `de/v6/` | Alamo SEAT Arona €660.89 for 9 days – was an estimate (€789 ← €728) | €114 (was €126) | about €5,947 | v5: €5,885 |
+
+- **Slovenia:** the 22:30 pick-up on Sun 15 Aug (a public holiday) is outside Thrifty's listed hours; the €45 fee is in the price, but ask Thrifty to confirm in writing. The fallback is in the car section.
+- **Georgia:** the 28 Dec offer page stopped before the cover step, so the full-cover price is still the 11 Dec one.
+- **Fuel:** 6.5 l/100 km (7 for the RAV4) at, per litre: €1.53 cz, €1.57 hu, €1.31 pl, €1.67 ro, €1.47 si, €1.36 ge (4.11 GEL), €1.90 de. The Commission's site is blocked here, so these are the bulletin's figures as republished by fuel-prices.eu.
+- **Tickets:** Europa-Park has announced its 2027 prices (adult €70–79.50, child €59–68, by date), so the park day is ≈ €295 (was €282). Aquapalace, Annagora, Energylandia, Therme, Postojna, Gino Paradise and Rulantica have no 2027 price list yet, so their prices are unchanged.
+- **Worth a look (not switched):** Poland – Habitat's two-bedroom flat (€696.43) is now €9 cheaper than Relaks (€705.48). Hungary – the WestSide two-bedroom flat is no longer offered.
+
 ## Price update, 26 Dec 2026 (all seven in the app)
 
 On 26–27 Dec 2026 every flight and every planned hotel was checked again on the current dates. Google Flights refused the first search (HTTP 429), so flights come from the Kiwi.com and Skiplagged search servers (`tools/flights/agg.py`: one ticket per direction, at most one stop, no overnight connection, EUR totals for 2 adults + 2 children, bags not included); Slovenia's two flights are one Lufthansa round-trip ticket on Expedia ($2,355.12 ≈ €2,199), split by the one-way prices. Hotels: Booking.com, the price Booking shows for 2 adults + 2 children, free cancellation, A/C in the room's own facility list. Snapshot: `tools/data/2026-12-26/`.

@@ -25,11 +25,11 @@
  },
  "variant": "eve",
  "version": {
-  "id": "v8",
-  "date": "2026-12-26",
+  "id": "v9",
+  "date": "2026-12-28",
   "label": {
-   "en": "Romania v8",
-   "he": "רומניה גרסה 8"
+   "en": "Romania v9",
+   "he": "רומניה גרסה 9"
   }
  },
  "taxi_days": [
@@ -38,12 +38,16 @@
  "car_km": 461.0,
  "changes": [
   {
-   "en": "What changed in v8: every price was re-checked on 26 Dec 2026 – flights on Kiwi.com + Skiplagged, hotels on Booking.com. Outbound: the same Wizz Air W4 3254 16:45→19:35, now €800 (€4 less than on 18 Dec). Return: the same HiSky H4 237 20:00→22:30, now €933 (€14 more than on 18 Dec). Hotels (the same ones, free cancellation, air-conditioned): €1,749 → €1,746 – practically unchanged. The estimated total is now about €4,956 (it was €4,949). The plan itself – dates, places and days – is the same.",
-   "he": "מה השתנה בגרסה 8: כל המחירים נבדקו מחדש ב-26.12.2026 – טיסות ב-Kiwi.com + Skiplagged, מלונות ב-Booking.com. הלוך: אותה טיסה, וויז אייר W4 3254 16:45←19:35, עכשיו 800 € (4 € פחות מאשר ב-18.12). חזור: אותה טיסה, HiSky H4 237 20:00←22:30, עכשיו 933 € (14 € יותר מאשר ב-18.12). מלונות (אותם מלונות, ביטול חינם, ממוזגים): 1,749 € ← 1,746 € – כמעט בלי שינוי. הסכום המשוער הוא עכשיו כ-4,956 € (היה 4,949 €). התוכנית עצמה – תאריכים, מקומות וימים – לא השתנתה."
+   "en": "What changed in v9: car hire was re-priced on 28 Dec 2026 on DiscoverCars (driver living in Israel, age 35): a live quote replaces the estimate – Alamo Ford Focus Estate, automatic, 24-hour desk in the terminal, €259.67 for 5 days (estimate €250), boosters €30.25 each (estimate €40 for both). Car + boosters €290 → €320. The hotel alternatives under each hotel were re-checked on Booking.com the same day (free cancellation, A/C): Parc Suites (€662.09) and ART Escape (€663.20) stay cheaper than Hotel Carpathia (€779.33); Hotel Sinaia's family suite rose to €1,842.35; in Bucharest all three hotels are cheaper than the Maison flat (€967.15) but none has a kitchen. Fuel was re-estimated from the EU Oil Bulletin of 21 Dec 2026 (petrol ≈ €1.67/l, ≈ 6.5 l/100 km): €62 → €54. Therme București was re-checked too: no 2027 price list is out yet, so the current price stays. Flights and the chosen hotels keep their 26 Dec 2026 prices. The estimated total is now about €4,979 (it was €4,956). The plan itself – dates, places and days – is the same.",
+   "he": "מה השתנה בגרסה 9: השכרת הרכב תומחרה מחדש ב-28.12.2026 ב-DiscoverCars (נהג תושב ישראל, בן 35): הצעה חיה במקום ההערכה – Alamo פורד פוקוס סטיישן, אוטומטית, דלפק 24 שעות בטרמינל, 259.67 € ל-5 ימים (הערכה 250 €), בוסטרים 30.25 € כל אחד (הערכה 40 € לשניים). רכב + בוסטרים 290 € ← 320 €. החלופות שמתחת לכל מלון נבדקו מחדש ב-Booking.com באותו יום (ביטול חינם, מיזוג): Parc Suites (662.09 €) ו-ART Escape (663.20 €) נשארים זולים מ-Hotel Carpathia (779.33 €); הסוויטה המשפחתית ב-Hotel Sinaia עלתה ל-1,842.35 €; בבוקרשט שלושת המלונות זולים מדירת Maison (967.15 €) אבל לאף אחד מהם אין מטבח. הדלק הוערך מחדש לפי דוח הנפט של האיחוד מ-21.12.2026 (בנזין כ-1.67 € לליטר, כ-6.5 ליטר ל-100 ק\"מ): 62 € ← 54 €. גם המחיר של תרמה בוקרשט נבדק שוב: מחירון 2027 עוד לא פורסם, אז המחיר הנוכחי נשאר. לטיסות ולמלונות שנבחרו נשארים המחירים מ-26.12.2026. הסכום המשוער הוא עכשיו כ-4,979 € (היה 4,956 €). התוכנית עצמה – תאריכים, מקומות וימים – לא השתנתה."
   },
   {
-   "en": "Dates Thu 19 – Sat 28 Aug 2027 (evening arrival, late drive to the base) are kept: the flights that fit the plan, estimated bags, hotels with free cancellation and the car together ≈ €4,129. Only these dates were re-priced on 26 Dec 2026 (flights on Kiwi.com + Skiplagged), so the date comparison of 18 Dec was not repeated. A morning arrival on the same day would cost €201 more for the flight (Lufthansa LH 691 + LH 1416 04:45→12:50, €1,041).",
-   "he": "התאריכים ה' 19 – ש' 28 באוגוסט 2027 (נחיתה בערב, נסיעה מאוחרת לבסיס) נשארים: הטיסות שמתאימות לתוכנית, הערכת כבודה, מלונות עם ביטול חינם והרכב יחד כ-4,129 €. ב-26.12.2026 תומחרו מחדש רק התאריכים האלה (טיסות ב-Kiwi.com + Skiplagged), ולכן השוואת התאריכים מ-18.12 לא חזרה על עצמה. נחיתה בבוקר באותו יום הייתה מייקרת את הטיסה ב-201 € (לופטהנזה LH 691 + LH 1416 04:45←12:50, 1,041 €)."
+   "en": "Earlier, in v8: every price was re-checked on 26 Dec 2026 – flights on Kiwi.com + Skiplagged, hotels on Booking.com. Outbound: the same Wizz Air W4 3254 16:45→19:35, now €800 (€4 less than on 18 Dec). Return: the same HiSky H4 237 20:00→22:30, now €933 (€14 more than on 18 Dec). Hotels (the same ones, free cancellation, air-conditioned): €1,749 → €1,746 – practically unchanged. The estimated total is now about €4,956 (it was €4,949). The plan itself – dates, places and days – is the same.",
+   "he": "קודם, בגרסה 8: כל המחירים נבדקו מחדש ב-26.12.2026 – טיסות ב-Kiwi.com + Skiplagged, מלונות ב-Booking.com. הלוך: אותה טיסה, וויז אייר W4 3254 16:45←19:35, עכשיו 800 € (4 € פחות מאשר ב-18.12). חזור: אותה טיסה, HiSky H4 237 20:00←22:30, עכשיו 933 € (14 € יותר מאשר ב-18.12). מלונות (אותם מלונות, ביטול חינם, ממוזגים): 1,749 € ← 1,746 € – כמעט בלי שינוי. הסכום המשוער הוא עכשיו כ-4,956 € (היה 4,949 €). התוכנית עצמה – תאריכים, מקומות וימים – לא השתנתה."
+  },
+  {
+   "en": "Dates Thu 19 – Sat 28 Aug 2027 (evening arrival, late drive to the base) are kept: the flights that fit the plan, estimated bags, hotels with free cancellation and the car together ≈ €4,160. Only these dates were re-priced on 26 Dec 2026 (flights on Kiwi.com + Skiplagged), so the date comparison of 18 Dec was not repeated. A morning arrival on the same day would cost €201 more for the flight (Lufthansa LH 691 + LH 1416 04:45→12:50, €1,041).",
+   "he": "התאריכים ה' 19 – ש' 28 באוגוסט 2027 (נחיתה בערב, נסיעה מאוחרת לבסיס) נשארים: הטיסות שמתאימות לתוכנית, הערכת כבודה, מלונות עם ביטול חינם והרכב יחד כ-4,160 €. ב-26.12.2026 תומחרו מחדש רק התאריכים האלה (טיסות ב-Kiwi.com + Skiplagged), ולכן השוואת התאריכים מ-18.12 לא חזרה על עצמה. נחיתה בבוקר באותו יום הייתה מייקרת את הטיסה ב-201 € (לופטהנזה LH 691 + LH 1416 04:45←12:50, 1,041 €)."
   },
   {
    "en": "Cheapest flights at any time of day, as you asked (at most one stop, no overnight connections). Out: Wizz Air W4 3254 16:45→19:35; back: HiSky H4 237 20:00→22:30.",
@@ -813,7 +817,7 @@
  },
  "date_options": [
   {
-   "total_eur": 4129.48,
+   "total_eur": 4159.65,
    "plan": "eve",
    "start": "2027-08-19",
    "end": "2027-08-28",
@@ -834,7 +838,7 @@
     "arr": "22:30"
    },
    "hotels_eur": 1746.48,
-   "car_eur": 290,
+   "car_eur": 320.17,
    "chosen": true
   }
  ],
@@ -898,25 +902,29 @@
   [
    "aifly – El Al baggage",
    "https://aifly.one/guides/el-al-baggage-allowance/"
+  ],
+  [
+   "EU Weekly Oil Bulletin – petrol prices, 21 Dec 2026 (fuel-prices.eu)",
+   "https://www.fuel-prices.eu/weekly/"
   ]
  ],
  "car": {
   "lines": [
    [
     {
-     "en": "Estate car, automatic, 5 days (≈ €50/day), Thu 19 evening – Tue 24 Aug",
-     "he": "רכב סטיישן אוטומטי, 5 ימים (כ-50 € ליום), ה' 19 בערב – ג' 24 באוגוסט"
+     "en": "Estate car, automatic, 5 days (Alamo, Ford Focus Estate or similar), Thu 19 evening – Tue 24 Aug",
+     "he": "רכב סטיישן אוטומטי, 5 ימים (Alamo, פורד פוקוס סטיישן או דומה), ה' 19 בערב – ג' 24 באוגוסט"
     },
-    250,
-    true
+    259.67,
+    false
    ],
    [
     {
-     "en": "2 child seats / boosters, 5 days (€0 if you bring your own)",
-     "he": "2 מושבי ילדים/בוסטרים, 5 ימים (0 € אם מביאים משלכם)"
+     "en": "2 child boosters, Alamo extra (€30.25 each for the rental; €0 if you bring your own)",
+     "he": "2 בוסטרים לילדים, תוספת של Alamo (30.25 € כל אחד לכל ההשכרה; 0 € אם מביאים משלכם)"
     },
-    40,
-    true
+    60.5,
+    false
    ],
    [
     {
@@ -944,14 +952,14 @@
    ]
   ],
   "text": {
-   "en": "Pick-up at Bucharest Henri Coandă Airport on arrival, Thu 19 Aug at about 20:15 (landing 19:35; the pick-up is before 21:00, so no after-hours fee is budgeted – desk closing times differ by source, so confirm in writing), return Tue 24 Aug at the airport before 11:00–12:00, i.e. before the 20:15 pick-up hour: 5 rental days. Category: intermediate estate, e.g. Škoda Octavia Combi automatic – 2 large suitcases + 2 trolleys in the boot, 2 boosters on the rear seat. The price is an estimate: aggregator averages for OTP in August are only $24–44/day for all classes; an automatic estate is higher. Kids-first plan: the car is used for 5 short mountain days (the longest loop is 2h12 of driving).",
-   "he": "איסוף בשדה התעופה הנרי קואנדה בבוקרשט עם הנחיתה, ה' 19 באוגוסט בסביבות 20:15 (נחיתה 19:35; האיסוף לפני 21:00, ולכן לא תוקצבה תוספת מחוץ לשעות – שעות סגירת הדלפקים משתנות לפי המקור, ולכן לאשר בכתב), החזרה בשדה ב-ג' 24 באוגוסט לפני 11:00–12:00, כלומר לפני שעת האיסוף 20:15: 5 ימי השכרה. קטגוריה: סטיישן בינוני, למשל שקודה אוקטביה קומבי אוטומטית – 2 מזוודות גדולות ו-2 טרולים בתא המטען, 2 בוסטרים במושב האחורי. המחיר הוא הערכה: ממוצעי אתרי ההשוואה לשדה OTP באוגוסט הם רק 24–44 $ ליום לכל הקטגוריות; סטיישן אוטומטי יקר יותר. תוכנית ממוקדת ילדים: הרכב משמש ל-5 ימי הרים קצרים (הסיבוב הארוך ביותר 2:12 שעות נסיעה)."
+   "en": "Pick-up at Bucharest Henri Coandă Airport on arrival, Thu 19 Aug at about 20:30 (landing 19:35), return there Tue 24 Aug by 12:00 = 5 rental days. Live quote on DiscoverCars, 28 Dec 2026 (driver living in Israel, age 35): Alamo, Ford Focus Estate or similar, automatic, 5 seats, 3 bags, €259.67 for 5 days, paid now, free cancellation up to 48 h before pick-up, unlimited km, full-to-full fuel. The Alamo desk is in the terminal and open 24 hours, so the evening pick-up needs no out-of-hours fee; €500 deposit on a credit card, damage excess €1,700. 2 booster seats €30.25 each per rental (paid at the desk). 2 large suitcases + 2 trolleys go in the boot, the 2 boosters on the rear seat. Other big brands: SIXT Seat Leon estate €267.86 (free shuttle), Enterprise Ford Focus Estate €285.86; a Carwiz Škoda Octavia estate at €145.02 was skipped (supplier score 6.0/10, €2,500 deposit). Kids-first plan: the car is used for 5 short mountain days (the longest loop is 2h12 of driving).",
+   "he": "איסוף בשדה התעופה הנרי קואנדה בבוקרשט עם הנחיתה, ה' 19 באוגוסט בסביבות 20:30 (נחיתה 19:35), החזרה שם ב-ג' 24 באוגוסט עד 12:00 = 5 ימי השכרה. הצעה חיה ב-DiscoverCars מ-28.12.2026 (נהג תושב ישראל, בן 35): Alamo, פורד פוקוס סטיישן או דומה, אוטומטית, 5 מושבים, 3 מזוודות, 259.67 € ל-5 ימים, תשלום מראש, ביטול חינם עד 48 שעות לפני האיסוף, ק\"מ בלי הגבלה, דלק מלא-למלא. הדלפק של Alamo בטרמינל ופתוח 24 שעות, כך שהאיסוף בערב לא דורש תוספת מחוץ לשעות; פיקדון 500 € בכרטיס אשראי, השתתפות עצמית בנזק 1,700 €. 2 בוסטרים ב-30.25 € כל אחד להשכרה (משלמים בדלפק). 2 מזוודות גדולות ו-2 טרולים בתא המטען, 2 הבוסטרים במושב האחורי. חברות גדולות אחרות: SIXT סיאט לאון סטיישן 267.86 € (שאטל חינם), Enterprise פורד פוקוס סטיישן 285.86 €; שקודה אוקטביה סטיישן של Carwiz ב-145.02 € לא נבחרה (ציון ספק 6.0 מתוך 10, פיקדון 2,500 €). תוכנית ממוקדת ילדים: הרכב משמש ל-5 ימי הרים קצרים (הסיבוב הארוך ביותר 2:12 שעות נסיעה)."
   },
   "pickup": {
    "place": "Bucharest Henri Coandă International Airport",
    "lat": 44.5711,
    "lng": 26.0858,
-   "when": "2027-08-19T20:25",
+   "when": "2027-08-19T20:30",
    "nav_url": "https://www.google.com/maps/dir/?api=1&destination=44.571100,26.085800&travelmode=driving"
   },
   "dropoff": {
@@ -980,8 +988,8 @@
    "he": "DN1 בעמק פראהובה (פלואשט – קומרניק – סינאיה – פרדיאל – ברשוב) הוא אחד הכבישים העמוסים ברומניה: בסופי שבוע בקיץ הוא חסום צפונה בשישי בערב ובשבת בבוקר, ודרומה ביום ראשון אחר הצהריים ובערב. התוכנית נמנעת מכך: נסיעת הלילה צפונה בחמישי שקטה, פלש בנסיעה של 5 דקות בשישי, הטיול לדובים ולדינוזאורים בשבת יוצא ב-7:15, ראשון הוא יום קצר (בבלה ב-8:00, מגלשת פרדיאל, חזרה ב-13:30 לפני הפקק דרומה), ברשוב בשני, והנסיעה לבוקרשט בשלישי בבוקר יוצאת ב-8:30."
   },
   {
-   "en": "Parking: Peleș has a paid car park below the castle; Bran has a paid car park (≈ 20–30 RON) on the road below – arrive early; central Brașov and Bușteni are paid zones (pay by app or machine). Fuel: petrol about 10.2 RON/l (≈ €1.90, Oct 2026).",
-   "he": "חניה: בפלש יש חניון בתשלום מתחת לטירה; בבראן חניון בתשלום (כ-20–30 לי\"י) בכביש למטה – להגיע מוקדם; במרכז ברשוב ובבושטני אזורי חניה בתשלום (באפליקציה או במכונה). דלק: בנזין כ-10.2 לי\"י לליטר (כ-1.90 €, אוקטובר 2026)."
+   "en": "Parking: Peleș has a paid car park below the castle; Bran has a paid car park (≈ 20–30 RON) on the road below – arrive early; central Brașov and Bușteni are paid zones (pay by app or machine). Fuel: petrol about 8.9 RON/l (≈ €1.67; EU Oil Bulletin, 21 Dec 2026).",
+   "he": "חניה: בפלש יש חניון בתשלום מתחת לטירה; בבראן חניון בתשלום (כ-20–30 לי\"י) בכביש למטה – להגיע מוקדם; במרכז ברשוב ובבושטני אזורי חניה בתשלום (באפליקציה או במכונה). דלק: בנזין כ-8.9 לי\"י לליטר (כ-1.67 €; דוח הנפט של האיחוד, 21.12.2026)."
   },
   {
    "en": "In Bucharest use licensed taxis or Bolt/Uber: ask for child seats in advance (not always available) or book an airport transfer with seats. Do not drive in the city.",
@@ -1013,8 +1021,8 @@
     "he": "יש – מיזוג אוויר מופיע בחדרים המשפחתיים (חיפוש ב-Booking.com עם מסנן מיזוג אוויר, 21.10.2026)."
    },
    "alt": {
-    "en": "Re-checked 10 Dec 2026 for 19–24 Aug (free cancellation, A/C): All with air conditioning. Central, with a kitchenless family suite and a big indoor pool, kids' club, playground and waterslide: Hotel Sinaia €1,271.45 (Booking 9.0, 10,860 reviews, 24h desk, parking 40 RON/day). Cheaper, central apartment-hotel with 24h desk: Parc Suites by Hotel Cerbul €662.14 (Booking 9.1, 511 reviews). ART Escape €663.25 (Booking 9.9, 19 reviews). Hello Mountains Apartaments (v1: Booking 9.6, kitchen) is no longer offered: no air conditioning.",
-    "he": "נבדק שוב ב-10.12.2026 ל-19–24 באוגוסט (ביטול חינם, מיזוג): כולם עם מיזוג אוויר. במרכז, סוויטה משפחתית בלי מטבח, בריכה מקורה גדולה, מועדון ילדים, מגרש משחקים ומגלשת מים: Hotel Sinaia ב-1,271.45 € (Booking 9.0, 10,860 ביקורות, קבלה 24 שעות, חניה 40 לי\"י ליום). זול יותר, דירות-מלון במרכז עם קבלה 24 שעות: Parc Suites by Hotel Cerbul ב-662.14 € (Booking 9.1, 511 ביקורות). ART Escape ב-663.25 € (Booking 9.9, 19 ביקורות). Hello Mountains Apartaments (גרסה 1: Booking 9.6, עם מטבח) כבר לא מוצע: אין מיזוג אוויר."
+    "en": "Re-checked 28 Dec 2026 for 19–24 Aug (free cancellation, A/C): All with air conditioning. Central, with a kitchenless family suite and a big indoor pool, kids' club, playground and waterslide: Hotel Sinaia – the family suite for 4 now costs €1,842.35 with breakfast (it was €1,271.45 on 10 Dec; Booking 9.0, 10,863 reviews, 24h desk, parking 40 RON/day). Cheaper, central apartment-hotel with 24h desk: Parc Suites by Hotel Cerbul €662.09 (Booking 9.1, 520 reviews). ART Escape €663.20 (Booking 9.9, 21 reviews). Hello Mountains Apartaments (v1: Booking 9.6, kitchen) is no longer offered: no air conditioning.",
+    "he": "נבדק שוב ב-28.12.2026 ל-19–24 באוגוסט (ביטול חינם, מיזוג): כולם עם מיזוג אוויר. במרכז, סוויטה משפחתית בלי מטבח, בריכה מקורה גדולה, מועדון ילדים, מגרש משחקים ומגלשת מים: Hotel Sinaia – הסוויטה המשפחתית לארבעה עולה עכשיו 1,842.35 € עם ארוחת בוקר (הייתה 1,271.45 € ב-10.12; Booking 9.0, 10,863 ביקורות, קבלה 24 שעות, חניה 40 לי\"י ליום). זול יותר, דירות-מלון במרכז עם קבלה 24 שעות: Parc Suites by Hotel Cerbul ב-662.09 € (Booking 9.1, 520 ביקורות). ART Escape ב-663.20 € (Booking 9.9, 21 ביקורות). Hello Mountains Apartaments (גרסה 1: Booking 9.6, עם מטבח) כבר לא מוצע: אין מיזוג אוויר."
    },
    "google_note": {
     "en": "Google: 4.2 from 3,114 reviews; Booking.com 8.6 from 1,521 reviews.",
@@ -1086,8 +1094,8 @@
     "he": "דירת 2 חדרי שינה (עד 6) עם מטבח מאובזר, ספה נפתחת, מיזוג ומעלית, ביטול חינם. צ'ק-אין עצמי חכם (בלי קבלה), מ-15:00; מגיעים מהשדה בסביבות הצהריים, אז כדאי לבקש מראש מהמארח צ'ק-אין מוקדם או שמירת מזוודות. יש חניון מקורה אבל בעיר אין לכם רכב. היציאה ביום ש' 28 באוגוסט (טיסת ערב): הצ'ק-אאוט עד 11:00, אז כדאי לבקש מהמארח שמירת מזוודות אחרי הצ'ק-אאוט."
    },
    "alt": {
-    "en": "Re-checked 10 Dec 2026 for 24–28 Aug (free cancellation, A/C): All with air conditioning. Cheaper: Bucur Accommodation (Caesar's Downtown aparthotel) €542.22 (Booking 9.0, 3,743 reviews, no kitchen listed). With 24h reception: Mercure Bucharest City Center €891.96 (Booking 8.7, 1,042 reviews); Novotel Bucharest City Centre €669.43 (Booking 8.3, 4,183 reviews; indoor pool, indoor play area, breakfast included, 2 min from Universitate metro). Only Bucur Accommodation is now cheaper than Maison Bucarest (€621.99); Mercure Bucharest City Center no longer is.",
-    "he": "נבדק שוב ב-10.12.2026 ל-24–28 באוגוסט (ביטול חינם, מיזוג): כולם עם מיזוג אוויר. זול יותר: Bucur Accommodation (Caesar's Downtown aparthotel) ב-542.22 € (Booking 9.0, 3,743 ביקורות, ללא מטבח ברשימה). עם קבלה 24 שעות: Mercure Bucharest City Center ב-891.96 € (Booking 8.7, 1,042 ביקורות); Novotel Bucharest City Centre ב-669.43 € (Booking 8.3, 4,183 ביקורות; בריכה מקורה, פינת משחקים מקורה, ארוחת בוקר כלולה, 2 דקות ממטרו אוניברסיטה). רק Bucur Accommodation זול עכשיו יותר מ-Maison Bucarest (621.99 €); Mercure Bucharest City Center כבר לא."
+    "en": "Re-checked 28 Dec 2026 for 24–28 Aug (free cancellation, A/C): All with air conditioning, and all cheaper than Maison Bucarest (€967.15) – but none is a two-bedroom flat with a kitchen. Bucur Accommodation (Caesar's Downtown aparthotel) €542.18 (Booking 9.0, 3,723 reviews, no kitchen listed). With 24h reception: Novotel Bucharest City Centre €669.40 (Booking 8.4, 4,179 reviews; indoor pool, indoor play area, 2 min from Universitate metro); Mercure Bucharest City Center €889.62 (Booking 8.8, 1,059 reviews).",
+    "he": "נבדק שוב ב-28.12.2026 ל-24–28 באוגוסט (ביטול חינם, מיזוג): כולם עם מיזוג אוויר, וכולם זולים מ-Maison Bucarest (967.15 €) – אבל אף אחד מהם אינו דירת 2 חדרי שינה עם מטבח. Bucur Accommodation (Caesar's Downtown aparthotel) ב-542.18 € (Booking 9.0, 3,723 ביקורות, ללא מטבח ברשימה). עם קבלה 24 שעות: Novotel Bucharest City Centre ב-669.40 € (Booking 8.4, 4,179 ביקורות; בריכה מקורה, פינת משחקים מקורה, 2 דקות ממטרו אוניברסיטה); Mercure Bucharest City Center ב-889.62 € (Booking 8.8, 1,059 ביקורות)."
    },
    "google_note": {
     "en": "Google: 4.6 from 107 reviews.",
@@ -2467,8 +2475,8 @@
      "flight": "out"
     },
     {
-     "en": "Pick up the car at Henri Coandă Airport with 2 child seats at about 20:15 (allow 45 min; confirm the rovinieta road vignette is included). Desk hours differ by source: some list Sixt and Hertz as open around the clock, while Avis/Budget are listed 8:00–21:00 and Hertz 8:00–22:00 on a broker page – a 20:15 pick-up is inside all of them, but confirm the desk closing time in writing and book the car for the flight arrival time.",
-     "he": "איסוף הרכב בשדה התעופה הנרי קואנדה עם 2 מושבי ילדים בסביבות 20:15 (להקצות 45 דקות; לוודא שהרובינייטה, מדבקת הכביש, כלולה). שעות הדלפקים משתנות לפי המקור: בחלק מהמקורות Sixt ו-Hertz פתוחות 24 שעות, ואילו Avis/Budget מופיעות 8:00–21:00 ו-Hertz 8:00–22:00 בעמוד של ברוקר – איסוף ב-20:15 נכנס בכולם, אבל לאשר בכתב את שעת הסגירה של הדלפק ולהזמין את הרכב לפי שעת הנחיתה."
+     "en": "Pick up the car at Henri Coandă Airport with 2 child seats at about 20:30 (allow 45–55 min after landing; confirm the rovinieta road vignette is included). The Alamo desk is in the terminal and open 24 hours (DiscoverCars, 28 Dec 2026), so the evening pick-up is inside desk hours; put your flight number on the booking.",
+     "he": "איסוף הרכב בשדה התעופה הנרי קואנדה עם 2 מושבי ילדים בסביבות 20:30 (להקצות 45–55 דקות אחרי הנחיתה; לוודא שהרובינייטה, מדבקת הכביש, כלולה). הדלפק של Alamo בטרמינל ופתוח 24 שעות (DiscoverCars, 28.12.2026), כך שהאיסוף בערב בתוך שעות הדלפק; לרשום את מספר הטיסה בהזמנה."
     },
     {
      "en": "Drive 108 km / about 1h45 on DN1 (Ploiești – Câmpina – Comarnic – Sinaia), leaving the airport at about 21:00 and arriving about 23:00. Thursday night the road is quiet; the kids sleep in the car. Tell the hotel your ETA – the front desk is open 24 hours. Check in at Hotel Carpathia (Bd. Carol I 46) and straight to bed – the hotel is yours for 5 nights.",
@@ -4070,8 +4078,8 @@
    "overnight": "hotel_maison",
    "plan": [
     {
-     "en": "Check out and leave Sinaia by 8:30 – Tuesday morning DN1 towards Bucharest is fine. 1h46 to the airport (108 km); return the car (5 rental days: Thu 19 evening – Tue 24, before the 20:15 pick-up hour) before 11:00–12:00.",
-     "he": "צ'ק-אאוט ויציאה מסינאיה עד 8:30 – בבוקר של יום שלישי DN1 לכיוון בוקרשט פנוי. שעה ו-46 דקות לשדה (108 ק\"מ); מחזירים את הרכב (5 ימי השכרה: ה' 19 בערב עד ג' 24, לפני שעת האיסוף 20:15) לפני 11:00–12:00."
+     "en": "Check out and leave Sinaia by 8:30 – Tuesday morning DN1 towards Bucharest is fine. 1h46 to the airport (108 km); return the car (5 rental days: Thu 19 evening – Tue 24, before the 20:30 pick-up hour) by 12:00.",
+     "he": "צ'ק-אאוט ויציאה מסינאיה עד 8:30 – בבוקר של יום שלישי DN1 לכיוון בוקרשט פנוי. שעה ו-46 דקות לשדה (108 ק\"מ); מחזירים את הרכב (5 ימי השכרה: ה' 19 בערב עד ג' 24, לפני שעת האיסוף 20:30) עד 12:00."
     },
     {
      "en": "Taxi to the apartment (32 min, about €20; ask for 2 child seats or use a booked airport taxi). Self check-in from 15:00 – ask the host for early check-in or bag storage; lunch nearby.",
@@ -4503,20 +4511,20 @@
    },
    {
     "key": "car",
-    "eur": 250,
-    "status": "estimate",
+    "eur": 259.67,
+    "status": "live",
     "label": {
-     "en": "Estate car, automatic, 5 days",
-     "he": "רכב סטיישן אוטומטי, 5 ימים"
+     "en": "Estate car, automatic, 5 days (Alamo via DiscoverCars)",
+     "he": "רכב סטיישן אוטומטי, 5 ימים (Alamo דרך DiscoverCars)"
     }
    },
    {
     "key": "seats",
-    "eur": 40,
-    "status": "estimate",
+    "eur": 60.5,
+    "status": "live",
     "label": {
-     "en": "2 child boosters",
-     "he": "2 בוסטרים לילדים"
+     "en": "2 child boosters (Alamo)",
+     "he": "2 בוסטרים לילדים (Alamo)"
     }
    },
    {
@@ -4548,7 +4556,7 @@
    },
    {
     "key": "fuel",
-    "eur": 62,
+    "eur": 54,
     "status": "estimate",
     "label": {
      "en": "Fuel – ≈ 498 km",
@@ -4583,8 +4591,8 @@
     }
    }
   ],
-  "total_eur": 4956.48,
-  "live_part_eur": 3479.48,
+  "total_eur": 4978.65,
+  "live_part_eur": 3799.65,
   "attractions_local": 3613,
   "fuel_km": 498
  },
@@ -4592,7 +4600,7 @@
   "en": {
    "dir": "ltr",
    "lang": "en",
-   "eyebrow": "Romania v8 research · prices checked 26 Dec 2026 · awaiting your approval",
+   "eyebrow": "Romania v9 research · prices checked 26 Dec 2026 · car hire 28 Dec 2026 · awaiting your approval",
    "total": "Estimated total",
    "live_of": "of which {x} live prices",
    "flights": "Flights",
@@ -4652,13 +4660,13 @@
    "checked": "CHECKED",
    "mixed": "MIXED",
    "photo_by": "Photo",
-   "legend": "LIVE = live price found 26 Dec 2026 (ratings: Oct–Dec 2026) · EST = estimate · CHECKED = official or 2026 ticket price. EUR; 1 € ≈ 5.35 RON.",
+   "legend": "LIVE = live price found 26 Dec 2026, car hire 28 Dec 2026 (ratings: Oct–Dec 2026) · EST = estimate · CHECKED = official or 2026 ticket price. EUR; 1 € ≈ 5.35 RON.",
    "version": "Version",
    "book": "Book on Booking.com",
    "routes_note": "OSRM (OpenStreetMap) times without traffic; allow 10–20% extra.",
    "excluded": "Not included: food, souvenirs, insurance, home-airport parking, optional attractions.",
    "next": "Next step",
-   "next_t": "Romania v8 is in the mobile web app next to the Czech trip (choose it at the top). Tell me what to change and I'll make the next version.",
+   "next_t": "Romania v9 is in the mobile web app next to the Czech trip (choose it at the top). Tell me what to change and I'll make the next version.",
    "trails": {
     "red": "",
     "blue": "Sinaia",
@@ -4685,7 +4693,7 @@
   "he": {
    "dir": "rtl",
    "lang": "he",
-   "eyebrow": "רומניה גרסה 8 · מחירים נבדקו 26.12.2026 · ממתין לאישורך",
+   "eyebrow": "רומניה גרסה 9 · מחירים נבדקו 26.12.2026 · השכרת רכב 28.12.2026 · ממתין לאישורך",
    "total": "סה\"כ משוער",
    "live_of": "מתוכם {x} מחירים חיים",
    "flights": "טיסות",
@@ -4745,13 +4753,13 @@
    "checked": "נבדק",
    "mixed": "משולב",
    "photo_by": "צילום",
-   "legend": "חי = מחיר חי מ-26.12.2026 (דירוגים: אוקטובר–דצמבר 2026) · הערכה = הערכה · נבדק = מחיר כרטיס רשמי או מ-2026. אירו; 1 € ≈ 5.35 RON.",
+   "legend": "חי = מחיר חי מ-26.12.2026, השכרת רכב מ-28.12.2026 (דירוגים: אוקטובר–דצמבר 2026) · הערכה = הערכה · נבדק = מחיר כרטיס רשמי או מ-2026. אירו; 1 € ≈ 5.35 RON.",
    "version": "גרסה",
    "book": "הזמנה ב-Booking.com",
    "routes_note": "זמני OSRM (OpenStreetMap) בלי פקקים; כדאי להוסיף 10–20%.",
    "excluded": "לא כלול: אוכל, מזכרות, ביטוח, חניה בנתב\"ג, אטרקציות אופציונליות.",
    "next": "השלב הבא",
-   "next_t": "רומניה גרסה 8 נמצאת באפליקציית הטלפון ליד הטיול לצ'כיה (בוחרים למעלה). כתבו לי מה לשנות ואכין את הגרסה הבאה.",
+   "next_t": "רומניה גרסה 9 נמצאת באפליקציית הטלפון ליד הטיול לצ'כיה (בוחרים למעלה). כתבו לי מה לשנות ואכין את הגרסה הבאה.",
    "trails": {
     "red": "",
     "blue": "סינאיה",
@@ -4777,8 +4785,8 @@
   }
  },
  "approved": {
-  "version": "ro v8",
-  "approved_on": "2026-12-26",
+  "version": "ro v9",
+  "approved_on": "2026-12-28",
   "by": "traveller"
  },
  "map": {

@@ -40,6 +40,15 @@ new Claude session) continues the work. Read this first, then `VERSIONS.md` (his
 > owner's OK on PŘÍRODNÍ; the Black Forest late check-in (lands 19:00, about 21:45 at the flat; the 14:00 IB 629
 > landing costs the same but the engine's evening shape skips it); alternatives under unchanged hotels not re-priced.
 
+> **Update 28 Dec 2026.** Car hire was re-priced live on DiscoverCars for all seven trips (`tools/cars/dc.js`, summary in
+> `tools/data/2026-12-28/car_quotes.json`); ro, si and de were estimates and are now live offers. The alternatives under
+> every hotel were re-checked on Booking.com (`alt_<cc>.json`), fuel was re-estimated from the EU Oil Bulletin of
+> 21 Dec 2026, and Europa-Park's 2027 prices were added. One script, `cars_alts.py`, rebuilds all seven from commit
+> cb52472. It does not go through `update.py`, which would say the flights were re-checked. Totals: cz v13 €4,483,
+> hu v9 €4,951, pl v11 €5,573, ro v9 €4,979, si v9 €5,789, ge v9 €4,407, de v6 €5,947. Open: Thrifty's written OK
+> for the 22:30 Sunday pick-up in Ljubljana; Georgia's full-cover price is still the 11 Dec one; Poland, Habitat vs
+> Relaks (the owner's call).
+
 ---
 
 ## 1. What this project is
@@ -104,6 +113,8 @@ tools/data/2026-11-19/          the price snapshot of the last update (hotels, f
 ---
 
 ## 3. Current state of the seven trips
+
+_This table is from 19 Nov 2026. The current versions and totals are in the update notes at the top and in `VERSIONS.md`._
 
 All seven versions below are live in the app. Prices in EUR; "total" is the whole estimated budget
 (flights, estimated bags, car, fuel, transfers, hotels, attractions).

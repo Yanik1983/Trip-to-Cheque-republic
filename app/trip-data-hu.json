@@ -25,11 +25,11 @@
  },
  "variant": "eve",
  "version": {
-  "id": "v8",
-  "date": "2026-12-26",
+  "id": "v9",
+  "date": "2026-12-28",
   "label": {
-   "en": "Hungary v8",
-   "he": "הונגריה גרסה 8"
+   "en": "Hungary v9",
+   "he": "הונגריה גרסה 9"
   }
  },
  "taxi_days": [
@@ -38,12 +38,16 @@
  "car_km": 445.7,
  "changes": [
   {
-   "en": "What changed in v8: every price was re-checked on 26 Dec 2026 – flights on Kiwi.com + Skiplagged, hotels on Booking.com. Outbound: the same Wizz Air W6 2306 20:55→23:25, now €704 (€41 more than on 18 Dec). Return: the same Israir Airlines 6H 728 11:40→15:50, now €1,154 (€7 less than on 18 Dec). Hotels (the same ones, free cancellation, air-conditioned): €1,715 → €1,803 (WestSide Garden Apartments by FirstHost €584 → €672). v7 used WestSide's rate for 2 guests by mistake; €672 is the price for 2 adults + 2 children. The estimated total is now about €4,958 (it was €4,837). The plan itself – dates, places and days – is the same.",
-   "he": "מה השתנה בגרסה 8: כל המחירים נבדקו מחדש ב-26.12.2026 – טיסות ב-Kiwi.com + Skiplagged, מלונות ב-Booking.com. הלוך: אותה טיסה, וויז אייר W6 2306 20:55←23:25, עכשיו 704 € (41 € יותר מאשר ב-18.12). חזור: אותה טיסה, ישראייר 6H 728 11:40←15:50, עכשיו 1,154 € (7 € פחות מאשר ב-18.12). מלונות (אותם מלונות, ביטול חינם, ממוזגים): 1,715 € ← 1,803 € (WestSide Garden Apartments by FirstHost 584 € ← 672 €). גרסה 7 השתמשה בטעות במחיר של WestSide לשני אורחים; 672 € הוא המחיר ל-2 מבוגרים + 2 ילדים. הסכום המשוער הוא עכשיו כ-4,958 € (היה 4,837 €). התוכנית עצמה – תאריכים, מקומות וימים – לא השתנתה."
+   "en": "What changed in v9: car hire was re-priced on 28 Dec 2026 on DiscoverCars (driver living in Israel, age 35): the same Enterprise KIA Ceed SW, €238.78 → €237.03. Car + boosters €297 → €295. The hotel alternatives under each hotel were re-checked on Booking.com the same day (free cancellation, A/C): Happy Apartments in Balatonlelle (€1,129.95) costs about the same as Landhaus Forrás (€1,131); the WestSide two-bedroom flat is no longer offered. Fuel was re-estimated from the EU Oil Bulletin of 21 Dec 2026 (petrol ≈ €1.57/l, ≈ 6.5 l/100 km): €55 → €49. Annagora was re-checked too: no 2027 price list is out yet, so the current price stays. Flights and the chosen hotels keep their 26 Dec 2026 prices. The estimated total is now about €4,951 (it was €4,958). The plan itself – dates, places and days – is the same.",
+   "he": "מה השתנה בגרסה 9: השכרת הרכב תומחרה מחדש ב-28.12.2026 ב-DiscoverCars (נהג תושב ישראל, בן 35): אותו רכב, Enterprise KIA Ceed SW, 238.78 € ← 237.03 €. רכב + בוסטרים 297 € ← 295 €. החלופות שמתחת לכל מלון נבדקו מחדש ב-Booking.com באותו יום (ביטול חינם, מיזוג): Happy Apartments בבלטונלה (1,129.95 €) עולה בערך כמו Landhaus Forrás (1,131 €); דירת 2 חדרי השינה ב-WestSide כבר לא מוצעת. הדלק הוערך מחדש לפי דוח הנפט של האיחוד מ-21.12.2026 (בנזין כ-1.57 € לליטר, כ-6.5 ליטר ל-100 ק\"מ): 55 € ← 49 €. גם המחיר של אנהגורה נבדק שוב: מחירון 2027 עוד לא פורסם, אז המחיר הנוכחי נשאר. לטיסות ולמלונות שנבחרו נשארים המחירים מ-26.12.2026. הסכום המשוער הוא עכשיו כ-4,951 € (היה 4,958 €). התוכנית עצמה – תאריכים, מקומות וימים – לא השתנתה."
   },
   {
-   "en": "Dates Tue 17 – Thu 26 Aug 2027 (evening arrival) are kept: the flights that fit the plan, estimated bags, hotels with free cancellation and the car together ≈ €4,318. Only these dates were re-priced on 26 Dec 2026 (flights on Kiwi.com + Skiplagged), so the date comparison of 18 Dec was not repeated. A morning arrival on the same day would cost €332 more for the flight (Israir Airlines 6H 727 08:10→10:40, €1,076).",
-   "he": "התאריכים ג' 17 – ה' 26 באוגוסט 2027 (נחיתה בערב) נשארים: הטיסות שמתאימות לתוכנית, הערכת כבודה, מלונות עם ביטול חינם והרכב יחד כ-4,318 €. ב-26.12.2026 תומחרו מחדש רק התאריכים האלה (טיסות ב-Kiwi.com + Skiplagged), ולכן השוואת התאריכים מ-18.12 לא חזרה על עצמה. נחיתה בבוקר באותו יום הייתה מייקרת את הטיסה ב-332 € (ישראייר 6H 727 08:10←10:40, 1,076 €)."
+   "en": "Earlier, in v8: every price was re-checked on 26 Dec 2026 – flights on Kiwi.com + Skiplagged, hotels on Booking.com. Outbound: the same Wizz Air W6 2306 20:55→23:25, now €704 (€41 more than on 18 Dec). Return: the same Israir Airlines 6H 728 11:40→15:50, now €1,154 (€7 less than on 18 Dec). Hotels (the same ones, free cancellation, air-conditioned): €1,715 → €1,803 (WestSide Garden Apartments by FirstHost €584 → €672). v7 used WestSide's rate for 2 guests by mistake; €672 is the price for 2 adults + 2 children. The estimated total is now about €4,958 (it was €4,837). The plan itself – dates, places and days – is the same.",
+   "he": "קודם, בגרסה 8: כל המחירים נבדקו מחדש ב-26.12.2026 – טיסות ב-Kiwi.com + Skiplagged, מלונות ב-Booking.com. הלוך: אותה טיסה, וויז אייר W6 2306 20:55←23:25, עכשיו 704 € (41 € יותר מאשר ב-18.12). חזור: אותה טיסה, ישראייר 6H 728 11:40←15:50, עכשיו 1,154 € (7 € פחות מאשר ב-18.12). מלונות (אותם מלונות, ביטול חינם, ממוזגים): 1,715 € ← 1,803 € (WestSide Garden Apartments by FirstHost 584 € ← 672 €). גרסה 7 השתמשה בטעות במחיר של WestSide לשני אורחים; 672 € הוא המחיר ל-2 מבוגרים + 2 ילדים. הסכום המשוער הוא עכשיו כ-4,958 € (היה 4,837 €). התוכנית עצמה – תאריכים, מקומות וימים – לא השתנתה."
+  },
+  {
+   "en": "Dates Tue 17 – Thu 26 Aug 2027 (evening arrival) are kept: the flights that fit the plan, estimated bags, hotels with free cancellation and the car together ≈ €4,317. Only these dates were re-priced on 26 Dec 2026 (flights on Kiwi.com + Skiplagged), so the date comparison of 18 Dec was not repeated. A morning arrival on the same day would cost €332 more for the flight (Israir Airlines 6H 727 08:10→10:40, €1,076).",
+   "he": "התאריכים ג' 17 – ה' 26 באוגוסט 2027 (נחיתה בערב) נשארים: הטיסות שמתאימות לתוכנית, הערכת כבודה, מלונות עם ביטול חינם והרכב יחד כ-4,317 €. ב-26.12.2026 תומחרו מחדש רק התאריכים האלה (טיסות ב-Kiwi.com + Skiplagged), ולכן השוואת התאריכים מ-18.12 לא חזרה על עצמה. נחיתה בבוקר באותו יום הייתה מייקרת את הטיסה ב-332 € (ישראייר 6H 727 08:10←10:40, 1,076 €)."
   },
   {
    "en": "Cheapest flights at any time of day, as you asked (at most one stop, no overnight connections). Out: Wizz Air W6 2306 20:55→23:25; back: Israir Airlines 6H 728 11:40→15:50.",
@@ -813,7 +817,7 @@
  },
  "date_options": [
   {
-   "total_eur": 4318.33,
+   "total_eur": 4316.58,
    "plan": "eve",
    "start": "2027-08-17",
    "end": "2027-08-26",
@@ -834,7 +838,7 @@
     "arr": "15:50"
    },
    "hotels_eur": 1803.11,
-   "car_eur": 297.22,
+   "car_eur": 295.47,
    "chosen": true
   }
  ],
@@ -894,6 +898,10 @@
   [
    "Time Out Budapest – St Stephen's Day (20 Aug) fireworks and programme",
    "https://www.timeout.com/hu/budapest/hirek/augusztus-20-i-tuzijatek-minden-amit-tudnod-erdemes-az-idei-unneplesrol-072126"
+  ],
+  [
+   "EU Weekly Oil Bulletin – petrol prices, 21 Dec 2026 (fuel-prices.eu)",
+   "https://www.fuel-prices.eu/weekly/"
   ]
  ],
  "car": {
@@ -903,7 +911,7 @@
      "en": "Intermediate estate, automatic (Enterprise, KIA Ceed SW or similar), 5 rental days, Sat 21 – Thu 26 Aug",
      "he": "רכב סטיישן בינוני אוטומטי (Enterprise, KIA Ceed SW או דומה), 5 ימי השכרה, ש' 21 – ה' 26 באוגוסט"
     },
-    238.78,
+    237.03,
     false
    ],
    [
@@ -940,8 +948,8 @@
    ]
   ],
   "text": {
-   "en": "Pick-up Budapest Airport (Enterprise, rental office outside the terminal) Sat 21 Aug 11:00, return there Thu 26 Aug at 09:00 (5 rental days; no grace period – do not be late). Desk hours 07:00–23:59 on both days. Offer found on discovercars.com on 11 Dec 2026 (driver living in Israel, age 35): KIA Ceed SW or similar, automatic, intermediate estate, 3 large bags + hand luggage, unlimited km, full to full, collision cover with €1,200 excess, free cancellation up to 48 h before pick-up – €238.78. Boosters are booked as extras (€29.22 each), paid at the desk and subject to availability, so bring your own if you can. Confirm the e-vignette (e-matrica) is included. In Budapest (Days 1–4) you have no car.",
-   "he": "איסוף בשדה התעופה של בודפשט (Enterprise, משרד ההשכרה מחוץ לטרמינל) בשבת 21 באוגוסט ב-11:00, החזרה שם ביום ה' 26 באוגוסט ב-09:00 (5 ימי השכרה; אין זמן חסד – לא לאחר). הדלפק פתוח 07:00–23:59 בשני הימים. ההצעה נמצאה ב-discovercars.com ב-11.12.2026 (נהג תושב ישראל, בן 35): KIA Ceed SW או דומה, אוטומטית, סטיישן בינוני, 3 מזוודות גדולות + תיקי יד, ק\"מ בלי הגבלה, מלא-מלא, ביטוח נזק עם השתתפות עצמית של 1,200 €, ביטול חינם עד 48 שעות לפני האיסוף – 238.78 €. הבוסטרים מוזמנים כתוספת (29.22 € לכל אחד), משלמים בדלפק ובכפוף לזמינות, אז עדיף להביא משלכם אם אפשר. לוודא שמדבקת הכביש המהיר (e-matrica) כלולה. בבודפשט (ימים 1–4) אין רכב."
+   "en": "Pick-up Budapest Airport (Enterprise, rental office outside the terminal) Sat 21 Aug 11:00, return there Thu 26 Aug at 09:00 (5 rental days; no grace period – do not be late). Desk hours 07:00–23:59 on both days. Offer found on discovercars.com on 28 Dec 2026 (driver living in Israel, age 35): KIA Ceed SW or similar, automatic, intermediate estate, 3 large bags + hand luggage, unlimited km, full to full, collision cover with €1,200 excess, no deposit required (per the offer page), free cancellation up to 48 h before pick-up – €237.03 (Alamo, the same car at the same desk: €239.78). Boosters are booked as extras (€29.22 each), paid at the desk and subject to availability, so bring your own if you can. Confirm the e-vignette (e-matrica) is included. In Budapest (Days 1–4) you have no car.",
+   "he": "איסוף בשדה התעופה של בודפשט (Enterprise, משרד ההשכרה מחוץ לטרמינל) בשבת 21 באוגוסט ב-11:00, החזרה שם ביום ה' 26 באוגוסט ב-09:00 (5 ימי השכרה; אין זמן חסד – לא לאחר). הדלפק פתוח 07:00–23:59 בשני הימים. ההצעה נמצאה ב-discovercars.com ב-28.12.2026 (נהג תושב ישראל, בן 35): KIA Ceed SW או דומה, אוטומטית, סטיישן בינוני, 3 מזוודות גדולות + תיקי יד, ק\"מ בלי הגבלה, מלא-מלא, ביטוח נזק עם השתתפות עצמית של 1,200 €, בלי פיקדון (לפי דף ההצעה), ביטול חינם עד 48 שעות לפני האיסוף – 237.03 € (Alamo, אותו רכב באותו דלפק: 239.78 €). הבוסטרים מוזמנים כתוספת (29.22 € לכל אחד), משלמים בדלפק ובכפוף לזמינות, אז עדיף להביא משלכם אם אפשר. לוודא שמדבקת הכביש המהיר (e-matrica) כלולה. בבודפשט (ימים 1–4) אין רכב."
   },
   "pickup": {
    "place": "Budapest Ferenc Liszt International Airport",
@@ -972,8 +980,8 @@
    "he": "אורות נמוכים (או אורות יום) דולקים מחוץ לערים, גם ביום. אפס אלכוהול (0.0‰). מהירות 50 / 90 / 110 (דרך מהירה) / 130 קמ\"ש (כביש מהיר)."
   },
   {
-   "en": "Parking at Balaton beaches, Tihany and Tapolca is paid in summer (machines or a parking app). In Budapest you have no car. Petrol ≈ 642 HUF/l (≈ €1.77, Oct 2026).",
-   "he": "החניה בחופי הבלטון, בטיהאני ובטאפולצה בתשלום בקיץ (מכונות או אפליקציית חניה). בבודפשט אין רכב. דלק כ-642 פורינט לליטר (כ-1.77 €, אוקטובר 2026)."
+   "en": "Parking at Balaton beaches, Tihany and Tapolca is paid in summer (machines or a parking app). In Budapest you have no car. Petrol ≈ 571 HUF/l (≈ €1.57; EU Oil Bulletin, 21 Dec 2026).",
+   "he": "החניה בחופי הבלטון, בטיהאני ובטאפולצה בתשלום בקיץ (מכונות או אפליקציית חניה). בבודפשט אין רכב. דלק כ-571 פורינט לליטר (כ-1.57 €; דוח הנפט של האיחוד, 21.12.2026)."
   },
   {
    "en": "Taxis in Budapest: order a licensed taxi (e.g. Főtaxi, also at the airport taxi stand) and ask for 2 child seats when booking.",
@@ -1001,8 +1009,8 @@
     "he": "דירת חדר שינה אחד ל-4: מיטת קווין בחדר + ספה נפתחת בסלון, מטבחון מאובזר, מיזוג, מעלית, חצר עם גינה, ביטול חינם עד 11.8.2027. צ'ק-אין עצמי עם כספת מפתחות, כך שההגעה בסביבות 00:30 אחרי הטיסה המאוחרת אינה בעיה – לבקש מ-FirstHost את הקוד ואת ההוראות להגעה בלילה לפני הטיסה. צ'ק-אאוט בשבת 21 בבוקר, לפני המונית לשדה התעופה. דירת 2 חדרי שינה באותו בניין עולה 873.56 € ל-4 הלילות (ביטול חינם), אם רוצים חדר שינה שני אמיתי."
    },
    "alt": {
-    "en": "Re-checked 11 Dec 2026 for 17–21 Aug (free cancellation, A/C): Near Deák tér (3 metro lines), with an indoor play area: Budapest Center Residence €1,031.68 (Booking 9.1, 1,470 reviews). With 24-hour reception: Florin Apart Hotel €1,261.29 (Booking 9.1, 6,547 reviews). Same building, two bedrooms: WestSide two-bedroom apartment €873.56.",
-    "he": "נבדק שוב ב-11.12.2026 ל-17–21 באוגוסט (ביטול חינם, מיזוג): ליד כיכר דאק (3 קווי מטרו), עם פינת משחקים מקורה: Budapest Center Residence ב-1,031.68 € (Booking 9.1, 1,470 ביקורות). עם קבלה 24 שעות: Florin Apart Hotel ב-1,261.29 € (Booking 9.1, 6,547 ביקורות). באותו בניין, 2 חדרי שינה: דירת 2 חדרים ב-WestSide ב-873.56 €."
+    "en": "Re-checked 28 Dec 2026 for 17–21 Aug (free cancellation, A/C): Near Deák tér (3 metro lines), with an indoor play area: Budapest Center Residence €902.72 (Booking 9.1, 1,457 reviews). With 24-hour reception: Florin Apart Hotel €1,240.52 (Booking 9.1, 6,427 reviews). Same building: the WestSide two-bedroom apartment (€873.56 on 11 Dec) is no longer offered for these dates – only the studio and the one-bedroom apartment (the one chosen).",
+    "he": "נבדק שוב ב-28.12.2026 ל-17–21 באוגוסט (ביטול חינם, מיזוג): ליד כיכר דאק (3 קווי מטרו), עם פינת משחקים מקורה: Budapest Center Residence ב-902.72 € (Booking 9.1, 1,457 ביקורות). עם קבלה 24 שעות: Florin Apart Hotel ב-1,240.52 € (Booking 9.1, 6,427 ביקורות). באותו בניין: דירת 2 חדרי השינה ב-WestSide (873.56 € ב-11.12) כבר לא מוצעת בתאריכים האלה – רק הסטודיו ודירת חדר השינה האחד (זו שנבחרה)."
    },
    "google": {
     "name": "WestSide Garden Apartments by FirstHost",
@@ -1074,8 +1082,8 @@
     "he": "דירת 2 חדרי שינה עם מרפסת (85 מ\"ר, עד 5) עם מטבח מלא (מדיח, מיקרוגל, תנור), ביטול חינם עד 6.8.2027. בריכה חיצונית עונתית בגינה עם כיסוי נפתח, גינה עם מנגל, חניה פרטית חינם. צ'ק-אין מ-15:00 (מגיעים בסביבות 16:00 בשבת 21). הצ'ק-אאוט בדרך כלל עד 10:00, אבל יוצאים ב-06:30 ביום ה' 26 – לתאם עם המארח איפה משאירים את המפתח. הבריכה לא גדולה; החופים של האגם במרחק 5–10 דקות נסיעה."
    },
    "alt": {
-    "en": "Re-checked 11 Dec 2026 for 21–26 Aug (free cancellation, A/C): Same address: Landhaus Forrás 2 €1,131 (Booking 8.6, 34 reviews). South shore (very shallow water), with a pool: Happy Apartments, Balatonlelle, €1,122.05 (Booking 9.0, 117 reviews). Indoor pool and kids' play equipment: Balazs Villa, Balatonfüred, €1,271.45 (Booking 8.7, 169 reviews). No pool: Robinson szigete, Balatonfüred – not available with free cancellation on these dates (11 Dec 2026).",
-    "he": "נבדק שוב ב-11.12.2026 ל-21–26 באוגוסט (ביטול חינם, מיזוג): באותה כתובת: Landhaus Forrás 2 ב-1,131 € (Booking 8.6, 34 ביקורות). החוף הדרומי (מים רדודים מאוד), עם בריכה: Happy Apartments, בלטונלה, ב-1,122.05 € (Booking 9.0, 117 ביקורות). בריכה מקורה וציוד משחקים לילדים: Balazs Villa, בלטונפירד, ב-1,271.45 € (Booking 8.7, 169 ביקורות). בלי בריכה: Robinson szigete, בלטונפירד – לא זמין עם ביטול חינם בתאריכים האלה (11.12.2026)."
+    "en": "Re-checked 28 Dec 2026 for 21–26 Aug (free cancellation, A/C): Same address: Landhaus Forrás 2 €1,131 (Booking 8.6, 34 reviews). South shore (very shallow water), with a pool: Happy Apartments, Balatonlelle, €1,129.95 (Booking 9.0, 118 reviews). Indoor pool and kids' play equipment: Balazs Villa, Balatonfüred, €1,271.45 (Booking 8.7, 170 reviews). No pool: Robinson szigete, Balatonfüred – still not available with free cancellation on these dates (28 Dec 2026).",
+    "he": "נבדק שוב ב-28.12.2026 ל-21–26 באוגוסט (ביטול חינם, מיזוג): באותה כתובת: Landhaus Forrás 2 ב-1,131 € (Booking 8.6, 34 ביקורות). החוף הדרומי (מים רדודים מאוד), עם בריכה: Happy Apartments, בלטונלה, ב-1,129.95 € (Booking 9.0, 118 ביקורות). בריכה מקורה וציוד משחקים לילדים: Balazs Villa, בלטונפירד, ב-1,271.45 € (Booking 8.7, 170 ביקורות). בלי בריכה: Robinson szigete, בלטונפירד – עדיין לא זמין עם ביטול חינם בתאריכים האלה (28.12.2026)."
    },
    "google_note": {
     "en": "Only 43 Booking.com and 23 Google reviews, but all very good.",
@@ -4143,7 +4151,7 @@
    },
    {
     "key": "car",
-    "eur": 238.78,
+    "eur": 237.03,
     "status": "live",
     "label": {
      "en": "Estate car, automatic, 5 days (Enterprise via discovercars.com)",
@@ -4188,7 +4196,7 @@
    },
    {
     "key": "fuel",
-    "eur": 55,
+    "eur": 49,
     "status": "estimate",
     "label": {
      "en": "Fuel – ≈ 481 km",
@@ -4223,8 +4231,8 @@
     }
    }
   ],
-  "total_eur": 4958.33,
-  "live_part_eur": 3958.33,
+  "total_eur": 4950.58,
+  "live_part_eur": 3956.58,
   "attractions_local": 176150,
   "fuel_km": 481
  },
@@ -4232,7 +4240,7 @@
   "en": {
    "dir": "ltr",
    "lang": "en",
-   "eyebrow": "Hungary v8 research · prices checked 26 Dec 2026 · awaiting your approval",
+   "eyebrow": "Hungary v9 research · prices checked 26 Dec 2026 · car hire 28 Dec 2026 · awaiting your approval",
    "total": "Estimated total",
    "live_of": "of which {x} live prices",
    "flights": "Flights",
@@ -4292,13 +4300,13 @@
    "checked": "CHECKED",
    "mixed": "MIXED",
    "photo_by": "Photo",
-   "legend": "LIVE = live price found 26 Dec 2026 (ratings: Oct–Dec 2026) · EST = estimate · CHECKED = official or 2026 ticket price. EUR; 1 € ≈ 363 HUF.",
+   "legend": "LIVE = live price found 26 Dec 2026, car hire 28 Dec 2026 (ratings: Oct–Dec 2026) · EST = estimate · CHECKED = official or 2026 ticket price. EUR; 1 € ≈ 363 HUF.",
    "version": "Version",
    "book": "Book on Booking.com",
    "routes_note": "OSRM (OpenStreetMap) times without traffic; allow 10–20% extra.",
    "excluded": "Not included: food, souvenirs, insurance, home-airport parking, optional attractions.",
    "next": "Next step",
-   "next_t": "Hungary v8 is in the mobile web app next to the Czech trip (choose it at the top). Tell me what to change and I'll make the next version.",
+   "next_t": "Hungary v9 is in the mobile web app next to the Czech trip (choose it at the top). Tell me what to change and I'll make the next version.",
    "trails": {
     "red": "",
     "blue": "Lake Balaton",
@@ -4325,7 +4333,7 @@
   "he": {
    "dir": "rtl",
    "lang": "he",
-   "eyebrow": "הונגריה גרסה 8 · מחירים נבדקו 26.12.2026 · ממתין לאישורך",
+   "eyebrow": "הונגריה גרסה 9 · מחירים נבדקו 26.12.2026 · השכרת רכב 28.12.2026 · ממתין לאישורך",
    "total": "סה\"כ משוער",
    "live_of": "מתוכם {x} מחירים חיים",
    "flights": "טיסות",
@@ -4385,13 +4393,13 @@
    "checked": "נבדק",
    "mixed": "משולב",
    "photo_by": "צילום",
-   "legend": "חי = מחיר חי מ-26.12.2026 (דירוגים: אוקטובר–דצמבר 2026) · הערכה = הערכה · נבדק = מחיר כרטיס רשמי או מ-2026. אירו; 1 € ≈ 363 פורינט.",
+   "legend": "חי = מחיר חי מ-26.12.2026, השכרת רכב מ-28.12.2026 (דירוגים: אוקטובר–דצמבר 2026) · הערכה = הערכה · נבדק = מחיר כרטיס רשמי או מ-2026. אירו; 1 € ≈ 363 פורינט.",
    "version": "גרסה",
    "book": "הזמנה ב-Booking.com",
    "routes_note": "זמני OSRM (OpenStreetMap) בלי פקקים; כדאי להוסיף 10–20%.",
    "excluded": "לא כלול: אוכל, מזכרות, ביטוח, חניה בנתב\"ג, אטרקציות אופציונליות.",
    "next": "השלב הבא",
-   "next_t": "הונגריה גרסה 8 נמצאת באפליקציית הטלפון ליד הטיול לצ'כיה (בוחרים למעלה). כתבו לי מה לשנות ואכין את הגרסה הבאה.",
+   "next_t": "הונגריה גרסה 9 נמצאת באפליקציית הטלפון ליד הטיול לצ'כיה (בוחרים למעלה). כתבו לי מה לשנות ואכין את הגרסה הבאה.",
    "trails": {
     "red": "",
     "blue": "אגם בלטון",
@@ -4417,8 +4425,8 @@
   }
  },
  "approved": {
-  "version": "hu v8",
-  "approved_on": "2026-12-26",
+  "version": "hu v9",
+  "approved_on": "2026-12-28",
   "by": "traveller"
  },
  "map": {

@@ -25,11 +25,11 @@
  },
  "variant": "eve",
  "version": {
-  "id": "v8",
-  "date": "2026-12-26",
+  "id": "v9",
+  "date": "2026-12-28",
   "label": {
-   "en": "Georgia v8",
-   "he": "גאורגיה גרסה 8"
+   "en": "Georgia v9",
+   "he": "גאורגיה גרסה 9"
   }
  },
  "taxi_days": [
@@ -38,12 +38,16 @@
  "car_km": 432.6,
  "changes": [
   {
-   "en": "What changed in v8: every price was re-checked on 26 Dec 2026 – flights on Kiwi.com + Skiplagged, hotels on Booking.com. Outbound: the same Israir Airlines 6H 891 19:40→23:15, now €979 (€37 less than on 18 Dec). Return: the same Israir Airlines 6H 898 00:20→02:00, now €982 (€20 more than on 18 Dec). Hotels (the same ones, free cancellation, air-conditioned): €1,230 → €1,300 (Ramada by Wyndham Tbilisi Old City €578 → €610; Steel Tower Borjomi €652 → €690). v7 used rates for fewer guests by mistake; the new prices are the ones Booking shows for 2 adults + 2 children. The estimated total is now about €4,405 (it was €4,352). The plan itself – dates, places and days – is the same.",
-   "he": "מה השתנה בגרסה 8: כל המחירים נבדקו מחדש ב-26.12.2026 – טיסות ב-Kiwi.com + Skiplagged, מלונות ב-Booking.com. הלוך: אותה טיסה, ישראייר 6H 891 19:40←23:15, עכשיו 979 € (37 € פחות מאשר ב-18.12). חזור: אותה טיסה, ישראייר 6H 898 00:20←02:00, עכשיו 982 € (20 € יותר מאשר ב-18.12). מלונות (אותם מלונות, ביטול חינם, ממוזגים): 1,230 € ← 1,300 € (Ramada by Wyndham Tbilisi Old City 578 € ← 610 €; Steel Tower Borjomi 652 € ← 690 €). גרסה 7 השתמשה בטעות במחירים לפחות אורחים; המחירים החדשים הם אלה ש-Booking מציג ל-2 מבוגרים + 2 ילדים. הסכום המשוער הוא עכשיו כ-4,405 € (היה 4,352 €). התוכנית עצמה – תאריכים, מקומות וימים – לא השתנתה."
+   "en": "What changed in v9: car hire was re-priced on 28 Dec 2026 on DiscoverCars (driver living in Israel, age 35): the same Carwiz Toyota RAV4, Freedom Square → airport, €288.55 → €285.58, full coverage €80.28 as on 11 Dec. Car + boosters €419 → €416. The hotel alternatives under each hotel were re-checked on Booking.com the same day (free cancellation, A/C): Kindli (€522.46) and Polifonia Inn (€506.19) stay cheaper than the chosen hotels; at Borjomi Palace a family room for 4 is from €777.17 with breakfast. Fuel was re-estimated from GlobalPetrolPrices of 21 Dec 2026 (petrol ≈ €1.36/l, ≈ 7 l/100 km): €39 → €44. Gino Paradise was re-checked too: no 2027 price list is out yet, so the current price stays. Flights and the chosen hotels keep their 26 Dec 2026 prices. The estimated total is now about €4,407 (it was €4,405). The plan itself – dates, places and days – is the same.",
+   "he": "מה השתנה בגרסה 9: השכרת הרכב תומחרה מחדש ב-28.12.2026 ב-DiscoverCars (נהג תושב ישראל, בן 35): אותו רכב, Carwiz טויוטה RAV4, כיכר החירות ← שדה התעופה, 288.55 € ← 285.58 €, כיסוי מלא 80.28 € כמו ב-11.12. רכב + בוסטרים 419 € ← 416 €. החלופות שמתחת לכל מלון נבדקו מחדש ב-Booking.com באותו יום (ביטול חינם, מיזוג): Kindli (522.46 €) ו-Polifonia Inn (506.19 €) נשארים זולים מהמלונות שנבחרו; ב-Borjomi Palace חדר משפחה ל-4 מ-777.17 € עם ארוחת בוקר. הדלק הוערך מחדש לפי GlobalPetrolPrices מ-21.12.2026 (בנזין כ-1.36 € לליטר, כ-7 ליטר ל-100 ק\"מ): 39 € ← 44 €. גם המחיר של Gino Paradise נבדק שוב: מחירון 2027 עוד לא פורסם, אז המחיר הנוכחי נשאר. לטיסות ולמלונות שנבחרו נשארים המחירים מ-26.12.2026. הסכום המשוער הוא עכשיו כ-4,407 € (היה 4,405 €). התוכנית עצמה – תאריכים, מקומות וימים – לא השתנתה."
   },
   {
-   "en": "Dates Sun 15 – Tue 24 Aug 2027 (evening arrival, Tbilisi first, Borjomi last) are kept: the flights that fit the plan, estimated bags, hotels with free cancellation and the car together ≈ €4,000. Only these dates were re-priced on 26 Dec 2026 (flights on Kiwi.com + Skiplagged), so the date comparison of 18 Dec was not repeated. A morning arrival on the same day would cost €569 more for the flight (El Al LY 5107 05:30→09:05, €1,548).",
-   "he": "התאריכים א' 15 – ג' 24 באוגוסט 2027 (נחיתה בערב, קודם טביליסי, בורג'ומי בסוף) נשארים: הטיסות שמתאימות לתוכנית, הערכת כבודה, מלונות עם ביטול חינם והרכב יחד כ-4,000 €. ב-26.12.2026 תומחרו מחדש רק התאריכים האלה (טיסות ב-Kiwi.com + Skiplagged), ולכן השוואת התאריכים מ-18.12 לא חזרה על עצמה. נחיתה בבוקר באותו יום הייתה מייקרת את הטיסה ב-569 € (אל על LY 5107 05:30←09:05, 1,548 €)."
+   "en": "Earlier, in v8: every price was re-checked on 26 Dec 2026 – flights on Kiwi.com + Skiplagged, hotels on Booking.com. Outbound: the same Israir Airlines 6H 891 19:40→23:15, now €979 (€37 less than on 18 Dec). Return: the same Israir Airlines 6H 898 00:20→02:00, now €982 (€20 more than on 18 Dec). Hotels (the same ones, free cancellation, air-conditioned): €1,230 → €1,300 (Ramada by Wyndham Tbilisi Old City €578 → €610; Steel Tower Borjomi €652 → €690). v7 used rates for fewer guests by mistake; the new prices are the ones Booking shows for 2 adults + 2 children. The estimated total is now about €4,405 (it was €4,352). The plan itself – dates, places and days – is the same.",
+   "he": "קודם, בגרסה 8: כל המחירים נבדקו מחדש ב-26.12.2026 – טיסות ב-Kiwi.com + Skiplagged, מלונות ב-Booking.com. הלוך: אותה טיסה, ישראייר 6H 891 19:40←23:15, עכשיו 979 € (37 € פחות מאשר ב-18.12). חזור: אותה טיסה, ישראייר 6H 898 00:20←02:00, עכשיו 982 € (20 € יותר מאשר ב-18.12). מלונות (אותם מלונות, ביטול חינם, ממוזגים): 1,230 € ← 1,300 € (Ramada by Wyndham Tbilisi Old City 578 € ← 610 €; Steel Tower Borjomi 652 € ← 690 €). גרסה 7 השתמשה בטעות במחירים לפחות אורחים; המחירים החדשים הם אלה ש-Booking מציג ל-2 מבוגרים + 2 ילדים. הסכום המשוער הוא עכשיו כ-4,405 € (היה 4,352 €). התוכנית עצמה – תאריכים, מקומות וימים – לא השתנתה."
+  },
+  {
+   "en": "Dates Sun 15 – Tue 24 Aug 2027 (evening arrival, Tbilisi first, Borjomi last) are kept: the flights that fit the plan, estimated bags, hotels with free cancellation and the car together ≈ €3,997. Only these dates were re-priced on 26 Dec 2026 (flights on Kiwi.com + Skiplagged), so the date comparison of 18 Dec was not repeated. A morning arrival on the same day would cost €569 more for the flight (El Al LY 5107 05:30→09:05, €1,548).",
+   "he": "התאריכים א' 15 – ג' 24 באוגוסט 2027 (נחיתה בערב, קודם טביליסי, בורג'ומי בסוף) נשארים: הטיסות שמתאימות לתוכנית, הערכת כבודה, מלונות עם ביטול חינם והרכב יחד כ-3,997 €. ב-26.12.2026 תומחרו מחדש רק התאריכים האלה (טיסות ב-Kiwi.com + Skiplagged), ולכן השוואת התאריכים מ-18.12 לא חזרה על עצמה. נחיתה בבוקר באותו יום הייתה מייקרת את הטיסה ב-569 € (אל על LY 5107 05:30←09:05, 1,548 €)."
   },
   {
    "en": "Cheapest flights at any time of day, as you asked (at most one stop, no overnight connections). Out: Israir Airlines 6H 891 19:40→23:15; back: Israir Airlines 6H 898 00:20→02:00.",
@@ -781,7 +785,7 @@
  },
  "date_options": [
   {
-   "total_eur": 3999.62,
+   "total_eur": 3996.65,
    "plan": "eve",
    "start": "2027-08-15",
    "end": "2027-08-24",
@@ -802,7 +806,7 @@
     "arr": "02:00"
    },
    "hotels_eur": 1299.75,
-   "car_eur": 418.87,
+   "car_eur": 415.9,
    "chosen": true
   }
  ],
@@ -886,6 +890,10 @@
   [
    "aifly – El Al baggage",
    "https://aifly.one/guides/el-al-baggage-allowance/"
+  ],
+  [
+   "GlobalPetrolPrices – Georgia petrol, 21 Dec 2026",
+   "https://www.globalpetrolprices.com/Georgia/gasoline_prices/"
   ]
  ],
  "car": {
@@ -895,13 +903,13 @@
      "en": "Toyota RAV4 or similar (standard SUV, automatic), Carwiz via DiscoverCars, CDW (€400 excess) + theft protection, unlimited km, 5 rental days, Thu 19 – Mon 23 Aug",
      "he": "טויוטה RAV4 או דומה (רכב שטח סטנדרטי, אוטומטי), Carwiz דרך DiscoverCars, כיסוי נזק (השתתפות עצמית 400 €) + גניבה, ק\"מ ללא הגבלה, 5 ימי השכרה, ה' 19 – ב' 23 באוגוסט"
     },
-    288.55,
+    285.58,
     false
    ],
    [
     {
-     "en": "Full Coverage (DiscoverCars; refunds the €400 excess)",
-     "he": "כיסוי מלא (DiscoverCars; מחזיר את ההשתתפות העצמית של 400 €)"
+     "en": "Full Coverage (DiscoverCars; refunds the €400 excess; price of 11 Dec 2026)",
+     "he": "כיסוי מלא (DiscoverCars; מחזיר את ההשתתפות העצמית של 400 €; מחיר מ-11.12.2026)"
     },
     80.28,
     false
@@ -940,8 +948,8 @@
    ]
   ],
   "text": {
-   "en": "Pick-up on Thu 19 Aug at 09:30 at the Carwiz desk at Freedom Square (Courtyard by Marriott, 4 Freedom Square; a 4-minute taxi from the Ramada) and return on Mon 23 Aug at about 21:30–22:00 at Tbilisi Airport (TBS) = 5 rental days (the evening return goes past 4 × 24 h). Live DiscoverCars price on 11 Dec 2026 (driver living in Israel, age 35): Toyota RAV4 or similar (standard SUV, automatic, 5 seats) €288.55, including unlimited km, collision damage waiver with €400 excess, theft protection and third-party liability, free cancellation up to 48 h before pick-up, same-to-same fuel; DiscoverCars Full Coverage €80.28 on top; a €400 deposit hold on a credit card. The Carwiz desks at Freedom Square and at the airport are both open 08:00–23:00, so the 21:30–22:00 return is inside desk hours (no out-of-hours return needed); phone the desk if you run late. 2 booster seats €25.02 each (DiscoverCars extras list, paid at the desk). The search was one-way, town → airport, and showed no separate one-way fee: check that the voucher says drop-off at Tbilisi International Airport. Why in town: starting at Freedom Square keeps Thursday's driving to 2h30 (from the airport, Uplistsikhe and Borjomi would be 2h50) and saves a taxi out to the airport. The cheapest big-brand airport offer was Avis, Toyota RAV4 €241.27 (24-hour desk, but no child seats bookable online). Rental or driver? A car is worth it for Borjomi (the park, Bakuriani, the visitor centre, Likani and the pools are 2–33 km apart, public transport is thin) and for the evening ride to the airport; Georgian drivers can be fast and chaotic, so if you prefer not to drive, take a private driver for Tbilisi–Borjomi and Borjomi–airport (about €80–100 each way, estimate, unverified) and use Bolt locally.",
-   "he": "איסוף ביום ה' 19 באוגוסט ב-09:30 בדלפק של Carwiz בכיכר החירות (Courtyard by Marriott, כיכר החירות 4; מונית של 4 דקות מהרמדה) והחזרה ביום ב' 23 באוגוסט בסביבות 21:30–22:00 בשדה התעופה של טביליסי (TBS) = 5 ימי השכרה (ההחזרה בערב עוברת את 4 × 24 שעות). מחיר חי ב-DiscoverCars ב-11.12.2026 (נהג שגר בישראל, בן 35): טויוטה RAV4 או דומה (רכב שטח סטנדרטי, אוטומטי, 5 מושבים) ב-288.55 €, כולל ק\"מ ללא הגבלה, כיסוי נזק עם השתתפות עצמית של 400 €, כיסוי גניבה וביטוח צד ג', ביטול חינם עד 48 שעות לפני האיסוף, דלק 'אותה רמה'; כיסוי מלא של DiscoverCars ב-80.28 € נוספים; תפיסת ערבון של 400 € בכרטיס אשראי. הדלפקים של Carwiz בכיכר החירות ובשדה פתוחים שניהם 08:00–23:00, ולכן ההחזרה ב-21:30–22:00 בתוך שעות הדלפק (אין צורך בהחזרה מחוץ לשעות); להתקשר לדלפק אם מאחרים. 2 בוסטרים ב-25.02 € כל אחד (רשימת התוספות ב-DiscoverCars, תשלום בדלפק). החיפוש היה לכיוון אחד, עיר ← שדה, ולא הופיעה עמלת החזרה נפרדת: לבדוק שבשובר כתוב החזרה בשדה התעופה הבינלאומי של טביליסי. למה בעיר: יציאה מכיכר החירות שומרת על 2:30 שעות נהיגה ביום חמישי (מהשדה, אופליסציחה ובורג'ומי היו 2:50 שעות) וחוסכת מונית לשדה. ההצעה הזולה ביותר של חברה גדולה בשדה הייתה Avis, טויוטה RAV4 ב-241.27 € (דלפק 24 שעות, אבל אי אפשר להזמין מושבי ילדים באינטרנט). רכב או נהג? רכב משתלם בבורג'ומי (הפארק, בקוריאני, מרכז המבקרים, ליקני והבריכות במרחק 2–33 ק\"מ, והתחבורה הציבורית דלילה) ולנסיעת הערב לשדה; נהגים בגאורגיה יכולים להיות מהירים וכאוטיים, ולכן אם אתם מעדיפים לא לנהוג – נהג פרטי לטביליסי–בורג'ומי ולבורג'ומי–שדה (כ-80–100 € לכיוון, הערכה, לא אומת) ו-Bolt מקומית."
+   "en": "Pick-up on Thu 19 Aug at 09:30 at the Carwiz desk at Freedom Square (Courtyard by Marriott, 4 Freedom Square; a 4-minute taxi from the Ramada) and return on Mon 23 Aug at about 21:30–22:00 at Tbilisi Airport (TBS) = 5 rental days (the evening return goes past 4 × 24 h). Live DiscoverCars price on 28 Dec 2026 (driver living in Israel, age 35): Toyota RAV4 or similar (standard SUV, automatic, 5 seats) €285.58, including unlimited km, collision damage waiver with €400 excess, theft protection and third-party liability, free cancellation up to 48 h before pick-up, same-to-same fuel; DiscoverCars Full Coverage €80.28 on top (its 11 Dec price – the 28 Dec check stopped before the cover step); a €400 deposit hold on a credit card. The Carwiz desks at Freedom Square and at the airport are both open 08:00–23:00, so the 21:30–22:00 return is inside desk hours (no out-of-hours return needed); phone the desk if you run late. 2 booster seats €25.02 each (DiscoverCars extras list, paid at the desk). The search was one-way, town → airport, and showed no separate one-way fee: check that the voucher says drop-off at Tbilisi International Airport. Why in town: starting at Freedom Square keeps Thursday's driving to 2h30 (from the airport, Uplistsikhe and Borjomi would be 2h50) and saves a taxi out to the airport. On 11 Dec the cheapest big-brand airport offer was Avis, Toyota RAV4 €241.27 (24-hour desk, but no child seats bookable online). Rental or driver? A car is worth it for Borjomi (the park, Bakuriani, the visitor centre, Likani and the pools are 2–33 km apart, public transport is thin) and for the evening ride to the airport; Georgian drivers can be fast and chaotic, so if you prefer not to drive, take a private driver for Tbilisi–Borjomi and Borjomi–airport (about €80–100 each way, estimate, unverified) and use Bolt locally.",
+   "he": "איסוף ביום ה' 19 באוגוסט ב-09:30 בדלפק של Carwiz בכיכר החירות (Courtyard by Marriott, כיכר החירות 4; מונית של 4 דקות מהרמדה) והחזרה ביום ב' 23 באוגוסט בסביבות 21:30–22:00 בשדה התעופה של טביליסי (TBS) = 5 ימי השכרה (ההחזרה בערב עוברת את 4 × 24 שעות). מחיר חי ב-DiscoverCars ב-28.12.2026 (נהג שגר בישראל, בן 35): טויוטה RAV4 או דומה (רכב שטח סטנדרטי, אוטומטי, 5 מושבים) ב-285.58 €, כולל ק\"מ ללא הגבלה, כיסוי נזק עם השתתפות עצמית של 400 €, כיסוי גניבה וביטוח צד ג', ביטול חינם עד 48 שעות לפני האיסוף, דלק 'אותה רמה'; כיסוי מלא של DiscoverCars ב-80.28 € נוספים (המחיר מ-11.12 – הבדיקה ב-28.12 נעצרה לפני שלב הכיסוי); תפיסת ערבון של 400 € בכרטיס אשראי. הדלפקים של Carwiz בכיכר החירות ובשדה פתוחים שניהם 08:00–23:00, ולכן ההחזרה ב-21:30–22:00 בתוך שעות הדלפק (אין צורך בהחזרה מחוץ לשעות); להתקשר לדלפק אם מאחרים. 2 בוסטרים ב-25.02 € כל אחד (רשימת התוספות ב-DiscoverCars, תשלום בדלפק). החיפוש היה לכיוון אחד, עיר ← שדה, ולא הופיעה עמלת החזרה נפרדת: לבדוק שבשובר כתוב החזרה בשדה התעופה הבינלאומי של טביליסי. למה בעיר: יציאה מכיכר החירות שומרת על 2:30 שעות נהיגה ביום חמישי (מהשדה, אופליסציחה ובורג'ומי היו 2:50 שעות) וחוסכת מונית לשדה. ב-11.12 ההצעה הזולה ביותר של חברה גדולה בשדה הייתה Avis, טויוטה RAV4 ב-241.27 € (דלפק 24 שעות, אבל אי אפשר להזמין מושבי ילדים באינטרנט). רכב או נהג? רכב משתלם בבורג'ומי (הפארק, בקוריאני, מרכז המבקרים, ליקני והבריכות במרחק 2–33 ק\"מ, והתחבורה הציבורית דלילה) ולנסיעת הערב לשדה; נהגים בגאורגיה יכולים להיות מהירים וכאוטיים, ולכן אם אתם מעדיפים לא לנהוג – נהג פרטי לטביליסי–בורג'ומי ולבורג'ומי–שדה (כ-80–100 € לכיוון, הערכה, לא אומת) ו-Bolt מקומית."
   },
   "pickup": {
    "place": "Carwiz, Tbilisi Freedom Square (Courtyard by Marriott)",
@@ -972,8 +980,8 @@
    "he": "מסמכים: דרכון ישראלי (כניסה ללא ויזה לישראלים לפי אתרי מידע על ויזות; משך השהייה מדווח באי-עקביות, 30 לעומת 360 ימים, ולכן לאשר מול משרד החוץ / השגרירות של גאורגיה; דרכון בתוקף 6 חודשים), רישיון נהיגה ישראלי ורישיון נהיגה בינלאומי (מדריך השכרה מ-2026 קורא לו חובה לזרים: לשאול את חברת ההשכרה), וכרטיס אשראי לתפיסת הערבון."
   },
   {
-   "en": "Rules and road conditions: speed limits 60 km/h in towns, 90 km/h outside, 110 km/h on highways unless signed (secondary source; speeding fines are being raised, e.g. 50 to 100 GEL proposed). Drink-driving is punished severely (fines from ≈ 700 GEL for a first offence per a guide): do not drink if you drive. Expect aggressive overtaking, pedestrians and livestock on the Borjomi and Bakuriani roads, and unlit roads at night, so keep to daylight on the mountain roads (on Day 9 the Borjomi gorge is driven before sunset; only the motorway part is after dark). Fuel: AI-95 about 3.6 GEL/l (≈ €1.20; June 2026 listing, prices rose in spring 2026).",
-   "he": "כללים ותנאי כביש: מגבלות מהירות 60 קמ\"ש בעיר, 90 קמ\"ש מחוץ לעיר, 110 קמ\"ש בכבישים מהירים אלא אם צוין אחרת (מקור משני; הקנסים על מהירות עולים, למשל הוצע מ-50 ל-100 לארי). נהיגה בשכרות נענשת בחומרה (קנסים מ-700 לארי בעבירה ראשונה לפי מדריך): לא שותים אם נוהגים. לצפות לעקיפות אגרסיביות, הולכי רגל ובעלי חיים בכבישי בורג'ומי ובקוריאני, וכבישים לא מוארים בלילה, ולכן בכבישי ההרים לנסוע באור יום (ביום 9 עוברים את ערוץ בורג'ומי לפני השקיעה; רק קטע הכביש המהיר בחושך). דלק: AI-95 כ-3.6 לארי לליטר (כ-1.20 €; רשימה מיוני 2026, המחירים עלו באביב 2026)."
+   "en": "Rules and road conditions: speed limits 60 km/h in towns, 90 km/h outside, 110 km/h on highways unless signed (secondary source; speeding fines are being raised, e.g. 50 to 100 GEL proposed). Drink-driving is punished severely (fines from ≈ 700 GEL for a first offence per a guide): do not drink if you drive. Expect aggressive overtaking, pedestrians and livestock on the Borjomi and Bakuriani roads, and unlit roads at night, so keep to daylight on the mountain roads (on Day 9 the Borjomi gorge is driven before sunset; only the motorway part is after dark). Fuel: AI-95 about 4.1 GEL/l (≈ €1.36; GlobalPetrolPrices, 21 Dec 2026).",
+   "he": "כללים ותנאי כביש: מגבלות מהירות 60 קמ\"ש בעיר, 90 קמ\"ש מחוץ לעיר, 110 קמ\"ש בכבישים מהירים אלא אם צוין אחרת (מקור משני; הקנסים על מהירות עולים, למשל הוצע מ-50 ל-100 לארי). נהיגה בשכרות נענשת בחומרה (קנסים מ-700 לארי בעבירה ראשונה לפי מדריך): לא שותים אם נוהגים. לצפות לעקיפות אגרסיביות, הולכי רגל ובעלי חיים בכבישי בורג'ומי ובקוריאני, וכבישים לא מוארים בלילה, ולכן בכבישי ההרים לנסוע באור יום (ביום 9 עוברים את ערוץ בורג'ומי לפני השקיעה; רק קטע הכביש המהיר בחושך). דלק: AI-95 כ-4.1 לארי לליטר (כ-1.36 €; GlobalPetrolPrices, 21.12.2026)."
   },
   {
    "en": "Parking and days: Borjomi, Likani, Uplistsikhe and the sulfur pools have free or very cheap parking (estimate); Bakuriani lifts have a free lot. In Tbilisi there is no car (Days 1–4; it is picked up on Day 5); city taxis cost about 6–12 GEL per ride in the centre via Bolt/Yandex. Longest drives: Day 5 (2h30 with Uplistsikhe) and Day 9 (Borjomi → Tbilisi Airport, 174 km / 2h36 without traffic, plan about 3 h with a break; the mountain part before sunset, the last hour on the E60 motorway after dark). Day 8's Rabati option adds about 2 h.",
@@ -1009,8 +1017,8 @@
     "he": "מיזוג אוויר מאושר (רשימת המתקנים של Booking עם מסנן המיזוג, ושאלות ותשובות על הנכס, 21.10.2026; אושר שוב ב-11.12.2026 ברשימת המתקנים של חדר המשפחה): חדר המשפחה (מיטת קינג + שתי מיטות יחיד) ממוזג והמיזוג חינם; בכל חדר מקרר. בריכה מקורה (כל השנה) ובריכה חיצונית (עונתית; לפי Booking פתוחה באוגוסט, ילדים מותרים עם מבוגר) – הבריכות הן ההקלה מהחום ביום."
    },
    "alt": {
-    "en": "Re-checked 11 Dec 2026 for 15–19 Aug, 4 nights (free cancellation, A/C): Kindli Boutique Hotel €517.98 (9.0, 1,001 reviews; 3★, shared kitchen, no pool). Iris Hotel €828.55 (9.1, 1,225 reviews; Avlabari, indoor pool). ibis Styles Tbilisi Center €1,335.37 (8.8, 1,470 reviews; Sololaki, indoor play area, no pool; the price looks like two rooms). Booking Q&A confirmed free family-room A/C for all three (Dec 2026).",
-    "he": "נבדק שוב ב-11.12.2026 ל-15–19 באוגוסט, 4 לילות (ביטול חינם, מיזוג): Kindli Boutique Hotel ב-517.98 € (9.0, 1,001 ביקורות; 3 כוכבים, מטבח משותף, בלי בריכה). Iris Hotel ב-828.55 € (9.1, 1,225 ביקורות; אבלבארי, בריכה מקורה). ibis Styles Tbilisi Center ב-1,335.37 € (8.8, 1,470 ביקורות; סולולאקי, פינת משחקים מקורה, בלי בריכה; המחיר נראה כמו שני חדרים). שאלות ותשובות ב-Booking אישרו מיזוג חינם בחדר משפחה בשלושתם (דצמבר 2026)."
+    "en": "Re-checked 28 Dec 2026 for 15–19 Aug, 4 nights (free cancellation, A/C): Kindli Boutique Hotel €522.46 (9.0, 1,003 reviews; 3★, shared kitchen, no pool). Iris Hotel €887.04 (9.1, 1,236 reviews; Avlabari, indoor pool). ibis Styles Tbilisi Center €1,345.35 (8.8, 1,474 reviews; Sololaki, indoor play area, no pool; the price looks like two rooms). Booking Q&A confirmed free family-room A/C for all three (Dec 2026).",
+    "he": "נבדק שוב ב-28.12.2026 ל-15–19 באוגוסט, 4 לילות (ביטול חינם, מיזוג): Kindli Boutique Hotel ב-522.46 € (9.0, 1,003 ביקורות; 3 כוכבים, מטבח משותף, בלי בריכה). Iris Hotel ב-887.04 € (9.1, 1,236 ביקורות; אבלבארי, בריכה מקורה). ibis Styles Tbilisi Center ב-1,345.35 € (8.8, 1,474 ביקורות; סולולאקי, פינת משחקים מקורה, בלי בריכה; המחיר נראה כמו שני חדרים). שאלות ותשובות ב-Booking אישרו מיזוג חינם בחדר משפחה בשלושתם (דצמבר 2026)."
    },
    "google_note": {
     "en": "Google: 4.0 from 1,057 reviews; Booking.com 8.4 from 2,083 reviews (the lowest score of the options, chosen for the two pools and the walking distance to the Old Town).",
@@ -1086,8 +1094,8 @@
     "he": "מיזוג אוויר מאושר (רשימת המתקנים של Booking עם מסנן המיזוג, ושאלות ותשובות על הנכס, 21.10.2026; אושר שוב ב-11.12.2026 ברשימת המתקנים של החדר ל-4): חדר המשפחה / החדר ל-4 ממוזג והמיזוג כלול בלי תוספת. בבורג'ומי קריר יותר מבטביליסי, ולכן המיזוג בעיקר למנוחת אחר הצהריים."
    },
    "alt": {
-    "en": "Re-checked 11 Dec 2026 for 19–23 Aug (free cancellation, A/C): Polifonia Inn Borjomi €501.85 (9.5, 1,141 reviews; guest house, family room with king + bunk bed, A/C confirmed, shared kitchen, no pool). Borjomi Bridge Hotel €603.29 (9.2, 1,398 reviews; family room A/C confirmed, no pool). Borjomi Palace Health & Spa €954.89 (8.1, 333 reviews; A/C confirmed free, outdoor pool (open in August) + indoor pool, kids' outdoor play equipment – the pool option).",
-    "he": "נבדק שוב ב-11.12.2026 ל-19–23 באוגוסט (ביטול חינם, מיזוג): Polifonia Inn Borjomi ב-501.85 € (9.5, 1,141 ביקורות; בית הארחה, חדר משפחה עם מיטת קינג + מיטת קומותיים, מיזוג מאושר, מטבח משותף, בלי בריכה). Borjomi Bridge Hotel ב-603.29 € (9.2, 1,398 ביקורות; מיזוג בחדר משפחה מאושר, בלי בריכה). Borjomi Palace Health & Spa ב-954.89 € (8.1, 333 ביקורות; מיזוג מאושר וחינם, בריכה חיצונית (פתוחה באוגוסט) + בריכה מקורה, ציוד משחקים חיצוני לילדים – אפשרות הבריכה)."
+    "en": "Re-checked 28 Dec 2026 for 19–23 Aug (free cancellation, A/C): Polifonia Inn Borjomi €506.19 (9.5, 1,142 reviews; guest house, family room with king + bunk bed, A/C confirmed, shared kitchen, no pool). Borjomi Bridge Hotel €608.51 (9.2, 1,393 reviews; family room A/C confirmed, no pool). Borjomi Palace Health & Spa (8.1, 334 reviews; A/C confirmed free, outdoor pool (open in August) + indoor pool, kids' outdoor play equipment – the pool option): Classic Family Room (38 m², up to 4, sofa bed) €777.17 or Classic Suite (60 m²) €963.02, both with breakfast; Booking's own pick for 4 guests is two rooms for €1,131.97, so confirm the children's price when booking.",
+    "he": "נבדק שוב ב-28.12.2026 ל-19–23 באוגוסט (ביטול חינם, מיזוג): Polifonia Inn Borjomi ב-506.19 € (9.5, 1,142 ביקורות; בית הארחה, חדר משפחה עם מיטת קינג + מיטת קומותיים, מיזוג מאושר, מטבח משותף, בלי בריכה). Borjomi Bridge Hotel ב-608.51 € (9.2, 1,393 ביקורות; מיזוג בחדר משפחה מאושר, בלי בריכה). Borjomi Palace Health & Spa (8.1, 334 ביקורות; מיזוג מאושר וחינם, בריכה חיצונית (פתוחה באוגוסט) + בריכה מקורה, ציוד משחקים חיצוני לילדים – אפשרות הבריכה): חדר משפחה Classic (38 מ\"ר, עד 4, ספה נפתחת) ב-777.17 € או סוויטת Classic (60 מ\"ר) ב-963.02 €, שניהם עם ארוחת בוקר; הבחירה של Booking עצמו ל-4 אורחים היא שני חדרים ב-1,131.97 €, אז כדאי לוודא את המחיר לילדים בהזמנה."
    },
    "google_note": {
     "en": "Google: 5.0 from 187 reviews; Booking.com 9.7 from 604 reviews.",
@@ -4429,7 +4437,7 @@
    },
    {
     "key": "car",
-    "eur": 368.83,
+    "eur": 365.86,
     "status": "live",
     "label": {
      "en": "Car – Toyota RAV4 or similar, automatic, 5 days, CDW + full coverage (Carwiz via DiscoverCars)",
@@ -4474,7 +4482,7 @@
    },
    {
     "key": "fuel",
-    "eur": 39,
+    "eur": 44,
     "status": "estimate",
     "label": {
      "en": "Fuel – ≈ 467 km",
@@ -4509,8 +4517,8 @@
     }
    }
   ],
-  "total_eur": 4404.62,
-  "live_part_eur": 3679.62,
+  "total_eur": 4406.65,
+  "live_part_eur": 3676.65,
   "attractions_local": 835,
   "fuel_km": 467
  },
@@ -4518,7 +4526,7 @@
   "en": {
    "dir": "ltr",
    "lang": "en",
-   "eyebrow": "Georgia v8 research · prices checked 26 Dec 2026 · awaiting your approval",
+   "eyebrow": "Georgia v9 research · prices checked 26 Dec 2026 · car hire 28 Dec 2026 · awaiting your approval",
    "total": "Estimated total",
    "live_of": "of which {x} live prices",
    "flights": "Flights",
@@ -4578,13 +4586,13 @@
    "checked": "CHECKED",
    "mixed": "MIXED",
    "photo_by": "Photo",
-   "legend": "LIVE = live price found 26 Dec 2026 (ratings: Oct–Dec 2026) · EST = estimate · CHECKED = official or 2026 ticket price. EUR; 1 € ≈ 3.03 GEL.",
+   "legend": "LIVE = live price found 26 Dec 2026, car hire 28 Dec 2026 (ratings: Oct–Dec 2026) · EST = estimate · CHECKED = official or 2026 ticket price. EUR; 1 € ≈ 3.03 GEL.",
    "version": "Version",
    "book": "Book on Booking.com",
    "routes_note": "OSRM (OpenStreetMap) times without traffic; allow 10–20% extra.",
    "excluded": "Not included: food, souvenirs, insurance, home-airport parking, optional attractions.",
    "next": "Next step",
-   "next_t": "Georgia v8 is in the mobile web app next to the Czech trip (choose it at the top). Tell me what to change and I'll make the next version.",
+   "next_t": "Georgia v9 is in the mobile web app next to the Czech trip (choose it at the top). Tell me what to change and I'll make the next version.",
    "trails": {
     "red": "",
     "blue": "Borjomi",
@@ -4611,7 +4619,7 @@
   "he": {
    "dir": "rtl",
    "lang": "he",
-   "eyebrow": "גאורגיה גרסה 8 · מחירים נבדקו 26.12.2026 · ממתין לאישורך",
+   "eyebrow": "גאורגיה גרסה 9 · מחירים נבדקו 26.12.2026 · השכרת רכב 28.12.2026 · ממתין לאישורך",
    "total": "סה\"כ משוער",
    "live_of": "מתוכם {x} מחירים חיים",
    "flights": "טיסות",
@@ -4671,13 +4679,13 @@
    "checked": "נבדק",
    "mixed": "משולב",
    "photo_by": "צילום",
-   "legend": "חי = מחיר חי מ-26.12.2026 (דירוגים: אוקטובר–דצמבר 2026) · הערכה = הערכה · נבדק = מחיר כרטיס רשמי או מ-2026. אירו; 1 € ≈ 3.03 GEL.",
+   "legend": "חי = מחיר חי מ-26.12.2026, השכרת רכב מ-28.12.2026 (דירוגים: אוקטובר–דצמבר 2026) · הערכה = הערכה · נבדק = מחיר כרטיס רשמי או מ-2026. אירו; 1 € ≈ 3.03 GEL.",
    "version": "גרסה",
    "book": "הזמנה ב-Booking.com",
    "routes_note": "זמני OSRM (OpenStreetMap) בלי פקקים; כדאי להוסיף 10–20%.",
    "excluded": "לא כלול: אוכל, מזכרות, ביטוח, חניה בנתב\"ג, אטרקציות אופציונליות.",
    "next": "השלב הבא",
-   "next_t": "גאורגיה גרסה 8 נמצאת באפליקציית הטלפון ליד הטיול לצ'כיה (בוחרים למעלה). כתבו לי מה לשנות ואכין את הגרסה הבאה.",
+   "next_t": "גאורגיה גרסה 9 נמצאת באפליקציית הטלפון ליד הטיול לצ'כיה (בוחרים למעלה). כתבו לי מה לשנות ואכין את הגרסה הבאה.",
    "trails": {
     "red": "",
     "blue": "בורג'ומי",
@@ -4703,8 +4711,8 @@
   }
  },
  "approved": {
-  "version": "ge v8",
-  "approved_on": "2026-12-26",
+  "version": "ge v9",
+  "approved_on": "2026-12-28",
   "by": "traveller"
  },
  "map": {

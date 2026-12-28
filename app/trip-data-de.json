@@ -29,23 +29,27 @@
  },
  "variant": "eve",
  "version": {
-  "id": "v5",
-  "date": "2026-12-26",
+  "id": "v6",
+  "date": "2026-12-28",
   "label": {
-   "en": "Germany – Black Forest v5",
-   "he": "גרמניה – היער השחור גרסה 5"
+   "en": "Germany – Black Forest v6",
+   "he": "גרמניה – היער השחור גרסה 6"
   }
  },
  "taxi_days": [],
  "car_km": 852.0,
  "changes": [
   {
-   "en": "What changed in v5: every price was re-checked on 26 Dec 2026 – flights on Kiwi.com + Skiplagged, hotels on Booking.com. Your choice 'Freiburg + water park' is now the plan: Schönhier in Schluchsee turned out to have a fan, not air conditioning, so the first 5 nights move to Zum Rebberg in Freiburg-Waltershofen – a two-bedroom apartment with a garden, A/C in the room, free cancellation, €828 instead of €1,298 – and the Badeparadies water world becomes a planned day. Days 1–7 were re-planned around the new base (drive times from OSRM); days 8–10 in Rust stay as they were. Outbound: the Aegean A3 459 + A3 448 of the previous version (€818) is no longer in the Kiwi.com + Skiplagged results, so the cheapest flight that fits is now Iberia IB 1874 + IB 631 05:30→19:00 for €1,035. Return: the Iberia IB 628 + IB 1873 of the previous version now costs €1,103 (was €1,070), so the cheapest flight that fits is now Lufthansa LH 1187 + LH 694 11:20→19:10 for €1,087. Same price, other times: Iberia IB 1874 + IB 629 lands at 14:00 (easier for the 17:00–22:00 check-in) and Lufthansa LH 1191 + LH 690 leaves at 14:35 (a relaxed last morning). Hotels €2,057 → €1,601 (Busch's in Rust €760 → €773). The estimated total is now about €5,885 (it was €5,980).",
-   "he": "מה השתנה בגרסה 5: כל המחירים נבדקו מחדש ב-26.12.2026 – טיסות ב-Kiwi.com + Skiplagged, מלונות ב-Booking.com. הבחירה שלכם 'פרייבורג + פארק מים' היא עכשיו התוכנית: התברר שב-Schönhier בשלוכזה יש מאוורר ולא מיזוג, ולכן 5 הלילות הראשונים עוברים ל-Zum Rebberg בפרייבורג-ולטרסהופן – דירה עם שני חדרי שינה וגינה, מיזוג בחדר, ביטול חינם, 828 € במקום 1,298 € – ועולם המים באדפרדיז נכנס כיום מתוכנן. ימים 1–7 תוכננו מחדש סביב הבסיס החדש (זמני נסיעה לפי OSRM); ימים 8–10 ברוסט נשארו כמו שהיו. הלוך: הטיסה מהגרסה הקודמת, אגיאן A3 459 + A3 448 (818 €), כבר לא מופיעה בתוצאות של Kiwi.com + Skiplagged, ולכן הזולה ביותר שמתאימה היא עכשיו איבריה IB 1874 + IB 631 05:30←19:00 ב-1,035 €. חזור: הטיסה מהגרסה הקודמת, איבריה IB 628 + IB 1873, עולה עכשיו 1,103 € (הייתה 1,070 €), ולכן הזולה ביותר שמתאימה היא עכשיו לופטהנזה LH 1187 + LH 694 11:20←19:10 ב-1,087 €. באותו מחיר בשעות אחרות: איבריה IB 1874 + IB 629 נוחתת ב-14:00 (נוח יותר לצ'ק-אין 17:00–22:00), ולופטהנזה LH 1191 + LH 690 ממריאה ב-14:35 (בוקר אחרון רגוע). מלונות: 2,057 € ← 1,601 € (Busch's ברוסט 760 € ← 773 €). הסכום המשוער הוא עכשיו כ-5,885 € (היה 5,980 €)."
+   "en": "What changed in v6: car hire was re-priced on 28 Dec 2026 on DiscoverCars (driver living in Israel, age 35): a live quote replaces the estimate – Alamo SEAT Arona (compact SUV), automatic, €660.89 for 9 days (estimate €585), boosters €42.45 each (estimate €100 for both). Car + boosters €728 → €789. The hotel alternatives under each hotel were re-checked on Booking.com the same day (free cancellation, A/C): Casaina (€596) and Ferienwohnung Paula (€652) stay cheaper than Busch's Gästehaus (€772.80) but are 9–18 km from Europa-Park; AVALON is no longer available with free cancellation. Fuel was re-estimated from the EU Oil Bulletin of 21 Dec 2026 (petrol ≈ €1.90/l, ≈ 6.5 l/100 km): €126 → €114. Europa-Park has announced its 2027 prices (adult €70–79.50, child €59–68, by date), so the park day is now ≈ €295 (it was ≈ €282); Rulantica and the other tickets have no 2027 prices yet. Flights and the chosen hotels keep their 26 Dec 2026 prices. The estimated total is now about €5,947 (it was €5,885). The plan itself – dates, places and days – is the same.",
+   "he": "מה השתנה בגרסה 6: השכרת הרכב תומחרה מחדש ב-28.12.2026 ב-DiscoverCars (נהג תושב ישראל, בן 35): הצעה חיה במקום ההערכה – Alamo סיאט ארונה (קרוסאובר קומפקטי), אוטומטית, 660.89 € ל-9 ימים (הערכה 585 €), בוסטרים 42.45 € כל אחד (הערכה 100 € לשניים). רכב + בוסטרים 728 € ← 789 €. החלופות שמתחת לכל מלון נבדקו מחדש ב-Booking.com באותו יום (ביטול חינם, מיזוג): Casaina (596 €) ו-Ferienwohnung Paula (652 €) נשארים זולים מ-Busch's Gästehaus (772.80 €) אבל במרחק 9–18 ק\"מ מאירופה-פארק; AVALON כבר לא זמין עם ביטול חינם. הדלק הוערך מחדש לפי דוח הנפט של האיחוד מ-21.12.2026 (בנזין כ-1.90 € לליטר, כ-6.5 ליטר ל-100 ק\"מ): 126 € ← 114 €. אירופה-פארק פרסם את מחירי 2027 (מבוגר 70–79.50 €, ילד 59–68 €, לפי תאריך), אז יום הפארק עכשיו כ-295 € (היה כ-282 €); לרולנטיקה ולשאר הכרטיסים עדיין אין מחירי 2027. לטיסות ולמלונות שנבחרו נשארים המחירים מ-26.12.2026. הסכום המשוער הוא עכשיו כ-5,947 € (היה 5,885 €). התוכנית עצמה – תאריכים, מקומות וימים – לא השתנתה."
   },
   {
-   "en": "Dates Sun 15 – Tue 24 Aug 2027 (evening arrival, late drive to the base) are kept: the flights that fit the plan, estimated bags, hotels with free cancellation and the car together ≈ €4,771. Only these dates were re-priced on 26 Dec 2026 (flights on Kiwi.com + Skiplagged), so the date comparison of 10 Dec was not repeated.",
-   "he": "התאריכים א' 15 – ג' 24 באוגוסט 2027 (נחיתה בערב, נסיעה מאוחרת לבסיס) נשארים: הטיסות שמתאימות לתוכנית, הערכת כבודה, מלונות עם ביטול חינם והרכב יחד כ-4,771 €. ב-26.12.2026 תומחרו מחדש רק התאריכים האלה (טיסות ב-Kiwi.com + Skiplagged), ולכן השוואת התאריכים מ-10.12 לא חזרה על עצמה."
+   "en": "Earlier, in v5: every price was re-checked on 26 Dec 2026 – flights on Kiwi.com + Skiplagged, hotels on Booking.com. Your choice 'Freiburg + water park' is now the plan: Schönhier in Schluchsee turned out to have a fan, not air conditioning, so the first 5 nights move to Zum Rebberg in Freiburg-Waltershofen – a two-bedroom apartment with a garden, A/C in the room, free cancellation, €828 instead of €1,298 – and the Badeparadies water world becomes a planned day. Days 1–7 were re-planned around the new base (drive times from OSRM); days 8–10 in Rust stay as they were. Outbound: the Aegean A3 459 + A3 448 of the previous version (€818) is no longer in the Kiwi.com + Skiplagged results, so the cheapest flight that fits is now Iberia IB 1874 + IB 631 05:30→19:00 for €1,035. Return: the Iberia IB 628 + IB 1873 of the previous version now costs €1,103 (was €1,070), so the cheapest flight that fits is now Lufthansa LH 1187 + LH 694 11:20→19:10 for €1,087. Same price, other times: Iberia IB 1874 + IB 629 lands at 14:00 (easier for the 17:00–22:00 check-in) and Lufthansa LH 1191 + LH 690 leaves at 14:35 (a relaxed last morning). Hotels €2,057 → €1,601 (Busch's in Rust €760 → €773). The estimated total is now about €5,885 (it was €5,980).",
+   "he": "קודם, בגרסה 5: כל המחירים נבדקו מחדש ב-26.12.2026 – טיסות ב-Kiwi.com + Skiplagged, מלונות ב-Booking.com. הבחירה שלכם 'פרייבורג + פארק מים' היא עכשיו התוכנית: התברר שב-Schönhier בשלוכזה יש מאוורר ולא מיזוג, ולכן 5 הלילות הראשונים עוברים ל-Zum Rebberg בפרייבורג-ולטרסהופן – דירה עם שני חדרי שינה וגינה, מיזוג בחדר, ביטול חינם, 828 € במקום 1,298 € – ועולם המים באדפרדיז נכנס כיום מתוכנן. ימים 1–7 תוכננו מחדש סביב הבסיס החדש (זמני נסיעה לפי OSRM); ימים 8–10 ברוסט נשארו כמו שהיו. הלוך: הטיסה מהגרסה הקודמת, אגיאן A3 459 + A3 448 (818 €), כבר לא מופיעה בתוצאות של Kiwi.com + Skiplagged, ולכן הזולה ביותר שמתאימה היא עכשיו איבריה IB 1874 + IB 631 05:30←19:00 ב-1,035 €. חזור: הטיסה מהגרסה הקודמת, איבריה IB 628 + IB 1873, עולה עכשיו 1,103 € (הייתה 1,070 €), ולכן הזולה ביותר שמתאימה היא עכשיו לופטהנזה LH 1187 + LH 694 11:20←19:10 ב-1,087 €. באותו מחיר בשעות אחרות: איבריה IB 1874 + IB 629 נוחתת ב-14:00 (נוח יותר לצ'ק-אין 17:00–22:00), ולופטהנזה LH 1191 + LH 690 ממריאה ב-14:35 (בוקר אחרון רגוע). מלונות: 2,057 € ← 1,601 € (Busch's ברוסט 760 € ← 773 €). הסכום המשוער הוא עכשיו כ-5,885 € (היה 5,980 €)."
+  },
+  {
+   "en": "Dates Sun 15 – Tue 24 Aug 2027 (evening arrival, late drive to the base) are kept: the flights that fit the plan, estimated bags, hotels with free cancellation and the car together ≈ €4,832. Only these dates were re-priced on 26 Dec 2026 (flights on Kiwi.com + Skiplagged), so the date comparison of 10 Dec was not repeated.",
+   "he": "התאריכים א' 15 – ג' 24 באוגוסט 2027 (נחיתה בערב, נסיעה מאוחרת לבסיס) נשארים: הטיסות שמתאימות לתוכנית, הערכת כבודה, מלונות עם ביטול חינם והרכב יחד כ-4,832 €. ב-26.12.2026 תומחרו מחדש רק התאריכים האלה (טיסות ב-Kiwi.com + Skiplagged), ולכן השוואת התאריכים מ-10.12 לא חזרה על עצמה."
   },
   {
    "en": "Cheapest flights at any time of day, as you asked (at most one stop, no overnight connections). Out: Iberia IB 1874 + IB 631 05:30→19:00; back: Lufthansa LH 1187 + LH 694 11:20→19:10.",
@@ -815,7 +819,7 @@
  },
  "date_options": [
   {
-   "total_eur": 4771.22,
+   "total_eur": 4832.01,
    "plan": "eve",
    "start": "2027-08-15",
    "end": "2027-08-24",
@@ -836,7 +840,7 @@
     "arr": "19:10"
    },
    "hotels_eur": 1601.22,
-   "car_eur": 728,
+   "car_eur": 788.79,
    "chosen": true
   }
  ],
@@ -952,25 +956,29 @@
   [
    "aifly – El Al baggage",
    "https://aifly.one/guides/el-al-baggage-allowance/"
+  ],
+  [
+   "EU Weekly Oil Bulletin – petrol prices, 21 Dec 2026 (fuel-prices.eu)",
+   "https://www.fuel-prices.eu/weekly/"
   ]
  ],
  "car": {
   "lines": [
    [
     {
-     "en": "Compact estate/SUV, automatic, 9 days (≈ €65/day incl. Swiss airport surcharge), Sun 15 – Tue 24 Aug, Zurich Airport",
-     "he": "רכב סטיישן/קרוסאובר קומפקטי אוטומטי, 9 ימים (כ-65 € ליום כולל תוספת שדה בשווייץ), א' 15 – ג' 24 באוגוסט, שדה התעופה של ציריך"
+     "en": "Compact SUV, automatic, 9 days (Alamo, SEAT Arona or similar), Sun 15 – Tue 24 Aug, Zurich Airport",
+     "he": "קרוסאובר קומפקטי אוטומטי, 9 ימים (Alamo, סיאט ארונה או דומה), א' 15 – ג' 24 באוגוסט, שדה התעופה של ציריך"
     },
-    585,
-    true
+    660.89,
+    false
    ],
    [
     {
-     "en": "2 child seats / boosters, 9 days (€0 if you bring your own)",
-     "he": "2 מושבי ילדים/בוסטרים, 9 ימים (0 € אם מביאים משלכם)"
+     "en": "2 child boosters, Alamo extra (€42.45 each for the rental; €0 if you bring your own)",
+     "he": "2 בוסטרים לילדים, תוספת של Alamo (42.45 € כל אחד לכל ההשכרה; 0 € אם מביאים משלכם)"
     },
-    100,
-    true
+    84.9,
+    false
    ],
    [
     {
@@ -982,8 +990,8 @@
    ],
    [
     {
-     "en": "Cross-border / use in Germany: Enterprise and National at ZRH – no extra charge; Sixt – Germany is in its 'Zone 1', a fee may apply and some premium brands are restricted (Europcar: not found) – confirm in the contract",
-     "he": "מעבר גבול / שימוש בגרמניה: Enterprise ו-National בציריך – ללא תוספת; Sixt – גרמניה ב'אזור 1' שלה, ייתכן תשלום ויש מגבלות על חלק ממותגי היוקרה (Europcar: לא נמצא) – לאשר בחוזה"
+     "en": "Cross-border / use in Germany: the Alamo offer on DiscoverCars is marked as allowed to cross borders, no fee shown – confirm Germany in the contract",
+     "he": "מעבר גבול / שימוש בגרמניה: ההצעה של Alamo ב-DiscoverCars מסומנת כמותרת במעבר גבול, בלי עמלה – לאשר את גרמניה בחוזה"
     },
     0,
     true
@@ -1006,14 +1014,14 @@
    ]
   ],
   "text": {
-   "en": "Pick-up at the Zurich Airport car rental centre after the evening landing on Sun 15 Aug (allow about 45 minutes); return there on Tue 24 Aug about 2 hours before the flight = 9 rental days. Desk hours found: Sixt and Enterprise 06:00–23:30 daily, Avis and Hertz listed 06:00/06:30–23:30 (third-party) – book a supplier that confirms the pick-up against your flight number. The car is needed for the whole stay (Freiburg base, move day, and the 2-hour airport drive). Swiss rental cars normally carry the vignette; check at pick-up. Use in Germany: Enterprise/National say no cross-border charge; Sixt allows Germany ('Zone 1') with a possible fee; Europcar's terms were not found. Category: compact estate or small SUV (e.g. Škoda Octavia Combi automatic) for 2 large suitcases + 2 trolleys and 2 boosters. The price is an estimate: Zurich airport rentals carry an airport surcharge (≈ 20%) and August is peak season; no quote for August 2027 was available. Fuel: Germany is the cheaper place to fill up (Super E10 about €2.03–2.13/l in October 2026, ADAC); fill up on Sunday 22 Aug, before the early start.",
-   "he": "איסוף במרכז השכרת הרכב בשדה ציריך אחרי נחיתת הערב ביום א' 15 באוגוסט (להקצות כ-45 דקות); החזרה שם ביום ג' 24 באוגוסט כשעתיים לפני הטיסה = 9 ימי השכרה. שעות דלפק שנמצאו: Sixt ו-Enterprise 06:00–23:30 מדי יום, Avis ו-Hertz רשומים 06:00/06:30–23:30 (צד שלישי) – להזמין אצל ספק שמאשר את האיסוף לפי מספר הטיסה. הרכב נחוץ לכל השהות (הבסיס בפרייבורג, יום המעבר והנסיעה של שעתיים לשדה). ברכב שכור בשווייץ בדרך כלל כבר יש וינייטה; לבדוק באיסוף. שימוש בגרמניה: Enterprise/National – ללא עמלת מעבר גבול; Sixt מתירה גרמניה ('אזור 1') עם עמלה אפשרית; תנאי Europcar לא נמצאו. קטגוריה: סטיישן קומפקטי או קרוסאובר קטן (למשל שקודה אוקטביה קומבי אוטומטית) ל-2 מזוודות גדולות, 2 טרולי ו-2 בוסטרים. המחיר הוא הערכה: בהשכרה בשדה ציריך יש תוספת שדה (כ-20%) ואוגוסט עונת שיא; הצעת מחיר לאוגוסט 2027 לא הייתה זמינה. דלק: בגרמניה זול יותר לתדלק (Super E10 כ-2.03–2.13 € לליטר באוקטובר 2026, ADAC); לתדלק ביום ראשון 22 באוגוסט, לפני היציאה המוקדמת."
+   "en": "Pick-up at the Zurich Airport car rental centre after the 19:00 landing on Sun 15 Aug (about 19:45); return there on Tue 24 Aug at about 09:30, about 2 hours before the flight = 9 rental days. Live quote on DiscoverCars, 28 Dec 2026 (driver living in Israel, age 35): Alamo, SEAT Arona or similar (compact SUV), automatic, 5 seats, 3 bags, €660.89 for 9 days, paid now, free cancellation up to 48 h before pick-up, unlimited km, full-to-full fuel. The Alamo desk is in the terminal, open 06:00–23:30, so both times are inside desk hours; €1,655 deposit on a credit card (high for this class), damage excess CHF 2,702 (≈ €2,930). 2 booster seats €42.45 each per rental (paid at the desk). The offer is marked as allowed to cross borders – confirm driving in Germany in the contract. 2 large suitcases + 2 trolleys are a tight fit in a small SUV; for more boot space the Renault Megane Estate at Alamo is €703.29. The car is needed for the whole stay (Freiburg base, move day, and the 2-hour airport drive). Swiss rental cars normally carry the vignette; check at pick-up. Fuel: Germany is the cheaper place to fill up (Euro 95 about €1.90/l, EU Oil Bulletin, 21 Dec 2026); fill up on Sunday 22 Aug, before the early start.",
+   "he": "איסוף במרכז השכרת הרכב בשדה ציריך אחרי הנחיתה ב-19:00 ביום א' 15 באוגוסט (בסביבות 19:45); החזרה שם ביום ג' 24 באוגוסט בסביבות 09:30, כשעתיים לפני הטיסה = 9 ימי השכרה. הצעה חיה ב-DiscoverCars מ-28.12.2026 (נהג תושב ישראל, בן 35): Alamo, סיאט ארונה או דומה (קרוסאובר קומפקטי), אוטומטית, 5 מושבים, 3 מזוודות, 660.89 € ל-9 ימים, תשלום מראש, ביטול חינם עד 48 שעות לפני האיסוף, ק\"מ בלי הגבלה, דלק מלא-למלא. הדלפק של Alamo בטרמינל, פתוח 06:00–23:30, כך ששתי השעות בתוך שעות הדלפק; פיקדון 1,655 € בכרטיס אשראי (גבוה לקטגוריה), השתתפות עצמית בנזק 2,702 פרנק (כ-2,930 €). 2 בוסטרים ב-42.45 € כל אחד להשכרה (משלמים בדלפק). ההצעה מסומנת כמותרת במעבר גבול – לאשר בחוזה נסיעה בגרמניה. 2 מזוודות גדולות ו-2 טרולים נכנסים בדוחק בקרוסאובר קטן; ליותר מקום בתא המטען, רנו מגאן סטיישן ב-Alamo עולה 703.29 €. הרכב נחוץ לכל השהות (הבסיס בפרייבורג, יום המעבר והנסיעה של שעתיים לשדה). ברכב שכור בשווייץ בדרך כלל כבר יש וינייטה; לבדוק באיסוף. דלק: בגרמניה זול יותר לתדלק (בנזין 95 כ-1.90 € לליטר, דוח הנפט של האיחוד, 21.12.2026); לתדלק ביום ראשון 22 באוגוסט, לפני היציאה המוקדמת."
   },
   "pickup": {
    "place": "Zurich Airport",
    "lat": 47.4502,
    "lng": 8.5622,
-   "when": "2027-08-15T20:35",
+   "when": "2027-08-15T19:45",
    "nav_url": "https://www.google.com/maps/dir/?api=1&destination=47.450200,8.562200&travelmode=driving"
   },
   "dropoff": {
@@ -1126,8 +1134,8 @@
     "he": "מיזוג אוויר מאושר (סינון המתקנים של Booking ושאלות ותשובות על הנכס, 25.10.2026): דירת חדר השינה ממוזגת והמיזוג חינם; בתמונת חדר השינה בגוגל נראה מזגן תלוי על הקיר."
    },
    "alt": {
-    "en": "Re-checked 10 Dec 2026 for 20–24 Aug (free cancellation, A/C): Casaina, Weisweil €596 (price for 20–24 Aug; Booking 9.5, 229 reviews; one-bedroom for 4, kitchenette, A/C free per Booking Q&A, about 9 km from Europa-Park). Ferienwohnung Paula, Lahr €652 (Booking 9.7, 52 reviews; one-bedroom for 4, full kitchen, A/C free, about 18 km from Europa-Park). AVALON (between Europa-Park and Rulantica), Rust €1,111.60 (Booking 9.1, 1,106 reviews; family room/studio with kitchenette, A/C free, seasonal outdoor pool, about 18 min walk to Europa-Park).",
-    "he": "נבדק שוב ב-10.12.2026 ל-20–24 באוגוסט (ביטול חינם, מיזוג): Casaina, וייסוויל ב-596 € (מחיר ל-20–24 באוגוסט; Booking 9.5, 229 ביקורות; חדר שינה ל-4, מטבחון, מיזוג חינם לפי שאלות ותשובות, כ-9 ק״מ מאירופה-פארק). Ferienwohnung Paula, לאהר ב-652 € (Booking 9.7, 52 ביקורות; חדר שינה ל-4, מטבח מלא, מיזוג חינם, כ-18 ק״מ מאירופה-פארק). AVALON (בין אירופה-פארק לרולנטיקה), רוסט ב-1,111.60 € (Booking 9.1, 1,106 ביקורות; חדר משפחה/סטודיו עם מטבחון, מיזוג חינם, בריכה חיצונית עונתית, כ-18 דקות הליכה לאירופה-פארק)."
+    "en": "Re-checked 28 Dec 2026 for 20–24 Aug (free cancellation, A/C): Casaina, Weisweil €596 (Booking 9.5, 229 reviews; one-bedroom for 4, kitchenette, A/C free per Booking Q&A, about 9 km from Europa-Park). Ferienwohnung Paula, Lahr €652 (Booking 9.7, 50 reviews; one-bedroom for 4, full kitchen, A/C free, about 18 km from Europa-Park). AVALON (between Europa-Park and Rulantica, Rust; €1,111.60 on 10 Dec) is no longer available with free cancellation on these dates (28 Dec 2026).",
+    "he": "נבדק שוב ב-28.12.2026 ל-20–24 באוגוסט (ביטול חינם, מיזוג): Casaina, וייסוויל ב-596 € (Booking 9.5, 229 ביקורות; חדר שינה ל-4, מטבחון, מיזוג חינם לפי שאלות ותשובות, כ-9 ק״מ מאירופה-פארק). Ferienwohnung Paula, לאהר ב-652 € (Booking 9.7, 50 ביקורות; חדר שינה ל-4, מטבח מלא, מיזוג חינם, כ-18 ק״מ מאירופה-פארק). AVALON (בין אירופה-פארק לרולנטיקה, רוסט; 1,111.60 € ב-10.12) כבר לא זמין עם ביטול חינם בתאריכים האלה (28.12.2026)."
    },
    "google_note": {
     "en": "Google: 4.9 from 32 reviews (listed as 'Ferienwohnung Busch'); Booking.com 8.9 from 156 reviews.",
@@ -1909,11 +1917,11 @@
     "he": "עונת קיץ 28.3–25.9.2026: מדי יום מ-9:00 ועד 18:00 לפחות (אתר רשמי; מאוחר יותר בימים עמוסים). חופשת הקיץ בבאדן-וירטמברג 29.7–11.9.2027, כך שכל אוגוסט עמוס; בתוכנית אירופה-פארק ביום שני 23 באוגוסט, יום חול – סוף השבוע (ש' 21 / א' 22) בדרך כלל העמוס ביותר (ניסיון כללי, לא מאומת). זה היום המלא האחרון לפני היציאה ב-07:30 ביום ג' 24. לקנות מוקדם כרטיסים מקוונים לתאריך."
    },
    "price_text": {
-    "en": "≈ €282: date-based online day tickets 2026 – adult (12+) €67–76, child 4–11 €56.50–65 (official) → top of the range for August: 2 × 76 + 2 × 65. €10 more per ticket at the gate; 2027 prices not yet published.",
-    "he": "כ-282 €: כרטיסים יומיים מקוונים לפי תאריך 2026 – מבוגר (12+) 67–76 €, ילד 4–11 56.50–65 € (רשמי) → הקצה העליון לאוגוסט: 2 × 76 + 2 × 65. בקופה 10 € יותר לכרטיס; מחירי 2027 טרם פורסמו."
+    "en": "≈ €295: date-based online day tickets for the 2027 season (from 20 Mar 2027) – adult (12+) €70–79.50, child 4–11 €59–68 (announced in Nov 2026; travelbook.de, freizeit.ch – the official calendar gives the price of each date) → top of the range for August: 2 × 79.50 + 2 × 68. In 2026 the gate price was €10 more per ticket.",
+    "he": "כ-295 €: כרטיסים יומיים מקוונים לפי תאריך לעונת 2027 (מ-20.3.2027) – מבוגר (12+) 70–79.50 €, ילד 4–11 59–68 € (פורסם בנובמבר 2026; travelbook.de, freizeit.ch – לוח המחירים הרשמי נותן את המחיר לכל תאריך) → הקצה העליון לאוגוסט: 2 × 79.50 + 2 × 68. ב-2026 בקופה זה עלה 10 € יותר לכרטיס."
    },
-   "price_czk": 282,
-   "price_eur": 282.0,
+   "price_czk": 295,
+   "price_eur": 295.0,
    "estimate": true,
    "time": {
     "en": "Full day (9:00–18:00)",
@@ -1966,6 +1974,14 @@
     [
      "Freizeitpark-Welt – Europa-Park prices 2026",
      "https://www.freizeitpark-welt.de/freizeitparks/europa_park/preise"
+    ],
+    [
+     "travelbook – Europa-Park raises its prices for 2027",
+     "https://www.travelbook.de/attraktionen/europa-park-erhoeht-2027-die-preise"
+    ],
+    [
+     "freizeit.ch – Europa-Park prices 2027",
+     "https://www.freizeit.ch/?p=25788"
     ]
    ]
   },
@@ -2184,8 +2200,8 @@
      "flight": "out"
     },
     {
-     "en": "Pick up the car at the ZRH car rental centre at about 19:45 (allow 45 min after landing; the desks are open until about 23:30 per the earlier check – re-verify and book with the flight number) with 2 boosters. Check the Swiss vignette is on the car and that the contract allows Germany. Sunday tip: German shops are closed all day, so buy breakfast and snacks at the airport shops before leaving (opening hours not verified); the first proper grocery shop is on Monday. Same price, earlier: Iberia IB 1874 + IB 629 lands at 14:00 (26 Dec check) – you would reach the apartment at about 17:00, when check-in opens, and drive in daylight; worth considering when you book.",
-     "he": "איסוף הרכב במרכז השכרת הרכב בשדה ציריך בסביבות 19:45 (להקצות 45 דקות אחרי הנחיתה; הדלפקים פתוחים עד כ-23:30 לפי הבדיקה הקודמת – לאמת שוב ולהזמין עם מספר הטיסה) עם 2 בוסטרים. לוודא שהוינייטה השווייצרית על הרכב ושהחוזה מתיר נסיעה לגרמניה. טיפ ליום ראשון: החנויות בגרמניה סגורות כל היום, אז לקנות ארוחת בוקר וחטיפים בחנויות השדה לפני היציאה (שעות הפתיחה לא אומתו); הקנייה הגדולה הראשונה ביום שני. באותו מחיר ומוקדם יותר: איבריה IB 1874 + IB 629 נוחתת ב-14:00 (בדיקה מ-26.12) – מגיעים לדירה בסביבות 17:00, כשהצ'ק-אין נפתח, ונוסעים באור יום; כדאי לשקול בזמן ההזמנה."
+     "en": "Pick up the car at the ZRH car rental centre at about 19:45 (allow 45 min after landing; the Alamo desk is open 06:00–23:30 per DiscoverCars, 28 Dec 2026 – book with the flight number) with 2 boosters. Check the Swiss vignette is on the car and that the contract allows Germany. Sunday tip: German shops are closed all day, so buy breakfast and snacks at the airport shops before leaving (opening hours not verified); the first proper grocery shop is on Monday. Same price, earlier: Iberia IB 1874 + IB 629 lands at 14:00 (26 Dec check) – you would reach the apartment at about 17:00, when check-in opens, and drive in daylight; worth considering when you book.",
+     "he": "איסוף הרכב במרכז השכרת הרכב בשדה ציריך בסביבות 19:45 (להקצות 45 דקות אחרי הנחיתה; הדלפק של Alamo פתוח 06:00–23:30 לפי DiscoverCars, 28.12.2026 – להזמין עם מספר הטיסה) עם 2 בוסטרים. לוודא שהוינייטה השווייצרית על הרכב ושהחוזה מתיר נסיעה לגרמניה. טיפ ליום ראשון: החנויות בגרמניה סגורות כל היום, אז לקנות ארוחת בוקר וחטיפים בחנויות השדה לפני היציאה (שעות הפתיחה לא אומתו); הקנייה הגדולה הראשונה ביום שני. באותו מחיר ומוקדם יותר: איבריה IB 1874 + IB 629 נוחתת ב-14:00 (בדיקה מ-26.12) – מגיעים לדירה בסביבות 17:00, כשהצ'ק-אין נפתח, ונוסעים באור יום; כדאי לשקול בזמן ההזמנה."
     },
     {
      "en": "Drive 150 km / 1h53 (allow about 2 hours at night): Swiss A1 and A3 to Rheinfelden, into Germany there, then the A98 and A5 north to Freiburg and the last minutes to Waltershofen. Arrive about 21:45 – Zum Rebberg's check-in runs 17:00–22:00 and the host asks for your arrival time in advance: send the flight number and ETA right after booking and agree in writing what happens if the flight is late. The kids sleep in the car.",
@@ -5257,20 +5273,20 @@
    },
    {
     "key": "car",
-    "eur": 585,
-    "status": "estimate",
+    "eur": 660.89,
+    "status": "live",
     "label": {
-     "en": "Compact estate/SUV, automatic, 9 days",
-     "he": "רכב סטיישן/קרוסאובר קומפקטי אוטומטי, 9 ימים"
+     "en": "Compact SUV, automatic, 9 days (Alamo via DiscoverCars)",
+     "he": "קרוסאובר קומפקטי אוטומטי, 9 ימים (Alamo דרך DiscoverCars)"
     }
    },
    {
     "key": "seats",
-    "eur": 100,
-    "status": "estimate",
+    "eur": 84.9,
+    "status": "live",
     "label": {
-     "en": "2 child boosters",
-     "he": "2 בוסטרים לילדים"
+     "en": "2 child boosters (Alamo)",
+     "he": "2 בוסטרים לילדים (Alamo)"
     }
    },
    {
@@ -5302,7 +5318,7 @@
    },
    {
     "key": "fuel",
-    "eur": 126,
+    "eur": 114,
     "status": "estimate",
     "label": {
      "en": "Fuel – ≈ 920 km",
@@ -5329,24 +5345,24 @@
    },
    {
     "key": "att",
-    "eur": 943.0,
+    "eur": 956.0,
     "status": "mixed",
     "label": {
-     "en": "Attractions & Rust (Europa-Park) public transport (943.0 EUR)",
-     "he": "אטרקציות ותחבורה ציבורית ברוסט (אירופה-פארק) (943.0 EUR)"
+     "en": "Attractions & Rust (Europa-Park) public transport (956.0 EUR)",
+     "he": "אטרקציות ותחבורה ציבורית ברוסט (אירופה-פארק) (956.0 EUR)"
     }
    }
   ],
-  "total_eur": 5885.22,
-  "live_part_eur": 3723.22,
-  "attractions_local": 943.0,
+  "total_eur": 5947.01,
+  "live_part_eur": 4469.01,
+  "attractions_local": 956.0,
   "fuel_km": 920
  },
  "ui": {
   "en": {
    "dir": "ltr",
    "lang": "en",
-   "eyebrow": "Germany – Black Forest v5 research · prices checked 26 Dec 2026 · awaiting your approval",
+   "eyebrow": "Germany – Black Forest v6 research · prices checked 26 Dec 2026 · car hire 28 Dec 2026 · awaiting your approval",
    "total": "Estimated total",
    "live_of": "of which {x} live prices",
    "flights": "Flights",
@@ -5406,13 +5422,13 @@
    "checked": "CHECKED",
    "mixed": "MIXED",
    "photo_by": "Photo",
-   "legend": "LIVE = live price found 26 Dec 2026 (ratings: Oct–Dec 2026) · EST = estimate · CHECKED = official or 2026 ticket price. EUR.",
+   "legend": "LIVE = live price found 26 Dec 2026, car hire 28 Dec 2026 (ratings: Oct–Dec 2026) · EST = estimate · CHECKED = official or 2026 ticket price. EUR.",
    "version": "Version",
    "book": "Book on Booking.com",
    "routes_note": "OSRM (OpenStreetMap) times without traffic; allow 10–20% extra.",
    "excluded": "Not included: food, souvenirs, insurance, home-airport parking, optional attractions.",
    "next": "Next step",
-   "next_t": "Germany – Black Forest v5 is in the mobile web app next to the Czech trip (choose it at the top). Tell me what to change and I'll make the next version.",
+   "next_t": "Germany – Black Forest v6 is in the mobile web app next to the Czech trip (choose it at the top). Tell me what to change and I'll make the next version.",
    "trails": {
     "red": "",
     "blue": "Freiburg base",
@@ -5439,7 +5455,7 @@
   "he": {
    "dir": "rtl",
    "lang": "he",
-   "eyebrow": "גרמניה – היער השחור גרסה 5 · מחירים נבדקו 26.12.2026 · ממתין לאישורך",
+   "eyebrow": "גרמניה – היער השחור גרסה 6 · מחירים נבדקו 26.12.2026 · השכרת רכב 28.12.2026 · ממתין לאישורך",
    "total": "סה\"כ משוער",
    "live_of": "מתוכם {x} מחירים חיים",
    "flights": "טיסות",
@@ -5499,13 +5515,13 @@
    "checked": "נבדק",
    "mixed": "משולב",
    "photo_by": "צילום",
-   "legend": "חי = מחיר חי מ-26.12.2026 (דירוגים: אוקטובר–דצמבר 2026) · הערכה = הערכה · נבדק = מחיר כרטיס רשמי או מ-2026. אירו.",
+   "legend": "חי = מחיר חי מ-26.12.2026, השכרת רכב מ-28.12.2026 (דירוגים: אוקטובר–דצמבר 2026) · הערכה = הערכה · נבדק = מחיר כרטיס רשמי או מ-2026. אירו.",
    "version": "גרסה",
    "book": "הזמנה ב-Booking.com",
    "routes_note": "זמני OSRM (OpenStreetMap) בלי פקקים; כדאי להוסיף 10–20%.",
    "excluded": "לא כלול: אוכל, מזכרות, ביטוח, חניה בנתב\"ג, אטרקציות אופציונליות.",
    "next": "השלב הבא",
-   "next_t": "גרמניה – היער השחור גרסה 5 נמצאת באפליקציית הטלפון ליד הטיול לצ'כיה (בוחרים למעלה). כתבו לי מה לשנות ואכין את הגרסה הבאה.",
+   "next_t": "גרמניה – היער השחור גרסה 6 נמצאת באפליקציית הטלפון ליד הטיול לצ'כיה (בוחרים למעלה). כתבו לי מה לשנות ואכין את הגרסה הבאה.",
    "trails": {
     "red": "",
     "blue": "בסיס פרייבורג",
@@ -5531,8 +5547,8 @@
   }
  },
  "approved": {
-  "version": "de v5",
-  "approved_on": "2026-12-26",
+  "version": "de v6",
+  "approved_on": "2026-12-28",
   "by": "traveller"
  },
  "map": {

@@ -25,11 +25,11 @@
  },
  "variant": "eve",
  "version": {
-  "id": "v12",
-  "date": "2026-12-26",
+  "id": "v13",
+  "date": "2026-12-28",
   "label": {
-   "en": "Czechia v12",
-   "he": "צ'כיה גרסה 12"
+   "en": "Czechia v13",
+   "he": "צ'כיה גרסה 13"
   }
  },
  "taxi_days": [
@@ -42,12 +42,16 @@
  "car_km": 553.1,
  "changes": [
   {
-   "en": "What changed in v12: every price was re-checked on 26 Dec 2026 – flights on Kiwi.com + Skiplagged, hotels on Booking.com. Outbound: the same Smartwings QS 1285 18:25→21:35, now €708 (€14 less than on 11 Dec). Return: the same Smartwings QS 1284 12:45→17:35, now €917 (€3 more than on 11 Dec). Lake Lipno: Jedeme Lipno does not list air conditioning in its room list, so it is replaced by Apartmán PŘÍRODNÍ in Slupečná – two bedrooms, A/C in the room, free cancellation, €665 instead of €523. This is my pick; you have not chosen it yet. It is not on the beach (the beach, Hopsárium and Aquaworld are 4 min by car), so days 5–10 were re-routed. Hotels €1,244 → €1,352 (The Nova Apart Hotel €721 → €687). The estimated total is now about €4,492 (it was €4,396).",
-   "he": "מה השתנה בגרסה 12: כל המחירים נבדקו מחדש ב-26.12.2026 – טיסות ב-Kiwi.com + Skiplagged, מלונות ב-Booking.com. הלוך: אותה טיסה, סמארטווינגס QS 1285 18:25←21:35, עכשיו 708 € (14 € פחות מאשר ב-11.12). חזור: אותה טיסה, סמארטווינגס QS 1284 12:45←17:35, עכשיו 917 € (3 € יותר מאשר ב-11.12). באגם ליפנו: ב-Jedeme Lipno מיזוג לא מופיע ברשימת מתקני החדר, ולכן הוא מוחלף ב-Apartmán PŘÍRODNÍ בסלופצ'נה – שני חדרי שינה, מיזוג בחדר, ביטול חינם, 665 € במקום 523 €. זו הבחירה שלי; עוד לא בחרתם בה. הדירה לא על החוף (החוף, ההופסריום והאקוואוורלד במרחק 4 דק' ברכב), ולכן המסלולים בימים 5–10 חושבו מחדש. מלונות: 1,244 € ← 1,352 € (The Nova Apart Hotel 721 € ← 687 €). הסכום המשוער הוא עכשיו כ-4,492 € (היה 4,396 €)."
+   "en": "What changed in v13: car hire was re-priced on 28 Dec 2026 on DiscoverCars (driver living in Israel, age 35): the same Alamo Hyundai i30 Wagon, €188.88 → €192.69 for 5 days. Car + boosters €370 → €374. The hotel alternatives under each hotel were re-checked on Booking.com the same day (free cancellation, A/C): in Prague none is cheaper than The Nova (€687); the closest is MOOo by the Castle at €722.70. Fuel was re-estimated from the EU Oil Bulletin of 21 Dec 2026 (petrol ≈ €1.53/l, ≈ 6.5 l/100 km): €72 → €59. Aquapalace was re-checked too: no 2027 price list is out yet, so the current price stays. Flights and the chosen hotels keep their 26 Dec 2026 prices. The estimated total is now about €4,483 (it was €4,492). The plan itself – dates, places and days – is the same.",
+   "he": "מה השתנה בגרסה 13: השכרת הרכב תומחרה מחדש ב-28.12.2026 ב-DiscoverCars (נהג תושב ישראל, בן 35): אותו רכב, Alamo יונדאי i30 סטיישן, 188.88 € ← 192.69 € ל-5 ימים. רכב + בוסטרים 370 € ← 374 €. החלופות שמתחת לכל מלון נבדקו מחדש ב-Booking.com באותו יום (ביטול חינם, מיזוג): בפראג אף אחת לא זולה מ-The Nova (687 €); הכי קרובה MOOo by the Castle ב-722.70 €. הדלק הוערך מחדש לפי דוח הנפט של האיחוד מ-21.12.2026 (בנזין כ-1.53 € לליטר, כ-6.5 ליטר ל-100 ק\"מ): 72 € ← 59 €. גם המחיר של אקווה-פאלאס נבדק שוב: מחירון 2027 עוד לא פורסם, אז המחיר הנוכחי נשאר. לטיסות ולמלונות שנבחרו נשארים המחירים מ-26.12.2026. הסכום המשוער הוא עכשיו כ-4,483 € (היה 4,492 €). התוכנית עצמה – תאריכים, מקומות וימים – לא השתנתה."
   },
   {
-   "en": "Dates Sat 21 – Mon 30 Aug 2027 (evening arrival + airport night) are kept: the flights that fit the plan, estimated bags, hotels with free cancellation and the car together ≈ €3,667. Only these dates were re-priced on 26 Dec 2026 (flights on Kiwi.com + Skiplagged), so the date comparison of 11 Dec was not repeated. A morning arrival on the same day would cost €266 more for the flight (Austrian OS 84 + OS 643 06:00→10:25, €974).",
-   "he": "התאריכים ש' 21 – ב' 30 באוגוסט 2027 (נחיתה בערב + לילה בשדה) נשארים: הטיסות שמתאימות לתוכנית, הערכת כבודה, מלונות עם ביטול חינם והרכב יחד כ-3,667 €. ב-26.12.2026 תומחרו מחדש רק התאריכים האלה (טיסות ב-Kiwi.com + Skiplagged), ולכן השוואת התאריכים מ-11.12 לא חזרה על עצמה. נחיתה בבוקר באותו יום הייתה מייקרת את הטיסה ב-266 € (אוסטריאן OS 84 + OS 643 06:00←10:25, 974 €)."
+   "en": "Earlier, in v12: every price was re-checked on 26 Dec 2026 – flights on Kiwi.com + Skiplagged, hotels on Booking.com. Outbound: the same Smartwings QS 1285 18:25→21:35, now €708 (€14 less than on 11 Dec). Return: the same Smartwings QS 1284 12:45→17:35, now €917 (€3 more than on 11 Dec). Lake Lipno: Jedeme Lipno does not list air conditioning in its room list, so it is replaced by Apartmán PŘÍRODNÍ in Slupečná – two bedrooms, A/C in the room, free cancellation, €665 instead of €523. This is my pick; you have not chosen it yet. It is not on the beach (the beach, Hopsárium and Aquaworld are 4 min by car), so days 5–10 were re-routed. Hotels €1,244 → €1,352 (The Nova Apart Hotel €721 → €687). The estimated total is now about €4,492 (it was €4,396).",
+   "he": "קודם, בגרסה 12: כל המחירים נבדקו מחדש ב-26.12.2026 – טיסות ב-Kiwi.com + Skiplagged, מלונות ב-Booking.com. הלוך: אותה טיסה, סמארטווינגס QS 1285 18:25←21:35, עכשיו 708 € (14 € פחות מאשר ב-11.12). חזור: אותה טיסה, סמארטווינגס QS 1284 12:45←17:35, עכשיו 917 € (3 € יותר מאשר ב-11.12). באגם ליפנו: ב-Jedeme Lipno מיזוג לא מופיע ברשימת מתקני החדר, ולכן הוא מוחלף ב-Apartmán PŘÍRODNÍ בסלופצ'נה – שני חדרי שינה, מיזוג בחדר, ביטול חינם, 665 € במקום 523 €. זו הבחירה שלי; עוד לא בחרתם בה. הדירה לא על החוף (החוף, ההופסריום והאקוואוורלד במרחק 4 דק' ברכב), ולכן המסלולים בימים 5–10 חושבו מחדש. מלונות: 1,244 € ← 1,352 € (The Nova Apart Hotel 721 € ← 687 €). הסכום המשוער הוא עכשיו כ-4,492 € (היה 4,396 €)."
+  },
+  {
+   "en": "Dates Sat 21 – Mon 30 Aug 2027 (evening arrival + airport night) are kept: the flights that fit the plan, estimated bags, hotels with free cancellation and the car together ≈ €3,671. Only these dates were re-priced on 26 Dec 2026 (flights on Kiwi.com + Skiplagged), so the date comparison of 11 Dec was not repeated. A morning arrival on the same day would cost €266 more for the flight (Austrian OS 84 + OS 643 06:00→10:25, €974).",
+   "he": "התאריכים ש' 21 – ב' 30 באוגוסט 2027 (נחיתה בערב + לילה בשדה) נשארים: הטיסות שמתאימות לתוכנית, הערכת כבודה, מלונות עם ביטול חינם והרכב יחד כ-3,671 €. ב-26.12.2026 תומחרו מחדש רק התאריכים האלה (טיסות ב-Kiwi.com + Skiplagged), ולכן השוואת התאריכים מ-11.12 לא חזרה על עצמה. נחיתה בבוקר באותו יום הייתה מייקרת את הטיסה ב-266 € (אוסטריאן OS 84 + OS 643 06:00←10:25, 974 €)."
   },
   {
    "en": "Cheapest flights at any time of day, as you asked (at most one stop, no overnight connections). Out: Smartwings QS 1285 18:25→21:35; back: Smartwings QS 1284 12:45→17:35.",
@@ -817,7 +821,7 @@
  },
  "date_options": [
   {
-   "total_eur": 3667.38,
+   "total_eur": 3671.19,
    "plan": "eve",
    "start": "2027-08-21",
    "end": "2027-08-30",
@@ -838,7 +842,7 @@
     "arr": "17:35"
    },
    "hotels_eur": 1352.0,
-   "car_eur": 370.38,
+   "car_eur": 374.19,
    "chosen": true
   }
  ],
@@ -858,16 +862,20 @@
   [
    "aifly – El Al baggage",
    "https://aifly.one/guides/el-al-baggage-allowance/"
+  ],
+  [
+   "EU Weekly Oil Bulletin – petrol prices, 21 Dec 2026 (fuel-prices.eu)",
+   "https://www.fuel-prices.eu/weekly/"
   ]
  ],
  "car": {
   "lines": [
    [
     {
-     "en": "Hyundai i30 Wagon or similar (compact estate), automatic, Alamo, 5 days, Wed 25 – Mon 30 Aug (discovercars.com, 11 Dec 2026)",
-     "he": "יונדאי i30 סטיישן או דומה (סטיישן קומפקטי), אוטומטי, Alamo, 5 ימים, ד' 25 – ב' 30 באוגוסט (discovercars.com, 11.12.2026)"
+     "en": "Hyundai i30 Wagon or similar (compact estate), automatic, Alamo, 5 days, Wed 25 – Mon 30 Aug (discovercars.com, 28 Dec 2026)",
+     "he": "יונדאי i30 סטיישן או דומה (סטיישן קומפקטי), אוטומטי, Alamo, 5 ימים, ד' 25 – ב' 30 באוגוסט (discovercars.com, 28.12.2026)"
     },
-    188.88,
+    192.69,
     false
    ],
    [
@@ -896,8 +904,8 @@
    ]
   ],
   "text": {
-   "en": "Pick-up Prague Airport (car rental centre) Wed 25 Aug 10:00, after a 32-min taxi from the Prague apartment; return there Mon 30 Aug by 10:00 = 5 rental days. Cheapest suitable offer from a well-known company on discovercars.com (11 Dec 2026; driver living in Israel, age 35): Alamo, Hyundai i30 Wagon or similar, automatic, €188.88 for 5 days (search list €197.74; full refund up to 48 h before pick-up; unlimited km; full-to-full fuel; CDW with €1,000 excess; €1,160.93 deposit on a credit card). Alamo desk hours 07:00–22:00, so both times are inside them. A compact estate takes 2 large suitcases + 2 trolleys with 2 high-back boosters on the rear seat; for more room the Toyota Corolla Touring at Alamo was €236.95. Cheaper offers from small local brokers (from €66) were left out. Confirm the Czech e-vignette is included.",
-   "he": "איסוף בשדה התעופה של פראג (מרכז השכרת הרכב) ביום ד' 25 באוגוסט ב-10:00, אחרי 32 דקות מונית מהדירה בפראג; החזרה שם ביום ב' 30 באוגוסט עד 10:00 = 5 ימי השכרה. ההצעה הזולה המתאימה מחברה מוכרת ב-discovercars.com (11.12.2026; נהג תושב ישראל, גיל 35): Alamo, יונדאי i30 סטיישן או דומה, אוטומטי, 188.88 € ל-5 ימים (ברשימת החיפוש 197.74 €; החזר מלא עד 48 שעות לפני האיסוף; קילומטראז' בלי הגבלה; דלק מלא-מלא; ביטוח CDW עם השתתפות עצמית 1,000 €; פיקדון 1,160.93 € בכרטיס אשראי). שעות הדלפק של Alamo 07:00–22:00, כך ששתי השעות בתוכן. סטיישן קומפקטי מכיל 2 מזוודות גדולות ו-2 טרולים עם 2 בוסטרים עם גב במושב האחורי; ליותר מקום, טויוטה קורולה טורינג ב-Alamo עלתה 236.95 €. הצעות זולות יותר של מתווכים מקומיים קטנים (מ-66 €) לא נבחרו. לוודא שהווינייטה הצ'כית כלולה."
+   "en": "Pick-up Prague Airport (car rental centre) Wed 25 Aug 10:00, after a 32-min taxi from the Prague apartment; return there Mon 30 Aug by 10:00 = 5 rental days. Cheapest suitable offer from a well-known company on discovercars.com (28 Dec 2026; driver living in Israel, age 35): Alamo, Hyundai i30 Wagon or similar, automatic, €192.69 for 5 days (full refund up to 48 h before pick-up; unlimited km; full-to-full fuel; CDW with €1,000 excess; €1,168.24 deposit on a credit card). Alamo desk hours 07:00–22:00, so both times are inside them. A compact estate takes 2 large suitcases + 2 trolleys with 2 high-back boosters on the rear seat; for more room the Toyota Corolla Touring at Alamo is €230.93. Cheaper offers from small local brokers (from €59 for an estate) were left out. Confirm the Czech e-vignette is included.",
+   "he": "איסוף בשדה התעופה של פראג (מרכז השכרת הרכב) ביום ד' 25 באוגוסט ב-10:00, אחרי 32 דקות מונית מהדירה בפראג; החזרה שם ביום ב' 30 באוגוסט עד 10:00 = 5 ימי השכרה. ההצעה הזולה המתאימה מחברה מוכרת ב-discovercars.com (28.12.2026; נהג תושב ישראל, גיל 35): Alamo, יונדאי i30 סטיישן או דומה, אוטומטי, 192.69 € ל-5 ימים (החזר מלא עד 48 שעות לפני האיסוף; קילומטראז' בלי הגבלה; דלק מלא-מלא; ביטוח CDW עם השתתפות עצמית 1,000 €; פיקדון 1,168.24 € בכרטיס אשראי). שעות הדלפק של Alamo 07:00–22:00, כך ששתי השעות בתוכן. סטיישן קומפקטי מכיל 2 מזוודות גדולות ו-2 טרולים עם 2 בוסטרים עם גב במושב האחורי; ליותר מקום, טויוטה קורולה טורינג ב-Alamo עולה 230.93 €. הצעות זולות יותר של מתווכים מקומיים קטנים (מ-59 € לסטיישן) לא נבחרו. לוודא שהווינייטה הצ'כית כלולה."
   },
   "pickup": {
    "place": "Václav Havel Airport Prague",
@@ -932,8 +940,8 @@
    "he": "אורות דולקים יום ולילה. אפס אלכוהול. מהירות 50 / 90 / 130 קמ\"ש."
   },
   {
-   "en": "Petrol ≈ €1.85/l (Oct 2026).",
-   "he": "דלק כ-1.85 € לליטר (אוקטובר 2026)."
+   "en": "Petrol ≈ €1.53/l (EU Oil Bulletin, 21 Dec 2026).",
+   "he": "דלק כ-1.53 € לליטר (דוח הנפט של האיחוד, 21.12.2026)."
   }
  ],
  "hotels": [
@@ -961,8 +969,8 @@
     "he": "יש – 'מיזוג אוויר' מופיע במתקני דירת חדר השינה ל-21–25 באוגוסט (Booking.com, 11.12.2026); המזגן בסלון מקרר את כל הדירה."
    },
    "alt": {
-    "en": "Re-checked 11 Dec 2026 for 21–25 Aug (free cancellation, A/C): Louren Apartments, Holešovice, €798.53 (Booking 9.1, 958 reviews; 2 bedrooms, metro 700 m). MOOo by the Castle, Malá Strana, €803 (Booking 9.7, 1,508 reviews). With a staffed 24-hour desk (easiest for the late arrival): Hotel Suite Home Prague €847.60 (Booking 9.0, 1,266 reviews; kitchen, metro 5 min). All three cost more than The Nova (€721) on these dates.",
-    "he": "נבדק שוב ב-11.12.2026 ל-21–25 באוגוסט (ביטול חינם, מיזוג): Louren Apartments בהולשוביצה ב-798.53 € (Booking 9.1, 958 ביקורות; 2 חדרי שינה, מטרו 700 מ'). MOOo by the Castle במלה סטרנה ב-803 € (Booking 9.7, 1,508 ביקורות). עם קבלה 24 שעות (הכי נוח להגעה המאוחרת): Hotel Suite Home Prague ב-847.60 € (Booking 9.0, 1,266 ביקורות; מטבח, מטרו 5 דקות). שלושתם יקרים מ-The Nova (721 €) בתאריכים האלה."
+    "en": "Re-checked 28 Dec 2026 for 21–25 Aug (free cancellation, A/C): MOOo by the Castle, Malá Strana, €722.70 (Booking 9.7, 1,502 reviews). Louren Apartments, Holešovice, €829.13 (Booking 9.1, 963 reviews; 2 bedrooms, metro 700 m). With a staffed 24-hour desk (easiest for the late arrival): Hotel Suite Home Prague €847.60 (Booking 9.0, 1,245 reviews; kitchen, metro 5 min). All three cost more than The Nova (€687) on these dates.",
+    "he": "נבדק שוב ב-28.12.2026 ל-21–25 באוגוסט (ביטול חינם, מיזוג): MOOo by the Castle במלה סטרנה ב-722.70 € (Booking 9.7, 1,502 ביקורות). Louren Apartments בהולשוביצה ב-829.13 € (Booking 9.1, 963 ביקורות; 2 חדרי שינה, מטרו 700 מ'). עם קבלה 24 שעות (הכי נוח להגעה המאוחרת): Hotel Suite Home Prague ב-847.60 € (Booking 9.0, 1,245 ביקורות; מטבח, מטרו 5 דקות). שלושתם יקרים מ-The Nova (687 €) בתאריכים האלה."
    },
    "google": {
     "name": "The Nova Apart Hotel",
@@ -4702,7 +4710,7 @@
    },
    {
     "key": "car",
-    "eur": 188.88,
+    "eur": 192.69,
     "status": "live",
     "label": {
      "en": "Car – Alamo compact estate, automatic, 5 days (discovercars.com)",
@@ -4747,7 +4755,7 @@
    },
    {
     "key": "fuel",
-    "eur": 72,
+    "eur": 59,
     "status": "estimate",
     "label": {
      "en": "Fuel – ≈ 598 km",
@@ -4782,8 +4790,8 @@
     }
    }
   ],
-  "total_eur": 4492.38,
-  "live_part_eur": 3347.38,
+  "total_eur": 4483.19,
+  "live_part_eur": 3351.19,
   "attractions_local": 14149,
   "fuel_km": 598
  },
@@ -4791,7 +4799,7 @@
   "en": {
    "dir": "ltr",
    "lang": "en",
-   "eyebrow": "Czechia v12 research · prices checked 26 Dec 2026 · awaiting your approval",
+   "eyebrow": "Czechia v13 research · prices checked 26 Dec 2026 · car hire 28 Dec 2026 · awaiting your approval",
    "total": "Estimated total",
    "live_of": "of which {x} live prices",
    "flights": "Flights",
@@ -4851,13 +4859,13 @@
    "checked": "CHECKED",
    "mixed": "MIXED",
    "photo_by": "Photo",
-   "legend": "LIVE = live price found 26 Dec 2026 (ratings: Oct–Dec 2026) · EST = estimate · CHECKED = official or 2026 ticket price. EUR; 1 € ≈ 24.5 CZK.",
+   "legend": "LIVE = live price found 26 Dec 2026, car hire 28 Dec 2026 (ratings: Oct–Dec 2026) · EST = estimate · CHECKED = official or 2026 ticket price. EUR; 1 € ≈ 24.5 CZK.",
    "version": "Version",
    "book": "Book on Booking.com",
    "routes_note": "OSRM (OpenStreetMap) times without traffic; allow 10–20% extra.",
    "excluded": "Not included: food, souvenirs, insurance, home-airport parking, optional attractions.",
    "next": "Next step",
-   "next_t": "Czechia v12 is in the mobile web app next to the Czech trip (choose it at the top). Tell me what to change and I'll make the next version.",
+   "next_t": "Czechia v13 is in the mobile web app next to the Czech trip (choose it at the top). Tell me what to change and I'll make the next version.",
    "trails": {
     "red": "",
     "blue": "Lipno nad Vltavou",
@@ -4885,7 +4893,7 @@
   "he": {
    "dir": "rtl",
    "lang": "he",
-   "eyebrow": "צ'כיה גרסה 12 · מחירים נבדקו 26.12.2026 · ממתין לאישורך",
+   "eyebrow": "צ'כיה גרסה 13 · מחירים נבדקו 26.12.2026 · השכרת רכב 28.12.2026 · ממתין לאישורך",
    "total": "סה\"כ משוער",
    "live_of": "מתוכם {x} מחירים חיים",
    "flights": "טיסות",
@@ -4945,13 +4953,13 @@
    "checked": "נבדק",
    "mixed": "משולב",
    "photo_by": "צילום",
-   "legend": "חי = מחיר חי מ-26.12.2026 (דירוגים: אוקטובר–דצמבר 2026) · הערכה = הערכה · נבדק = מחיר כרטיס רשמי או מ-2026. אירו; 1 € ≈ 24.5 CZK.",
+   "legend": "חי = מחיר חי מ-26.12.2026, השכרת רכב מ-28.12.2026 (דירוגים: אוקטובר–דצמבר 2026) · הערכה = הערכה · נבדק = מחיר כרטיס רשמי או מ-2026. אירו; 1 € ≈ 24.5 CZK.",
    "version": "גרסה",
    "book": "הזמנה ב-Booking.com",
    "routes_note": "זמני OSRM (OpenStreetMap) בלי פקקים; כדאי להוסיף 10–20%.",
    "excluded": "לא כלול: אוכל, מזכרות, ביטוח, חניה בנתב\"ג, אטרקציות אופציונליות.",
    "next": "השלב הבא",
-   "next_t": "צ'כיה גרסה 12 נמצאת באפליקציית הטלפון ליד הטיול לצ'כיה (בוחרים למעלה). כתבו לי מה לשנות ואכין את הגרסה הבאה.",
+   "next_t": "צ'כיה גרסה 13 נמצאת באפליקציית הטלפון ליד הטיול לצ'כיה (בוחרים למעלה). כתבו לי מה לשנות ואכין את הגרסה הבאה.",
    "trails": {
     "red": "",
     "blue": "ליפנו",
@@ -4978,8 +4986,8 @@
   }
  },
  "approved": {
-  "version": "cz v12",
-  "approved_on": "2026-12-26",
+  "version": "cz v13",
+  "approved_on": "2026-12-28",
   "by": "traveller"
  },
  "map": {
