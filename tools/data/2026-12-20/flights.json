@@ -1,0 +1,210 @@
+{
+ "TLV-LJU_0815": {
+  "from": "TLV",
+  "to": "LJU",
+  "date": "2027-08-15",
+  "pax": 4,
+  "fetched": "2026-12-19T12:00Z",
+  "full": false,
+  "source": "Kiwi.com round-trip fare €2,213 for 4 (one ticket, cabin bags included), split between the legs in proportion to the one-way prices",
+  "flights": [
+   {
+    "price": 1136,
+    "stops": 1,
+    "airline": "Lufthansa",
+    "fn": "LH 695 + LH 1462",
+    "dep": "08:00",
+    "arr": "22:00",
+    "plus": 0,
+    "dur": 900,
+    "via": [
+     "FRA"
+    ],
+    "lay": [
+     540
+    ],
+    "usd": 1406.72
+   },
+   {
+    "price": 1358,
+    "stops": 1,
+    "airline": "Lufthansa",
+    "fn": "LH 691 + LH 1462",
+    "dep": "04:45",
+    "arr": "22:00",
+    "plus": 0,
+    "dur": 1095,
+    "via": [
+     "FRA"
+    ],
+    "lay": [
+     735
+    ],
+    "usd": 1462.72
+   },
+   {
+    "price": 1393,
+    "stops": 1,
+    "airline": "Lufthansa",
+    "fn": "LH 687 + LH 1458",
+    "dep": "16:30",
+    "arr": "09:35",
+    "plus": 1,
+    "dur": 1085,
+    "via": [
+     "FRA"
+    ],
+    "lay": [
+     725
+    ],
+    "usd": 1500.32
+   },
+   {
+    "price": 1393,
+    "stops": 1,
+    "airline": "Lufthansa",
+    "fn": "LH 695 + LH 1458",
+    "dep": "08:00",
+    "arr": "09:35",
+    "plus": 1,
+    "dur": 1595,
+    "via": [
+     "FRA"
+    ],
+    "lay": [
+     1235
+    ],
+    "usd": 1500.32
+   },
+   {
+    "price": 1424,
+    "stops": 1,
+    "airline": "Brussels Airlines",
+    "fn": "SN 3294 + SN 3343",
+    "dep": "04:45",
+    "arr": "14:10",
+    "plus": 0,
+    "dur": 625,
+    "via": [
+     "BRU"
+    ],
+    "lay": [
+     240
+    ],
+    "usd": 1533.12
+   }
+  ]
+ },
+ "LJU-TLV_0824": {
+  "from": "LJU",
+  "to": "TLV",
+  "date": "2027-08-24",
+  "pax": 4,
+  "fetched": "2026-12-19T12:00Z",
+  "full": false,
+  "source": "Kiwi.com round-trip fare €2,213 for 4 (one ticket, cabin bags included), split between the legs in proportion to the one-way prices",
+  "flights": [
+   {
+    "price": 1077,
+    "stops": 1,
+    "airline": "Lufthansa",
+    "fn": "LH 1461 + LH 690",
+    "dep": "14:20",
+    "arr": "23:15",
+    "plus": 0,
+    "dur": 475,
+    "via": [
+     "FRA"
+    ],
+    "lay": [
+     135
+    ]
+   },
+   {
+    "price": 1043,
+    "stops": 1,
+    "airline": "KLM",
+    "fn": "KL 1990 + KL 461",
+    "dep": "12:40",
+    "arr": "02:35",
+    "plus": 1,
+    "dur": 775,
+    "via": [
+     "AMS"
+    ],
+    "lay": [
+     395
+    ],
+    "usd": 1134.4
+   },
+   {
+    "price": 1043,
+    "stops": 1,
+    "airline": "KLM",
+    "fn": "KL 1988 + KL 461",
+    "dep": "06:00",
+    "arr": "02:35",
+    "plus": 1,
+    "dur": 1175,
+    "via": [
+     "AMS"
+    ],
+    "lay": [
+     795
+    ],
+    "usd": 1134.4
+   },
+   {
+    "price": 1153,
+    "stops": 1,
+    "airline": "Brussels Airlines",
+    "fn": "SN 3344 + SN 3293",
+    "dep": "13:50",
+    "arr": "02:40",
+    "plus": 1,
+    "dur": 710,
+    "via": [
+     "BRU"
+    ],
+    "lay": [
+     335
+    ],
+    "usd": 1254.8
+   },
+   {
+    "price": 1239,
+    "stops": 1,
+    "airline": "Lufthansa",
+    "fn": "LH 1459 + LH 694",
+    "dep": "10:15",
+    "arr": "19:10",
+    "plus": 0,
+    "dur": 475,
+    "via": [
+     "FRA"
+    ],
+    "lay": [
+     135
+    ],
+    "usd": 1348.4
+   },
+   {
+    "price": 1239,
+    "stops": 1,
+    "airline": "Lufthansa",
+    "fn": "LH 1463 + LH 694",
+    "dep": "06:25",
+    "arr": "19:10",
+    "plus": 0,
+    "dur": 705,
+    "via": [
+     "FRA"
+    ],
+    "lay": [
+     365
+    ],
+    "usd": 1348.4
+   }
+  ]
+ }
+}

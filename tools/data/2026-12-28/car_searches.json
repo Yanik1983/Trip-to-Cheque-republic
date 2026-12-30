@@ -1,0 +1,9 @@
+[
+ {"id": "cz", "pick": {"q": "Prague Airport", "place": 1620}, "from": "2027-08-25 10:00", "to": "2027-08-30 10:00"},
+ {"id": "hu", "pick": {"q": "Budapest Airport", "place": 1879}, "from": "2027-08-21 11:00", "to": "2027-08-26 09:00"},
+ {"id": "pl", "pick": {"q": "Krakow Airport", "place": 4146}, "from": "2027-08-21 09:30", "to": "2027-08-26 08:30"},
+ {"id": "ro", "pick": {"q": "Bucharest", "iata": "OTP"}, "from": "2027-08-19 20:30", "to": "2027-08-24 12:00"},
+ {"id": "si", "pick": {"q": "Ljubljana", "iata": "LJU"}, "from": "2027-08-15 22:30", "to": "2027-08-20 12:00"},
+ {"id": "ge", "pick": {"q": "Freedom Square", "place": 370960}, "drop": {"q": "Tbilisi Airport", "place": 2031}, "from": "2027-08-19 09:30", "to": "2027-08-23 22:00"},
+ {"id": "de", "pick": {"q": "Zurich", "iata": "ZRH"}, "from": "2027-08-15 19:45", "to": "2027-08-24 09:00"}
+]

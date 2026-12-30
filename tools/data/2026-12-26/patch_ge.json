@@ -1,0 +1,6 @@
+{
+ "changes.0": {
+  "en": "What changed in v8: every price was re-checked on 26 Dec 2026 – flights on Kiwi.com + Skiplagged, hotels on Booking.com. Outbound: the same Israir Airlines 6H 891 19:40→23:15, now €979 (€37 less than on 18 Dec). Return: the same Israir Airlines 6H 898 00:20→02:00, now €982 (€20 more than on 18 Dec). Hotels (the same ones, free cancellation, air-conditioned): €1,230 → €1,300 (Ramada by Wyndham Tbilisi Old City €578 → €610; Steel Tower Borjomi €652 → €690). v7 used rates for fewer guests by mistake; the new prices are the ones Booking shows for 2 adults + 2 children. The estimated total is now about €4,405 (it was €4,352). The plan itself – dates, places and days – is the same.",
+  "he": "מה השתנה בגרסה 8: כל המחירים נבדקו מחדש ב-26.12.2026 – טיסות ב-Kiwi.com + Skiplagged, מלונות ב-Booking.com. הלוך: אותה טיסה, ישראייר 6H 891 19:40←23:15, עכשיו 979 € (37 € פחות מאשר ב-18.12). חזור: אותה טיסה, ישראייר 6H 898 00:20←02:00, עכשיו 982 € (20 € יותר מאשר ב-18.12). מלונות (אותם מלונות, ביטול חינם, ממוזגים): 1,230 € ← 1,300 € (Ramada by Wyndham Tbilisi Old City 578 € ← 610 €; Steel Tower Borjomi 652 € ← 690 €). גרסה 7 השתמשה בטעות במחירים לפחות אורחים; המחירים החדשים הם אלה ש-Booking מציג ל-2 מבוגרים + 2 ילדים. הסכום המשוער הוא עכשיו כ-4,405 € (היה 4,352 €). התוכנית עצמה – תאריכים, מקומות וימים – לא השתנתה."
+ }
+}

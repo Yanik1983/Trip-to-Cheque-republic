@@ -1,0 +1,746 @@
+{
+ "_about": "DiscoverCars searches of 28 Dec 2026 (tools/cars/dc.js; residence Israel, driver 35, EUR). Per trip: the offer page of the chosen car (its 'Total for N days' includes fees paid at the desk) and every automatic, free-cancellation, big-brand offer in the trip's class (SIPP 2nd letter W = estate, F = SUV), cheapest first. Raw results were not committed (≈ 11 MB).",
+ "cz": {
+  "places": [
+   "Prague Airport (PRG)",
+   "Prague Airport (PRG)"
+  ],
+  "pickup": "2027-08-25T10:00:00+02:00",
+  "dropoff": "2027-08-30T10:00:00+02:00",
+  "offers_found": 461,
+  "offer_page": {
+   "offer_id": "XB6Q",
+   "total": "Total for 5 days  €192.69"
+  },
+  "big_brand_automatic_in_class": [
+   {
+    "supplier": "Alamo",
+    "car": "Hyundai i30 STW",
+    "sipp": "CWAR",
+    "eur": 192.69,
+    "chosen": true,
+    "deposit": "€1,168.24",
+    "excess_eur": 1000,
+    "desk_pickup_day": "07:00 – 22:00",
+    "pickup_outside_hours": false,
+    "supplier_score": "8.1",
+    "where": "Car rental center"
+   },
+   {
+    "supplier": "Alamo",
+    "car": "Toyota Corolla STW",
+    "sipp": "IWAR",
+    "eur": 230.93,
+    "chosen": false,
+    "deposit": "€1,200.62",
+    "excess_eur": 1000,
+    "desk_pickup_day": "07:00 – 22:00",
+    "pickup_outside_hours": false,
+    "supplier_score": "8.1",
+    "where": "Car rental center"
+   },
+   {
+    "supplier": "Thrifty",
+    "car": "Volkswagen Golf STW",
+    "sipp": "CWAR",
+    "eur": 283.27,
+    "chosen": false,
+    "deposit": "€900.00",
+    "excess_eur": 1310,
+    "desk_pickup_day": "08:00 – 22:00",
+    "pickup_outside_hours": false,
+    "supplier_score": "8.5",
+    "where": "In terminal"
+   },
+   {
+    "supplier": "Alamo",
+    "car": "Skoda Superb STW",
+    "sipp": "FWAR",
+    "eur": 287.2,
+    "chosen": false,
+    "deposit": "€1,248.27",
+    "excess_eur": 1000,
+    "desk_pickup_day": "07:00 – 22:00",
+    "pickup_outside_hours": false,
+    "supplier_score": "8.1",
+    "where": "Car rental center"
+   },
+   {
+    "supplier": "Enterprise",
+    "car": "Hyundai i30 STW",
+    "sipp": "CWAR",
+    "eur": 298.27,
+    "chosen": false,
+    "deposit": "€652.98",
+    "excess_eur": 1000,
+    "desk_pickup_day": "07:00 – 22:00",
+    "pickup_outside_hours": false,
+    "supplier_score": "8.2",
+    "where": "Car rental center"
+   },
+   {
+    "supplier": "Hertz",
+    "car": "Volkswagen Golf STW",
+    "sipp": "CWAR",
+    "eur": 353.93,
+    "chosen": false,
+    "deposit": "€820.00",
+    "excess_eur": 1310,
+    "desk_pickup_day": "08:00 – 22:00",
+    "pickup_outside_hours": false,
+    "supplier_score": "8.7",
+    "where": "In terminal"
+   },
+   {
+    "supplier": "Europcar",
+    "car": "Skoda Octavia STW",
+    "sipp": "IWAR",
+    "eur": 357.75,
+    "chosen": false,
+    "deposit": "€400.00",
+    "excess_eur": 1400,
+    "desk_pickup_day": "08:00 – 20:00",
+    "pickup_outside_hours": false,
+    "supplier_score": "8.8",
+    "where": "Outside of terminal"
+   },
+   {
+    "supplier": "Thrifty",
+    "car": "Skoda Octavia STW",
+    "sipp": "IWAR",
+    "eur": 367.13,
+    "chosen": false,
+    "deposit": "€900.00",
+    "excess_eur": 1435,
+    "desk_pickup_day": "08:00 – 22:00",
+    "pickup_outside_hours": false,
+    "supplier_score": "8.5",
+    "where": "In terminal"
+   }
+  ]
+ },
+ "hu": {
+  "places": [
+   "Budapest Airport (BUD)",
+   "Budapest Airport (BUD)"
+  ],
+  "pickup": "2027-08-21T11:00:00+02:00",
+  "dropoff": "2027-08-26T09:00:00+02:00",
+  "offers_found": 427,
+  "offer_page": {
+   "offer_id": "J8Z2",
+   "total": "Total for 5 days  €237.03"
+  },
+  "big_brand_automatic_in_class": [
+   {
+    "supplier": "Enterprise",
+    "car": "KIA Ceed STW",
+    "sipp": "IWAR",
+    "eur": 237.03,
+    "chosen": true,
+    "deposit": null,
+    "excess_eur": 1200,
+    "desk_pickup_day": "07:00 – 23:59",
+    "pickup_outside_hours": false,
+    "supplier_score": "7.8",
+    "where": "Outside of terminal"
+   },
+   {
+    "supplier": "Alamo",
+    "car": "KIA Ceed STW",
+    "sipp": "IWAR",
+    "eur": 239.78,
+    "chosen": false,
+    "deposit": null,
+    "excess_eur": 1200,
+    "desk_pickup_day": "07:00 – 23:59",
+    "pickup_outside_hours": false,
+    "supplier_score": "8.2",
+    "where": "Outside of terminal"
+   },
+   {
+    "supplier": "National",
+    "car": "Kia Ceed",
+    "sipp": "IWAR",
+    "eur": 251.97,
+    "chosen": false,
+    "deposit": "€1,600.00",
+    "excess_eur": 1500,
+    "desk_pickup_day": "07:00 – 23:59",
+    "pickup_outside_hours": false,
+    "supplier_score": "8.2",
+    "where": "In terminal"
+   },
+   {
+    "supplier": "Alamo",
+    "car": "Hyundai i30 STW",
+    "sipp": "CWAR",
+    "eur": 266.01,
+    "chosen": false,
+    "deposit": "€1,300.00",
+    "excess_eur": 1200,
+    "desk_pickup_day": "07:00 – 23:59",
+    "pickup_outside_hours": false,
+    "supplier_score": "8.2",
+    "where": "Outside of terminal"
+   },
+   {
+    "supplier": "Enterprise",
+    "car": "Hyundai i30 STW",
+    "sipp": "CWAR",
+    "eur": 278.97,
+    "chosen": false,
+    "deposit": "€1,300.00",
+    "excess_eur": 1200,
+    "desk_pickup_day": "07:00 – 23:59",
+    "pickup_outside_hours": false,
+    "supplier_score": "7.8",
+    "where": "Outside of terminal"
+   },
+   {
+    "supplier": "Carwiz",
+    "car": "Peugeot 308 STW",
+    "sipp": "IWAR",
+    "eur": 288.54,
+    "chosen": false,
+    "deposit": "€1,700.00",
+    "excess_eur": 1500,
+    "desk_pickup_day": "08:00 – 20:00",
+    "pickup_outside_hours": false,
+    "supplier_score": "9.2",
+    "where": "In terminal"
+   },
+   {
+    "supplier": "National",
+    "car": "Hyundai i30",
+    "sipp": "CWAR",
+    "eur": 339.61,
+    "chosen": false,
+    "deposit": "€1,300.00",
+    "excess_eur": 1200,
+    "desk_pickup_day": "07:00 – 23:59",
+    "pickup_outside_hours": false,
+    "supplier_score": "8.2",
+    "where": "In terminal"
+   },
+   {
+    "supplier": "Europcar",
+    "car": "Volkswagen Golf STW",
+    "sipp": "CWAR",
+    "eur": 374.55,
+    "chosen": false,
+    "deposit": "€1,370.00",
+    "excess_eur": 1640,
+    "desk_pickup_day": "10:00 – 18:00",
+    "pickup_outside_hours": false,
+    "supplier_score": "8.3",
+    "where": "In terminal"
+   }
+  ]
+ },
+ "pl": {
+  "places": [
+   "Krakow Airport (KRK)",
+   "Krakow Airport (KRK)"
+  ],
+  "pickup": "2027-08-21T09:30:00+02:00",
+  "dropoff": "2027-08-26T08:30:00+02:00",
+  "offers_found": 597,
+  "offer_page": {
+   "offer_id": "3TZC",
+   "total": "Total for 5 days  €185.24"
+  },
+  "big_brand_automatic_in_class": [
+   {
+    "supplier": "Alamo",
+    "car": "Toyota Corolla STW",
+    "sipp": "CWAR",
+    "eur": 185.24,
+    "chosen": true,
+    "deposit": "€800.00",
+    "excess_eur": 1300,
+    "desk_pickup_day": "07:00 – 23:30",
+    "pickup_outside_hours": false,
+    "supplier_score": "8.6",
+    "where": "In terminal"
+   },
+   {
+    "supplier": "Enterprise",
+    "car": "Toyota Corolla STW",
+    "sipp": "CWAR",
+    "eur": 212.78,
+    "chosen": false,
+    "deposit": "€800.00",
+    "excess_eur": 1300,
+    "desk_pickup_day": "07:00 – 23:30",
+    "pickup_outside_hours": false,
+    "supplier_score": "7.9",
+    "where": "In terminal"
+   },
+   {
+    "supplier": "Alamo",
+    "car": "Peugeot 508 STW",
+    "sipp": "SWAR",
+    "eur": 225.45,
+    "chosen": false,
+    "deposit": "€800.00",
+    "excess_eur": 1300,
+    "desk_pickup_day": "07:00 – 23:30",
+    "pickup_outside_hours": false,
+    "supplier_score": "8.6",
+    "where": "In terminal"
+   },
+   {
+    "supplier": "Enterprise",
+    "car": "Peugeot 508 STW",
+    "sipp": "SWAR",
+    "eur": 255.51,
+    "chosen": false,
+    "deposit": "€800.00",
+    "excess_eur": 1300,
+    "desk_pickup_day": "07:00 – 23:30",
+    "pickup_outside_hours": false,
+    "supplier_score": "7.9",
+    "where": "In terminal"
+   },
+   {
+    "supplier": "SIXT",
+    "car": "Peugeot 308",
+    "sipp": "CWAR",
+    "eur": 304.26,
+    "chosen": false,
+    "deposit": "€487.40",
+    "excess_eur": 1100,
+    "desk_pickup_day": "07:00 – 21:00",
+    "pickup_outside_hours": false,
+    "supplier_score": "8.9",
+    "where": "In terminal"
+   },
+   {
+    "supplier": "Europcar",
+    "car": "Hyundai i30 STW",
+    "sipp": "CWAR",
+    "eur": 378,
+    "chosen": false,
+    "deposit": "€300.00",
+    "excess_eur": 850,
+    "desk_pickup_day": "00:00 – 00:30, 08:00 – 23:59",
+    "pickup_outside_hours": false,
+    "supplier_score": "9.0",
+    "where": "In terminal"
+   },
+   {
+    "supplier": "SIXT",
+    "car": "Skoda Octavia",
+    "sipp": "IWAR",
+    "eur": 386.53,
+    "chosen": false,
+    "deposit": "€665.17",
+    "excess_eur": 1200,
+    "desk_pickup_day": "07:00 – 21:00",
+    "pickup_outside_hours": false,
+    "supplier_score": "8.9",
+    "where": "In terminal"
+   },
+   {
+    "supplier": "Avis",
+    "car": "Skoda Octavia STW",
+    "sipp": "SWAR",
+    "eur": 387.88000000000005,
+    "chosen": false,
+    "deposit": "€195.00",
+    "excess_eur": 1130,
+    "desk_pickup_day": "09:00 – 17:00",
+    "pickup_outside_hours": false,
+    "supplier_score": "7.8",
+    "where": "In terminal"
+   }
+  ]
+ },
+ "ro": {
+  "places": [
+   "Bucharest Airport Otopeni (OTP)",
+   "Bucharest Airport Otopeni (OTP)"
+  ],
+  "pickup": "2027-08-19T20:30:00+03:00",
+  "dropoff": "2027-08-24T12:00:00+03:00",
+  "offers_found": 476,
+  "offer_page": {
+   "offer_id": "KZC6",
+   "total": "Total for 5 days  €259.67"
+  },
+  "big_brand_automatic_in_class": [
+   {
+    "supplier": "Carwiz",
+    "car": "Skoda Octavia STW",
+    "sipp": "IWAR",
+    "eur": 145.02,
+    "chosen": false,
+    "deposit": "€2,500.00",
+    "excess_eur": 2500,
+    "desk_pickup_day": "00:00 – 23:59",
+    "pickup_outside_hours": false,
+    "supplier_score": "6.0",
+    "where": "Free shuttle service"
+   },
+   {
+    "supplier": "Alamo",
+    "car": "Ford Focus STW",
+    "sipp": "CWAR",
+    "eur": 259.67,
+    "chosen": true,
+    "deposit": "€500.00",
+    "excess_eur": 1700,
+    "desk_pickup_day": "00:00 – 23:59",
+    "pickup_outside_hours": false,
+    "supplier_score": "9.0",
+    "where": "In terminal"
+   },
+   {
+    "supplier": "SIXT",
+    "car": "Seat Leon Sports Tourer",
+    "sipp": "CWAR",
+    "eur": 267.86,
+    "chosen": false,
+    "deposit": "€450.00",
+    "excess_eur": 750,
+    "desk_pickup_day": "00:00 – 23:59",
+    "pickup_outside_hours": false,
+    "supplier_score": "8.9",
+    "where": "Free shuttle service"
+   },
+   {
+    "supplier": "Alamo",
+    "car": "Renault Megane STW",
+    "sipp": "IWAR",
+    "eur": 274.92,
+    "chosen": false,
+    "deposit": "€1,000.00",
+    "excess_eur": 2700,
+    "desk_pickup_day": "00:00 – 23:59",
+    "pickup_outside_hours": false,
+    "supplier_score": "9.0",
+    "where": "In terminal"
+   },
+   {
+    "supplier": "Enterprise",
+    "car": "Ford Focus STW",
+    "sipp": "CWAR",
+    "eur": 285.86,
+    "chosen": false,
+    "deposit": "€500.00",
+    "excess_eur": 1700,
+    "desk_pickup_day": "00:00 – 23:59",
+    "pickup_outside_hours": false,
+    "supplier_score": "8.4",
+    "where": "In terminal"
+   },
+   {
+    "supplier": "Enterprise",
+    "car": "Toyota Corolla STW",
+    "sipp": "IWAR",
+    "eur": 302.81,
+    "chosen": false,
+    "deposit": "€1,000.00",
+    "excess_eur": 2100,
+    "desk_pickup_day": "00:00 – 23:59",
+    "pickup_outside_hours": false,
+    "supplier_score": "8.4",
+    "where": "In terminal"
+   }
+  ]
+ },
+ "si": {
+  "places": [
+   "Ljubljana Airport (LJU)",
+   "Ljubljana Airport (LJU)"
+  ],
+  "pickup": "2027-08-15T22:30:00+02:00",
+  "dropoff": "2027-08-20T12:00:00+02:00",
+  "offers_found": 173,
+  "offer_page": {
+   "offer_id": "CTCQ",
+   "total": "Total for 5 days  €413.65"
+  },
+  "big_brand_automatic_in_class": [
+   {
+    "supplier": "Dollar",
+    "car": "Ford Focus STW",
+    "sipp": "CWAR",
+    "eur": 411.15,
+    "chosen": false,
+    "deposit": "€1,800.00",
+    "excess_eur": 1800,
+    "desk_pickup_day": "",
+    "pickup_outside_hours": false,
+    "supplier_score": "8.5",
+    "where": "Car rental center"
+   },
+   {
+    "supplier": "Thrifty",
+    "car": "Ford Focus STW",
+    "sipp": "CWAR",
+    "eur": 413.65,
+    "chosen": true,
+    "deposit": "€1,800.00",
+    "excess_eur": 1800,
+    "desk_pickup_day": "",
+    "pickup_outside_hours": false,
+    "supplier_score": "8.2",
+    "where": "Car rental center"
+   },
+   {
+    "supplier": "Dollar",
+    "car": "Ford Focus STW",
+    "sipp": "CWAR",
+    "eur": 561.95,
+    "chosen": false,
+    "deposit": "€1,800.00",
+    "excess_eur": 1800,
+    "desk_pickup_day": "",
+    "pickup_outside_hours": false,
+    "supplier_score": "8.5",
+    "where": "Car rental center"
+   },
+   {
+    "supplier": "Thrifty",
+    "car": "Ford Focus STW",
+    "sipp": "CWAR",
+    "eur": 573.83,
+    "chosen": false,
+    "deposit": "€200.00",
+    "excess_eur": 0,
+    "desk_pickup_day": "",
+    "pickup_outside_hours": false,
+    "supplier_score": "8.2",
+    "where": "Car rental center"
+   },
+   {
+    "supplier": "Dollar",
+    "car": "Volkswagen Tiguan",
+    "sipp": "IFAR",
+    "eur": 594.72,
+    "chosen": false,
+    "deposit": "€1,800.00",
+    "excess_eur": 1800,
+    "desk_pickup_day": "",
+    "pickup_outside_hours": false,
+    "supplier_score": "8.5",
+    "where": "Car rental center"
+   },
+   {
+    "supplier": "Thrifty",
+    "car": "Volkswagen Tiguan",
+    "sipp": "IFAR",
+    "eur": 597.22,
+    "chosen": false,
+    "deposit": "€1,800.00",
+    "excess_eur": 1800,
+    "desk_pickup_day": "",
+    "pickup_outside_hours": false,
+    "supplier_score": "8.2",
+    "where": "Car rental center"
+   },
+   {
+    "supplier": "Dollar",
+    "car": "Volkswagen Tiguan",
+    "sipp": "IFAR",
+    "eur": 745.52,
+    "chosen": false,
+    "deposit": "€1,800.00",
+    "excess_eur": 1800,
+    "desk_pickup_day": "",
+    "pickup_outside_hours": false,
+    "supplier_score": "8.5",
+    "where": "Car rental center"
+   },
+   {
+    "supplier": "Europcar",
+    "car": "Volkswagen Golf STW",
+    "sipp": "CWAR",
+    "eur": 746.71,
+    "chosen": false,
+    "deposit": "€1,500.00",
+    "excess_eur": 1500,
+    "desk_pickup_day": "08:00 – 21:00",
+    "pickup_outside_hours": true,
+    "supplier_score": "8.0",
+    "where": "In terminal"
+   }
+  ],
+  "goldcar_offer_page_total": "Total for 5 days\n\n€726.83"
+ },
+ "ge": {
+  "places": [
+   "Tbilisi Freedom Square",
+   "Tbilisi International Airport (TBS)"
+  ],
+  "pickup": "2027-08-19T09:30:00+04:00",
+  "dropoff": "2027-08-23T22:00:00+04:00",
+  "offers_found": 19,
+  "offer_page": {
+   "offer_id": "Y6DK",
+   "total": "Total for 5 days  €285.58"
+  },
+  "big_brand_automatic_in_class": [
+   {
+    "supplier": "Carwiz",
+    "car": "Citroen C3 Aircross",
+    "sipp": "EFAR",
+    "eur": 252.66,
+    "chosen": false,
+    "deposit": "€400.00",
+    "excess_eur": 400,
+    "desk_pickup_day": "08:00 – 23:00",
+    "pickup_outside_hours": false,
+    "supplier_score": "8.1",
+    "where": "Meet & Greet"
+   },
+   {
+    "supplier": "Carwiz",
+    "car": "Toyota RAV4",
+    "sipp": "SFAR",
+    "eur": 285.58,
+    "chosen": true,
+    "deposit": "€400.00",
+    "excess_eur": 400,
+    "desk_pickup_day": "08:00 – 23:00",
+    "pickup_outside_hours": false,
+    "supplier_score": "8.1",
+    "where": "Meet & Greet"
+   },
+   {
+    "supplier": "Carwiz",
+    "car": "Lexus LX",
+    "sipp": "LFDD",
+    "eur": 1363.6,
+    "chosen": false,
+    "deposit": "€500.00",
+    "excess_eur": 500,
+    "desk_pickup_day": "08:00 – 23:00",
+    "pickup_outside_hours": false,
+    "supplier_score": "8.1",
+    "where": "Meet & Greet"
+   }
+  ]
+ },
+ "de": {
+  "places": [
+   "Zurich Airport (ZRH)",
+   "Zurich Airport (ZRH)"
+  ],
+  "pickup": "2027-08-15T19:45:00+02:00",
+  "dropoff": "2027-08-24T09:00:00+02:00",
+  "offers_found": 289,
+  "offer_page": {
+   "offer_id": "MJAR",
+   "total": "Total for 9 days  €660.89"
+  },
+  "big_brand_automatic_in_class": [
+   {
+    "supplier": "Alamo",
+    "car": "SEAT Arona",
+    "sipp": "CFAR",
+    "eur": 660.89,
+    "chosen": true,
+    "deposit": "€1,655.00",
+    "excess_eur": 2930,
+    "desk_pickup_day": "06:00 – 23:30",
+    "pickup_outside_hours": false,
+    "supplier_score": "8.6",
+    "where": "In terminal"
+   },
+   {
+    "supplier": "National",
+    "car": "SEAT Arona",
+    "sipp": "CFAR",
+    "eur": 701.5,
+    "chosen": false,
+    "deposit": "€1,735.00",
+    "excess_eur": 2930,
+    "desk_pickup_day": "06:00 – 23:30",
+    "pickup_outside_hours": false,
+    "supplier_score": "7.8",
+    "where": "In terminal"
+   },
+   {
+    "supplier": "Alamo",
+    "car": "Renault Megane STW",
+    "sipp": "CWAR",
+    "eur": 703.29,
+    "chosen": false,
+    "deposit": "€1,695.00",
+    "excess_eur": 2930,
+    "desk_pickup_day": "06:00 – 23:30",
+    "pickup_outside_hours": false,
+    "supplier_score": "8.6",
+    "where": "In terminal"
+   },
+   {
+    "supplier": "Enterprise",
+    "car": "SEAT Arona",
+    "sipp": "CFAR",
+    "eur": 708.25,
+    "chosen": false,
+    "deposit": "€1,680.00",
+    "excess_eur": 2930,
+    "desk_pickup_day": "06:00 – 23:30",
+    "pickup_outside_hours": false,
+    "supplier_score": "9.1",
+    "where": "In terminal"
+   },
+   {
+    "supplier": "Europcar",
+    "car": "SEAT Leon STW",
+    "sipp": "CWAR",
+    "eur": 734.59,
+    "chosen": false,
+    "deposit": "€380.00",
+    "excess_eur": 2715,
+    "desk_pickup_day": "06:30 – 23:30",
+    "pickup_outside_hours": false,
+    "supplier_score": "9.1",
+    "where": "In terminal"
+   },
+   {
+    "supplier": "Alamo",
+    "car": "Opel Astra STW",
+    "sipp": "IWAR",
+    "eur": 744,
+    "chosen": false,
+    "deposit": "€1,730.00",
+    "excess_eur": 2930,
+    "desk_pickup_day": "06:00 – 23:30",
+    "pickup_outside_hours": false,
+    "supplier_score": "8.6",
+    "where": "In terminal"
+   },
+   {
+    "supplier": "National",
+    "car": "Renault Megane STW",
+    "sipp": "CWAR",
+    "eur": 747,
+    "chosen": false,
+    "deposit": "€1,780.00",
+    "excess_eur": 2930,
+    "desk_pickup_day": "06:00 – 23:30",
+    "pickup_outside_hours": false,
+    "supplier_score": "7.8",
+    "where": "In terminal"
+   },
+   {
+    "supplier": "Enterprise",
+    "car": "Renault Megane STW",
+    "sipp": "CWAR",
+    "eur": 754.09,
+    "chosen": false,
+    "deposit": "€1,720.00",
+    "excess_eur": 2930,
+    "desk_pickup_day": "06:00 – 23:30",
+    "pickup_outside_hours": false,
+    "supplier_score": "9.1",
+    "where": "In terminal"
+   }
+  ]
+ }
+}

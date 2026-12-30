@@ -1,0 +1,18 @@
+{
+ "changes.0": {
+  "en": "What changed in v8: every price was re-checked on 26 Dec 2026 – flights on Expedia, hotels on Booking.com. Outbound: the same Lufthansa LH 695 + LH 1462 08:00→22:00, now €1,108 (€28 less than on 20 Dec). Return: the Lufthansa LH 1461 + LH 690 of the previous version now costs €1,440 (was €1,077), so the cheapest flight that fits is now Lufthansa LH 1459 + LH 694 10:15→19:10 for €1,091. Both Lufthansa flights are one round-trip ticket on Expedia ($2,355.12 ≈ €2,199 for the four of you), shown split by their one-way prices. Hotels (the same ones, free cancellation, air-conditioned): €1,961 → €2,011 (Apartment Muznik €1,000 → €1,050). v7 used Muznik's rate for fewer guests by mistake; €1,050 is Booking's price for 2 adults + 2 children. The estimated total is now about €5,758 (it was €5,722). The plan itself – dates, places and days – is the same.",
+  "he": "מה השתנה בגרסה 8: כל המחירים נבדקו מחדש ב-26.12.2026 – טיסות ב-Expedia, מלונות ב-Booking.com. הלוך: אותה טיסה, לופטהנזה LH 695 + LH 1462 08:00←22:00, עכשיו 1,108 € (28 € פחות מאשר ב-20.12). חזור: הטיסה מהגרסה הקודמת, לופטהנזה LH 1461 + LH 690, עולה עכשיו 1,440 € (הייתה 1,077 €), ולכן הזולה ביותר שמתאימה היא עכשיו לופטהנזה LH 1459 + LH 694 10:15←19:10 ב-1,091 €. שתי טיסות לופטהנזה הן כרטיס הלוך-חזור אחד ב-Expedia ($2,355.12, כ-2,199 € לארבעתכם), כאן מחולק לפי המחיר של כל כיוון לבד. מלונות (אותם מלונות, ביטול חינם, ממוזגים): 1,961 € ← 2,011 € (Apartment Muznik 1,000 € ← 1,050 €). גרסה 7 השתמשה בטעות במחיר של Muznik לפחות אורחים; 1,050 € הוא המחיר של Booking ל-2 מבוגרים + 2 ילדים. הסכום המשוער הוא עכשיו כ-5,758 € (היה 5,722 €). התוכנית עצמה – תאריכים, מקומות וימים – לא השתנתה."
+ },
+ "flights.note": {
+  "en": "Live prices found 26 Dec 2026, total for 2 adults + 2 children, bags not included. The chosen flights are one Lufthansa round-trip ticket on Expedia ($2,355.12 ≈ €2,199 for 4), split between the legs in proportion to their one-way prices; the other options are one-way fares from Kiwi.com + Skiplagged. Flights with more than one stop are left out.",
+  "he": "מחירים חיים מ-26.12.2026, סה\"כ ל-2 מבוגרים + 2 ילדים, ללא כבודה. הטיסות שנבחרו הן כרטיס הלוך-חזור אחד של לופטהנזה ב-Expedia ($2,355.12, כ-2,199 € ל-4), מחולק בין הכיוונים לפי המחיר של כל כיוון לבד; שאר האפשרויות הן מחירים לכיוון אחד מ-Kiwi.com + Skiplagged. טיסות עם יותר מעצירה אחת לא נכללו."
+ },
+ "days.10.title": {
+  "en": "Early flight home",
+  "he": "טיסה הביתה בבוקר מוקדם"
+ },
+ "days.10.plan.1": {
+  "en": "Wake about 06:30; self check-out. Pre-booked taxi at about 07:10 to Ljubljana Airport (27 min, about €40 – estimate; early-morning traffic is light) so you are at the airport by about 08:00 for the 10:15 flight. No public bus or shuttle is reliable at that hour. The relaxed 14:20 return of v7 (LH 1461 + LH 690) now costs €1,440 on its own.",
+  "he": "מתעוררים בסביבות 06:30; צ'ק-אאוט עצמי. מונית מוזמנת מראש בסביבות 07:10 לשדה התעופה של לובליאנה (27 דקות, כ-40 € – הערכה; התנועה בבוקר מוקדם דלילה) כדי להיות בשדה בסביבות 08:00 לטיסה של 10:15. אין אוטובוס או שאטל אמינים בשעה כזאת. החזור הרגוע של 14:20 מגרסה 7 (LH 1461 + LH 690) עולה עכשיו 1,440 € לבד."
+ }
+}

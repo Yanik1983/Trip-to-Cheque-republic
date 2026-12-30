@@ -1,0 +1,6 @@
+{
+ "changes.0": {
+  "en": "What changed in v8: every price was re-checked on 26 Dec 2026 – flights on Kiwi.com + Skiplagged, hotels on Booking.com. Outbound: the same Wizz Air W6 2306 20:55→23:25, now €704 (€41 more than on 18 Dec). Return: the same Israir Airlines 6H 728 11:40→15:50, now €1,154 (€7 less than on 18 Dec). Hotels (the same ones, free cancellation, air-conditioned): €1,715 → €1,803 (WestSide Garden Apartments by FirstHost €584 → €672). v7 used WestSide's rate for 2 guests by mistake; €672 is the price for 2 adults + 2 children. The estimated total is now about €4,958 (it was €4,837). The plan itself – dates, places and days – is the same.",
+  "he": "מה השתנה בגרסה 8: כל המחירים נבדקו מחדש ב-26.12.2026 – טיסות ב-Kiwi.com + Skiplagged, מלונות ב-Booking.com. הלוך: אותה טיסה, וויז אייר W6 2306 20:55←23:25, עכשיו 704 € (41 € יותר מאשר ב-18.12). חזור: אותה טיסה, ישראייר 6H 728 11:40←15:50, עכשיו 1,154 € (7 € פחות מאשר ב-18.12). מלונות (אותם מלונות, ביטול חינם, ממוזגים): 1,715 € ← 1,803 € (WestSide Garden Apartments by FirstHost 584 € ← 672 €). גרסה 7 השתמשה בטעות במחיר של WestSide לשני אורחים; 672 € הוא המחיר ל-2 מבוגרים + 2 ילדים. הסכום המשוער הוא עכשיו כ-4,958 € (היה 4,837 €). התוכנית עצמה – תאריכים, מקומות וימים – לא השתנתה."
+ }
+}

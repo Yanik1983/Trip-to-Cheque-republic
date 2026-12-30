@@ -1,0 +1,4873 @@
+{
+ "no_airport_hotel": true,
+ "country": {
+  "id": "sk",
+  "name": {
+   "en": "Slovakia",
+   "he": "סלובקיה"
+  },
+  "currency": "EUR",
+  "per_eur": 1,
+  "airport": {
+   "code": "VIE",
+   "name": "Vienna International Airport",
+   "lat": 48.1179477,
+   "lng": 16.5662578,
+   "city": {
+    "en": "Vienna",
+    "he": "ווינה"
+   }
+  },
+  "city": {
+   "en": "Bratislava",
+   "he": "ברטיסלבה"
+  },
+  "base": {
+   "en": "Banská Bystrica (central Slovakia)",
+   "he": "בנסקה ביסטריצה (מרכז סלובקיה)"
+  }
+ },
+ "variant": "eve",
+ "version": {
+  "id": "v0",
+  "date": "2026-12-28",
+  "label": {
+   "en": "Slovakia v0",
+   "he": "סלובקיה גרסה 0"
+  }
+ },
+ "taxi_days": [
+  "D1",
+  "D2",
+  "D3",
+  "D4"
+ ],
+ "car_km": 846.8,
+ "changes": [],
+ "trip": {
+  "dates": {
+   "start": "2027-08-22",
+   "end": "2027-08-31",
+   "days": 10,
+   "nights": 9
+  },
+  "title": {
+   "en": "Slovakia Family Trip for Kids: Bratislava, Dinosaurs, a Danube Boat, Castles, Zoos, a Forest Railway & a Silver Mine",
+   "he": "טיול משפחתי לילדים בסלובקיה: ברטיסלבה, דינוזאורים, שיט בדנובה, טירות, גני חיות, רכבת יער ומכרה כסף"
+  },
+  "lede": {
+   "en": "Sun 22 – Tue 31 August 2027 · 10 days / 9 nights · 2 adults + 2 children (5 & 7) · from Tel Aviv. Two places to stay: an evening flight to Vienna and a 50-minute taxi to a Bratislava old-town flat for 4 nights without a car (old town walk, the castle gardens and the UFO deck, Zoo Bratislava with DinoPark, Kamzík bobsled, a Danube boat to Devín Castle), then a rental car from Bratislava Airport to a two-bedroom apartment in Banská Bystrica for 5 nights (Bojnice fairy-tale castle and zoo, the Habakuky fairy-tale village and the Donovaly bobsled, the Čierny Hron forest railway, an old silver mine at Banská Štiavnica and a forest lake), and on the last morning back to Bratislava Airport and a taxi to Vienna for the flight home.",
+   "he": "ראשון 22 – שלישי 31 באוגוסט 2027 · 10 ימים / 9 לילות · 2 מבוגרים + 2 ילדים (5 ו-7) · מתל אביב. שני מקומות לינה: טיסת ערב לווינה ומונית של 50 דקות לדירה בעיר העתיקה של ברטיסלבה ל-4 לילות בלי רכב (סיור בעיר העתיקה, גני הטירה ותצפית ה-UFO, גן החיות של ברטיסלבה עם דינופארק, מזחלת בקמזיק, שיט בדנובה לטירת דווין), ואז רכב שכור משדה התעופה של ברטיסלבה לדירת שני חדרי שינה בבנסקה ביסטריצה ל-5 לילות (טירת האגדות וגן החיות של בויניצה, כפר האגדות הבקוקי ומזחלת הקיץ בדונובלי, רכבת היער של צ'יירני הרון, מכרה כסף ישן בבנסקה שטיאבניצה ואגם ביער), ובבוקר האחרון חזרה לשדה התעופה של ברטיסלבה ומונית לווינה לטיסה הביתה."
+  }
+ },
+ "currency": "EUR",
+ "local_per_eur": 1,
+ "local_currency": "EUR",
+ "flights": {
+  "chosen": [
+   {
+    "dir": {
+     "en": "Outbound",
+     "he": "הלוך"
+    },
+    "date": "2027-08-22",
+    "flight": "",
+    "airline": "",
+    "dep": "",
+    "arr": "",
+    "price_eur": 0
+   },
+   {
+    "dir": {
+     "en": "Return",
+     "he": "חזור"
+    },
+    "date": "2027-08-31",
+    "flight": "",
+    "airline": "",
+    "dep": "",
+    "arr": "",
+    "price_eur": 0
+   }
+  ],
+  "choices": {
+   "out": [],
+   "back": [],
+   "variant": "eve",
+   "note": {
+    "en": "Default = the cheapest flight that fits the plan (flights + bags). Pick another one to see the total change; the day-by-day text keeps the chosen plan's timing.",
+    "he": "ברירת המחדל = הטיסה הזולה ביותר שמתאימה לתוכנית (טיסה + כבודה). בחירה בטיסה אחרת משנה את הסכום הכולל; הטקסט היומי נשאר לפי התוכנית שנבחרה."
+   }
+  },
+  "evening_outbound_options": [],
+  "return_options": [],
+  "baggage_eur": 0,
+  "baggage_text": {
+   "en": "",
+   "he": ""
+  },
+  "note": {
+   "en": "",
+   "he": ""
+  }
+ },
+ "date_options": [],
+ "airports": {
+  "VIE": {
+   "name": "Vienna International Airport",
+   "lat": 48.1179477,
+   "lng": 16.5662578,
+   "nav_url": "https://www.google.com/maps/dir/?api=1&destination=48.117948,16.566258&travelmode=driving"
+  },
+  "BTS": {
+   "name": "Bratislava Airport (car pick-up and return)",
+   "lat": 48.1693871,
+   "lng": 17.2073656,
+   "nav_url": "https://www.google.com/maps/dir/?api=1&destination=48.169387,17.207366&travelmode=driving"
+  }
+ },
+ "sources": [
+  [
+   "eznamka.sk – e-vignette types and prices",
+   "https://eznamka.sk/en/evignettes/types-and-prices"
+  ],
+  [
+   "EU Weekly Oil Bulletin – petrol prices, 21 Dec 2026 (fuel-prices.eu)",
+   "https://www.fuel-prices.eu/weekly/"
+  ],
+  [
+   "Transfeero – Vienna Airport to Bratislava, fixed price",
+   "https://www.transfeero.com/en/vienna-international-airport-transfers-vie/transfer-from-vienna-airport-to-bratislava/"
+  ]
+ ],
+ "car": {
+  "lines": [
+   [
+    {
+     "en": "Škoda Octavia or similar (intermediate), automatic, Alamo, 5 days, Thu 26 – Tue 31 Aug (discovercars.com, 28 Dec 2026)",
+     "he": "סקודה אוקטביה או דומה (בינונית), אוטומטית, Alamo, 5 ימים, ה' 26 – ג' 31 באוגוסט (discovercars.com, 28.12.2026)"
+    },
+    147.92,
+    false
+   ],
+   [
+    {
+     "en": "2 booster seats from Alamo (€106.09 each for the rental; €0 if you bring your own – you need them in the Bratislava taxis too)",
+     "he": "2 בוסטרים מ-Alamo (106.09 € כל אחד לכל תקופת ההשכרה; 0 € אם מביאים משלכם – צריך אותם גם במוניות בברטיסלבה)"
+    },
+    212.18,
+    false
+   ],
+   [
+    {
+     "en": "Cross-border fee (the car stays in Slovakia)",
+     "he": "עמלת מעבר גבול (הרכב נשאר בסלובקיה)"
+    },
+    0,
+    false
+   ],
+   [
+    {
+     "en": "One-way fee (pick-up and return at Bratislava Airport)",
+     "he": "עמלת החזרה במקום אחר (איסוף והחזרה בשדה התעופה של ברטיסלבה)"
+    },
+    0,
+    false
+   ]
+  ],
+  "text": {
+   "en": "Pick-up at Bratislava Airport (BTS, desk in the terminal) Thu 26 Aug 10:30, after a 13-min taxi from the Bratislava flat; return there Tue 31 Aug by 10:30 = 5 rental days. The car is needed only from Day 5, and hiring it in Slovakia avoids a cross-border one-way fee from Vienna; a taxi links the two airports (about 50 min). Cheapest suitable offer from a well-known company on discovercars.com (28 Dec 2026; driver living in Israel, age 35): Alamo, Škoda Octavia or similar, automatic, €147.92 for 5 days (full refund up to 48 h before pick-up; unlimited km; full-to-full fuel; CDW and theft protection with €1,000 excess; €1,143.37 deposit on a credit card; supplier rating 8.8). Alamo desk hours 08:00–21:00, so both times are inside them. The Octavia's big boot (DiscoverCars lists 3 bags) takes 2 large suitcases + 2 trolleys with 2 high-back boosters on the rear seat. Other big brands: Enterprise Octavia €158.31; the cheapest estates (Thrifty Ford Focus estate €303.00) cost twice as much. Cheaper offers from small brokers were left out.",
+   "he": "איסוף בשדה התעופה של ברטיסלבה (BTS, דלפק בטרמינל) ביום ה' 26 באוגוסט ב-10:30, אחרי 13 דקות מונית מהדירה בברטיסלבה; החזרה שם ביום ג' 31 באוגוסט עד 10:30 = 5 ימי השכרה. צריך את הרכב רק מיום 5, והשכרה בסלובקיה חוסכת עמלת מעבר גבול והחזרה במקום אחר מווינה; מונית מחברת בין שני שדות התעופה (כ-50 דקות). ההצעה הזולה המתאימה מחברה מוכרת ב-discovercars.com (28.12.2026; נהג תושב ישראל, גיל 35): Alamo, סקודה אוקטביה או דומה, אוטומטית, 147.92 € ל-5 ימים (החזר מלא עד 48 שעות לפני האיסוף; קילומטראז' בלי הגבלה; דלק מלא-מלא; ביטוח CDW והגנה מגניבה עם השתתפות עצמית 1,000 €; פיקדון 1,143.37 € בכרטיס אשראי; דירוג הספק 8.8). שעות הדלפק של Alamo 08:00–21:00, כך ששתי השעות בתוכן. תא המטען הגדול של האוקטביה (ב-DiscoverCars רשומות 3 מזוודות) מכיל 2 מזוודות גדולות ו-2 טרולים, עם 2 בוסטרים עם גב במושב האחורי. חברות גדולות אחרות: Enterprise אוקטביה 158.31 €; הסטיישנים הזולים (Thrifty פורד פוקוס סטיישן 303.00 €) עולים כפול. הצעות זולות יותר של מתווכים קטנים לא נכללו."
+  },
+  "pickup": {
+   "place": "Bratislava Airport (BTS) – Alamo desk in the terminal",
+   "lat": 48.1693871,
+   "lng": 17.2073656,
+   "when": "2027-08-26T10:30",
+   "nav_url": "https://www.google.com/maps/dir/?api=1&destination=48.169387,17.207366&travelmode=driving"
+  },
+  "dropoff": {
+   "place": "Bratislava Airport (BTS) – Alamo desk in the terminal",
+   "lat": 48.1693871,
+   "lng": 17.2073656,
+   "when": "2027-08-31T10:30",
+   "nav_url": "https://www.google.com/maps/dir/?api=1&destination=48.169387,17.207366&travelmode=driving"
+  }
+ },
+ "driving_notes": [
+  {
+   "en": "Bratislava (Days 1–4) without a car: the old town is a short walk from the flat; taxis for the zoo, Kamzík and the ride back from Devín – taxi apps work in Bratislava. Bring your 2 boosters (you need them in the car anyway).",
+   "he": "ברטיסלבה (ימים 1–4) בלי רכב: העיר העתיקה במרחק הליכה קצר מהדירה; מוניות לגן החיות, לקמזיק ולחזרה מדווין – אפליקציות מוניות עובדות בברטיסלבה. להביא את 2 הבוסטרים (ממילא תצטרכו אותם ברכב)."
+  },
+  {
+   "en": "Slovak motorway e-vignette: normally included with a Slovak rental car (if not: 10 days €10.80 in 2026, only at eznamka.sk – resellers add about €9). The Day 10 taxi to Vienna pays the Austrian tolls itself.",
+   "he": "וינייטה אלקטרונית לכבישים מהירים: בדרך כלל כלולה ברכב שכור סלובקי (אם לא – 10 ימים 10.80 € ב-2026, רק ב-eznamka.sk – משווקים אחרים מוסיפים כ-9 €). המונית לווינה ביום 10 משלמת בעצמה את האגרות באוסטריה."
+  },
+  {
+   "en": "Children under 150 cm and under 36 kg must sit in a child seat. High-back boosters suit ages 5 and 7.",
+   "he": "ילדים מתחת ל-150 ס\"מ ומתחת ל-36 ק\"ג חייבים מושב בטיחות. בוסטר עם גב מתאים לגילאי 5 ו-7."
+  },
+  {
+   "en": "Headlights on day and night. Zero alcohol. Speed limits 50 / 90 / 130 km/h.",
+   "he": "אורות דולקים יום ולילה. אפס אלכוהול. מהירות 50 / 90 / 130 קמ\"ש."
+  },
+  {
+   "en": "Petrol ≈ €1.54/l (EU Oil Bulletin, 21 Dec 2026).",
+   "he": "דלק כ-1.54 € לליטר (דוח הנפט של האיחוד, 21.12.2026)."
+  }
+ ],
+ "hotels": [
+  {
+   "id": "hotel_ba",
+   "gkey": "hotel_ba",
+   "name": "Home in the heart of the City",
+   "area": {
+    "en": "Bratislava Old Town, Grösslingová 25: 2 minutes from the Blue Church, about 10 minutes on foot to the Main Square and Michael's Gate, 7 minutes to the Danube boat port; 65 km / 51 min by taxi from Vienna Airport, 13 min to Bratislava Airport for the car",
+    "he": "העיר העתיקה של ברטיסלבה, Grösslingová 25: 2 דקות מהכנסייה הכחולה, כ-10 דקות הליכה לכיכר הראשית ולשער מיכאל, 7 דקות לנמל הספינות על הדנובה; 65 ק\"מ / 51 דקות במונית משדה התעופה של וינה, 13 דקות לשדה התעופה של ברטיסלבה לאיסוף הרכב"
+   },
+   "checkin": "2027-08-22",
+   "checkout": "2027-08-26",
+   "nights": 4,
+   "total_eur": 404.0,
+   "booking_score": 9.2,
+   "booking_reviews": 93,
+   "booking_url": "https://www.booking.com/hotel/sk/home-in-the-heart-of-the-city.html?checkin=2027-08-22&checkout=2027-08-26&no_rooms=1&group_adults=2&group_children=2&age=5&age=7&selected_currency=EUR",
+   "room": {
+    "en": "One-bedroom apartment, 66 m², for up to 4 (a bedroom and a sofa bed): kitchen, washing machine, balcony. Stairs only. Free cancellation until 7 Aug 2027. Check-in 15:00–00:00 (private, contactless), check-out by 10:00; children up to 10 stay free on existing beds. LATE ARRIVAL: you arrive at about 23:00 – inside the check-in hours, but send the host your flight number and arrival time right after booking.",
+    "he": "דירת חדר שינה אחד, 66 מ\"ר, עד 4 אנשים (חדר שינה וספה נפתחת): מטבח, מכונת כביסה, מרפסת. מדרגות בלבד. ביטול חינם עד 7.8.2027. צ'ק-אין 15:00–00:00 (פרטי, בלי מגע), צ'ק-אאוט עד 10:00; ילדים עד גיל 10 חינם במיטות הקיימות. הגעה מאוחרת: מגיעים בסביבות 23:00 – בתוך שעות הצ'ק-אין, אבל לשלוח למארח את מספר הטיסה ושעת ההגעה מיד אחרי ההזמנה."
+   },
+   "ac": {
+    "en": "Air conditioning confirmed at room level (Booking room facilities, 28 Dec 2026: 'Air conditioning').",
+    "he": "מיזוג אוויר מאושר ברמת החדר (מתקני החדר ב-Booking, 28.12.2026: 'מיזוג אוויר')."
+   },
+   "alt": {
+    "en": "Checked 28 Dec 2026 for 22–26 Aug (free cancellation and air conditioning, price for 2 adults + 2 children): Apartment Caroline – Old Town, Laurinská 10, 35 m² €413.60 (Booking 8.9, 155 reviews; free cancellation until 14 Aug) – smaller. The Hive Apartment Old Town €520 (9.8, 23 reviews). Palace Apartments, Michalská 3 €530 (8.8, 6,323 reviews). Self check-in apartments by Amber €539.60 (8.6, 850 reviews).",
+    "he": "נבדק ב-28.12.2026 ל-22–26 באוגוסט (ביטול חינם ומיזוג, מחיר ל-2 מבוגרים + 2 ילדים): Apartment Caroline – Old Town, Laurinská 10, 35 מ\"ר, 413.60 € (Booking 8.9, 155 ביקורות; ביטול חינם עד 14.8) – קטנה יותר. The Hive Apartment Old Town 520 € (9.8, 23 ביקורות). Palace Apartments, Michalská 3, 530 € (8.8, 6,323 ביקורות). Self check-in apartments by Amber 539.60 € (8.6, 850 ביקורות)."
+   },
+   "google": {
+    "name": "Home in the heart of the City",
+    "rating": 4.6,
+    "reviews": null,
+    "lat": 48.1443444,
+    "lng": 17.1163235,
+    "address": "Grösslingová 25, 811 09 Bratislava, Slovakia",
+    "website": null,
+    "place_id": "ChIJNwZ_RUGJbEcR2UppHnoySuk",
+    "maps_url": "https://www.google.com/maps/search/?api=1&query=Home%20in%20the%20heart%20of%20the%20City&query_place_id=ChIJNwZ_RUGJbEcR2UppHnoySuk",
+    "nav_url": "https://www.google.com/maps/dir/?api=1&destination=48.144344,17.116324&travelmode=driving"
+   },
+   "photos": [
+    {
+     "file": "img/sk/hotel_ba-1.jpg",
+     "w": 640,
+     "h": 479,
+     "source_page": "https://www.google.com/maps/search/?api=1&query=Home%20in%20the%20heart%20of%20the%20City&query_place_id=ChIJNwZ_RUGJbEcR2UppHnoySuk",
+     "credit": "Google Maps listing photo"
+    }
+   ],
+   "price_per_night_eur": 101.0,
+   "ratings": [
+    {
+     "source": "Booking.com",
+     "score": 9.2,
+     "out_of": 10,
+     "reviews": 93,
+     "url": "https://www.booking.com/hotel/sk/home-in-the-heart-of-the-city.html?checkin=2027-08-22&checkout=2027-08-26&no_rooms=1&group_adults=2&group_children=2&age=5&age=7&selected_currency=EUR"
+    },
+    {
+     "source": "Google Maps",
+     "score": 4.6,
+     "out_of": 5,
+     "reviews": null,
+     "url": "https://www.google.com/maps/search/?api=1&query=Home%20in%20the%20heart%20of%20the%20City&query_place_id=ChIJNwZ_RUGJbEcR2UppHnoySuk"
+    }
+   ]
+  },
+  {
+   "id": "hotel_bb",
+   "gkey": "hotel_bb",
+   "name": "Apartmán Danka",
+   "area": {
+    "en": "Banská Bystrica, Cesta k nemocnici 47: a quiet street 1.3 km from the main square (5 min by car), free private parking. From here: Donovaly 30 min, Banská Štiavnica 42 min, Čierny Balog 51 min, Bojnice 1h13; 201 km / 2h03 from Bratislava Airport",
+    "he": "בנסקה ביסטריצה, Cesta k nemocnici 47: רחוב שקט 1.3 ק\"מ מהכיכר הראשית (5 דקות ברכב), חניה פרטית חינם. מכאן: דונובלי 30 דקות, בנסקה שטיאבניצה 42 דקות, צ'יירני בלוג 51 דקות, בויניצה שעה ו-13 דקות; 201 ק\"מ / שעתיים ו-3 דקות משדה התעופה של ברטיסלבה"
+   },
+   "checkin": "2027-08-26",
+   "checkout": "2027-08-31",
+   "nights": 5,
+   "total_eur": 690.0,
+   "booking_score": 9.7,
+   "booking_reviews": 77,
+   "booking_url": "https://www.booking.com/hotel/sk/apartman-danka.html?checkin=2027-08-26&checkout=2027-08-31&no_rooms=1&group_adults=2&group_children=2&age=5&age=7&selected_currency=EUR",
+   "room": {
+    "en": "Two-bedroom apartment, 70 m², for up to 4: kitchenette, mountain view, free private parking. Stairs only. Free cancellation until 20 Aug 2027. Check-in from 14:00, check-out by 10:00; there is no reception, so arrange the check-in time with the host in advance. The property asks for payment by bank transfer before arrival – pay only once the cancellation terms are confirmed in writing.",
+    "he": "דירת שני חדרי שינה, 70 מ\"ר, עד 4 אנשים: מטבחון, נוף להרים, חניה פרטית חינם. מדרגות בלבד. ביטול חינם עד 20.8.2027. צ'ק-אין מ-14:00, צ'ק-אאוט עד 10:00; אין קבלה, ולכן לתאם מראש עם המארח את שעת ההגעה. המקום מבקש תשלום בהעברה בנקאית לפני ההגעה – לשלם רק אחרי שתנאי הביטול אושרו בכתב."
+   },
+   "ac": {
+    "en": "Air conditioning confirmed at room level (Booking room list, 28 Dec 2026: 'Air conditioning', a single-room unit – the second bedroom may be warmer).",
+    "he": "מיזוג אוויר מאושר ברמת החדר (רשימת החדרים ב-Booking, 28.12.2026: 'מיזוג אוויר', יחידה לחדר אחד – חדר השינה השני עלול להיות חם יותר)."
+   },
+   "alt": {
+    "en": "Checked 28 Dec 2026 for 26–31 Aug (free cancellation and air conditioning): a one-bedroom new-build flat in the centre ('2 izbový luxusný apartmán v novostavbe v centre mesta'), 55 m², free parking €665 (Booking 9.8, 30 reviews; free cancellation until 11 Aug) – €25 less, but one bedroom. Vila Dolná €738 (8.1, 55 reviews). L69 Apartments – Angel's Apartment €880 (9.4, 192 reviews). Imperial Residence €965.50 (9.6, 129 reviews).",
+    "he": "נבדק ב-28.12.2026 ל-26–31 באוגוסט (ביטול חינם ומיזוג): דירת חדר שינה אחד בבניין חדש במרכז ('2 izbový luxusný apartmán v novostavbe v centre mesta'), 55 מ\"ר, חניה חינם, 665 € (Booking 9.8, 30 ביקורות; ביטול חינם עד 11.8) – 25 € פחות, אבל חדר שינה אחד. Vila Dolná 738 € (8.1, 55 ביקורות). L69 Apartments – Angel's Apartment 880 € (9.4, 192 ביקורות). Imperial Residence 965.50 € (9.6, 129 ביקורות)."
+   },
+   "google": {
+    "name": "Apartman DANKA",
+    "rating": 4.6,
+    "reviews": null,
+    "lat": 48.742965,
+    "lng": 19.1575018,
+    "address": "Cesta k nemocnici 47, 974 01 Banská Bystrica, Slovakia",
+    "website": null,
+    "place_id": null,
+    "maps_url": "https://www.google.com/maps/search/?api=1&query=Apartman%20DANKA%2C%20Cesta%20k%20nemocnici%2047%2C%20974%2001%20Bansk%C3%A1%20Bystrica%2C%20Slovakia",
+    "nav_url": "https://www.google.com/maps/dir/?api=1&destination=48.742965,19.157502&travelmode=driving"
+   },
+   "photos": [
+    {
+     "file": "img/sk/hotel_bb-1.jpg",
+     "w": 1000,
+     "h": 562,
+     "source_page": "https://www.google.com/maps/search/?api=1&query=Apartman%20DANKA%2C%20Cesta%20k%20nemocnici%2047%2C%20974%2001%20Bansk%C3%A1%20Bystrica%2C%20Slovakia",
+     "credit": "Google Maps listing photo"
+    }
+   ],
+   "price_per_night_eur": 138.0,
+   "ratings": [
+    {
+     "source": "Booking.com",
+     "score": 9.7,
+     "out_of": 10,
+     "reviews": 77,
+     "url": "https://www.booking.com/hotel/sk/apartman-danka.html?checkin=2027-08-26&checkout=2027-08-31&no_rooms=1&group_adults=2&group_children=2&age=5&age=7&selected_currency=EUR"
+    },
+    {
+     "source": "Google Maps",
+     "score": 4.6,
+     "out_of": 5,
+     "reviews": null,
+     "url": "https://www.google.com/maps/search/?api=1&query=Apartman%20DANKA%2C%20Cesta%20k%20nemocnici%2047%2C%20974%2001%20Bansk%C3%A1%20Bystrica%2C%20Slovakia"
+    }
+   ]
+  }
+ ],
+ "attractions": {
+  "michael_gate": {
+   "id": "michael_gate",
+   "name": {
+    "en": "Old Town walk: Michael's Gate, Čumil and the Main Square",
+    "he": "סיור בעיר העתיקה: שער מיכאל, צ'ומיל והכיכר הראשית"
+   },
+   "hours": {
+    "en": "The streets are open all day. Michael's Tower (a small arms museum with a view gallery) keeps its own museum hours.",
+    "he": "הרחובות פתוחים כל היום. במגדל מיכאל (מוזיאון נשק קטן עם מרפסת תצפית) יש שעות פתיחה של מוזיאון."
+   },
+   "price_text": {
+    "en": "Free (on foot). The tower's view gallery is a small extra ticket (not checked).",
+    "he": "חינם (ברגל). מרפסת התצפית במגדל היא כרטיס קטן נוסף (לא נבדק)."
+   },
+   "price_czk": 0,
+   "price_eur": 0,
+   "estimate": true,
+   "time": {
+    "en": "2 h (9:30–11:30)",
+    "he": "שעתיים (9:30–11:30)"
+   },
+   "kids": {
+    "en": "A small, car-free old town that suits a 5- and a 7-year-old: the bronze Čumil peeking out of a manhole, the Napoleonic soldier leaning on a bench on the Main Square, the fountain, and Michael's Gate, the last of the town gates. The pale-blue Art Nouveau 'Blue Church' is 2 minutes from the flat.",
+    "he": "עיר עתיקה קטנה ובלי מכוניות שמתאימה לילדים בני 5 ו-7: פסל הברונזה צ'ומיל שמציץ מתוך פתח ביוב, החייל של נפוליאון שנשען על ספסל בכיכר הראשית, המזרקה, ושער מיכאל – האחרון משערי העיר. 'הכנסייה הכחולה' בסגנון אר נובו נמצאת 2 דקות מהדירה."
+   },
+   "optional": false,
+   "google": {
+    "name": "Michael's Gate",
+    "rating": 4.7,
+    "reviews": null,
+    "lat": 48.1451796,
+    "lng": 17.1067314,
+    "address": "Michalská 22, 811 01 Bratislava, Slovakia",
+    "website": null,
+    "place_id": null,
+    "maps_url": "https://www.google.com/maps/search/?api=1&query=Michael%27s%20Gate%2C%20Michalsk%C3%A1%2022%2C%20811%2001%20Bratislava%2C%20Slovakia",
+    "nav_url": "https://www.google.com/maps/dir/?api=1&destination=48.145180,17.106731&travelmode=driving"
+   },
+   "rating": {
+    "source": "Google Maps",
+    "score": 4.7,
+    "out_of": 5,
+    "reviews": null,
+    "url": "https://www.google.com/maps/search/?api=1&query=Michael%27s%20Gate%2C%20Michalsk%C3%A1%2022%2C%20811%2001%20Bratislava%2C%20Slovakia"
+   },
+   "photo": {
+    "file": "img/sk/michael_gate-1.jpg",
+    "w": 500,
+    "h": 667,
+    "source_page": "https://www.google.com/maps/search/?api=1&query=Michael%27s%20Gate%2C%20Michalsk%C3%A1%2022%2C%20811%2001%20Bratislava%2C%20Slovakia",
+    "credit": "Google Maps listing photo"
+   },
+   "sources": []
+  },
+  "ba_castle": {
+   "id": "ba_castle",
+   "name": {
+    "en": "Bratislava Castle and its gardens",
+    "he": "טירת ברטיסלבה והגנים שלה"
+   },
+   "hours": {
+    "en": "The grounds and the Baroque garden are open until the evening and free. The museum inside (SNM – Museum of History) has its own hours, and SNM museums usually close on Mondays – the plan uses only the free grounds.",
+    "he": "השטח והגן הבארוקי פתוחים עד הערב ובחינם. למוזיאון שבפנים (המוזיאון הלאומי – מוזיאון ההיסטוריה) יש שעות משלו, ומוזיאוני SNM בדרך כלל סגורים בימי שני – בתוכנית יש רק את השטח החינמי."
+   },
+   "price_text": {
+    "en": "Grounds and gardens free. Museum inside (optional): family ticket €33 (2 adults + up to 3 children under 15); adults €14, children 6+ €7, under 6 free (snm.sk, 2026).",
+    "he": "השטח והגנים בחינם. המוזיאון בפנים (אופציונלי): כרטיס משפחתי 33 € (2 מבוגרים + עד 3 ילדים מתחת לגיל 15); מבוגר 14 €, ילד מגיל 6 7 €, מתחת לגיל 6 חינם (snm.sk, 2026)."
+   },
+   "price_czk": 0,
+   "price_eur": 0,
+   "estimate": false,
+   "time": {
+    "en": "1 h (18:00–19:00)",
+    "he": "שעה (18:00–19:00)"
+   },
+   "kids": {
+    "en": "The big white castle with four corner towers above the Danube: lawns, the Baroque garden and a wide view over the river, the UFO bridge and Austria. A 20-minute walk up from the old town (steep cobbles at the end) or a 5-minute taxi to the gate.",
+    "he": "הטירה הלבנה הגדולה עם ארבעה מגדלי פינה מעל הדנובה: מדשאות, הגן הבארוקי ונוף רחב על הנהר, גשר ה-UFO ואוסטריה. 20 דקות הליכה בעלייה מהעיר העתיקה (אבני מרצפת תלולות בסוף) או 5 דקות במונית עד השער."
+   },
+   "optional": false,
+   "google": {
+    "name": "Bratislava Castle",
+    "rating": 4.5,
+    "reviews": null,
+    "lat": 48.1421086,
+    "lng": 17.1002348,
+    "address": "Hrad, 811 06 Bratislava, Slovakia",
+    "website": "https://www.visitbratislava.com/sk/miesta/bratislavsky-hrad/",
+    "place_id": null,
+    "maps_url": "https://www.google.com/maps/search/?api=1&query=Bratislava%20Castle%2C%20Hrad%2C%20811%2006%20Bratislava%2C%20Slovakia",
+    "nav_url": "https://www.google.com/maps/dir/?api=1&destination=48.142109,17.100235&travelmode=driving"
+   },
+   "rating": {
+    "source": "Google Maps",
+    "score": 4.5,
+    "out_of": 5,
+    "reviews": null,
+    "url": "https://www.google.com/maps/search/?api=1&query=Bratislava%20Castle%2C%20Hrad%2C%20811%2006%20Bratislava%2C%20Slovakia"
+   },
+   "photo": {
+    "file": "img/sk/ba_castle-1.jpg",
+    "w": 534,
+    "h": 667,
+    "source_page": "https://www.google.com/maps/search/?api=1&query=Bratislava%20Castle%2C%20Hrad%2C%20811%2006%20Bratislava%2C%20Slovakia",
+    "credit": "Google Maps listing photo"
+   },
+   "sources": [
+    [
+     "SNM – Museum of History admission fees",
+     "https://www.snm.sk/en/museums/museum-of-history/museum-of-history/visit/admission-fees"
+    ]
+   ]
+  },
+  "ufo": {
+   "id": "ufo",
+   "name": {
+    "en": "UFO observation deck on the SNP bridge",
+    "he": "תצפית UFO על גשר SNP"
+   },
+   "hours": {
+    "en": "Open daily until late evening (check u-f-o.sk). Go up for the sunset, about 19:50 on 23 Aug.",
+    "he": "פתוח מדי יום עד שעות הערב המאוחרות (לבדוק ב-u-f-o.sk). לעלות לשקיעה, בסביבות 19:50 ב-23 באוגוסט."
+   },
+   "price_text": {
+    "en": "Afternoon, evening and weekend prices: adults €12.50, children €9.30 (a child under 111 cm is free) → €34.30–43.60 for the family; 20% off with the Bratislava CARD (u-f-o.sk, 2026).",
+    "he": "מחירי אחר הצהריים, הערב וסוף השבוע: מבוגר 12.50 €, ילד 9.30 € (ילד מתחת ל-111 ס\"מ חינם) ← 34.30–43.60 € למשפחה; 20% הנחה עם Bratislava CARD (u-f-o.sk, 2026)."
+   },
+   "price_czk": 43.6,
+   "price_eur": 43.6,
+   "estimate": false,
+   "time": {
+    "en": "45 min",
+    "he": "45 דקות"
+   },
+   "kids": {
+    "en": "A lift takes you 95 m up the bridge's 'flying saucer' to a deck high over the Danube, with the castle and the old town across the water. Short, spectacular and a 10-minute walk down from the castle hill.",
+    "he": "מעלית עולה 95 מטר ל'צלחת המעופפת' שעל עמוד הגשר, למרפסת גבוהה מעל הדנובה, עם הטירה והעיר העתיקה מעבר למים. קצר, מרהיב ו-10 דקות הליכה בירידה מגבעת הטירה."
+   },
+   "optional": false,
+   "google": {
+    "name": "UFO Observation Deck",
+    "rating": 4.5,
+    "reviews": null,
+    "lat": 48.1367327,
+    "lng": 17.1045998,
+    "address": "Most SNP, 851 01 Bratislava, Slovakia",
+    "website": "http://www.u-f-o.sk/",
+    "place_id": null,
+    "maps_url": "https://www.google.com/maps/search/?api=1&query=UFO%20Observation%20Deck%2C%20Most%20SNP%2C%20851%2001%20Bratislava%2C%20Slovakia",
+    "nav_url": "https://www.google.com/maps/dir/?api=1&destination=48.136733,17.104600&travelmode=driving"
+   },
+   "rating": {
+    "source": "Google Maps",
+    "score": 4.5,
+    "out_of": 5,
+    "reviews": null,
+    "url": "https://www.google.com/maps/search/?api=1&query=UFO%20Observation%20Deck%2C%20Most%20SNP%2C%20851%2001%20Bratislava%2C%20Slovakia"
+   },
+   "photo": {
+    "file": "img/sk/ufo-1.jpg",
+    "w": 1000,
+    "h": 321,
+    "source_page": "https://www.google.com/maps/search/?api=1&query=UFO%20Observation%20Deck%2C%20Most%20SNP%2C%20851%2001%20Bratislava%2C%20Slovakia",
+    "credit": "Google Maps listing photo"
+   },
+   "sources": [
+    [
+     "u-f-o.sk",
+     "http://www.u-f-o.sk/"
+    ]
+   ]
+  },
+  "ba_zoo": {
+   "id": "ba_zoo",
+   "name": {
+    "en": "Zoo Bratislava with DinoPark",
+    "he": "גן החיות של ברטיסלבה עם דינופארק"
+   },
+   "hours": {
+    "en": "Open daily in the season (March–November); be at the gate at opening on Tue 24 Aug, before the heat (hours on zoobratislava.sk).",
+    "he": "פתוח מדי יום בעונה (מרץ–נובמבר); להגיע לשער בפתיחה ביום ג' 24 באוגוסט, לפני החום (השעות ב-zoobratislava.sk)."
+   },
+   "price_text": {
+    "en": "Family ticket (2 adults + 2 children 3–15) €33; adults €11, children €8; DinoPark is included (zoobratislava.sk, prices from 1 Apr 2026).",
+    "he": "כרטיס משפחתי (2 מבוגרים + 2 ילדים 3–15) 33 €; מבוגר 11 €, ילד 8 €; הדינופארק כלול (zoobratislava.sk, מחירים מ-1.4.2026)."
+   },
+   "price_czk": 33,
+   "price_eur": 33,
+   "estimate": false,
+   "time": {
+    "en": "3–4 h (9:00–13:00)",
+    "he": "3–4 שעות (9:00–13:00)"
+   },
+   "kids": {
+    "en": "A green, partly shaded zoo in the Mlynská dolina woods with the DinoPark inside – life-size dinosaurs and a dinosaur playground, the highlight for a 5- and a 7-year-old. 12 minutes from the flat by taxi.",
+    "he": "גן חיות ירוק ומוצל בחלקו ביער מלינסקה דולינה, ובתוכו הדינופארק – דינוזאורים בגודל טבעי ומגרש משחקים של דינוזאורים, השיא לילדים בני 5 ו-7. 12 דקות במונית מהדירה."
+   },
+   "optional": false,
+   "google": {
+    "name": "Zoo Bratislava",
+    "rating": 4.2,
+    "reviews": null,
+    "lat": 48.1566878,
+    "lng": 17.0757307,
+    "address": "Mlynská dolina 1A, 842 27 Bratislava, Slovakia",
+    "website": "http://www.zoobratislava.sk/",
+    "place_id": null,
+    "maps_url": "https://www.google.com/maps/search/?api=1&query=Zoo%20Bratislava%2C%20Mlynsk%C3%A1%20dolina%201A%2C%20842%2027%20Bratislava%2C%20Slovakia",
+    "nav_url": "https://www.google.com/maps/dir/?api=1&destination=48.156688,17.075731&travelmode=driving"
+   },
+   "rating": {
+    "source": "Google Maps",
+    "score": 4.2,
+    "out_of": 5,
+    "reviews": null,
+    "url": "https://www.google.com/maps/search/?api=1&query=Zoo%20Bratislava%2C%20Mlynsk%C3%A1%20dolina%201A%2C%20842%2027%20Bratislava%2C%20Slovakia"
+   },
+   "photo": {
+    "file": "img/sk/ba_zoo-1.jpg",
+    "w": 1000,
+    "h": 562,
+    "source_page": "https://www.google.com/maps/search/?api=1&query=Zoo%20Bratislava%2C%20Mlynsk%C3%A1%20dolina%201A%2C%20842%2027%20Bratislava%2C%20Slovakia",
+    "credit": "Google Maps listing photo"
+   },
+   "sources": [
+    [
+     "zoobratislava.sk",
+     "http://www.zoobratislava.sk/"
+    ]
+   ]
+  },
+  "kamzik_bob": {
+   "id": "kamzik_bob",
+   "name": {
+    "en": "Kamzík hill: summer bobsled by the TV tower",
+    "he": "גבעת קמזיק: מזחלת קיץ ליד מגדל הטלוויזיה"
+   },
+   "hours": {
+    "en": "In summer about 10:00–18:00, but the sources disagree on which days it runs (daily, weekends only, or Thursday–Sunday from September) – phone +421 918 683 202 before going.",
+    "he": "בקיץ בערך 10:00–18:00, אבל המקורות חלוקים באילו ימים היא פועלת (כל יום, רק בסופי שבוע, או חמישי–ראשון מספטמבר) – להתקשר ל-+421 918 683 202 לפני שיוצאים."
+   },
+   "price_text": {
+    "en": "About €3–4 per ride (older price lists, ESTIMATE); a child rides with an adult.",
+    "he": "בערך 3–4 € לנסיעה (מחירונים ישנים, הערכה); ילד נוסע עם מבוגר."
+   },
+   "price_czk": 16,
+   "price_eur": 16,
+   "estimate": true,
+   "time": {
+    "en": "1.5 h",
+    "he": "שעה וחצי"
+   },
+   "kids": {
+    "en": "A stainless-steel bobsled track down the forest slope under the TV tower: each child rides with a parent, who brakes. Woods and shade around the tower, cooler than the city on a hot afternoon; 15 minutes by taxi.",
+    "he": "מסלול מזחלת מנירוסטה במורד היער מתחת למגדל הטלוויזיה: כל ילד נוסע עם הורה שבולם. יער וצל סביב המגדל, קריר יותר מהעיר באחר צהריים חם; 15 דקות במונית."
+   },
+   "optional": true,
+   "google": {
+    "name": "Bratislava Bobsleigh",
+    "rating": 4.4,
+    "reviews": null,
+    "lat": 48.1834457,
+    "lng": 17.0994302,
+    "address": "Cesta na Kamzík, 830 00 Nové Mesto, Slovakia",
+    "website": "http://www.bobodraha.sk/",
+    "place_id": null,
+    "maps_url": "https://www.google.com/maps/search/?api=1&query=Bratislava%20Bobsleigh%2C%20Cesta%20na%20Kamz%C3%ADk%2C%20830%2000%20Nov%C3%A9%20Mesto%2C%20Slovakia",
+    "nav_url": "https://www.google.com/maps/dir/?api=1&destination=48.183446,17.099430&travelmode=driving"
+   },
+   "rating": {
+    "source": "Google Maps",
+    "score": 4.4,
+    "out_of": 5,
+    "reviews": null,
+    "url": "https://www.google.com/maps/search/?api=1&query=Bratislava%20Bobsleigh%2C%20Cesta%20na%20Kamz%C3%ADk%2C%20830%2000%20Nov%C3%A9%20Mesto%2C%20Slovakia"
+   },
+   "photo": {
+    "file": "img/sk/kamzik_bob-1.jpg",
+    "w": 889,
+    "h": 667,
+    "source_page": "https://www.google.com/maps/search/?api=1&query=Bratislava%20Bobsleigh%2C%20Cesta%20na%20Kamz%C3%ADk%2C%20830%2000%20Nov%C3%A9%20Mesto%2C%20Slovakia",
+    "credit": "Google Maps listing photo"
+   },
+   "sources": [
+    [
+     "panorama.sk – summer bobsled on Koliba",
+     "http://www.panorama.sk/sk/sprievodca/bobova-draha/444"
+    ],
+    [
+     "lanovky.sk – Kamzík",
+     "https://www.lanovky.sk/sk/stredisko/zelezna-studnicka-koliba-kamzik"
+    ]
+   ]
+  },
+  "devin": {
+   "id": "devin",
+   "name": {
+    "en": "Devín Castle, by boat on the Danube",
+    "he": "טירת דווין, בשיט על הדנובה"
+   },
+   "hours": {
+    "en": "Boat: in summer 10:00 from the passenger port on Fajnorovo nábrežie (7 min on foot from the flat), arriving 11:30 – check the 2027 days and times on lod.sk. Castle: April–September 10:00–19:00 (last entry 18:30), closed on Mondays (older official pages).",
+    "he": "שיט: בקיץ ב-10:00 מנמל הנוסעים ב-Fajnorovo nábrežie (7 דקות הליכה מהדירה), הגעה ב-11:30 – לבדוק את הימים והשעות של 2027 ב-lod.sk. טירה: אפריל–ספטמבר 10:00–19:00 (כניסה אחרונה 18:30), סגורה בימי שני (דפים רשמיים ישנים)."
+   },
+   "price_text": {
+    "en": "Boat Bratislava → Devín one way: adults €23, children 2–12 €18 = €82 (lod.sk, 2026). Castle: family ticket €10; adults €5, children 6–14 €2.50, under 6 free (older official prices, ESTIMATE). Together €92.",
+    "he": "שיט ברטיסלבה ← דווין בכיוון אחד: מבוגר 23 €, ילד 2–12 18 € = 82 € (lod.sk, 2026). טירה: כרטיס משפחתי 10 €; מבוגר 5 €, ילד 6–14 2.50 €, מתחת לגיל 6 חינם (מחירים רשמיים ישנים, הערכה). יחד 92 €."
+   },
+   "price_czk": 92,
+   "price_eur": 92,
+   "estimate": true,
+   "time": {
+    "en": "4 h with the boat (10:00–14:00)",
+    "he": "4 שעות עם השיט (10:00–14:00)"
+   },
+   "kids": {
+    "en": "Ruins on a high rock where the Morava meets the Danube, with Austria across the river: the little Maiden Tower on the cliff, walls to explore and wide lawns. The 1.5-hour boat ride up the Danube is the kids' part of the day; back by taxi in 20 minutes.",
+    "he": "חורבות על סלע גבוה במקום שבו המורבה נשפכת לדנובה, ואוסטריה מעבר לנהר: 'מגדל העלמה' הקטן על הצוק, חומות לחקור ומדשאות רחבות. השיט של שעה וחצי במעלה הדנובה הוא החלק של הילדים ביום; חזרה במונית ב-20 דקות."
+   },
+   "optional": false,
+   "google": {
+    "name": "Múzeum mesta Bratislavy – Hrad Devín",
+    "rating": 4.7,
+    "reviews": null,
+    "lat": 48.1738903,
+    "lng": 16.9781171,
+    "address": "Muránska 10, 841 10 Devín, Slovakia",
+    "website": "https://hraddevin.mmb.sk/en/",
+    "place_id": null,
+    "maps_url": "https://www.google.com/maps/search/?api=1&query=M%C3%BAzeum%20mesta%20Bratislavy%20%E2%80%93%20Hrad%20Dev%C3%ADn%2C%20Mur%C3%A1nska%2010%2C%20841%2010%20Dev%C3%ADn%2C%20Slovakia",
+    "nav_url": "https://www.google.com/maps/dir/?api=1&destination=48.173890,16.978117&travelmode=driving"
+   },
+   "rating": {
+    "source": "Google Maps",
+    "score": 4.7,
+    "out_of": 5,
+    "reviews": null,
+    "url": "https://www.google.com/maps/search/?api=1&query=M%C3%BAzeum%20mesta%20Bratislavy%20%E2%80%93%20Hrad%20Dev%C3%ADn%2C%20Mur%C3%A1nska%2010%2C%20841%2010%20Dev%C3%ADn%2C%20Slovakia"
+   },
+   "photo": {
+    "file": "img/sk/devin-1.jpg",
+    "w": 667,
+    "h": 667,
+    "source_page": "https://www.google.com/maps/search/?api=1&query=M%C3%BAzeum%20mesta%20Bratislavy%20%E2%80%93%20Hrad%20Dev%C3%ADn%2C%20Mur%C3%A1nska%2010%2C%20841%2010%20Dev%C3%ADn%2C%20Slovakia",
+    "credit": "Google Maps listing photo"
+   },
+   "sources": [
+    [
+     "lod.sk – boat Bratislava–Devín",
+     "https://www.lod.sk/en/cruises/sightseeing-cruises/bratislava-devin-bratislava"
+    ],
+    [
+     "Devín Castle (City Museum)",
+     "https://hraddevin.mmb.sk/en/"
+    ]
+   ]
+  },
+  "senec": {
+   "id": "senec",
+   "name": {
+    "en": "Aquapark Senec (optional on the way)",
+    "he": "אקווה-פארק סנץ (אופציונלי בדרך)"
+   },
+   "hours": {
+    "en": "Summer season, daily (aquaparksenec.sk). It is 20 minutes from the car pick-up at BTS and next to the motorway to Banská Bystrica.",
+    "he": "עונת הקיץ, מדי יום (aquaparksenec.sk). 20 דקות מאיסוף הרכב בשדה התעופה של ברטיסלבה וליד הכביש המהיר לבנסקה ביסטריצה."
+   },
+   "price_text": {
+    "en": "3.5-hour ticket €21.90 at the desk (€20.90 online), day ticket €32.90 – the same for adults and children over 6; children under 6 free (at most 2 per adult) → about €66 for the family with the 3.5-hour ticket (aquaparksenec.sk, price list from 30 May 2026).",
+    "he": "כרטיס ל-3.5 שעות 21.90 € בקופה (20.90 € באינטרנט), כרטיס יומי 32.90 € – אותו מחיר למבוגר ולילד מעל גיל 6; ילדים מתחת לגיל 6 חינם (עד 2 לכל מבוגר) ← כ-66 € למשפחה בכרטיס ל-3.5 שעות (aquaparksenec.sk, מחירון מ-30.5.2026)."
+   },
+   "price_czk": 65.7,
+   "price_eur": 65.7,
+   "estimate": false,
+   "time": {
+    "en": "3.5 h (11:00–14:30)",
+    "he": "3.5 שעות (11:00–14:30)"
+   },
+   "kids": {
+    "en": "Pools, water slides and children's pools by the Senec lakes – a swim that splits the drive from Bratislava (then 1h55 to the apartment). Leave nothing visible in the car.",
+    "he": "בריכות, מגלשות מים ובריכות ילדים ליד אגמי סנץ – שחייה שמחלקת את הנסיעה מברטיסלבה (ואחריה שעה ו-55 דקות לדירה). לא להשאיר שום דבר גלוי ברכב."
+   },
+   "optional": true,
+   "google": {
+    "name": "AQUAPARK Senec",
+    "rating": 4.2,
+    "reviews": null,
+    "lat": 48.220903,
+    "lng": 17.4156841,
+    "address": "Slnečné jazerá - sever, 903 01 Senec, Slovakia",
+    "website": "https://www.aquaparksenec.sk/",
+    "place_id": null,
+    "maps_url": "https://www.google.com/maps/search/?api=1&query=AQUAPARK%20Senec%2C%20Slne%C4%8Dn%C3%A9%20jazer%C3%A1%20-%20sever%2C%20903%2001%20Senec%2C%20Slovakia",
+    "nav_url": "https://www.google.com/maps/dir/?api=1&destination=48.220903,17.415684&travelmode=driving"
+   },
+   "rating": {
+    "source": "Google Maps",
+    "score": 4.2,
+    "out_of": 5,
+    "reviews": null,
+    "url": "https://www.google.com/maps/search/?api=1&query=AQUAPARK%20Senec%2C%20Slne%C4%8Dn%C3%A9%20jazer%C3%A1%20-%20sever%2C%20903%2001%20Senec%2C%20Slovakia"
+   },
+   "photo": {
+    "file": "img/sk/senec-1.jpg",
+    "w": 999,
+    "h": 667,
+    "source_page": "https://www.google.com/maps/search/?api=1&query=AQUAPARK%20Senec%2C%20Slne%C4%8Dn%C3%A9%20jazer%C3%A1%20-%20sever%2C%20903%2001%20Senec%2C%20Slovakia",
+    "credit": "Google Maps listing photo"
+   },
+   "sources": [
+    [
+     "aquaparksenec.sk – price list",
+     "https://www.aquaparksenec.sk/cennik-aquapark-1780074094"
+    ]
+   ]
+  },
+  "bb_square": {
+   "id": "bb_square",
+   "name": {
+    "en": "Banská Bystrica main square (Námestie SNP)",
+    "he": "הכיכר הראשית של בנסקה ביסטריצה (נאמסטי SNP)"
+   },
+   "hours": {
+    "en": "Always open; cafés and ice cream until the evening.",
+    "he": "פתוחה תמיד; בתי קפה וגלידה עד הערב."
+   },
+   "price_text": {
+    "en": "Free.",
+    "he": "חינם."
+   },
+   "price_czk": 0,
+   "price_eur": 0,
+   "estimate": false,
+   "time": {
+    "en": "1–1.5 h",
+    "he": "שעה עד שעה וחצי"
+   },
+   "kids": {
+    "en": "A long, car-free square of colourful old houses, a leaning clock tower and fountains – an easy first evening after the drive, 5 minutes by car (or 20 on foot) from the apartment.",
+    "he": "כיכר ארוכה בלי מכוניות עם בתים ישנים צבעוניים, מגדל שעון נטוי ומזרקות – ערב ראשון קל אחרי הנסיעה, 5 דקות ברכב (או 20 ברגל) מהדירה."
+   },
+   "optional": false,
+   "google": {
+    "name": "Námestie SNP, Banská Bystrica",
+    "rating": null,
+    "reviews": null,
+    "lat": 48.7351436,
+    "lng": 19.145255,
+    "address": "Námestie SNP, 974 01 Banská Bystrica, Slovakia",
+    "website": null,
+    "place_id": null,
+    "maps_url": "https://www.google.com/maps/search/?api=1&query=N%C3%A1mestie%20SNP%2C%20Bansk%C3%A1%20Bystrica%2C%20N%C3%A1mestie%20SNP%2C%20974%2001%20Bansk%C3%A1%20Bystrica%2C%20Slovakia",
+    "nav_url": "https://www.google.com/maps/dir/?api=1&destination=48.735144,19.145255&travelmode=driving"
+   },
+   "rating": {
+    "source": "Google Maps",
+    "score": null,
+    "out_of": 5,
+    "reviews": null,
+    "url": "https://www.google.com/maps/search/?api=1&query=N%C3%A1mestie%20SNP%2C%20Bansk%C3%A1%20Bystrica%2C%20N%C3%A1mestie%20SNP%2C%20974%2001%20Bansk%C3%A1%20Bystrica%2C%20Slovakia"
+   },
+   "photo": {
+    "file": "img/sk/bb_square-1.jpg",
+    "w": 500,
+    "h": 667,
+    "source_page": "https://www.google.com/maps/search/?api=1&query=N%C3%A1mestie%20SNP%2C%20Bansk%C3%A1%20Bystrica%2C%20N%C3%A1mestie%20SNP%2C%20974%2001%20Bansk%C3%A1%20Bystrica%2C%20Slovakia",
+    "credit": "Google Maps listing photo"
+   },
+   "sources": []
+  },
+  "bojnice_castle": {
+   "id": "bojnice_castle",
+   "name": {
+    "en": "Bojnice Castle",
+    "he": "טירת בויניצה"
+   },
+   "hours": {
+    "en": "Guided tours through the day in summer (times on bojnicecastle.sk). Fri 27 Aug is a weekday – arrive early, tours fill up later.",
+    "he": "סיורים מודרכים לאורך היום בקיץ (השעות ב-bojnicecastle.sk). יום ו' 27 באוגוסט הוא יום חול – להגיע מוקדם, הסיורים מתמלאים מאוחר יותר."
+   },
+   "price_text": {
+    "en": "Adults €16, children 6–15 €8, children 3–6 €4, under 3 free → €44 for the family (bojnicecastle.sk, 2026).",
+    "he": "מבוגר 16 €, ילד 6–15 8 €, ילד 3–6 4 €, מתחת לגיל 3 חינם ← 44 € למשפחה (bojnicecastle.sk, 2026)."
+   },
+   "price_czk": 44,
+   "price_eur": 44,
+   "estimate": false,
+   "time": {
+    "en": "1.5 h (tour about 1 h)",
+    "he": "שעה וחצי (הסיור כשעה)"
+   },
+   "kids": {
+    "en": "Slovakia's fairy-tale castle: pointed towers, a moat, courtyards and a cave under the castle. The zoo is next door, so one car park serves both.",
+    "he": "טירת האגדות של סלובקיה: צריחים מחודדים, חפיר, חצרות ומערה מתחת לטירה. גן החיות צמוד, כך שחניה אחת מספיקה לשניהם."
+   },
+   "optional": false,
+   "google": {
+    "name": "Bojnice Castle",
+    "rating": 4.7,
+    "reviews": null,
+    "lat": 48.7802456,
+    "lng": 18.5775439,
+    "address": "Zámok a okolie 1, 972 01 Bojnice, Slovakia",
+    "website": "http://www.bojnicecastle.sk/",
+    "place_id": null,
+    "maps_url": "https://www.google.com/maps/search/?api=1&query=Bojnice%20Castle%2C%20Z%C3%A1mok%20a%20okolie%201%2C%20972%2001%20Bojnice%2C%20Slovakia",
+    "nav_url": "https://www.google.com/maps/dir/?api=1&destination=48.780246,18.577544&travelmode=driving"
+   },
+   "rating": {
+    "source": "Google Maps",
+    "score": 4.7,
+    "out_of": 5,
+    "reviews": null,
+    "url": "https://www.google.com/maps/search/?api=1&query=Bojnice%20Castle%2C%20Z%C3%A1mok%20a%20okolie%201%2C%20972%2001%20Bojnice%2C%20Slovakia"
+   },
+   "photo": {
+    "file": "img/sk/bojnice_castle-1.jpg",
+    "w": 889,
+    "h": 667,
+    "source_page": "https://www.google.com/maps/search/?api=1&query=Bojnice%20Castle%2C%20Z%C3%A1mok%20a%20okolie%201%2C%20972%2001%20Bojnice%2C%20Slovakia",
+    "credit": "Google Maps listing photo"
+   },
+   "sources": [
+    [
+     "bojnicecastle.sk – entrance fee",
+     "https://www.bojnicecastle.sk/en/entrance-fee"
+    ]
+   ]
+  },
+  "bojnice_zoo": {
+   "id": "bojnice_zoo",
+   "name": {
+    "en": "Bojnice Zoo",
+    "he": "גן החיות של בויניצה"
+   },
+   "hours": {
+    "en": "Open daily (zoobojnice.sk).",
+    "he": "פתוח מדי יום (zoobojnice.sk)."
+   },
+   "price_text": {
+    "en": "Family ticket (2 adults + 2 children up to 15) €35; adults €12, children 4–15 €7, under 4 free (zoobojnice.sk, 2026).",
+    "he": "כרטיס משפחתי (2 מבוגרים + 2 ילדים עד גיל 15) 35 €; מבוגר 12 €, ילד 4–15 7 €, מתחת לגיל 4 חינם (zoobojnice.sk, 2026)."
+   },
+   "price_czk": 35,
+   "price_eur": 35,
+   "estimate": false,
+   "time": {
+    "en": "2.5 h",
+    "he": "שעתיים וחצי"
+   },
+   "kids": {
+    "en": "Slovakia's oldest zoo, on the wooded slope right next to the castle: big cats, bears and many more along shaded paths (some slopes).",
+    "he": "גן החיות הוותיק בסלובקיה, על המדרון המיוער ממש ליד הטירה: חתולים גדולים, דובים ועוד הרבה לאורך שבילים מוצלים (עם עליות)."
+   },
+   "optional": false,
+   "google": {
+    "name": "Národná zoologická záhrada Bojnice",
+    "rating": 4.4,
+    "reviews": null,
+    "lat": 48.7811976,
+    "lng": 18.5774772,
+    "address": "Zámok a okolie 939/6, 972 01 Bojnice, Slovakia",
+    "website": "http://www.zoobojnice.sk/",
+    "place_id": null,
+    "maps_url": "https://www.google.com/maps/search/?api=1&query=N%C3%A1rodn%C3%A1%20zoologick%C3%A1%20z%C3%A1hrada%20Bojnice%2C%20Z%C3%A1mok%20a%20okolie%20939/6%2C%20972%2001%20Bojnice%2C%20Slovakia",
+    "nav_url": "https://www.google.com/maps/dir/?api=1&destination=48.781198,18.577477&travelmode=driving"
+   },
+   "rating": {
+    "source": "Google Maps",
+    "score": 4.4,
+    "out_of": 5,
+    "reviews": null,
+    "url": "https://www.google.com/maps/search/?api=1&query=N%C3%A1rodn%C3%A1%20zoologick%C3%A1%20z%C3%A1hrada%20Bojnice%2C%20Z%C3%A1mok%20a%20okolie%20939/6%2C%20972%2001%20Bojnice%2C%20Slovakia"
+   },
+   "photo": {
+    "file": "img/sk/bojnice_zoo-1.jpg",
+    "w": 1000,
+    "h": 667,
+    "source_page": "https://www.google.com/maps/search/?api=1&query=N%C3%A1rodn%C3%A1%20zoologick%C3%A1%20z%C3%A1hrada%20Bojnice%2C%20Z%C3%A1mok%20a%20okolie%20939/6%2C%20972%2001%20Bojnice%2C%20Slovakia",
+    "credit": "Google Maps listing photo"
+   },
+   "sources": [
+    [
+     "zoobojnice.sk",
+     "http://www.zoobojnice.sk/"
+    ]
+   ]
+  },
+  "habakuky": {
+   "id": "habakuky",
+   "name": {
+    "en": "Habakuky fairy-tale village, Donovaly",
+    "he": "כפר האגדות הבקוקי, דונובלי"
+   },
+   "hours": {
+    "en": "In summer daily, about 10:00–18:00, with shows through the day (older press reports; check habakuky.eu).",
+    "he": "בקיץ מדי יום, בערך 10:00–18:00, עם הצגות לאורך היום (כתבות ישנות; לבדוק ב-habakuky.eu)."
+   },
+   "price_text": {
+    "en": "€15 per person from age 3, under 3 €1 → €60 for the family (habakuky.eu; the site also shows an older list of €12.50 adult / €10.50 pupil – ESTIMATE).",
+    "he": "15 € לאדם מגיל 3, מתחת לגיל 3 1 € ← 60 € למשפחה (habakuky.eu; באתר מופיע גם מחירון ישן של 12.50 € למבוגר / 10.50 € לתלמיד – הערכה)."
+   },
+   "price_czk": 60,
+   "price_eur": 60,
+   "estimate": true,
+   "time": {
+    "en": "3 h (10:00–13:00)",
+    "he": "3 שעות (10:00–13:00)"
+   },
+   "kids": {
+    "en": "A fairy-tale village in the Donovaly mountains built for children of about 3–10: costumed characters lead the kids through the houses with games, riddles and short shows (in Slovak, but easy to follow).",
+    "he": "כפר אגדות בהרי דונובלי שנבנה לילדים בני 3–10 בערך: דמויות בתחפושות מובילות את הילדים בין הבתים עם משחקים, חידות והצגות קצרות (בסלובקית, אבל קל לעקוב)."
+   },
+   "optional": false,
+   "google": {
+    "name": "Habakuky",
+    "rating": 4.2,
+    "reviews": null,
+    "lat": 48.8791134,
+    "lng": 19.2329435,
+    "address": "Donovaly 83, 976 39 Donovaly, Slovakia",
+    "website": "http://www.habakuky.eu/",
+    "place_id": null,
+    "maps_url": "https://www.google.com/maps/search/?api=1&query=Habakuky%2C%20Donovaly%2083%2C%20976%2039%20Donovaly%2C%20Slovakia",
+    "nav_url": "https://www.google.com/maps/dir/?api=1&destination=48.879113,19.232944&travelmode=driving"
+   },
+   "rating": {
+    "source": "Google Maps",
+    "score": 4.2,
+    "out_of": 5,
+    "reviews": null,
+    "url": "https://www.google.com/maps/search/?api=1&query=Habakuky%2C%20Donovaly%2083%2C%20976%2039%20Donovaly%2C%20Slovakia"
+   },
+   "photo": {
+    "file": "img/sk/habakuky-1.jpg",
+    "w": 500,
+    "h": 667,
+    "source_page": "https://www.google.com/maps/search/?api=1&query=Habakuky%2C%20Donovaly%2083%2C%20976%2039%20Donovaly%2C%20Slovakia",
+    "credit": "Google Maps listing photo"
+   },
+   "sources": [
+    [
+     "habakuky.eu",
+     "https://www.habakuky.eu/"
+    ]
+   ]
+  },
+  "donovaly_bob": {
+   "id": "donovaly_bob",
+   "name": {
+    "en": "Summer bobsled, FunArena Donovaly",
+    "he": "מזחלת קיץ, פאן-ארנה דונובלי"
+   },
+   "hours": {
+    "en": "In summer during the day (funarena.sk); a 5-minute walk from Habakuky.",
+    "he": "בקיץ במהלך היום (funarena.sk); 5 דקות הליכה מהבקוקי."
+   },
+   "price_text": {
+    "en": "€6 per ride, 2 rides €11.50, the same for adults and children; children under 8 ride with an adult → about €23 for 2 sleds × 2 rides (funarena.sk; whether a child on an adult's sled pays is not stated – ESTIMATE).",
+    "he": "6 € לנסיעה, 2 נסיעות 11.50 €, אותו מחיר למבוגר ולילד; ילדים מתחת לגיל 8 נוסעים עם מבוגר ← כ-23 € ל-2 מזחלות × 2 נסיעות (funarena.sk; לא כתוב אם ילד על המזחלת של מבוגר משלם – הערכה)."
+   },
+   "price_czk": 23,
+   "price_eur": 23,
+   "estimate": true,
+   "time": {
+    "en": "1 h",
+    "he": "שעה"
+   },
+   "kids": {
+    "en": "A rail bobsled down the Nová hoľa slope: each child rides with a parent, who controls the brake.",
+    "he": "מזחלת על מסילה במורד מדרון נובה הוליה: כל ילד נוסע עם הורה ששולט בבלם."
+   },
+   "optional": false,
+   "google": {
+    "name": "Bobová dráha FunAréna Donovaly",
+    "rating": 4.4,
+    "reviews": null,
+    "lat": 48.8785376,
+    "lng": 19.2367484,
+    "address": "Donovaly 812, 976 39 Donovaly, Slovakia",
+    "website": "https://www.funarena.sk/",
+    "place_id": null,
+    "maps_url": "https://www.google.com/maps/search/?api=1&query=Bobov%C3%A1%20dr%C3%A1ha%20FunAr%C3%A9na%20Donovaly%2C%20Donovaly%20812%2C%20976%2039%20Donovaly%2C%20Slovakia",
+    "nav_url": "https://www.google.com/maps/dir/?api=1&destination=48.878538,19.236748&travelmode=driving"
+   },
+   "rating": {
+    "source": "Google Maps",
+    "score": 4.4,
+    "out_of": 5,
+    "reviews": null,
+    "url": "https://www.google.com/maps/search/?api=1&query=Bobov%C3%A1%20dr%C3%A1ha%20FunAr%C3%A9na%20Donovaly%2C%20Donovaly%20812%2C%20976%2039%20Donovaly%2C%20Slovakia"
+   },
+   "photo": {
+    "file": "img/sk/donovaly_bob-1.jpg",
+    "w": 1000,
+    "h": 666,
+    "source_page": "https://www.google.com/maps/search/?api=1&query=Bobov%C3%A1%20dr%C3%A1ha%20FunAr%C3%A9na%20Donovaly%2C%20Donovaly%20812%2C%20976%2039%20Donovaly%2C%20Slovakia",
+    "credit": "Google Maps listing photo"
+   },
+   "sources": [
+    [
+     "funarena.sk",
+     "https://www.funarena.sk/"
+    ]
+   ]
+  },
+  "chz": {
+   "id": "chz",
+   "name": {
+    "en": "Čierny Hron forest railway, Čierny Balog",
+    "he": "רכבת היער של צ'יירני הרון, צ'יירני בלוג"
+   },
+   "hours": {
+    "en": "In 2026 the trains ran daily 28 Feb – 15 Sep; each departure needs at least 6 full-fare tickets. Check the 2027 timetable on chz.sk. Cash on the train, cards at the Čierny Balog office.",
+    "he": "ב-2026 הרכבות נסעו מדי יום מ-28.2 עד 15.9; כל יציאה צריכה לפחות 6 כרטיסים במחיר מלא. לבדוק את לוח הזמנים של 2027 ב-chz.sk. מזומן ברכבת, כרטיס אשראי במשרד בצ'יירני בלוג."
+   },
+   "price_text": {
+    "en": "A return trip on one route: €15 basic, €7.50 reduced (children) → €45 for the family (chz.sk fares, 2026).",
+    "he": "נסיעה הלוך-חזור במסלול אחד: 15 € מלא, 7.50 € מוזל (ילדים) ← 45 € למשפחה (מחירון chz.sk, 2026)."
+   },
+   "price_czk": 45,
+   "price_eur": 45,
+   "estimate": false,
+   "time": {
+    "en": "2–2.5 h",
+    "he": "שעתיים עד שעתיים וחצי"
+   },
+   "kids": {
+    "en": "A narrow-gauge forest railway: open wagons behind a small engine through the village – it famously crosses the football ground – and into the forest. Sunday 29 Aug is a public holiday (SNP Day): come early.",
+    "he": "רכבת יער צרה: קרונות פתוחים אחרי קטר קטן דרך הכפר – היא חוצה את מגרש הכדורגל, וזה המפורסם בה – ואל תוך היער. יום א' 29 באוגוסט הוא חג (יום ההתקוממות הלאומית): להגיע מוקדם."
+   },
+   "optional": false,
+   "google": {
+    "name": "Čiernohronská railway",
+    "rating": 4.7,
+    "reviews": null,
+    "lat": 48.7462689,
+    "lng": 19.6573475,
+    "address": "Hlavná 246/52, 976 52 Čierny Balog, Slovakia",
+    "website": "http://www.chz.sk/",
+    "place_id": null,
+    "maps_url": "https://www.google.com/maps/search/?api=1&query=%C4%8Ciernohronsk%C3%A1%20railway%2C%20Hlavn%C3%A1%20246/52%2C%20976%2052%20%C4%8Cierny%20Balog%2C%20Slovakia",
+    "nav_url": "https://www.google.com/maps/dir/?api=1&destination=48.746269,19.657348&travelmode=driving"
+   },
+   "rating": {
+    "source": "Google Maps",
+    "score": 4.7,
+    "out_of": 5,
+    "reviews": null,
+    "url": "https://www.google.com/maps/search/?api=1&query=%C4%8Ciernohronsk%C3%A1%20railway%2C%20Hlavn%C3%A1%20246/52%2C%20976%2052%20%C4%8Cierny%20Balog%2C%20Slovakia"
+   },
+   "photo": {
+    "file": "img/sk/chz-1.jpg",
+    "w": 889,
+    "h": 667,
+    "source_page": "https://www.google.com/maps/search/?api=1&query=%C4%8Ciernohronsk%C3%A1%20railway%2C%20Hlavn%C3%A1%20246/52%2C%20976%2052%20%C4%8Cierny%20Balog%2C%20Slovakia",
+    "credit": "Google Maps listing photo"
+   },
+   "sources": [
+    [
+     "chz.sk – fares",
+     "https://www.chz.sk/en/fares"
+    ]
+   ]
+  },
+  "bystrianska": {
+   "id": "bystrianska",
+   "name": {
+    "en": "Bystrianska Cave",
+    "he": "מערת ביסטריאנסקה"
+   },
+   "hours": {
+    "en": "Summer tours every hour 9:00–16:00 (at least 4 visitors); check ssj.sk.",
+    "he": "בקיץ סיורים כל שעה 9:00–16:00 (לפחות 4 מבקרים); לבדוק ב-ssj.sk."
+   },
+   "price_text": {
+    "en": "Adults €10, children 4–15 €5 → €30 for the family (ssj.sk, May 2026).",
+    "he": "מבוגר 10 €, ילד 4–15 5 € ← 30 € למשפחה (ssj.sk, מאי 2026)."
+   },
+   "price_czk": 30,
+   "price_eur": 30,
+   "estimate": false,
+   "time": {
+    "en": "1 h",
+    "he": "שעה"
+   },
+   "kids": {
+    "en": "A short, easy cave tour with dripstones, 25 minutes from Čierny Balog; it is cold underground – bring jackets.",
+    "he": "סיור מערה קצר וקל עם נטיפים, 25 דקות מצ'יירני בלוג; קר מתחת לאדמה – להביא מעילים."
+   },
+   "optional": true,
+   "google": {
+    "name": "Bystrianska Cave",
+    "rating": 4.6,
+    "reviews": null,
+    "lat": 48.8400347,
+    "lng": 19.5958323,
+    "address": "Bystrianska jaskyňa, 977 01 Brezno, Slovakia",
+    "website": "http://www.ssj.sk/sk/jaskyna/3-bystrianska-jaskyna",
+    "place_id": null,
+    "maps_url": "https://www.google.com/maps/search/?api=1&query=Bystrianska%20Cave%2C%20Bystrianska%20jasky%C5%88a%2C%20977%2001%20Brezno%2C%20Slovakia",
+    "nav_url": "https://www.google.com/maps/dir/?api=1&destination=48.840035,19.595832&travelmode=driving"
+   },
+   "rating": {
+    "source": "Google Maps",
+    "score": 4.6,
+    "out_of": 5,
+    "reviews": null,
+    "url": "https://www.google.com/maps/search/?api=1&query=Bystrianska%20Cave%2C%20Bystrianska%20jasky%C5%88a%2C%20977%2001%20Brezno%2C%20Slovakia"
+   },
+   "photo": {
+    "file": "img/sk/bystrianska-1.jpg",
+    "w": 889,
+    "h": 667,
+    "source_page": "https://www.google.com/maps/search/?api=1&query=Bystrianska%20Cave%2C%20Bystrianska%20jasky%C5%88a%2C%20977%2001%20Brezno%2C%20Slovakia",
+    "credit": "Google Maps listing photo"
+   },
+   "sources": [
+    [
+     "ssj.sk – Bystrianska Cave",
+     "http://www.ssj.sk/sk/jaskyna/3-bystrianska-jaskyna"
+    ]
+   ]
+  },
+  "stiavnica_mine": {
+   "id": "stiavnica_mine",
+   "name": {
+    "en": "Mining Museum in Nature, Banská Štiavnica",
+    "he": "מוזיאון הכרייה בטבע, בנסקה שטיאבניצה"
+   },
+   "hours": {
+    "en": "1 Jul – 31 Aug: daily, guided underground entries every hour 9:00–17:00 (muzeumbs.sk, 2026) – Mon 30 Aug fits.",
+    "he": "1.7–31.8: מדי יום, כניסות מודרכות למכרה כל שעה 9:00–17:00 (muzeumbs.sk, 2026) – יום ב' 30 באוגוסט מתאים."
+   },
+   "price_text": {
+    "en": "Underground tour: adults about €14, reduced €7 (children over 6), under 6 free → about €35 for the family (2026 figures from a museum guide site, ESTIMATE; the museum's own price list could not be read).",
+    "he": "סיור במכרה: מבוגר כ-14 €, מוזל 7 € (ילדים מעל גיל 6), מתחת לגיל 6 חינם ← כ-35 € למשפחה (נתוני 2026 מאתר מדריך מוזיאונים, הערכה; את המחירון של המוזיאון עצמו לא ניתן היה לקרוא)."
+   },
+   "price_czk": 35,
+   "price_eur": 35,
+   "estimate": true,
+   "time": {
+    "en": "2 h (tour 90–100 min)",
+    "he": "שעתיים (הסיור 90–100 דקות)"
+   },
+   "kids": {
+    "en": "Helmets, coats and lamps on, then into a real old mine: narrow galleries, mining machines and the story of the silver town. Underground it is 8–10 °C with about 130 steps – jackets and closed shoes; children under 15 stay with an adult.",
+    "he": "חובשים קסדות, לובשים מעילים ולוקחים פנסים, ונכנסים למכרה ישן אמיתי: מנהרות צרות, מכונות כרייה והסיפור של עיר הכסף. במכרה 8–10 מעלות ובערך 130 מדרגות – מעילים ונעליים סגורות; ילדים מתחת לגיל 15 נשארים עם מבוגר."
+   },
+   "optional": false,
+   "google": {
+    "name": "Slovak Mining Museum - Mining Museum in Nature",
+    "rating": 4.7,
+    "reviews": null,
+    "lat": 48.4512622,
+    "lng": 18.8885729,
+    "address": "Jozefa Karola Hella 12, 969 01 Banská Štiavnica, Slovakia",
+    "website": "http://www.muzeumbs.sk/",
+    "place_id": null,
+    "maps_url": "https://www.google.com/maps/search/?api=1&query=Slovak%20Mining%20Museum%20-%20Mining%20Museum%20in%20Nature%2C%20Jozefa%20Karola%20Hella%2012%2C%20969%2001%20Bansk%C3%A1%20%C5%A0tiavnica%2C%20Slovakia",
+    "nav_url": "https://www.google.com/maps/dir/?api=1&destination=48.451262,18.888573&travelmode=driving"
+   },
+   "rating": {
+    "source": "Google Maps",
+    "score": 4.7,
+    "out_of": 5,
+    "reviews": null,
+    "url": "https://www.google.com/maps/search/?api=1&query=Slovak%20Mining%20Museum%20-%20Mining%20Museum%20in%20Nature%2C%20Jozefa%20Karola%20Hella%2012%2C%20969%2001%20Bansk%C3%A1%20%C5%A0tiavnica%2C%20Slovakia"
+   },
+   "photo": {
+    "file": "img/sk/stiavnica_mine-1.jpg",
+    "w": 500,
+    "h": 667,
+    "source_page": "https://www.google.com/maps/search/?api=1&query=Slovak%20Mining%20Museum%20-%20Mining%20Museum%20in%20Nature%2C%20Jozefa%20Karola%20Hella%2012%2C%20969%2001%20Bansk%C3%A1%20%C5%A0tiavnica%2C%20Slovakia",
+    "credit": "Google Maps listing photo"
+   },
+   "sources": [
+    [
+     "muzeumbs.sk",
+     "http://www.muzeumbs.sk/"
+    ],
+    [
+     "museumsatlas.com – Mining Museum in Nature",
+     "https://museumsatlas.com/en/slovakia/museum/banske-muzeum-v-prirode-banska-stiavnica/"
+    ]
+   ]
+  },
+  "pocuvadlo": {
+   "id": "pocuvadlo",
+   "name": {
+    "en": "Počúvadlo lake",
+    "he": "אגם פוצ'ובדלו"
+   },
+   "hours": {
+    "en": "Open all the time; swimming in summer.",
+    "he": "פתוח תמיד; רחצה בקיץ."
+   },
+   "price_text": {
+    "en": "Free to walk round; the swimming area may charge a small entry (not checked).",
+    "he": "ההליכה סביב האגם חינם; ייתכן שבאזור הרחצה יש דמי כניסה קטנים (לא נבדק)."
+   },
+   "price_czk": 0,
+   "price_eur": 0,
+   "estimate": true,
+   "time": {
+    "en": "2.5 h (14:00–16:30)",
+    "he": "שעתיים וחצי (14:00–16:30)"
+   },
+   "kids": {
+    "en": "A small lake in the forest, 15 minutes from Banská Štiavnica: a grassy shore for swimming and paddling in fresh mountain water and an easy level path round the lake.",
+    "he": "אגם קטן ביער, 15 דקות מבנסקה שטיאבניצה: חוף דשא לשחייה ולשכשוך במים צלולים וקרירים של הרים ושביל קל ומישורי סביב האגם."
+   },
+   "optional": false,
+   "google": {
+    "name": "Počúvadlianske jazero",
+    "rating": 4.7,
+    "reviews": null,
+    "lat": 48.4075,
+    "lng": 18.854444,
+    "address": "969 01 Banská Štiavnica, Slovakia",
+    "website": null,
+    "place_id": "ChIJ8fNah6XNakcReQuq-jbWBnY",
+    "maps_url": "https://www.google.com/maps/search/?api=1&query=Po%C4%8D%C3%BAvadlianske%20jazero&query_place_id=ChIJ8fNah6XNakcReQuq-jbWBnY",
+    "nav_url": "https://www.google.com/maps/dir/?api=1&destination=48.407500,18.854444&travelmode=driving"
+   },
+   "rating": {
+    "source": "Google Maps",
+    "score": 4.7,
+    "out_of": 5,
+    "reviews": null,
+    "url": "https://www.google.com/maps/search/?api=1&query=Po%C4%8D%C3%BAvadlianske%20jazero&query_place_id=ChIJ8fNah6XNakcReQuq-jbWBnY"
+   },
+   "photo": {
+    "file": "img/sk/pocuvadlo-1.jpg",
+    "w": 1000,
+    "h": 562,
+    "source_page": "https://www.google.com/maps/search/?api=1&query=Po%C4%8D%C3%BAvadlianske%20jazero&query_place_id=ChIJ8fNah6XNakcReQuq-jbWBnY",
+    "credit": "Google Maps listing photo"
+   },
+   "sources": []
+  },
+  "tatralandia": {
+   "id": "tatralandia",
+   "name": {
+    "en": "Aquapark Tatralandia (hot-day alternative)",
+    "he": "אקווה-פארק טטרלנדיה (חלופה ליום חם)"
+   },
+   "hours": {
+    "en": "Open daily in summer (tatralandia.sk).",
+    "he": "פתוח מדי יום בקיץ (tatralandia.sk)."
+   },
+   "price_text": {
+    "en": "AQUA day ticket €40 (€38 online); children up to 6 free; summer price for children 6–12 €29–32 → about €105–112 for the family (tatralandia.sk, 2026).",
+    "he": "כרטיס יומי AQUA 40 € (38 € באינטרנט); ילדים עד גיל 6 חינם; מחיר קיץ לילד 6–12 29–32 € ← כ-105–112 € למשפחה (tatralandia.sk, 2026)."
+   },
+   "price_czk": 105,
+   "price_eur": 105,
+   "estimate": false,
+   "time": {
+    "en": "A full day; 1h20 each way",
+    "he": "יום שלם; שעה ו-20 דקות לכל כיוון"
+   },
+   "kids": {
+    "en": "Slovakia's biggest water park, in the Liptov valley: many slides, a wave pool and children's areas. A swap for Day 7 on a very hot day, but it means 2h40 of driving.",
+    "he": "פארק המים הגדול בסלובקיה, בעמק ליפטוב: הרבה מגלשות, בריכת גלים ואזורים לילדים. החלפה ליום 7 ביום חם מאוד, אבל זה שעתיים ו-40 דקות נהיגה."
+   },
+   "optional": true,
+   "google": {
+    "name": "Aquapark Tatralandia",
+    "rating": 4.3,
+    "reviews": null,
+    "lat": 49.1050372,
+    "lng": 19.5725901,
+    "address": "Ráztocká 21, 031 05 Liptovský Mikuláš, Slovakia",
+    "website": "https://www.tatralandia.sk/",
+    "place_id": null,
+    "maps_url": "https://www.google.com/maps/search/?api=1&query=Aquapark%20Tatralandia%2C%20R%C3%A1ztock%C3%A1%2021%2C%20031%2005%20Liptovsk%C3%BD%20Mikul%C3%A1%C5%A1%2C%20Slovakia",
+    "nav_url": "https://www.google.com/maps/dir/?api=1&destination=49.105037,19.572590&travelmode=driving"
+   },
+   "rating": {
+    "source": "Google Maps",
+    "score": 4.3,
+    "out_of": 5,
+    "reviews": null,
+    "url": "https://www.google.com/maps/search/?api=1&query=Aquapark%20Tatralandia%2C%20R%C3%A1ztock%C3%A1%2021%2C%20031%2005%20Liptovsk%C3%BD%20Mikul%C3%A1%C5%A1%2C%20Slovakia"
+   },
+   "photo": {
+    "file": "img/sk/tatralandia-1.jpg",
+    "w": 1000,
+    "h": 562,
+    "source_page": "https://www.google.com/maps/search/?api=1&query=Aquapark%20Tatralandia%2C%20R%C3%A1ztock%C3%A1%2021%2C%20031%2005%20Liptovsk%C3%BD%20Mikul%C3%A1%C5%A1%2C%20Slovakia",
+    "credit": "Google Maps listing photo"
+   },
+   "sources": [
+    [
+     "tatralandia.sk",
+     "https://www.tatralandia.sk/"
+    ]
+   ]
+  }
+ },
+ "days": [
+  {
+   "day": 1,
+   "date": "2027-08-22",
+   "weekday": {
+    "en": "Sun",
+    "he": "א'"
+   },
+   "title": {
+    "en": "Evening flight to Vienna, taxi to the Bratislava flat (Sun 22)",
+    "he": "טיסת ערב לווינה, מונית לדירה בברטיסלבה (א' 22)"
+   },
+   "trail": "green",
+   "overnight": "hotel_ba",
+   "plan": [
+    {
+     "en": "",
+     "he": "",
+     "flight": "out"
+    },
+    {
+     "en": "After bags (about 22:00) a pre-booked taxi with 2 child seats (or your own 2 boosters) to the Bratislava flat: 65 km on the motorway, about 50 min, ≈ €85 fixed price. Contactless check-in at about 23:00 (check-in runs until midnight – send the host the flight number and arrival time in advance), kids straight to bed.",
+     "he": "אחרי איסוף המזוודות (בסביבות 22:00) מונית שהוזמנה מראש עם 2 מושבי ילדים (או 2 הבוסטרים שלכם) לדירה בברטיסלבה: 65 ק\"מ בכביש המהיר, כ-50 דקות, כ-85 € במחיר קבוע. צ'ק-אין בלי מגע בסביבות 23:00 (הצ'ק-אין פתוח עד חצות – לשלוח למארח מראש את מספר הטיסה ושעת ההגעה), הילדים ישר למיטה."
+    }
+   ],
+   "attractions": [],
+   "route": {
+    "km": 65.3,
+    "minutes": 51,
+    "legs": [
+     {
+      "from": "Vienna Airport (VIE)",
+      "to": "Home in the heart of the City, Bratislava",
+      "km": 65.3,
+      "min": 51
+     }
+    ],
+    "points": [
+     {
+      "name": "Vienna Airport (VIE)",
+      "lat": 48.1179477,
+      "lng": 16.5662578
+     },
+     {
+      "name": "Home in the heart of the City, Bratislava",
+      "lat": 48.144346,
+      "lng": 17.116323
+     }
+    ],
+    "geometry": {
+     "type": "LineString",
+     "coordinates": [
+      [
+       16.565243,
+       48.116584
+      ],
+      [
+       16.569959,
+       48.115041
+      ],
+      [
+       16.570407,
+       48.117505
+      ],
+      [
+       16.565726,
+       48.119335
+      ],
+      [
+       16.568296,
+       48.122391
+      ],
+      [
+       16.558168,
+       48.124838
+      ],
+      [
+       16.555256,
+       48.128743
+      ],
+      [
+       16.587275,
+       48.127043
+      ],
+      [
+       16.621278,
+       48.119965
+      ],
+      [
+       16.664404,
+       48.091985
+      ],
+      [
+       16.68504,
+       48.072093
+      ],
+      [
+       16.702481,
+       48.061296
+      ],
+      [
+       16.747696,
+       48.045949
+      ],
+      [
+       16.789292,
+       48.041616
+      ],
+      [
+       16.823966,
+       48.032893
+      ],
+      [
+       16.833813,
+       48.027351
+      ],
+      [
+       16.835478,
+       48.02024
+      ],
+      [
+       16.855315,
+       48.027915
+      ],
+      [
+       16.879569,
+       48.030789
+      ],
+      [
+       16.901203,
+       48.040027
+      ],
+      [
+       16.90845,
+       48.038475
+      ],
+      [
+       16.926411,
+       48.027689
+      ],
+      [
+       16.94277,
+       48.025405
+      ],
+      [
+       16.987465,
+       48.037749
+      ],
+      [
+       16.999913,
+       48.056712
+      ],
+      [
+       17.016483,
+       48.074015
+      ],
+      [
+       17.027543,
+       48.08067
+      ],
+      [
+       17.042649,
+       48.081376
+      ],
+      [
+       17.082186,
+       48.068785
+      ],
+      [
+       17.101104,
+       48.073753
+      ],
+      [
+       17.097742,
+       48.098494
+      ],
+      [
+       17.083592,
+       48.112213
+      ],
+      [
+       17.076511,
+       48.125159
+      ],
+      [
+       17.092954,
+       48.131513
+      ],
+      [
+       17.10579,
+       48.130475
+      ],
+      [
+       17.104518,
+       48.141217
+      ],
+      [
+       17.101644,
+       48.14001
+      ],
+      [
+       17.119691,
+       48.142062
+      ],
+      [
+       17.116356,
+       48.144203
+      ]
+     ]
+    },
+    "google_maps_url": "https://www.google.com/maps/dir/?api=1&origin=48.1179477,16.5662578&destination=48.144346,17.116323&travelmode=driving"
+   }
+  },
+  {
+   "day": 2,
+   "date": "2027-08-23",
+   "weekday": {
+    "en": "Mon",
+    "he": "ב'"
+   },
+   "title": {
+    "en": "Old town on foot, the castle gardens and the UFO deck at sunset (Mon 23)",
+    "he": "העיר העתיקה ברגל, גני הטירה ותצפית ה-UFO בשקיעה (ב' 23)"
+   },
+   "trail": "yellow",
+   "overnight": "hotel_ba",
+   "plan": [
+    {
+     "en": "09:30 an easy start. 2 minutes to the Blue Church, then 10 minutes on foot into the old town: Michael's Gate, Čumil in his manhole, the Napoleonic soldier on the Main Square and the fountain; ice cream on the way (about 2 h).",
+     "he": "09:30 התחלה רגועה. 2 דקות לכנסייה הכחולה, ואז 10 דקות הליכה לעיר העתיקה: שער מיכאל, צ'ומיל בפתח הביוב, החייל של נפוליאון בכיכר הראשית והמזרקה; גלידה בדרך (כשעתיים)."
+    },
+    {
+     "en": "Lunch in the old town, then back to the flat for the hottest hours (A/C and rest); the riverside promenade is 10 minutes away.",
+     "he": "ארוחת צהריים בעיר העתיקה, ואז חזרה לדירה לשעות החמות (מזגן ומנוחה); הטיילת על הנהר במרחק 10 דקות."
+    },
+    {
+     "en": "17:30 a 5-minute taxi (or a 20-minute walk uphill) to Bratislava Castle: lawns, the Baroque garden and the view. The museum inside is optional (SNM museums usually close on Mondays).",
+     "he": "17:30 מונית של 5 דקות (או 20 דקות הליכה בעלייה) לטירת ברטיסלבה: מדשאות, הגן הבארוקי והנוף. המוזיאון בפנים אופציונלי (מוזיאוני SNM בדרך כלל סגורים בימי שני)."
+    },
+    {
+     "en": "19:15 walk down (10 min) to the SNP bridge and take the lift up to the UFO deck for the sunset (about 19:50); dinner nearby, then a 15-minute walk or a short taxi back.",
+     "he": "19:15 ירידה ברגל (10 דקות) לגשר SNP ועלייה במעלית לתצפית ה-UFO לשקיעה (בסביבות 19:50); ארוחת ערב בסביבה, ואז 15 דקות הליכה או מונית קצרה חזרה."
+    }
+   ],
+   "attractions": [
+    "michael_gate",
+    "ba_castle",
+    "ufo"
+   ],
+   "no_drive_key": "no_drive_city"
+  },
+  {
+   "day": 3,
+   "date": "2027-08-24",
+   "weekday": {
+    "en": "Tue",
+    "he": "ג'"
+   },
+   "title": {
+    "en": "Zoo Bratislava with DinoPark, an afternoon rest, optional Kamzík bobsled (Tue 24)",
+    "he": "גן החיות של ברטיסלבה עם דינופארק, מנוחה, מזחלת בקמזיק כאופציה (ג' 24)"
+   },
+   "trail": "yellow",
+   "overnight": "hotel_ba",
+   "plan": [
+    {
+     "en": "08:45 taxi (12 min, ≈ €12) to Zoo Bratislava, at the gate at opening. The animals first, then the DinoPark (in the ticket) before the midday heat; lunch at the zoo.",
+     "he": "08:45 מונית (12 דקות, כ-12 €) לגן החיות של ברטיסלבה, בשער בפתיחה. קודם החיות, ואז הדינופארק (כלול בכרטיס) לפני חום הצהריים; ארוחת צהריים בגן החיות."
+    },
+    {
+     "en": "About 13:00 taxi back to the flat; rest with the A/C.",
+     "he": "בסביבות 13:00 מונית חזרה לדירה; מנוחה עם המזגן."
+    },
+    {
+     "en": "Optional, 16:30: taxi (15 min) up Kamzík hill for the summer bobsled through the forest, cooler than the city. Phone first – the sources disagree on the weekday hours. Taxi back for dinner near the flat.",
+     "he": "אופציונלי, 16:30: מונית (15 דקות) לגבעת קמזיק למזחלת הקיץ ביער, קריר יותר מהעיר. להתקשר קודם – המקורות חלוקים לגבי השעות באמצע השבוע. מונית חזרה לארוחת ערב ליד הדירה."
+    }
+   ],
+   "attractions": [
+    "ba_zoo",
+    "kamzik_bob"
+   ],
+   "route": {
+    "km": 25.7,
+    "minutes": 48,
+    "legs": [
+     {
+      "from": "Home in the heart of the City, Bratislava",
+      "to": "Zoo Bratislava + DinoPark",
+      "km": 7.4,
+      "min": 12
+     },
+     {
+      "from": "Zoo Bratislava + DinoPark",
+      "to": "Home in the heart of the City, Bratislava",
+      "km": 5.1,
+      "min": 8
+     },
+     {
+      "from": "Home in the heart of the City, Bratislava",
+      "to": "Kamzík summer bobsled",
+      "km": 7.0,
+      "min": 15
+     },
+     {
+      "from": "Kamzík summer bobsled",
+      "to": "Home in the heart of the City, Bratislava",
+      "km": 6.2,
+      "min": 13
+     }
+    ],
+    "points": [
+     {
+      "name": "Home in the heart of the City, Bratislava",
+      "lat": 48.144346,
+      "lng": 17.116323
+     },
+     {
+      "name": "Zoo Bratislava + DinoPark",
+      "lat": 48.1566878,
+      "lng": 17.0757307
+     },
+     {
+      "name": "Home in the heart of the City, Bratislava",
+      "lat": 48.144346,
+      "lng": 17.116323
+     },
+     {
+      "name": "Kamzík summer bobsled",
+      "lat": 48.1834457,
+      "lng": 17.0994302
+     },
+     {
+      "name": "Home in the heart of the City, Bratislava",
+      "lat": 48.144346,
+      "lng": 17.116323
+     }
+    ],
+    "geometry": {
+     "type": "LineString",
+     "coordinates": [
+      [
+       17.116356,
+       48.144203
+      ],
+      [
+       17.113412,
+       48.143164
+      ],
+      [
+       17.116105,
+       48.140968
+      ],
+      [
+       17.106855,
+       48.139867
+      ],
+      [
+       17.095428,
+       48.14034
+      ],
+      [
+       17.09162,
+       48.141655
+      ],
+      [
+       17.081693,
+       48.143625
+      ],
+      [
+       17.077159,
+       48.145776
+      ],
+      [
+       17.076285,
+       48.146662
+      ],
+      [
+       17.076848,
+       48.153762
+      ],
+      [
+       17.076347,
+       48.163971
+      ],
+      [
+       17.077329,
+       48.164298
+      ],
+      [
+       17.080042,
+       48.164087
+      ],
+      [
+       17.081143,
+       48.163233
+      ],
+      [
+       17.080821,
+       48.164286
+      ],
+      [
+       17.07624,
+       48.164073
+      ],
+      [
+       17.075725,
+       48.160786
+      ],
+      [
+       17.076064,
+       48.156691
+      ],
+      [
+       17.075113,
+       48.147533
+      ],
+      [
+       17.076884,
+       48.145744
+      ],
+      [
+       17.081028,
+       48.143683
+      ],
+      [
+       17.091157,
+       48.141616
+      ],
+      [
+       17.095366,
+       48.140174
+      ],
+      [
+       17.105928,
+       48.139713
+      ],
+      [
+       17.110134,
+       48.1399
+      ],
+      [
+       17.116151,
+       48.140886
+      ],
+      [
+       17.119691,
+       48.142062
+      ],
+      [
+       17.118097,
+       48.144527
+      ],
+      [
+       17.116356,
+       48.144203
+      ],
+      [
+       17.11349,
+       48.143228
+      ],
+      [
+       17.112923,
+       48.144453
+      ],
+      [
+       17.116442,
+       48.148184
+      ],
+      [
+       17.117867,
+       48.147491
+      ],
+      [
+       17.119465,
+       48.149039
+      ],
+      [
+       17.115353,
+       48.149671
+      ],
+      [
+       17.113972,
+       48.149319
+      ],
+      [
+       17.109671,
+       48.151506
+      ],
+      [
+       17.110518,
+       48.153574
+      ],
+      [
+       17.113192,
+       48.156495
+      ],
+      [
+       17.114095,
+       48.159338
+      ],
+      [
+       17.113598,
+       48.159714
+      ],
+      [
+       17.115638,
+       48.162892
+      ],
+      [
+       17.115283,
+       48.164674
+      ],
+      [
+       17.113689,
+       48.165572
+      ],
+      [
+       17.113727,
+       48.167214
+      ],
+      [
+       17.109809,
+       48.169347
+      ],
+      [
+       17.108071,
+       48.169722
+      ],
+      [
+       17.106751,
+       48.169253
+      ],
+      [
+       17.101646,
+       48.171303
+      ],
+      [
+       17.101747,
+       48.173396
+      ],
+      [
+       17.097419,
+       48.178476
+      ],
+      [
+       17.098176,
+       48.181632
+      ],
+      [
+       17.097087,
+       48.182468
+      ],
+      [
+       17.096807,
+       48.184034
+      ],
+      [
+       17.098826,
+       48.18468
+      ],
+      [
+       17.098945,
+       48.18354
+      ],
+      [
+       17.097419,
+       48.178476
+      ],
+      [
+       17.101747,
+       48.173396
+      ],
+      [
+       17.101646,
+       48.171303
+      ],
+      [
+       17.106751,
+       48.169253
+      ],
+      [
+       17.108071,
+       48.169722
+      ],
+      [
+       17.109809,
+       48.169347
+      ],
+      [
+       17.113727,
+       48.167214
+      ],
+      [
+       17.113664,
+       48.165612
+      ],
+      [
+       17.115283,
+       48.164674
+      ],
+      [
+       17.115638,
+       48.162892
+      ],
+      [
+       17.114647,
+       48.160639
+      ],
+      [
+       17.113517,
+       48.159677
+      ],
+      [
+       17.114011,
+       48.159292
+      ],
+      [
+       17.113223,
+       48.156568
+      ],
+      [
+       17.110518,
+       48.153574
+      ],
+      [
+       17.109671,
+       48.151506
+      ],
+      [
+       17.111622,
+       48.150653
+      ],
+      [
+       17.111204,
+       48.14984
+      ],
+      [
+       17.113349,
+       48.149079
+      ],
+      [
+       17.114942,
+       48.149687
+      ],
+      [
+       17.11715,
+       48.149537
+      ],
+      [
+       17.114715,
+       48.146773
+      ],
+      [
+       17.116537,
+       48.14493
+      ],
+      [
+       17.117544,
+       48.145235
+      ],
+      [
+       17.118097,
+       48.144527
+      ],
+      [
+       17.116356,
+       48.144203
+      ]
+     ]
+    },
+    "google_maps_url": "https://www.google.com/maps/dir/?api=1&origin=48.144346,17.116323&destination=48.144346,17.116323&travelmode=driving&waypoints=48.1566878%2C17.0757307%7C48.144346%2C17.116323%7C48.1834457%2C17.0994302"
+   }
+  },
+  {
+   "day": 4,
+   "date": "2027-08-25",
+   "weekday": {
+    "en": "Wed",
+    "he": "ד'"
+   },
+   "title": {
+    "en": "By boat up the Danube to Devín Castle (Wed 25)",
+    "he": "בשיט במעלה הדנובה לטירת דווין (ד' 25)"
+   },
+   "trail": "yellow",
+   "overnight": "hotel_ba",
+   "plan": [
+    {
+     "en": "09:40 walk 7 minutes to the passenger port on Fajnorovo nábrežie; 10:00 the LOD boat up the Danube to Devín (1.5 h). Buy the tickets online or at the port office, and check the 2027 days and times on lod.sk.",
+     "he": "09:40 הליכה של 7 דקות לנמל הנוסעים ב-Fajnorovo nábrežie; 10:00 הספינה של LOD במעלה הדנובה לדווין (שעה וחצי). לקנות כרטיסים באינטרנט או במשרד בנמל, ולבדוק את הימים והשעות של 2027 ב-lod.sk."
+    },
+    {
+     "en": "11:30–13:30 Devín Castle: the cliff-top ruins, the Maiden Tower and the lawns where the Morava meets the Danube; a picnic or lunch in the village.",
+     "he": "11:30–13:30 טירת דווין: החורבות על הצוק, 'מגדל העלמה' והמדשאות במקום שבו המורבה פוגשת את הדנובה; פיקניק או ארוחת צהריים בכפר."
+    },
+    {
+     "en": "About 14:00 a taxi back to the flat (20 min, ≈ €20); rest and pack. Evening: a last walk in the old town.",
+     "he": "בסביבות 14:00 מונית חזרה לדירה (20 דקות, כ-20 €); מנוחה ואריזה. בערב: הליכה אחרונה בעיר העתיקה."
+    }
+   ],
+   "attractions": [
+    "devin"
+   ],
+   "route": {
+    "km": 12.6,
+    "minutes": 20,
+    "legs": [
+     {
+      "from": "Devín Castle",
+      "to": "Home in the heart of the City, Bratislava",
+      "km": 12.6,
+      "min": 20
+     }
+    ],
+    "points": [
+     {
+      "name": "Devín Castle",
+      "lat": 48.1738903,
+      "lng": 16.9781171
+     },
+     {
+      "name": "Home in the heart of the City, Bratislava",
+      "lat": 48.144346,
+      "lng": 17.116323
+     }
+    ],
+    "geometry": {
+     "type": "LineString",
+     "coordinates": [
+      [
+       16.978471,
+       48.175001
+      ],
+      [
+       16.981123,
+       48.17591
+      ],
+      [
+       16.983128,
+       48.175119
+      ],
+      [
+       16.984293,
+       48.175609
+      ],
+      [
+       16.986828,
+       48.173101
+      ],
+      [
+       16.987342,
+       48.170874
+      ],
+      [
+       16.992324,
+       48.169257
+      ],
+      [
+       17.001662,
+       48.161763
+      ],
+      [
+       17.008121,
+       48.158246
+      ],
+      [
+       17.016143,
+       48.156329
+      ],
+      [
+       17.020519,
+       48.154017
+      ],
+      [
+       17.024318,
+       48.152723
+      ],
+      [
+       17.039295,
+       48.150222
+      ],
+      [
+       17.048183,
+       48.147358
+      ],
+      [
+       17.054648,
+       48.146869
+      ],
+      [
+       17.059911,
+       48.147122
+      ],
+      [
+       17.063509,
+       48.148174
+      ],
+      [
+       17.073945,
+       48.147912
+      ],
+      [
+       17.075294,
+       48.147414
+      ],
+      [
+       17.076965,
+       48.145693
+      ],
+      [
+       17.081028,
+       48.143683
+      ],
+      [
+       17.091157,
+       48.141616
+      ],
+      [
+       17.094069,
+       48.140429
+      ],
+      [
+       17.099453,
+       48.139889
+      ],
+      [
+       17.110134,
+       48.1399
+      ],
+      [
+       17.116356,
+       48.140925
+      ],
+      [
+       17.119691,
+       48.142062
+      ],
+      [
+       17.118097,
+       48.144527
+      ],
+      [
+       17.116356,
+       48.144203
+      ]
+     ]
+    },
+    "google_maps_url": "https://www.google.com/maps/dir/?api=1&origin=48.1738903,16.9781171&destination=48.144346,17.116323&travelmode=driving"
+   }
+  },
+  {
+   "day": 5,
+   "date": "2027-08-26",
+   "weekday": {
+    "en": "Thu",
+    "he": "ה'"
+   },
+   "title": {
+    "en": "Car at Bratislava Airport, drive to Banská Bystrica (Thu 26)",
+    "he": "רכב בשדה התעופה של ברטיסלבה, נסיעה לבנסקה ביסטריצה (ה' 26)"
+   },
+   "trail": "green",
+   "overnight": "hotel_bb",
+   "plan": [
+    {
+     "en": "10:00 check out and take a taxi with your boosters to Bratislava Airport (13 min, ≈ €20). 10:30 pick up the car at the Alamo desk in the terminal (open 08:00–21:00) and fit the 2 boosters.",
+     "he": "10:00 צ'ק-אאוט ומונית עם הבוסטרים לשדה התעופה של ברטיסלבה (13 דקות, כ-20 €). 10:30 איסוף הרכב בדלפק Alamo בטרמינל (פתוח 08:00–21:00) והתקנת 2 הבוסטרים."
+    },
+    {
+     "en": "Drive 2h03 (201 km) via Trnava, Nitra and Zvolen (D1 motorway, then the R1 expressway) with a lunch stop; arrive at about 13:45–14:15 (check-in from 14:00, arranged with the host in advance – there is no reception). Groceries on the way.",
+     "he": "נסיעה של שעתיים ו-3 דקות (201 ק\"מ) דרך טרנבה, ניטרה וזבולן (כביש מהיר D1 ואחריו כביש R1) עם עצירה לארוחת צהריים; הגעה בסביבות 13:45–14:15 (צ'ק-אין מ-14:00, בתיאום מראש עם המארח – אין קבלה). קניות בדרך."
+    },
+    {
+     "en": "Optional instead of the straight drive: Aquapark Senec, 20 minutes from the airport, 11:00–14:30 with the 3.5-hour ticket, then 1h55 to the apartment (arrive about 16:30).",
+     "he": "אופציה במקום הנסיעה הישירה: אקווה-פארק סנץ, 20 דקות מהשדה, 11:00–14:30 עם כרטיס ל-3.5 שעות, ואז שעה ו-55 דקות לדירה (הגעה בסביבות 16:30)."
+    },
+    {
+     "en": "17:00 the main square, Námestie SNP: colourful houses, the leaning clock tower and fountains; ice cream and dinner in town.",
+     "he": "17:00 הכיכר הראשית, נאמסטי SNP: בתים צבעוניים, מגדל השעון הנטוי ומזרקות; גלידה וארוחת ערב בעיר."
+    }
+   ],
+   "attractions": [
+    "bb_square",
+    "senec"
+   ],
+   "route": {
+    "km": 211.3,
+    "minutes": 135,
+    "legs": [
+     {
+      "from": "Home in the heart of the City, Bratislava",
+      "to": "Bratislava Airport (BTS) – car",
+      "km": 10.3,
+      "min": 13
+     },
+     {
+      "from": "Bratislava Airport (BTS) – car",
+      "to": "Apartmán Danka, Banská Bystrica",
+      "km": 201.0,
+      "min": 123
+     }
+    ],
+    "points": [
+     {
+      "name": "Home in the heart of the City, Bratislava",
+      "lat": 48.144346,
+      "lng": 17.116323
+     },
+     {
+      "name": "Bratislava Airport (BTS) – car",
+      "lat": 48.1693871,
+      "lng": 17.2073656
+     },
+     {
+      "name": "Apartmán Danka, Banská Bystrica",
+      "lat": 48.743005,
+      "lng": 19.15756
+     }
+    ],
+    "geometry": {
+     "type": "LineString",
+     "coordinates": [
+      [
+       17.116356,
+       48.144203
+      ],
+      [
+       17.174826,
+       48.142914
+      ],
+      [
+       17.186154,
+       48.170048
+      ],
+      [
+       17.200601,
+       48.170857
+      ],
+      [
+       17.187483,
+       48.171264
+      ],
+      [
+       17.193537,
+       48.180057
+      ],
+      [
+       17.243876,
+       48.207367
+      ],
+      [
+       17.332697,
+       48.21802
+      ],
+      [
+       17.376573,
+       48.240685
+      ],
+      [
+       17.437887,
+       48.253857
+      ],
+      [
+       17.496711,
+       48.293049
+      ],
+      [
+       17.576822,
+       48.313064
+      ],
+      [
+       17.627946,
+       48.335445
+      ],
+      [
+       17.65953,
+       48.300604
+      ],
+      [
+       17.706539,
+       48.284117
+      ],
+      [
+       17.734565,
+       48.261
+      ],
+      [
+       17.77042,
+       48.255914
+      ],
+      [
+       17.797448,
+       48.266423
+      ],
+      [
+       17.831385,
+       48.267962
+      ],
+      [
+       17.952513,
+       48.326374
+      ],
+      [
+       18.01017,
+       48.315002
+      ],
+      [
+       18.024784,
+       48.298118
+      ],
+      [
+       18.070801,
+       48.285663
+      ],
+      [
+       18.119888,
+       48.29724
+      ],
+      [
+       18.151086,
+       48.313794
+      ],
+      [
+       18.18971,
+       48.317517
+      ],
+      [
+       18.234499,
+       48.339036
+      ],
+      [
+       18.303098,
+       48.330314
+      ],
+      [
+       18.37481,
+       48.350963
+      ],
+      [
+       18.41727,
+       48.34142
+      ],
+      [
+       18.449054,
+       48.35361
+      ],
+      [
+       18.48991,
+       48.354186
+      ],
+      [
+       18.515351,
+       48.372603
+      ],
+      [
+       18.580441,
+       48.36267
+      ],
+      [
+       18.607702,
+       48.375772
+      ],
+      [
+       18.621866,
+       48.402509
+      ],
+      [
+       18.646287,
+       48.408457
+      ],
+      [
+       18.696253,
+       48.441132
+      ],
+      [
+       18.692524,
+       48.464563
+      ],
+      [
+       18.729546,
+       48.478078
+      ],
+      [
+       18.739689,
+       48.532843
+      ],
+      [
+       18.815608,
+       48.549393
+      ],
+      [
+       18.823097,
+       48.570712
+      ],
+      [
+       18.84845,
+       48.583014
+      ],
+      [
+       18.951935,
+       48.585669
+      ],
+      [
+       19.022946,
+       48.562609
+      ],
+      [
+       19.075719,
+       48.569941
+      ],
+      [
+       19.121122,
+       48.605943
+      ],
+      [
+       19.137419,
+       48.728545
+      ],
+      [
+       19.15703,
+       48.735212
+      ],
+      [
+       19.157642,
+       48.743071
+      ]
+     ]
+    },
+    "google_maps_url": "https://www.google.com/maps/dir/?api=1&origin=48.144346,17.116323&destination=48.743005,19.15756&travelmode=driving&waypoints=48.1693871%2C17.2073656"
+   }
+  },
+  {
+   "day": 6,
+   "date": "2027-08-27",
+   "weekday": {
+    "en": "Fri",
+    "he": "ו'"
+   },
+   "title": {
+    "en": "Bojnice: the fairy-tale castle and Slovakia's oldest zoo (Fri 27)",
+    "he": "בויניצה: טירת האגדות וגן החיות הוותיק בסלובקיה (ו' 27)"
+   },
+   "trail": "blue",
+   "overnight": "hotel_bb",
+   "plan": [
+    {
+     "en": "08:45 drive 1h13 (84 km) to Bojnice and park once for both.",
+     "he": "08:45 נסיעה של שעה ו-13 דקות (84 ק\"מ) לבויניצה, וחניה אחת לשניהם."
+    },
+    {
+     "en": "10:00 the castle tour (about 1 h; tickets at the gate), then lunch near the castle.",
+     "he": "10:00 הסיור בטירה (כשעה; כרטיסים בשער), ואז ארוחת צהריים ליד הטירה."
+    },
+    {
+     "en": "13:00–15:30 Bojnice Zoo, right next to the castle.",
+     "he": "13:00–15:30 גן החיות של בויניצה, ממש ליד הטירה."
+    },
+    {
+     "en": "16:00 drive back (1h15); dinner at the apartment.",
+     "he": "16:00 נסיעה חזרה (שעה ו-15 דקות); ארוחת ערב בדירה."
+    }
+   ],
+   "attractions": [
+    "bojnice_castle",
+    "bojnice_zoo"
+   ],
+   "route": {
+    "km": 167.5,
+    "minutes": 148,
+    "legs": [
+     {
+      "from": "Apartmán Danka, Banská Bystrica",
+      "to": "Bojnice Castle and Zoo",
+      "km": 84.2,
+      "min": 73
+     },
+     {
+      "from": "Bojnice Castle and Zoo",
+      "to": "Apartmán Danka, Banská Bystrica",
+      "km": 83.3,
+      "min": 75
+     }
+    ],
+    "points": [
+     {
+      "name": "Apartmán Danka, Banská Bystrica",
+      "lat": 48.743005,
+      "lng": 19.15756
+     },
+     {
+      "name": "Bojnice Castle and Zoo",
+      "lat": 48.7802456,
+      "lng": 18.5775439
+     },
+     {
+      "name": "Apartmán Danka, Banská Bystrica",
+      "lat": 48.743005,
+      "lng": 19.15756
+     }
+    ],
+    "geometry": {
+     "type": "LineString",
+     "coordinates": [
+      [
+       19.157642,
+       48.743071
+      ],
+      [
+       19.157029,
+       48.747003
+      ],
+      [
+       19.140604,
+       48.75005
+      ],
+      [
+       19.132451,
+       48.73787
+      ],
+      [
+       19.137797,
+       48.73133
+      ],
+      [
+       19.138745,
+       48.707987
+      ],
+      [
+       19.131863,
+       48.695717
+      ],
+      [
+       19.132303,
+       48.664304
+      ],
+      [
+       19.120947,
+       48.646909
+      ],
+      [
+       19.118459,
+       48.624211
+      ],
+      [
+       19.120573,
+       48.605455
+      ],
+      [
+       19.097127,
+       48.592022
+      ],
+      [
+       19.074521,
+       48.569424
+      ],
+      [
+       19.022957,
+       48.56271
+      ],
+      [
+       19.009156,
+       48.564196
+      ],
+      [
+       19.000959,
+       48.568996
+      ],
+      [
+       18.991076,
+       48.570065
+      ],
+      [
+       18.984684,
+       48.578291
+      ],
+      [
+       18.979138,
+       48.581359
+      ],
+      [
+       18.964028,
+       48.582189
+      ],
+      [
+       18.951583,
+       48.585794
+      ],
+      [
+       18.940321,
+       48.582434
+      ],
+      [
+       18.921009,
+       48.586561
+      ],
+      [
+       18.882863,
+       48.588473
+      ],
+      [
+       18.868717,
+       48.583474
+      ],
+      [
+       18.849621,
+       48.583495
+      ],
+      [
+       18.842143,
+       48.578408
+      ],
+      [
+       18.83761,
+       48.57794
+      ],
+      [
+       18.832286,
+       48.5884
+      ],
+      [
+       18.822067,
+       48.596335
+      ],
+      [
+       18.801408,
+       48.620482
+      ],
+      [
+       18.782103,
+       48.62845
+      ],
+      [
+       18.769078,
+       48.643449
+      ],
+      [
+       18.754921,
+       48.65187
+      ],
+      [
+       18.734084,
+       48.658633
+      ],
+      [
+       18.729967,
+       48.666415
+      ],
+      [
+       18.737704,
+       48.677428
+      ],
+      [
+       18.741248,
+       48.699283
+      ],
+      [
+       18.748181,
+       48.714643
+      ],
+      [
+       18.758337,
+       48.718091
+      ],
+      [
+       18.757536,
+       48.722845
+      ],
+      [
+       18.761632,
+       48.727767
+      ],
+      [
+       18.759735,
+       48.734312
+      ],
+      [
+       18.765086,
+       48.744588
+      ],
+      [
+       18.761551,
+       48.767249
+      ],
+      [
+       18.736178,
+       48.774395
+      ],
+      [
+       18.680872,
+       48.782559
+      ],
+      [
+       18.676629,
+       48.781364
+      ],
+      [
+       18.674191,
+       48.776118
+      ],
+      [
+       18.650128,
+       48.770258
+      ],
+      [
+       18.632346,
+       48.768713
+      ],
+      [
+       18.622058,
+       48.768662
+      ],
+      [
+       18.619079,
+       48.772967
+      ],
+      [
+       18.584313,
+       48.780857
+      ],
+      [
+       18.582748,
+       48.77876
+      ],
+      [
+       18.579256,
+       48.77949
+      ],
+      [
+       18.582748,
+       48.77876
+      ],
+      [
+       18.584313,
+       48.780857
+      ],
+      [
+       18.61894,
+       48.77273
+      ],
+      [
+       18.62642,
+       48.773698
+      ],
+      [
+       18.627742,
+       48.770784
+      ],
+      [
+       18.646584,
+       48.769634
+      ],
+      [
+       18.647376,
+       48.766306
+      ],
+      [
+       18.651871,
+       48.771135
+      ],
+      [
+       18.674652,
+       48.776289
+      ],
+      [
+       18.676475,
+       48.781213
+      ],
+      [
+       18.680872,
+       48.782559
+      ],
+      [
+       18.736178,
+       48.774395
+      ],
+      [
+       18.762609,
+       48.76656
+      ],
+      [
+       18.765086,
+       48.744588
+      ],
+      [
+       18.759735,
+       48.734312
+      ],
+      [
+       18.761632,
+       48.727767
+      ],
+      [
+       18.757485,
+       48.723055
+      ],
+      [
+       18.758337,
+       48.718091
+      ],
+      [
+       18.749055,
+       48.715362
+      ],
+      [
+       18.746817,
+       48.712616
+      ],
+      [
+       18.741248,
+       48.699283
+      ],
+      [
+       18.737704,
+       48.677428
+      ],
+      [
+       18.729997,
+       48.666554
+      ],
+      [
+       18.731006,
+       48.662392
+      ],
+      [
+       18.73538,
+       48.657804
+      ],
+      [
+       18.750492,
+       48.653783
+      ],
+      [
+       18.766493,
+       48.645232
+      ],
+      [
+       18.781811,
+       48.628649
+      ],
+      [
+       18.800986,
+       48.620423
+      ],
+      [
+       18.822067,
+       48.596335
+      ],
+      [
+       18.832133,
+       48.588345
+      ],
+      [
+       18.836989,
+       48.576459
+      ],
+      [
+       18.849326,
+       48.583314
+      ],
+      [
+       18.868279,
+       48.583307
+      ],
+      [
+       18.882952,
+       48.588365
+      ],
+      [
+       18.921002,
+       48.586457
+      ],
+      [
+       18.940402,
+       48.58233
+      ],
+      [
+       18.951935,
+       48.585669
+      ],
+      [
+       18.96378,
+       48.58213
+      ],
+      [
+       18.979297,
+       48.5812
+      ],
+      [
+       18.984536,
+       48.578233
+      ],
+      [
+       18.990984,
+       48.569983
+      ],
+      [
+       19.000928,
+       48.568894
+      ],
+      [
+       19.009086,
+       48.564108
+      ],
+      [
+       19.022946,
+       48.562609
+      ],
+      [
+       19.07461,
+       48.569347
+      ],
+      [
+       19.097233,
+       48.59195
+      ],
+      [
+       19.120749,
+       48.605336
+      ],
+      [
+       19.118697,
+       48.62422
+      ],
+      [
+       19.12098,
+       48.645622
+      ],
+      [
+       19.132725,
+       48.665037
+      ],
+      [
+       19.132095,
+       48.695693
+      ],
+      [
+       19.138996,
+       48.708032
+      ],
+      [
+       19.137419,
+       48.728545
+      ],
+      [
+       19.140118,
+       48.731278
+      ],
+      [
+       19.15703,
+       48.735212
+      ],
+      [
+       19.155089,
+       48.738126
+      ],
+      [
+       19.158245,
+       48.739103
+      ],
+      [
+       19.157642,
+       48.743071
+      ]
+     ]
+    },
+    "google_maps_url": "https://www.google.com/maps/dir/?api=1&origin=48.743005,19.15756&destination=48.743005,19.15756&travelmode=driving&waypoints=48.7802456%2C18.5775439"
+   }
+  },
+  {
+   "day": 7,
+   "date": "2027-08-28",
+   "weekday": {
+    "en": "Sat",
+    "he": "ש'"
+   },
+   "title": {
+    "en": "Habakuky fairy-tale village and the Donovaly bobsled (Sat 28)",
+    "he": "כפר האגדות הבקוקי ומזחלת הקיץ בדונובלי (ש' 28)"
+   },
+   "trail": "blue",
+   "overnight": "hotel_bb",
+   "plan": [
+    {
+     "en": "09:30 drive 30 minutes (26 km) to Donovaly.",
+     "he": "09:30 נסיעה של 30 דקות (26 ק\"מ) לדונובלי."
+    },
+    {
+     "en": "10:00–13:00 Habakuky: the fairy-tale village with costumed characters, games and shows.",
+     "he": "10:00–13:00 הבקוקי: כפר האגדות עם דמויות בתחפושות, משחקים והצגות."
+    },
+    {
+     "en": "Lunch at Donovaly, then the summer bobsled (2 rides, each child on a parent's sled) and the playgrounds by the slope.",
+     "he": "ארוחת צהריים בדונובלי, ואז מזחלת הקיץ (2 נסיעות, כל ילד על המזחלת של הורה) ומגרשי המשחקים ליד המדרון."
+    },
+    {
+     "en": "15:00 back to the apartment (30 min); a quiet evening. On a very hot day, swap the whole day for Aquapark Tatralandia (1h20 each way).",
+     "he": "15:00 חזרה לדירה (30 דקות); ערב שקט. ביום חם מאוד אפשר להחליף את כל היום באקווה-פארק טטרלנדיה (שעה ו-20 דקות לכל כיוון)."
+    }
+   ],
+   "attractions": [
+    "habakuky",
+    "donovaly_bob",
+    "tatralandia"
+   ],
+   "route": {
+    "km": 52.4,
+    "minutes": 59,
+    "legs": [
+     {
+      "from": "Apartmán Danka, Banská Bystrica",
+      "to": "Habakuky and the Donovaly bobsled",
+      "km": 26.2,
+      "min": 30
+     },
+     {
+      "from": "Habakuky and the Donovaly bobsled",
+      "to": "Apartmán Danka, Banská Bystrica",
+      "km": 26.2,
+      "min": 29
+     }
+    ],
+    "points": [
+     {
+      "name": "Apartmán Danka, Banská Bystrica",
+      "lat": 48.743005,
+      "lng": 19.15756
+     },
+     {
+      "name": "Habakuky and the Donovaly bobsled",
+      "lat": 48.8791134,
+      "lng": 19.2329435
+     },
+     {
+      "name": "Apartmán Danka, Banská Bystrica",
+      "lat": 48.743005,
+      "lng": 19.15756
+     }
+    ],
+    "geometry": {
+     "type": "LineString",
+     "coordinates": [
+      [
+       19.157642,
+       48.743071
+      ],
+      [
+       19.155585,
+       48.745244
+      ],
+      [
+       19.157029,
+       48.747003
+      ],
+      [
+       19.156277,
+       48.746164
+      ],
+      [
+       19.154264,
+       48.747452
+      ],
+      [
+       19.139685,
+       48.750767
+      ],
+      [
+       19.139084,
+       48.763565
+      ],
+      [
+       19.135715,
+       48.766942
+      ],
+      [
+       19.131847,
+       48.773944
+      ],
+      [
+       19.12683,
+       48.778455
+      ],
+      [
+       19.118624,
+       48.778212
+      ],
+      [
+       19.116081,
+       48.778964
+      ],
+      [
+       19.110549,
+       48.783675
+      ],
+      [
+       19.108729,
+       48.787116
+      ],
+      [
+       19.102222,
+       48.79092
+      ],
+      [
+       19.097962,
+       48.796379
+      ],
+      [
+       19.098252,
+       48.803553
+      ],
+      [
+       19.095802,
+       48.808886
+      ],
+      [
+       19.100336,
+       48.815758
+      ],
+      [
+       19.100126,
+       48.829899
+      ],
+      [
+       19.102329,
+       48.831552
+      ],
+      [
+       19.116011,
+       48.835827
+      ],
+      [
+       19.115023,
+       48.842832
+      ],
+      [
+       19.117181,
+       48.847055
+      ],
+      [
+       19.122552,
+       48.848086
+      ],
+      [
+       19.127751,
+       48.851362
+      ],
+      [
+       19.14105,
+       48.854072
+      ],
+      [
+       19.156966,
+       48.859942
+      ],
+      [
+       19.16223,
+       48.8629
+      ],
+      [
+       19.165261,
+       48.863042
+      ],
+      [
+       19.171708,
+       48.860919
+      ],
+      [
+       19.191521,
+       48.865338
+      ],
+      [
+       19.194409,
+       48.868978
+      ],
+      [
+       19.193759,
+       48.871592
+      ],
+      [
+       19.19692,
+       48.87285
+      ],
+      [
+       19.197313,
+       48.875646
+      ],
+      [
+       19.211126,
+       48.878794
+      ],
+      [
+       19.212617,
+       48.881164
+      ],
+      [
+       19.22184,
+       48.880529
+      ],
+      [
+       19.223895,
+       48.877894
+      ],
+      [
+       19.232798,
+       48.879184
+      ],
+      [
+       19.223895,
+       48.877894
+      ],
+      [
+       19.22184,
+       48.880529
+      ],
+      [
+       19.212617,
+       48.881164
+      ],
+      [
+       19.211126,
+       48.878794
+      ],
+      [
+       19.197313,
+       48.875646
+      ],
+      [
+       19.19692,
+       48.87285
+      ],
+      [
+       19.193759,
+       48.871592
+      ],
+      [
+       19.194409,
+       48.868978
+      ],
+      [
+       19.191521,
+       48.865338
+      ],
+      [
+       19.171708,
+       48.860919
+      ],
+      [
+       19.16542,
+       48.863009
+      ],
+      [
+       19.16223,
+       48.8629
+      ],
+      [
+       19.156966,
+       48.859942
+      ],
+      [
+       19.14105,
+       48.854072
+      ],
+      [
+       19.127751,
+       48.851362
+      ],
+      [
+       19.122552,
+       48.848086
+      ],
+      [
+       19.117181,
+       48.847055
+      ],
+      [
+       19.115023,
+       48.842832
+      ],
+      [
+       19.116011,
+       48.835827
+      ],
+      [
+       19.102329,
+       48.831552
+      ],
+      [
+       19.100126,
+       48.829899
+      ],
+      [
+       19.100336,
+       48.815758
+      ],
+      [
+       19.095802,
+       48.808886
+      ],
+      [
+       19.098252,
+       48.803553
+      ],
+      [
+       19.097962,
+       48.796379
+      ],
+      [
+       19.102222,
+       48.79092
+      ],
+      [
+       19.108729,
+       48.787116
+      ],
+      [
+       19.110549,
+       48.783675
+      ],
+      [
+       19.116081,
+       48.778964
+      ],
+      [
+       19.118624,
+       48.778212
+      ],
+      [
+       19.12683,
+       48.778455
+      ],
+      [
+       19.131847,
+       48.773944
+      ],
+      [
+       19.135715,
+       48.766942
+      ],
+      [
+       19.139084,
+       48.763565
+      ],
+      [
+       19.139936,
+       48.756994
+      ],
+      [
+       19.139055,
+       48.749925
+      ],
+      [
+       19.143433,
+       48.74977
+      ],
+      [
+       19.15391,
+       48.747234
+      ],
+      [
+       19.156132,
+       48.745924
+      ],
+      [
+       19.156992,
+       48.747077
+      ],
+      [
+       19.15522,
+       48.745184
+      ],
+      [
+       19.157642,
+       48.743071
+      ]
+     ]
+    },
+    "google_maps_url": "https://www.google.com/maps/dir/?api=1&origin=48.743005,19.15756&destination=48.743005,19.15756&travelmode=driving&waypoints=48.8791134%2C19.2329435"
+   }
+  },
+  {
+   "day": 8,
+   "date": "2027-08-29",
+   "weekday": {
+    "en": "Sun",
+    "he": "א'"
+   },
+   "title": {
+    "en": "Čierny Hron forest railway, optional Bystrianska Cave (Sun 29, public holiday)",
+    "he": "רכבת היער של צ'יירני הרון, מערת ביסטריאנסקה כאופציה (א' 29, חג)"
+   },
+   "trail": "blue",
+   "overnight": "hotel_bb",
+   "plan": [
+    {
+     "en": "09:00 drive 51 minutes (48 km) to Čierny Balog. Sunday 29 Aug is SNP Day, a public holiday – come early and buy the tickets at the station office (cards) or on the train (cash).",
+     "he": "09:00 נסיעה של 51 דקות (48 ק\"מ) לצ'יירני בלוג. יום א' 29 באוגוסט הוא יום ההתקוממות הלאומית, חג – להגיע מוקדם ולקנות כרטיסים במשרד בתחנה (אשראי) או ברכבת (מזומן)."
+    },
+    {
+     "en": "10:00–12:30 the forest railway: a return trip on one route with a stop at the far end; lunch in Čierny Balog.",
+     "he": "10:00–12:30 רכבת היער: נסיעה הלוך-חזור במסלול אחד עם עצירה בקצה; ארוחת צהריים בצ'יירני בלוג."
+    },
+    {
+     "en": "Optional, 13:30: Bystrianska Cave (25 min away; tours every hour; jackets).",
+     "he": "אופציונלי, 13:30: מערת ביסטריאנסקה (25 דקות משם; סיורים כל שעה; מעילים)."
+    },
+    {
+     "en": "15:30 drive back to Banská Bystrica (42 min).",
+     "he": "15:30 נסיעה חזרה לבנסקה ביסטריצה (42 דקות)."
+    }
+   ],
+   "attractions": [
+    "chz",
+    "bystrianska"
+   ],
+   "route": {
+    "km": 106.5,
+    "minutes": 118,
+    "legs": [
+     {
+      "from": "Apartmán Danka, Banská Bystrica",
+      "to": "Čierny Balog forest railway",
+      "km": 48.4,
+      "min": 51
+     },
+     {
+      "from": "Čierny Balog forest railway",
+      "to": "Bystrianska Cave",
+      "km": 19.1,
+      "min": 25
+     },
+     {
+      "from": "Bystrianska Cave",
+      "to": "Apartmán Danka, Banská Bystrica",
+      "km": 39.0,
+      "min": 42
+     }
+    ],
+    "points": [
+     {
+      "name": "Apartmán Danka, Banská Bystrica",
+      "lat": 48.743005,
+      "lng": 19.15756
+     },
+     {
+      "name": "Čierny Balog forest railway",
+      "lat": 48.7462689,
+      "lng": 19.6573475
+     },
+     {
+      "name": "Bystrianska Cave",
+      "lat": 48.8400347,
+      "lng": 19.5958323
+     },
+     {
+      "name": "Apartmán Danka, Banská Bystrica",
+      "lat": 48.743005,
+      "lng": 19.15756
+     }
+    ],
+    "geometry": {
+     "type": "LineString",
+     "coordinates": [
+      [
+       19.157642,
+       48.743071
+      ],
+      [
+       19.177376,
+       48.743135
+      ],
+      [
+       19.187059,
+       48.739951
+      ],
+      [
+       19.22496,
+       48.743414
+      ],
+      [
+       19.234349,
+       48.746388
+      ],
+      [
+       19.250021,
+       48.746749
+      ],
+      [
+       19.258696,
+       48.754798
+      ],
+      [
+       19.280304,
+       48.764002
+      ],
+      [
+       19.287275,
+       48.769445
+      ],
+      [
+       19.315609,
+       48.778275
+      ],
+      [
+       19.337793,
+       48.780849
+      ],
+      [
+       19.344332,
+       48.785157
+      ],
+      [
+       19.369619,
+       48.794713
+      ],
+      [
+       19.37849,
+       48.795818
+      ],
+      [
+       19.382965,
+       48.799974
+      ],
+      [
+       19.41299,
+       48.815104
+      ],
+      [
+       19.432782,
+       48.818189
+      ],
+      [
+       19.460889,
+       48.809432
+      ],
+      [
+       19.472971,
+       48.812465
+      ],
+      [
+       19.492441,
+       48.814162
+      ],
+      [
+       19.501691,
+       48.817659
+      ],
+      [
+       19.517716,
+       48.81036
+      ],
+      [
+       19.535212,
+       48.812627
+      ],
+      [
+       19.545652,
+       48.807824
+      ],
+      [
+       19.551493,
+       48.802512
+      ],
+      [
+       19.556917,
+       48.803643
+      ],
+      [
+       19.56987,
+       48.812404
+      ],
+      [
+       19.582783,
+       48.813345
+      ],
+      [
+       19.605218,
+       48.811272
+      ],
+      [
+       19.63931,
+       48.797626
+      ],
+      [
+       19.644829,
+       48.773382
+      ],
+      [
+       19.6315,
+       48.765126
+      ],
+      [
+       19.627403,
+       48.757779
+      ],
+      [
+       19.63083,
+       48.755013
+      ],
+      [
+       19.657406,
+       48.746338
+      ],
+      [
+       19.658945,
+       48.745776
+      ],
+      [
+       19.647408,
+       48.747199
+      ],
+      [
+       19.64282,
+       48.75192
+      ],
+      [
+       19.63083,
+       48.755013
+      ],
+      [
+       19.627403,
+       48.757779
+      ],
+      [
+       19.6315,
+       48.765126
+      ],
+      [
+       19.644829,
+       48.773382
+      ],
+      [
+       19.639474,
+       48.797898
+      ],
+      [
+       19.604317,
+       48.811544
+      ],
+      [
+       19.573592,
+       48.812662
+      ],
+      [
+       19.572966,
+       48.815098
+      ],
+      [
+       19.567165,
+       48.813266
+      ],
+      [
+       19.560804,
+       48.817711
+      ],
+      [
+       19.562604,
+       48.825312
+      ],
+      [
+       19.568745,
+       48.831182
+      ],
+      [
+       19.59071,
+       48.840232
+      ],
+      [
+       19.596352,
+       48.84121
+      ],
+      [
+       19.595825,
+       48.840053
+      ],
+      [
+       19.596462,
+       48.841328
+      ],
+      [
+       19.590236,
+       48.840072
+      ],
+      [
+       19.567444,
+       48.83028
+      ],
+      [
+       19.562604,
+       48.825312
+      ],
+      [
+       19.556311,
+       48.809771
+      ],
+      [
+       19.551954,
+       48.80617
+      ],
+      [
+       19.547541,
+       48.805972
+      ],
+      [
+       19.534059,
+       48.812854
+      ],
+      [
+       19.516956,
+       48.810514
+      ],
+      [
+       19.501329,
+       48.817696
+      ],
+      [
+       19.492441,
+       48.814162
+      ],
+      [
+       19.472971,
+       48.812465
+      ],
+      [
+       19.460889,
+       48.809432
+      ],
+      [
+       19.437903,
+       48.817572
+      ],
+      [
+       19.429337,
+       48.817941
+      ],
+      [
+       19.412743,
+       48.815005
+      ],
+      [
+       19.382965,
+       48.799974
+      ],
+      [
+       19.37849,
+       48.795818
+      ],
+      [
+       19.369619,
+       48.794713
+      ],
+      [
+       19.344332,
+       48.785157
+      ],
+      [
+       19.337793,
+       48.780849
+      ],
+      [
+       19.315609,
+       48.778275
+      ],
+      [
+       19.287275,
+       48.769445
+      ],
+      [
+       19.280304,
+       48.764002
+      ],
+      [
+       19.258902,
+       48.754923
+      ],
+      [
+       19.250021,
+       48.746749
+      ],
+      [
+       19.234349,
+       48.746388
+      ],
+      [
+       19.225167,
+       48.743442
+      ],
+      [
+       19.187062,
+       48.740053
+      ],
+      [
+       19.177371,
+       48.743233
+      ],
+      [
+       19.157642,
+       48.743071
+      ]
+     ]
+    },
+    "google_maps_url": "https://www.google.com/maps/dir/?api=1&origin=48.743005,19.15756&destination=48.743005,19.15756&travelmode=driving&waypoints=48.7462689%2C19.6573475%7C48.8400347%2C19.5958323"
+   }
+  },
+  {
+   "day": 9,
+   "date": "2027-08-30",
+   "weekday": {
+    "en": "Mon",
+    "he": "ב'"
+   },
+   "title": {
+    "en": "Banská Štiavnica: into an old silver mine, then Počúvadlo lake (Mon 30)",
+    "he": "בנסקה שטיאבניצה: לתוך מכרה כסף ישן, ואז אגם פוצ'ובדלו (ב' 30)"
+   },
+   "trail": "blue",
+   "overnight": "hotel_bb",
+   "plan": [
+    {
+     "en": "09:00 drive 42 minutes (50 km) to the Mining Museum in Nature above Banská Štiavnica.",
+     "he": "09:00 נסיעה של 42 דקות (50 ק\"מ) למוזיאון הכרייה בטבע מעל בנסקה שטיאבניצה."
+    },
+    {
+     "en": "10:00 the underground tour (90–100 min; helmets, coats and lamps provided; 8–10 °C – jackets and closed shoes), then the open-air exhibits.",
+     "he": "10:00 הסיור במכרה (90–100 דקות; קסדות, מעילים ופנסים במקום; 8–10 מעלות – מעילים ונעליים סגורות), ואחריו התערוכה בחוץ."
+    },
+    {
+     "en": "Lunch in Banská Štiavnica, the old silver-mining town.",
+     "he": "ארוחת צהריים בבנסקה שטיאבניצה, עיר כריית הכסף העתיקה."
+    },
+    {
+     "en": "14:00–16:30 Počúvadlo lake (12 min): swimming and the easy path round the lake. 17:00 drive back (55 min) and pack for tomorrow.",
+     "he": "14:00–16:30 אגם פוצ'ובדלו (12 דקות): שחייה והשביל הקל סביב האגם. 17:00 נסיעה חזרה (55 דקות) ואריזה למחר."
+    }
+   ],
+   "attractions": [
+    "stiavnica_mine",
+    "pocuvadlo"
+   ],
+   "route": {
+    "km": 114.8,
+    "minutes": 109,
+    "legs": [
+     {
+      "from": "Apartmán Danka, Banská Bystrica",
+      "to": "Mining Museum in Nature, Banská Štiavnica",
+      "km": 50.0,
+      "min": 42
+     },
+     {
+      "from": "Mining Museum in Nature, Banská Štiavnica",
+      "to": "Počúvadlo lake",
+      "km": 8.1,
+      "min": 12
+     },
+     {
+      "from": "Počúvadlo lake",
+      "to": "Apartmán Danka, Banská Bystrica",
+      "km": 56.7,
+      "min": 55
+     }
+    ],
+    "points": [
+     {
+      "name": "Apartmán Danka, Banská Bystrica",
+      "lat": 48.743005,
+      "lng": 19.15756
+     },
+     {
+      "name": "Mining Museum in Nature, Banská Štiavnica",
+      "lat": 48.4512622,
+      "lng": 18.8885729
+     },
+     {
+      "name": "Počúvadlo lake",
+      "lat": 48.4075,
+      "lng": 18.854444
+     },
+     {
+      "name": "Apartmán Danka, Banská Bystrica",
+      "lat": 48.743005,
+      "lng": 19.15756
+     }
+    ],
+    "geometry": {
+     "type": "LineString",
+     "coordinates": [
+      [
+       19.157642,
+       48.743071
+      ],
+      [
+       19.157029,
+       48.747003
+      ],
+      [
+       19.140604,
+       48.75005
+      ],
+      [
+       19.132451,
+       48.73787
+      ],
+      [
+       19.137797,
+       48.73133
+      ],
+      [
+       19.138745,
+       48.707987
+      ],
+      [
+       19.131863,
+       48.695717
+      ],
+      [
+       19.132303,
+       48.664304
+      ],
+      [
+       19.120947,
+       48.646909
+      ],
+      [
+       19.120333,
+       48.605149
+      ],
+      [
+       19.097127,
+       48.592022
+      ],
+      [
+       19.074093,
+       48.569251
+      ],
+      [
+       19.032524,
+       48.56317
+      ],
+      [
+       19.010154,
+       48.564573
+      ],
+      [
+       19.002998,
+       48.558086
+      ],
+      [
+       19.00653,
+       48.529835
+      ],
+      [
+       19.001894,
+       48.515814
+      ],
+      [
+       18.992436,
+       48.509169
+      ],
+      [
+       18.97628,
+       48.50935
+      ],
+      [
+       18.959396,
+       48.501632
+      ],
+      [
+       18.945121,
+       48.48751
+      ],
+      [
+       18.94473,
+       48.471408
+      ],
+      [
+       18.932818,
+       48.475848
+      ],
+      [
+       18.920886,
+       48.471769
+      ],
+      [
+       18.911627,
+       48.475198
+      ],
+      [
+       18.899838,
+       48.459112
+      ],
+      [
+       18.891278,
+       48.458498
+      ],
+      [
+       18.893984,
+       48.456046
+      ],
+      [
+       18.888659,
+       48.45137
+      ],
+      [
+       18.880455,
+       48.439956
+      ],
+      [
+       18.865218,
+       48.439431
+      ],
+      [
+       18.8543,
+       48.432296
+      ],
+      [
+       18.860491,
+       48.422565
+      ],
+      [
+       18.856226,
+       48.407
+      ],
+      [
+       18.856275,
+       48.40468
+      ],
+      [
+       18.860491,
+       48.422565
+      ],
+      [
+       18.853323,
+       48.429724
+      ],
+      [
+       18.858398,
+       48.435468
+      ],
+      [
+       18.883339,
+       48.441658
+      ],
+      [
+       18.886963,
+       48.451569
+      ],
+      [
+       18.893243,
+       48.454145
+      ],
+      [
+       18.891278,
+       48.458498
+      ],
+      [
+       18.899838,
+       48.459112
+      ],
+      [
+       18.911627,
+       48.475198
+      ],
+      [
+       18.920886,
+       48.471769
+      ],
+      [
+       18.932818,
+       48.475848
+      ],
+      [
+       18.94473,
+       48.471408
+      ],
+      [
+       18.945121,
+       48.48751
+      ],
+      [
+       18.959396,
+       48.501632
+      ],
+      [
+       18.97628,
+       48.50935
+      ],
+      [
+       18.992436,
+       48.509169
+      ],
+      [
+       19.001988,
+       48.515902
+      ],
+      [
+       19.00653,
+       48.529835
+      ],
+      [
+       19.003802,
+       48.559591
+      ],
+      [
+       19.01105,
+       48.563766
+      ],
+      [
+       19.032984,
+       48.56311
+      ],
+      [
+       19.07461,
+       48.569347
+      ],
+      [
+       19.097233,
+       48.59195
+      ],
+      [
+       19.120553,
+       48.605089
+      ],
+      [
+       19.12098,
+       48.645622
+      ],
+      [
+       19.132725,
+       48.665037
+      ],
+      [
+       19.137419,
+       48.728545
+      ],
+      [
+       19.15703,
+       48.735212
+      ],
+      [
+       19.157642,
+       48.743071
+      ]
+     ]
+    },
+    "google_maps_url": "https://www.google.com/maps/dir/?api=1&origin=48.743005,19.15756&destination=48.743005,19.15756&travelmode=driving&waypoints=48.4512622%2C18.8885729%7C48.4075%2C18.854444"
+   }
+  },
+  {
+   "day": 10,
+   "date": "2027-08-31",
+   "weekday": {
+    "en": "Tue",
+    "he": "ג'"
+   },
+   "title": {
+    "en": "Drive to Bratislava Airport, taxi to Vienna, flight home (Tue 31)",
+    "he": "נסיעה לשדה התעופה של ברטיסלבה, מונית לווינה, טיסה הביתה (ג' 31)"
+   },
+   "trail": "green",
+   "overnight": null,
+   "plan": [
+    {
+     "en": "",
+     "he": "",
+     "flight": "back"
+    },
+    {
+     "en": "07:45 leave the apartment (check-out by 10:00 – agree the key handover with the host). Drive 2h05 (205 km) back to Bratislava Airport with one short stop, and fill the tank near the airport (full-to-full).",
+     "he": "07:45 יציאה מהדירה (צ'ק-אאוט עד 10:00 – לתאם עם המארח את מסירת המפתח). נסיעה של שעתיים ו-5 דקות (205 ק\"מ) חזרה לשדה התעופה של ברטיסלבה עם עצירה קצרה אחת, ומילוי מיכל ליד השדה (מלא-מלא)."
+    },
+    {
+     "en": "Return the car at the Alamo desk by 10:30 (exactly 5 rental days), then the pre-booked taxi with child seats to Vienna Airport (about 50 min, ≈ €90); check in by about 12:00, two hours before the 14:00 departure. Lunch at the terminal.",
+     "he": "החזרת הרכב בדלפק Alamo עד 10:30 (בדיוק 5 ימי השכרה), ואז מונית שהוזמנה מראש עם מושבי ילדים לשדה התעופה של וינה (כ-50 דקות, כ-90 €); צ'ק-אין עד 12:00 בערך, שעתיים לפני ההמראה ב-14:00. ארוחת צהריים בטרמינל."
+    }
+   ],
+   "attractions": [],
+   "route": {
+    "km": 277.9,
+    "minutes": 177,
+    "legs": [
+     {
+      "from": "Apartmán Danka, Banská Bystrica",
+      "to": "Bratislava Airport (BTS) – car",
+      "km": 204.6,
+      "min": 125
+     },
+     {
+      "from": "Bratislava Airport (BTS) – car",
+      "to": "Vienna Airport (VIE)",
+      "km": 73.3,
+      "min": 52
+     }
+    ],
+    "points": [
+     {
+      "name": "Apartmán Danka, Banská Bystrica",
+      "lat": 48.743005,
+      "lng": 19.15756
+     },
+     {
+      "name": "Bratislava Airport (BTS) – car",
+      "lat": 48.1693871,
+      "lng": 17.2073656
+     },
+     {
+      "name": "Vienna Airport (VIE)",
+      "lat": 48.1179477,
+      "lng": 16.5662578
+     }
+    ],
+    "geometry": {
+     "type": "LineString",
+     "coordinates": [
+      [
+       19.157642,
+       48.743071
+      ],
+      [
+       19.140604,
+       48.75005
+      ],
+      [
+       19.132451,
+       48.73787
+      ],
+      [
+       19.138745,
+       48.707987
+      ],
+      [
+       19.120835,
+       48.646268
+      ],
+      [
+       19.121006,
+       48.606223
+      ],
+      [
+       19.075608,
+       48.570006
+      ],
+      [
+       19.022957,
+       48.56271
+      ],
+      [
+       18.952062,
+       48.585754
+      ],
+      [
+       18.848345,
+       48.583088
+      ],
+      [
+       18.823124,
+       48.570921
+      ],
+      [
+       18.815515,
+       48.549469
+      ],
+      [
+       18.7396,
+       48.532948
+      ],
+      [
+       18.729412,
+       48.478109
+      ],
+      [
+       18.692304,
+       48.464528
+      ],
+      [
+       18.695976,
+       48.44105
+      ],
+      [
+       18.645962,
+       48.40841
+      ],
+      [
+       18.621426,
+       48.402417
+      ],
+      [
+       18.607469,
+       48.375718
+      ],
+      [
+       18.580421,
+       48.362767
+      ],
+      [
+       18.515885,
+       48.372735
+      ],
+      [
+       18.489845,
+       48.354274
+      ],
+      [
+       18.449265,
+       48.353749
+      ],
+      [
+       18.416673,
+       48.341448
+      ],
+      [
+       18.374796,
+       48.351062
+      ],
+      [
+       18.304611,
+       48.330547
+      ],
+      [
+       18.23392,
+       48.339053
+      ],
+      [
+       18.189649,
+       48.317602
+      ],
+      [
+       18.150453,
+       48.313733
+      ],
+      [
+       18.118714,
+       48.296941
+      ],
+      [
+       18.070758,
+       48.285762
+      ],
+      [
+       18.024908,
+       48.298229
+      ],
+      [
+       18.010782,
+       48.314902
+      ],
+      [
+       17.951533,
+       48.326338
+      ],
+      [
+       17.830833,
+       48.267869
+      ],
+      [
+       17.796989,
+       48.266435
+      ],
+      [
+       17.770754,
+       48.256023
+      ],
+      [
+       17.734591,
+       48.261106
+      ],
+      [
+       17.706628,
+       48.284194
+      ],
+      [
+       17.659127,
+       48.300951
+      ],
+      [
+       17.630491,
+       48.339227
+      ],
+      [
+       17.583424,
+       48.315409
+      ],
+      [
+       17.493839,
+       48.292021
+      ],
+      [
+       17.429585,
+       48.250738
+      ],
+      [
+       17.376496,
+       48.240794
+      ],
+      [
+       17.326738,
+       48.216528
+      ],
+      [
+       17.243745,
+       48.207506
+      ],
+      [
+       17.183451,
+       48.169466
+      ],
+      [
+       17.200601,
+       48.170857
+      ],
+      [
+       17.184711,
+       48.171205
+      ],
+      [
+       17.17517,
+       48.143152
+      ],
+      [
+       17.076275,
+       48.126311
+      ],
+      [
+       17.097856,
+       48.097853
+      ],
+      [
+       17.098834,
+       48.073088
+      ],
+      [
+       17.082068,
+       48.068907
+      ],
+      [
+       17.027467,
+       48.080769
+      ],
+      [
+       16.987347,
+       48.037827
+      ],
+      [
+       16.944979,
+       48.025673
+      ],
+      [
+       16.901303,
+       48.04015
+      ],
+      [
+       16.838474,
+       48.020868
+      ],
+      [
+       16.824011,
+       48.032979
+      ],
+      [
+       16.703765,
+       48.060813
+      ],
+      [
+       16.621835,
+       48.119911
+      ],
+      [
+       16.54853,
+       48.130974
+      ],
+      [
+       16.566864,
+       48.123036
+      ],
+      [
+       16.565243,
+       48.116584
+      ]
+     ]
+    },
+    "google_maps_url": "https://www.google.com/maps/dir/?api=1&origin=48.743005,19.15756&destination=48.1179477,16.5662578&travelmode=driving&waypoints=48.1693871%2C17.2073656"
+   }
+  }
+ ],
+ "routes_total": {
+  "km": 1034.0,
+  "minutes": 865
+ },
+ "budget": {
+  "lines": [
+   {
+    "key": "flights",
+    "eur": 0,
+    "status": "live",
+    "label": {
+     "en": "Flights",
+     "he": "טיסות"
+    }
+   },
+   {
+    "key": "bags",
+    "eur": 320,
+    "status": "estimate",
+    "label": {
+     "en": "Baggage – 2 cabin trolleys + 2 suitcases each way",
+     "he": "כבודה – 2 טרולים + 2 מזוודות לכל כיוון"
+    }
+   },
+   {
+    "key": "car",
+    "eur": 147.92,
+    "status": "live",
+    "label": {
+     "en": "Car – Alamo Škoda Octavia or similar, automatic, 5 days (discovercars.com)",
+     "he": "רכב – Alamo סקודה אוקטביה או דומה, אוטומטית, 5 ימים (discovercars.com)"
+    }
+   },
+   {
+    "key": "seats",
+    "eur": 212.18,
+    "status": "live",
+    "label": {
+     "en": "2 booster seats from the rental company (€0 if you bring your own)",
+     "he": "2 בוסטרים מחברת ההשכרה (0 € אם מביאים משלכם)"
+    }
+   },
+   {
+    "key": "border",
+    "eur": 0,
+    "status": "live",
+    "label": {
+     "en": "Cross-border fee",
+     "he": "עמלת מעבר גבול"
+    }
+   },
+   {
+    "key": "transfers",
+    "eur": 270,
+    "status": "estimate",
+    "label": {
+     "en": "Taxis with child seats: Vienna Airport → Bratislava flat at night (≈ €85), Bratislava days, flat → BTS for the car, BTS → Vienna Airport on the last day (≈ €90)",
+     "he": "מוניות עם מושבי ילדים: שדה התעופה של וינה ← הדירה בברטיסלבה בלילה (כ-85 €), ימי ברטיסלבה, הדירה ← שדה התעופה של ברטיסלבה לאיסוף הרכב, ושדה התעופה של ברטיסלבה ← שדה התעופה של וינה ביום האחרון (כ-90 €)"
+    }
+   },
+   {
+    "key": "vignette",
+    "eur": 0,
+    "status": "estimate",
+    "label": {
+     "en": "Motorway e-vignette (normally included with a Slovak rental car)",
+     "he": "וינייטה לכבישים מהירים (בדרך כלל כלולה ברכב שכור סלובקי)"
+    }
+   },
+   {
+    "key": "fuel",
+    "eur": 92,
+    "status": "estimate",
+    "label": {
+     "en": "Fuel – ≈ 915 km",
+     "he": "דלק – כ-915 ק\"מ"
+    }
+   },
+   {
+    "key": "parking",
+    "eur": 25,
+    "status": "estimate",
+    "label": {
+     "en": "Parking",
+     "he": "חניה"
+    }
+   },
+   {
+    "key": "hotels",
+    "eur": 1094.0,
+    "status": "live",
+    "label": {
+     "en": "Hotels – 2 stays, 9 nights, free cancellation",
+     "he": "מלונות – 2 מקומות, 9 לילות, ביטול חינם"
+    }
+   },
+   {
+    "key": "att",
+    "eur": 411,
+    "status": "mixed",
+    "label": {
+     "en": "Attractions on the planned days (optional ones not included)",
+     "he": "אטרקציות בימים המתוכננים (בלי האופציונליות)"
+    }
+   }
+  ],
+  "total_eur": 0,
+  "live_part_eur": 0,
+  "attractions_local": 411,
+  "fuel_km": 915
+ },
+ "ui": {
+  "en": {
+   "dir": "ltr",
+   "lang": "en",
+   "eyebrow": "Czechia v13 research · prices checked 26 Dec 2026 · car hire 28 Dec 2026 · awaiting your approval",
+   "total": "Estimated total",
+   "live_of": "of which {x} live prices",
+   "flights": "Flights",
+   "bases": "Bases",
+   "bases_v": "2 places",
+   "bases_s": "Bratislava flat 4 + Banská Bystrica 5 nights",
+   "driving": "Driving",
+   "drive_s": "car Days 5–10 only",
+   "changes": "How this plan was chosen",
+   "sec_flights": "Flights and alternatives",
+   "out_opts": "Outbound options",
+   "ret_opts": "Return options",
+   "option": "Option",
+   "when": "When",
+   "price4": "Price for 4",
+   "notes": "Notes",
+   "bags": "Baggage",
+   "fl_total": "Flights incl. baggage",
+   "dates": "Dates",
+   "window": "10-day window",
+   "prague": "Bratislava 4 nights",
+   "lipno": "Banská Bystrica 5 nights",
+   "both": "Total",
+   "sec_days": "Day by day",
+   "sec_hotels": "Hotels",
+   "photo": "Photo",
+   "name": "Name",
+   "location": "Location",
+   "rating": "Rating",
+   "nights": "Nights",
+   "per_night": "Per night",
+   "sec_car": "Car (Slovakia only)",
+   "sec_routes": "Driving routes",
+   "day": "Day",
+   "from": "From",
+   "to": "To",
+   "km": "km",
+   "time": "Time",
+   "no_drive": "No driving",
+   "no_drive_city": "No car in Bratislava; on foot and by taxi.",
+   "no_drive_free": "Free day.",
+   "sec_budget": "Budget",
+   "item": "Item",
+   "src": "Source",
+   "whole": "Whole trip",
+   "hours": "Hours",
+   "fprice": "Family price",
+   "tneed": "Time",
+   "nav": "Navigate",
+   "gmaps": "Google Maps",
+   "open_route": "Open route in Google Maps",
+   "overnight": "Overnight",
+   "home": "Home: TLV 17:35",
+   "optional": "OPTIONAL",
+   "live": "LIVE",
+   "est": "EST",
+   "checked": "CHECKED",
+   "mixed": "MIXED",
+   "photo_by": "Photo",
+   "legend": "LIVE = live price found 28 Dec 2026 (ratings: Oct–Dec 2026) · EST = estimate · CHECKED = official or 2026 ticket price. EUR (Slovakia uses the euro).",
+   "version": "Version",
+   "book": "Book on Booking.com",
+   "routes_note": "OSRM (OpenStreetMap) times without traffic; allow 10–20% extra.",
+   "excluded": "Not included: food, souvenirs, insurance, home-airport parking, optional attractions.",
+   "next": "Next step",
+   "next_t": "Slovakia v1 is in the mobile web app next to the other trips (choose it at the top). Tell me what to change and I'll make the next version.",
+   "trails": {
+    "red": "",
+    "blue": "Banská Bystrica",
+    "green": "Travel day",
+    "yellow": "Bratislava"
+   },
+   "trail_note": "(colour = area of the trip)",
+   "taxi_note": "Taxi leg (no rental car).",
+   "no_drive_air": "Taxi from the terminal to the Bratislava flat.",
+   "cmp_item": "Item",
+   "dates2": "Dates compared on 26 Dec 2026 (flights that fit the plan + estimated bags, hotels with free cancellation, car)",
+   "start": "Dates",
+   "airport_n": "Bratislava 4 nights",
+   "lipno_n": "Banská Bystrica 5 nights",
+   "prague_n": "–",
+   "no_drive_base": "No driving today.",
+   "fl_bags": "Flights + bags",
+   "car_short": "Car",
+   "plan_eve": "evening arrival, taxi to the Bratislava flat",
+   "plan_day": "daytime arrival, straight to the base",
+   "ac": "Air conditioning",
+   "ac_short": "A/C ✓",
+   "no_drive_walk": "No driving today."
+  },
+  "he": {
+   "dir": "rtl",
+   "lang": "he",
+   "eyebrow": "צ'כיה גרסה 13 · מחירים נבדקו 26.12.2026 · השכרת רכב 28.12.2026 · ממתין לאישורך",
+   "total": "סה\"כ משוער",
+   "live_of": "מתוכם {x} מחירים חיים",
+   "flights": "טיסות",
+   "bases": "בסיסים",
+   "bases_v": "2 מקומות",
+   "bases_s": "דירה בברטיסלבה 4 + בנסקה ביסטריצה 5 לילות",
+   "driving": "נהיגה",
+   "drive_s": "רכב רק בימים 5–10",
+   "changes": "איך נבחרה התוכנית",
+   "sec_flights": "טיסות וחלופות",
+   "out_opts": "אפשרויות טיסה הלוך",
+   "ret_opts": "אפשרויות טיסה חזור",
+   "option": "אפשרות",
+   "when": "מתי",
+   "price4": "מחיר ל-4",
+   "notes": "הערות",
+   "bags": "כבודה",
+   "fl_total": "טיסות כולל כבודה",
+   "dates": "תאריכים",
+   "window": "חלון של 10 ימים",
+   "prague": "ברטיסלבה 4 לילות",
+   "lipno": "בנסקה ביסטריצה 5 לילות",
+   "both": "סה\"כ",
+   "sec_days": "יום אחר יום",
+   "sec_hotels": "מלונות",
+   "photo": "תמונה",
+   "name": "שם",
+   "location": "מיקום",
+   "rating": "דירוג",
+   "nights": "לילות",
+   "per_night": "ללילה",
+   "sec_car": "רכב (סלובקיה בלבד)",
+   "sec_routes": "מסלולי נסיעה",
+   "day": "יום",
+   "from": "מ",
+   "to": "אל",
+   "km": "ק\"מ",
+   "time": "זמן",
+   "no_drive": "בלי נהיגה",
+   "no_drive_city": "בלי רכב בברטיסלבה; ברגל ובמוניות.",
+   "no_drive_free": "יום חופשי.",
+   "sec_budget": "תקציב",
+   "item": "פריט",
+   "src": "מקור",
+   "whole": "כל הטיול",
+   "hours": "שעות",
+   "fprice": "מחיר למשפחה",
+   "tneed": "זמן",
+   "nav": "ניווט",
+   "gmaps": "Google Maps",
+   "open_route": "פתח מסלול ב-Google Maps",
+   "overnight": "לינה",
+   "home": "בבית: נתב\"ג 17:35",
+   "optional": "אופציונלי",
+   "live": "חי",
+   "est": "הערכה",
+   "checked": "נבדק",
+   "mixed": "משולב",
+   "photo_by": "צילום",
+   "legend": "חי = מחיר חי מ-28.12.2026 (דירוגים: אוקטובר–דצמבר 2026) · הערכה = הערכה · נבדק = מחיר כרטיס רשמי או מ-2026. אירו (בסלובקיה משתמשים באירו).",
+   "version": "גרסה",
+   "book": "הזמנה ב-Booking.com",
+   "routes_note": "זמני OSRM (OpenStreetMap) בלי פקקים; כדאי להוסיף 10–20%.",
+   "excluded": "לא כלול: אוכל, מזכרות, ביטוח, חניה בנתב\"ג, אטרקציות אופציונליות.",
+   "next": "השלב הבא",
+   "next_t": "סלובקיה גרסה 1 נמצאת באפליקציית הטלפון ליד שאר הטיולים (בוחרים למעלה). כתבו לי מה לשנות ואכין את הגרסה הבאה.",
+   "trails": {
+    "red": "",
+    "blue": "בנסקה ביסטריצה",
+    "green": "יום נסיעה",
+    "yellow": "ברטיסלבה"
+   },
+   "trail_note": "(הצבע = אזור בטיול)",
+   "taxi_note": "נסיעה במונית (בלי רכב שכור).",
+   "no_drive_air": "מונית מהטרמינל לדירה בברטיסלבה.",
+   "cmp_item": "פריט",
+   "dates2": "השוואת תאריכים מ-26.12.2026 (טיסות שמתאימות לתוכנית + הערכת כבודה, מלונות עם ביטול חינם, רכב)",
+   "start": "תאריכים",
+   "airport_n": "ברטיסלבה 4 לילות",
+   "lipno_n": "בנסקה ביסטריצה 5 לילות",
+   "prague_n": "–",
+   "no_drive_base": "בלי נהיגה היום.",
+   "fl_bags": "טיסות + כבודה",
+   "car_short": "רכב",
+   "plan_eve": "נחיתה בערב, מונית לדירה בברטיסלבה",
+   "plan_day": "נחיתה ביום, ישר לבסיס",
+   "ac": "מיזוג אוויר",
+   "ac_short": "מזגן ✓",
+   "no_drive_walk": "בלי נהיגה היום."
+  }
+ },
+ "approved": {
+  "version": "sk v0",
+  "approved_on": "2026-12-28",
+  "by": "traveller"
+ },
+ "map": {
+  "country_outline_file": "slovakia.geojson",
+  "outline_source": "Natural Earth (public domain) via world-atlas 2.0.2",
+  "center": [
+   48.7,
+   19.5
+  ],
+  "zoom": 7,
+  "tiles_online": {
+   "url": "https://tile.openstreetmap.org/{z}/{x}/{y}.png",
+   "attribution": "© OpenStreetMap contributors"
+  }
+ },
+ "route_modes": {
+  "D1": "taxi",
+  "D3": "taxi",
+  "D4": "taxi",
+  "D5": "taxi to BTS, then car",
+  "D6": "car",
+  "D7": "car",
+  "D8": "car",
+  "D9": "car",
+  "D10": "car to BTS, then taxi"
+ },
+ "points_of_interest_types": {
+  "airport": "VIE – arrival and departure; BTS – car pick-up and return",
+  "hotel": "overnight stays",
+  "attraction": "activities"
+ }
+}

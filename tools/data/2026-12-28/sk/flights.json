@@ -1,0 +1,9028 @@
+{
+ "TLV-VIE_0814": {
+  "from": "TLV",
+  "to": "VIE",
+  "date": "2027-08-14",
+  "pax": 4,
+  "fetched": "2026-12-28T20:07Z",
+  "full": false,
+  "source": "Kiwi.com + Skiplagged (one ticket per direction; Skiplagged USD prices converted by Skiplagged)",
+  "flights": [
+   {
+    "price": 776,
+    "stops": 0,
+    "airline": "Austrian",
+    "fn": "OS 84",
+    "dep": "06:00",
+    "arr": "08:45",
+    "plus": 0,
+    "dur": 225,
+    "via": [],
+    "lay": [],
+    "src": [
+     "Kiwi.com",
+     "Skiplagged"
+    ],
+    "url": ""
+   },
+   {
+    "price": 829,
+    "stops": 1,
+    "airline": "Iberia",
+    "fn": "IB 1874 + IB 795",
+    "dep": "05:30",
+    "arr": "19:00",
+    "plus": 0,
+    "dur": 870,
+    "via": [
+     "MAD"
+    ],
+    "lay": [
+     365
+    ],
+    "src": [
+     "Kiwi.com",
+     "Skiplagged"
+    ],
+    "url": ""
+   },
+   {
+    "price": 908,
+    "stops": 0,
+    "airline": "Austrian",
+    "fn": "OS 80",
+    "dep": "15:30",
+    "arr": "18:15",
+    "plus": 0,
+    "dur": 225,
+    "via": [],
+    "lay": [],
+    "src": [
+     "Kiwi.com",
+     "Skiplagged"
+    ],
+    "url": ""
+   },
+   {
+    "price": 961,
+    "stops": 1,
+    "airline": "Lufthansa",
+    "fn": "LH 691 + LH 1232",
+    "dep": "04:45",
+    "arr": "12:35",
+    "plus": 0,
+    "dur": 530,
+    "via": [
+     "FRA"
+    ],
+    "lay": [
+     170
+    ],
+    "src": [
+     "Kiwi.com",
+     "Skiplagged"
+    ],
+    "url": ""
+   },
+   {
+    "price": 961,
+    "stops": 1,
+    "airline": "Lufthansa",
+    "fn": "LH 695 + LH 1238",
+    "dep": "08:00",
+    "arr": "17:20",
+    "plus": 0,
+    "dur": 620,
+    "via": [
+     "FRA"
+    ],
+    "lay": [
+     260
+    ],
+    "src": [
+     "Kiwi.com",
+     "Skiplagged"
+    ],
+    "url": ""
+   },
+   {
+    "price": 961,
+    "stops": 1,
+    "airline": "Lufthansa and Austrian",
+    "fn": "LH 695 + OS 214",
+    "dep": "08:00",
+    "arr": "18:40",
+    "plus": 0,
+    "dur": 700,
+    "via": [
+     "FRA"
+    ],
+    "lay": [
+     335
+    ],
+    "src": [
+     "Skiplagged"
+    ],
+    "url": ""
+   },
+   {
+    "price": 961,
+    "stops": 1,
+    "airline": "Lufthansa",
+    "fn": "LH 695 + LH 1242",
+    "dep": "08:00",
+    "arr": "19:30",
+    "plus": 0,
+    "dur": 750,
+    "via": [
+     "FRA"
+    ],
+    "lay": [
+     390
+    ],
+    "src": [
+     "Kiwi.com",
+     "Skiplagged"
+    ],
+    "url": ""
+   },
+   {
+    "price": 961,
+    "stops": 1,
+    "airline": "Lufthansa",
+    "fn": "LH 691 + LH 1238",
+    "dep": "04:45",
+    "arr": "17:20",
+    "plus": 0,
+    "dur": 815,
+    "via": [
+     "FRA"
+    ],
+    "lay": [
+     455
+    ],
+    "src": [
+     "Skiplagged"
+    ],
+    "url": ""
+   },
+   {
+    "price": 961,
+    "stops": 1,
+    "airline": "Lufthansa",
+    "fn": "LH 691 + LH 1242",
+    "dep": "04:45",
+    "arr": "19:30",
+    "plus": 0,
+    "dur": 945,
+    "via": [
+     "FRA"
+    ],
+    "lay": [
+     585
+    ],
+    "src": [
+     "Skiplagged"
+    ],
+    "url": ""
+   },
+   {
+    "price": 1053,
+    "stops": 1,
+    "airline": "Brussels Airlines",
+    "fn": "SN 3294 + SN 6001",
+    "dep": "04:45",
+    "arr": "11:35",
+    "plus": 0,
+    "dur": 470,
+    "via": [
+     "BRU"
+    ],
+    "lay": [
+     75
+    ],
+    "src": [
+     "Kiwi.com"
+    ],
+    "url": "https://kiwi.com/u/kj4nnmxxvh"
+   },
+   {
+    "price": 1071,
+    "stops": 1,
+    "airline": "Brussels Airlines and Austrian",
+    "fn": "SN 3294 + OS 292",
+    "dep": "04:45",
+    "arr": "11:35",
+    "plus": 0,
+    "dur": 470,
+    "via": [
+     "BRU"
+    ],
+    "lay": [
+     75
+    ],
+    "src": [
+     "Skiplagged"
+    ],
+    "url": ""
+   },
+   {
+    "price": 1080,
+    "stops": 1,
+    "airline": "Lufthansa",
+    "fn": "LH 695 + LH 5476",
+    "dep": "08:00",
+    "arr": "14:15",
+    "plus": 0,
+    "dur": 435,
+    "via": [
+     "FRA"
+    ],
+    "lay": [
+     70
+    ],
+    "src": [
+     "Kiwi.com"
+    ],
+    "url": "https://kiwi.com/u/7jm8w89f52"
+   },
+   {
+    "price": 1080,
+    "stops": 1,
+    "airline": "Lufthansa",
+    "fn": "LH 691 + LH 5476",
+    "dep": "04:45",
+    "arr": "14:15",
+    "plus": 0,
+    "dur": 630,
+    "via": [
+     "FRA"
+    ],
+    "lay": [
+     265
+    ],
+    "src": [
+     "Kiwi.com"
+    ],
+    "url": "https://kiwi.com/u/gngdnyn8w4"
+   },
+   {
+    "price": 1100,
+    "stops": 1,
+    "airline": "Aegean",
+    "fn": "A3 929 + A3 860",
+    "dep": "05:00",
+    "arr": "10:40",
+    "plus": 0,
+    "dur": 400,
+    "via": [
+     "ATH"
+    ],
+    "lay": [
+     130
+    ],
+    "src": [
+     "Skiplagged"
+    ],
+    "url": ""
+   },
+   {
+    "price": 1114,
+    "stops": 1,
+    "airline": "Lufthansa and Austrian",
+    "fn": "LH 695 + OS 208",
+    "dep": "08:00",
+    "arr": "14:15",
+    "plus": 0,
+    "dur": 435,
+    "via": [
+     "FRA"
+    ],
+    "lay": [
+     70
+    ],
+    "src": [
+     "Skiplagged"
+    ],
+    "url": ""
+   },
+   {
+    "price": 1114,
+    "stops": 1,
+    "airline": "Lufthansa and Austrian",
+    "fn": "LH 691 + OS 204",
+    "dep": "04:45",
+    "arr": "11:45",
+    "plus": 0,
+    "dur": 480,
+    "via": [
+     "FRA"
+    ],
+    "lay": [
+     115
+    ],
+    "src": [
+     "Skiplagged"
+    ],
+    "url": ""
+   },
+   {
+    "price": 1114,
+    "stops": 1,
+    "airline": "Lufthansa and Austrian",
+    "fn": "LH 691 + OS 208",
+    "dep": "04:45",
+    "arr": "14:15",
+    "plus": 0,
+    "dur": 630,
+    "via": [
+     "FRA"
+    ],
+    "lay": [
+     265
+    ],
+    "src": [
+     "Skiplagged"
+    ],
+    "url": ""
+   },
+   {
+    "price": 1121,
+    "stops": 1,
+    "airline": "Lufthansa",
+    "fn": "LH 691 + LH 5474",
+    "dep": "04:45",
+    "arr": "11:45",
+    "plus": 0,
+    "dur": 480,
+    "via": [
+     "FRA"
+    ],
+    "lay": [
+     115
+    ],
+    "src": [
+     "Kiwi.com"
+    ],
+    "url": "https://kiwi.com/u/nskz987b62"
+   },
+   {
+    "price": 1154,
+    "stops": 1,
+    "airline": "Condor",
+    "fn": "DE 4309 + DE 4360",
+    "dep": "06:10",
+    "arr": "21:55",
+    "plus": 0,
+    "dur": 1005,
+    "via": [
+     "FRA"
+    ],
+    "lay": [
+     655
+    ],
+    "src": [
+     "Skiplagged"
+    ],
+    "url": ""
+   },
+   {
+    "price": 1229,
+    "stops": 1,
+    "airline": "Lufthansa",
+    "fn": "LH 695 + LH 5480",
+    "dep": "08:00",
+    "arr": "18:40",
+    "plus": 0,
+    "dur": 700,
+    "via": [
+     "FRA"
+    ],
+    "lay": [
+     335
+    ],
+    "src": [
+     "Kiwi.com"
+    ],
+    "url": "https://kiwi.com/u/7gpdfw2rb4"
+   },
+   {
+    "price": 1233,
+    "stops": 1,
+    "airline": "Condor",
+    "fn": "DE 4309 + DE 4364",
+    "dep": "06:10",
+    "arr": "15:50",
+    "plus": 0,
+    "dur": 640,
+    "via": [
+     "FRA"
+    ],
+    "lay": [
+     290
+    ],
+    "src": [
+     "Skiplagged"
+    ],
+    "url": ""
+   },
+   {
+    "price": 1253,
+    "stops": 1,
+    "airline": "ITA and Austrian",
+    "fn": "AZ 807 + OS 558",
+    "dep": "14:30",
+    "arr": "23:05",
+    "plus": 0,
+    "dur": 575,
+    "via": [
+     "FCO"
+    ],
+    "lay": [
+     255
+    ],
+    "src": [
+     "Skiplagged"
+    ],
+    "url": ""
+   },
+   {
+    "price": 1627,
+    "stops": 1,
+    "airline": "ITA and Austrian",
+    "fn": "AZ 809 + OS 552",
+    "dep": "05:15",
+    "arr": "10:30",
+    "plus": 0,
+    "dur": 375,
+    "via": [
+     "FCO"
+    ],
+    "lay": [
+     55
+    ],
+    "src": [
+     "Skiplagged"
+    ],
+    "url": ""
+   },
+   {
+    "price": 1726,
+    "stops": 1,
+    "airline": "SWISS and Austrian",
+    "fn": "LX 257 + OS 132",
+    "dep": "04:50",
+    "arr": "10:10",
+    "plus": 0,
+    "dur": 380,
+    "via": [
+     "ZRH"
+    ],
+    "lay": [
+     40
+    ],
+    "src": [
+     "Skiplagged"
+    ],
+    "url": ""
+   },
+   {
+    "price": 1747,
+    "stops": 1,
+    "airline": "Lufthansa and Austrian",
+    "fn": "LH 683 + OS 184",
+    "dep": "07:00",
+    "arr": "12:35",
+    "plus": 0,
+    "dur": 395,
+    "via": [
+     "MUC"
+    ],
+    "lay": [
+     80
+    ],
+    "src": [
+     "Skiplagged"
+    ],
+    "url": ""
+   },
+   {
+    "price": 2403,
+    "stops": 1,
+    "airline": "LOT and Austrian",
+    "fn": "LO 156 + OS 664",
+    "dep": "10:45",
+    "arr": "16:20",
+    "plus": 0,
+    "dur": 395,
+    "via": [
+     "WAW"
+    ],
+    "lay": [
+     80
+    ],
+    "src": [
+     "Skiplagged"
+    ],
+    "url": ""
+   }
+  ]
+ },
+ "VIE-TLV_0823": {
+  "from": "VIE",
+  "to": "TLV",
+  "date": "2027-08-23",
+  "pax": 4,
+  "fetched": "2026-12-28T20:07Z",
+  "full": false,
+  "source": "Kiwi.com + Skiplagged (one ticket per direction; Skiplagged USD prices converted by Skiplagged)",
+  "flights": [
+   {
+    "price": 987,
+    "stops": 1,
+    "airline": "Aegean",
+    "fn": "A3 861 + A3 926",
+    "dep": "11:40",
+    "arr": "19:00",
+    "plus": 0,
+    "dur": 380,
+    "via": [
+     "ATH"
+    ],
+    "lay": [
+     135
+    ],
+    "src": [
+     "Skiplagged"
+    ],
+    "url": ""
+   },
+   {
+    "price": 1035,
+    "stops": 1,
+    "airline": "Iberia",
+    "fn": "IB 798 + IB 1873",
+    "dep": "07:00",
+    "arr": "23:20",
+    "plus": 0,
+    "dur": 920,
+    "via": [
+     "MAD"
+    ],
+    "lay": [
+     440
+    ],
+    "src": [
+     "Skiplagged"
+    ],
+    "url": ""
+   },
+   {
+    "price": 1129,
+    "stops": 1,
+    "airline": "KLM",
+    "fn": "KL 1904 + KL 461",
+    "dep": "14:20",
+    "arr": "02:35",
+    "plus": 1,
+    "dur": 675,
+    "via": [
+     "AMS"
+    ],
+    "lay": [
+     300
+    ],
+    "src": [
+     "Skiplagged"
+    ],
+    "url": ""
+   },
+   {
+    "price": 1129,
+    "stops": 1,
+    "airline": "KLM",
+    "fn": "KL 1902 + KL 461",
+    "dep": "09:30",
+    "arr": "02:35",
+    "plus": 1,
+    "dur": 965,
+    "via": [
+     "AMS"
+    ],
+    "lay": [
+     590
+    ],
+    "src": [
+     "Skiplagged"
+    ],
+    "url": ""
+   },
+   {
+    "price": 1152,
+    "stops": 1,
+    "airline": "Iberia",
+    "fn": "IB 792 + IB 1873",
+    "dep": "12:20",
+    "arr": "23:20",
+    "plus": 0,
+    "dur": 600,
+    "via": [
+     "MAD"
+    ],
+    "lay": [
+     120
+    ],
+    "src": [
+     "Skiplagged"
+    ],
+    "url": ""
+   },
+   {
+    "price": 1242,
+    "stops": 1,
+    "airline": "Austrian and ITA",
+    "fn": "OS 557 + AZ 810",
+    "dep": "19:05",
+    "arr": "03:10",
+    "plus": 1,
+    "dur": 425,
+    "via": [
+     "FCO"
+    ],
+    "lay": [
+     130
+    ],
+    "src": [
+     "Skiplagged"
+    ],
+    "url": ""
+   },
+   {
+    "price": 1402,
+    "stops": 1,
+    "airline": "Lufthansa",
+    "fn": "LH 5471 + LH 686",
+    "dep": "07:00",
+    "arr": "15:25",
+    "plus": 0,
+    "dur": 445,
+    "via": [
+     "FRA"
+    ],
+    "lay": [
+     100
+    ],
+    "src": [
+     "Kiwi.com",
+     "Skiplagged"
+    ],
+    "url": ""
+   },
+   {
+    "price": 1409,
+    "stops": 1,
+    "airline": "Austrian and Lufthansa",
+    "fn": "OS 201 + LH 686",
+    "dep": "07:00",
+    "arr": "15:25",
+    "plus": 0,
+    "dur": 445,
+    "via": [
+     "FRA"
+    ],
+    "lay": [
+     100
+    ],
+    "src": [
+     "Skiplagged"
+    ],
+    "url": ""
+   },
+   {
+    "price": 1415,
+    "stops": 1,
+    "airline": "ITA",
+    "fn": "AZ 7553 + AZ 810",
+    "dep": "19:05",
+    "arr": "03:10",
+    "plus": 1,
+    "dur": 425,
+    "via": [
+     "FCO"
+    ],
+    "lay": [
+     130
+    ],
+    "src": [
+     "Kiwi.com",
+     "Skiplagged"
+    ],
+    "url": ""
+   },
+   {
+    "price": 1439,
+    "stops": 1,
+    "airline": "Lufthansa",
+    "fn": "LH 5485 + LH 686",
+    "dep": "06:00",
+    "arr": "15:25",
+    "plus": 0,
+    "dur": 505,
+    "via": [
+     "FRA"
+    ],
+    "lay": [
+     160
+    ],
+    "src": [
+     "Kiwi.com",
+     "Skiplagged"
+    ],
+    "url": ""
+   },
+   {
+    "price": 1446,
+    "stops": 1,
+    "airline": "Austrian and Lufthansa",
+    "fn": "OS 199 + LH 686",
+    "dep": "06:00",
+    "arr": "15:25",
+    "plus": 0,
+    "dur": 505,
+    "via": [
+     "FRA"
+    ],
+    "lay": [
+     160
+    ],
+    "src": [
+     "Skiplagged"
+    ],
+    "url": ""
+   },
+   {
+    "price": 1452,
+    "stops": 1,
+    "airline": "ITA",
+    "fn": "AZ 7555 + AZ 810",
+    "dep": "06:35",
+    "arr": "03:10",
+    "plus": 1,
+    "dur": 1175,
+    "via": [
+     "FCO"
+    ],
+    "lay": [
+     880
+    ],
+    "src": [
+     "Skiplagged"
+    ],
+    "url": ""
+   },
+   {
+    "price": 1518,
+    "stops": 1,
+    "airline": "Condor",
+    "fn": "DE 4363 + DE 4308",
+    "dep": "11:40",
+    "arr": "20:10",
+    "plus": 0,
+    "dur": 450,
+    "via": [
+     "FRA"
+    ],
+    "lay": [
+     95
+    ],
+    "src": [
+     "Skiplagged"
+    ],
+    "url": ""
+   },
+   {
+    "price": 1634,
+    "stops": 1,
+    "airline": "ITA",
+    "fn": "AZ 7555 + AZ 812",
+    "dep": "06:35",
+    "arr": "20:20",
+    "plus": 0,
+    "dur": 765,
+    "via": [
+     "FCO"
+    ],
+    "lay": [
+     470
+    ],
+    "src": [
+     "Skiplagged"
+    ],
+    "url": ""
+   },
+   {
+    "price": 1640,
+    "stops": 0,
+    "airline": "Austrian",
+    "fn": "OS 79",
+    "dep": "10:10",
+    "arr": "14:35",
+    "plus": 0,
+    "dur": 205,
+    "via": [],
+    "lay": [],
+    "src": [
+     "Kiwi.com",
+     "Skiplagged"
+    ],
+    "url": ""
+   },
+   {
+    "price": 1640,
+    "stops": 0,
+    "airline": "Austrian",
+    "fn": "OS 83",
+    "dep": "20:20",
+    "arr": "00:45",
+    "plus": 1,
+    "dur": 205,
+    "via": [],
+    "lay": [],
+    "src": [
+     "Kiwi.com",
+     "Skiplagged"
+    ],
+    "url": ""
+   },
+   {
+    "price": 1680,
+    "stops": 1,
+    "airline": "Austrian and Lufthansa",
+    "fn": "OS 209 + LH 694",
+    "dep": "11:20",
+    "arr": "19:10",
+    "plus": 0,
+    "dur": 410,
+    "via": [
+     "FRA"
+    ],
+    "lay": [
+     65
+    ],
+    "src": [
+     "Skiplagged"
+    ],
+    "url": ""
+   }
+  ]
+ },
+ "TLV-VIE_0815": {
+  "from": "TLV",
+  "to": "VIE",
+  "date": "2027-08-15",
+  "pax": 4,
+  "fetched": "2026-12-28T20:07Z",
+  "full": false,
+  "source": "Kiwi.com + Skiplagged (one ticket per direction; Skiplagged USD prices converted by Skiplagged)",
+  "flights": [
+   {
+    "price": 844,
+    "stops": 1,
+    "airline": "SKY express",
+    "fn": "GQ 721 + GQ 840",
+    "dep": "06:30",
+    "arr": "13:00",
+    "plus": 0,
+    "dur": 450,
+    "via": [
+     "ATH"
+    ],
+    "lay": [
+     175
+    ],
+    "src": [
+     "Kiwi.com",
+     "Skiplagged"
+    ],
+    "url": ""
+   },
+   {
+    "price": 874,
+    "stops": 1,
+    "airline": "Iberia",
+    "fn": "IB 1874 + IB 795",
+    "dep": "05:30",
+    "arr": "19:00",
+    "plus": 0,
+    "dur": 870,
+    "via": [
+     "MAD"
+    ],
+    "lay": [
+     365
+    ],
+    "src": [
+     "Kiwi.com",
+     "Skiplagged"
+    ],
+    "url": ""
+   },
+   {
+    "price": 952,
+    "stops": 0,
+    "airline": "Austrian",
+    "fn": "OS 82",
+    "dep": "18:40",
+    "arr": "21:25",
+    "plus": 0,
+    "dur": 225,
+    "via": [],
+    "lay": [],
+    "src": [
+     "Kiwi.com",
+     "Skiplagged"
+    ],
+    "url": "https://kiwi.com/u/7q8m4r234d"
+   },
+   {
+    "price": 1119,
+    "stops": 0,
+    "airline": "Austrian",
+    "fn": "OS 84",
+    "dep": "06:00",
+    "arr": "08:45",
+    "plus": 0,
+    "dur": 225,
+    "via": [],
+    "lay": [],
+    "src": [
+     "Kiwi.com",
+     "Skiplagged"
+    ],
+    "url": "https://kiwi.com/u/62p2m2xxdb"
+   },
+   {
+    "price": 1163,
+    "stops": 0,
+    "airline": "Austrian",
+    "fn": "OS 80",
+    "dep": "15:30",
+    "arr": "18:15",
+    "plus": 0,
+    "dur": 225,
+    "via": [],
+    "lay": [],
+    "src": [
+     "Kiwi.com",
+     "Skiplagged"
+    ],
+    "url": ""
+   },
+   {
+    "price": 1207,
+    "stops": 1,
+    "airline": "Lufthansa",
+    "fn": "LH 695 + LH 1238",
+    "dep": "08:00",
+    "arr": "17:20",
+    "plus": 0,
+    "dur": 620,
+    "via": [
+     "FRA"
+    ],
+    "lay": [
+     260
+    ],
+    "src": [
+     "Kiwi.com",
+     "Skiplagged"
+    ],
+    "url": ""
+   },
+   {
+    "price": 1217,
+    "stops": 1,
+    "airline": "Lufthansa and Austrian",
+    "fn": "LH 687 + OS 220",
+    "dep": "16:30",
+    "arr": "23:05",
+    "plus": 0,
+    "dur": 455,
+    "via": [
+     "FRA"
+    ],
+    "lay": [
+     95
+    ],
+    "src": [
+     "Skiplagged"
+    ],
+    "url": ""
+   },
+   {
+    "price": 1224,
+    "stops": 1,
+    "airline": "Lufthansa and Austrian",
+    "fn": "LH 695 + OS 210",
+    "dep": "08:00",
+    "arr": "15:05",
+    "plus": 0,
+    "dur": 485,
+    "via": [
+     "FRA"
+    ],
+    "lay": [
+     120
+    ],
+    "src": [
+     "Skiplagged"
+    ],
+    "url": ""
+   },
+   {
+    "price": 1232,
+    "stops": 1,
+    "airline": "Lufthansa",
+    "fn": "LH 691 + LH 1232",
+    "dep": "04:45",
+    "arr": "12:35",
+    "plus": 0,
+    "dur": 530,
+    "via": [
+     "FRA"
+    ],
+    "lay": [
+     170
+    ],
+    "src": [
+     "Kiwi.com",
+     "Skiplagged"
+    ],
+    "url": ""
+   },
+   {
+    "price": 1247,
+    "stops": 1,
+    "airline": "Aegean",
+    "fn": "A3 929 + A3 860",
+    "dep": "05:00",
+    "arr": "10:40",
+    "plus": 0,
+    "dur": 400,
+    "via": [
+     "ATH"
+    ],
+    "lay": [
+     130
+    ],
+    "src": [
+     "Skiplagged"
+    ],
+    "url": ""
+   },
+   {
+    "price": 1247,
+    "stops": 1,
+    "airline": "Lufthansa and Austrian",
+    "fn": "LH 695 + OS 208",
+    "dep": "08:00",
+    "arr": "14:15",
+    "plus": 0,
+    "dur": 435,
+    "via": [
+     "FRA"
+    ],
+    "lay": [
+     70
+    ],
+    "src": [
+     "Skiplagged"
+    ],
+    "url": ""
+   },
+   {
+    "price": 1247,
+    "stops": 1,
+    "airline": "Lufthansa",
+    "fn": "LH 687 + LH 5484",
+    "dep": "16:30",
+    "arr": "23:05",
+    "plus": 0,
+    "dur": 455,
+    "via": [
+     "FRA"
+    ],
+    "lay": [
+     95
+    ],
+    "src": [
+     "Kiwi.com"
+    ],
+    "url": "https://kiwi.com/u/bp2ph74cu2"
+   },
+   {
+    "price": 1258,
+    "stops": 1,
+    "airline": "Lufthansa",
+    "fn": "LH 695 + LH 5478",
+    "dep": "08:00",
+    "arr": "15:05",
+    "plus": 0,
+    "dur": 485,
+    "via": [
+     "FRA"
+    ],
+    "lay": [
+     120
+    ],
+    "src": [
+     "Kiwi.com"
+    ],
+    "url": "https://kiwi.com/u/r8ncx246t8"
+   },
+   {
+    "price": 1261,
+    "stops": 1,
+    "airline": "Lufthansa and Austrian",
+    "fn": "LH 681 + OS 190",
+    "dep": "17:05",
+    "arr": "22:45",
+    "plus": 0,
+    "dur": 400,
+    "via": [
+     "MUC"
+    ],
+    "lay": [
+     75
+    ],
+    "src": [
+     "Skiplagged"
+    ],
+    "url": ""
+   },
+   {
+    "price": 1275,
+    "stops": 1,
+    "airline": "Lufthansa and Austrian",
+    "fn": "LH 691 + OS 204",
+    "dep": "04:45",
+    "arr": "11:45",
+    "plus": 0,
+    "dur": 480,
+    "via": [
+     "FRA"
+    ],
+    "lay": [
+     115
+    ],
+    "src": [
+     "Skiplagged"
+    ],
+    "url": ""
+   },
+   {
+    "price": 1279,
+    "stops": 1,
+    "airline": "Lufthansa",
+    "fn": "LH 695 + LH 5476",
+    "dep": "08:00",
+    "arr": "14:15",
+    "plus": 0,
+    "dur": 435,
+    "via": [
+     "FRA"
+    ],
+    "lay": [
+     70
+    ],
+    "src": [
+     "Kiwi.com"
+    ],
+    "url": "https://kiwi.com/u/qugcxfmy6n"
+   },
+   {
+    "price": 1290,
+    "stops": 1,
+    "airline": "Lufthansa",
+    "fn": "LH 681 + LH 5468",
+    "dep": "17:05",
+    "arr": "22:45",
+    "plus": 0,
+    "dur": 400,
+    "via": [
+     "MUC"
+    ],
+    "lay": [
+     75
+    ],
+    "src": [
+     "Kiwi.com"
+    ],
+    "url": "https://kiwi.com/u/u8zpnpn5kn"
+   },
+   {
+    "price": 1297,
+    "stops": 1,
+    "airline": "Lufthansa and Austrian",
+    "fn": "LH 691 + OS 208",
+    "dep": "04:45",
+    "arr": "14:15",
+    "plus": 0,
+    "dur": 630,
+    "via": [
+     "FRA"
+    ],
+    "lay": [
+     265
+    ],
+    "src": [
+     "Skiplagged"
+    ],
+    "url": ""
+   },
+   {
+    "price": 1297,
+    "stops": 1,
+    "airline": "Lufthansa and Austrian",
+    "fn": "LH 695 + OS 214",
+    "dep": "08:00",
+    "arr": "18:40",
+    "plus": 0,
+    "dur": 700,
+    "via": [
+     "FRA"
+    ],
+    "lay": [
+     335
+    ],
+    "src": [
+     "Skiplagged"
+    ],
+    "url": ""
+   },
+   {
+    "price": 1297,
+    "stops": 1,
+    "airline": "Lufthansa",
+    "fn": "LH 695 + LH 1242",
+    "dep": "08:00",
+    "arr": "19:30",
+    "plus": 0,
+    "dur": 750,
+    "via": [
+     "FRA"
+    ],
+    "lay": [
+     390
+    ],
+    "src": [
+     "Skiplagged"
+    ],
+    "url": ""
+   },
+   {
+    "price": 1299,
+    "stops": 1,
+    "airline": "Lufthansa",
+    "fn": "LH 691 + LH 5476",
+    "dep": "04:45",
+    "arr": "14:15",
+    "plus": 0,
+    "dur": 630,
+    "via": [
+     "FRA"
+    ],
+    "lay": [
+     265
+    ],
+    "src": [
+     "Kiwi.com"
+    ],
+    "url": "https://kiwi.com/u/5spcjm59jt"
+   },
+   {
+    "price": 1308,
+    "stops": 1,
+    "airline": "Lufthansa",
+    "fn": "LH 691 + LH 5474",
+    "dep": "04:45",
+    "arr": "11:45",
+    "plus": 0,
+    "dur": 480,
+    "via": [
+     "FRA"
+    ],
+    "lay": [
+     115
+    ],
+    "src": [
+     "Kiwi.com"
+    ],
+    "url": "https://kiwi.com/u/x8vrnrh4j2"
+   },
+   {
+    "price": 1315,
+    "stops": 1,
+    "airline": "Condor",
+    "fn": "DE 4309 + DE 4360",
+    "dep": "06:10",
+    "arr": "21:55",
+    "plus": 0,
+    "dur": 1005,
+    "via": [
+     "FRA"
+    ],
+    "lay": [
+     655
+    ],
+    "src": [
+     "Skiplagged"
+    ],
+    "url": ""
+   },
+   {
+    "price": 1397,
+    "stops": 1,
+    "airline": "Condor",
+    "fn": "DE 4309 + DE 4364",
+    "dep": "06:10",
+    "arr": "15:50",
+    "plus": 0,
+    "dur": 640,
+    "via": [
+     "FRA"
+    ],
+    "lay": [
+     290
+    ],
+    "src": [
+     "Kiwi.com",
+     "Skiplagged"
+    ],
+    "url": ""
+   },
+   {
+    "price": 1571,
+    "stops": 1,
+    "airline": "Lufthansa and Austrian",
+    "fn": "LH 683 + OS 184",
+    "dep": "07:00",
+    "arr": "12:35",
+    "plus": 0,
+    "dur": 395,
+    "via": [
+     "MUC"
+    ],
+    "lay": [
+     80
+    ],
+    "src": [
+     "Skiplagged"
+    ],
+    "url": ""
+   },
+   {
+    "price": 1627,
+    "stops": 1,
+    "airline": "ITA and Austrian",
+    "fn": "AZ 809 + OS 552",
+    "dep": "05:15",
+    "arr": "10:30",
+    "plus": 0,
+    "dur": 375,
+    "via": [
+     "FCO"
+    ],
+    "lay": [
+     55
+    ],
+    "src": [
+     "Skiplagged"
+    ],
+    "url": ""
+   },
+   {
+    "price": 2399,
+    "stops": 0,
+    "airline": "El Al",
+    "fn": "LY 363",
+    "dep": "17:35",
+    "arr": "20:20",
+    "plus": 0,
+    "dur": 225,
+    "via": [],
+    "lay": [],
+    "src": [
+     "Skiplagged"
+    ],
+    "url": ""
+   }
+  ]
+ },
+ "VIE-TLV_0824": {
+  "from": "VIE",
+  "to": "TLV",
+  "date": "2027-08-24",
+  "pax": 4,
+  "fetched": "2026-12-28T20:07Z",
+  "full": false,
+  "source": "Kiwi.com + Skiplagged (one ticket per direction; Skiplagged USD prices converted by Skiplagged)",
+  "flights": [
+   {
+    "price": 1020,
+    "stops": 0,
+    "airline": "El Al",
+    "fn": "LY 364",
+    "dep": "21:35",
+    "arr": "01:55",
+    "plus": 1,
+    "dur": 200,
+    "via": [],
+    "lay": [],
+    "src": [
+     "Kiwi.com",
+     "Skiplagged"
+    ],
+    "url": ""
+   },
+   {
+    "price": 1038,
+    "stops": 1,
+    "airline": "SKY express",
+    "fn": "GQ 841 + GQ 720",
+    "dep": "14:00",
+    "arr": "22:30",
+    "plus": 0,
+    "dur": 450,
+    "via": [
+     "ATH"
+    ],
+    "lay": [
+     210
+    ],
+    "src": [
+     "Kiwi.com",
+     "Skiplagged"
+    ],
+    "url": ""
+   },
+   {
+    "price": 1078,
+    "stops": 1,
+    "airline": "Iberia",
+    "fn": "IB 792 + IB 1873",
+    "dep": "12:20",
+    "arr": "23:20",
+    "plus": 0,
+    "dur": 600,
+    "via": [
+     "MAD"
+    ],
+    "lay": [
+     120
+    ],
+    "src": [
+     "Skiplagged"
+    ],
+    "url": ""
+   },
+   {
+    "price": 1110,
+    "stops": 1,
+    "airline": "Aegean",
+    "fn": "A3 861 + A3 926",
+    "dep": "11:40",
+    "arr": "19:00",
+    "plus": 0,
+    "dur": 380,
+    "via": [
+     "ATH"
+    ],
+    "lay": [
+     135
+    ],
+    "src": [
+     "Skiplagged"
+    ],
+    "url": ""
+   },
+   {
+    "price": 1129,
+    "stops": 1,
+    "airline": "KLM",
+    "fn": "KL 1904 + KL 461",
+    "dep": "14:20",
+    "arr": "02:35",
+    "plus": 1,
+    "dur": 675,
+    "via": [
+     "AMS"
+    ],
+    "lay": [
+     300
+    ],
+    "src": [
+     "Skiplagged"
+    ],
+    "url": ""
+   },
+   {
+    "price": 1234,
+    "stops": 1,
+    "airline": "Brussels Airlines",
+    "fn": "SN 2906 + SN 3293",
+    "dep": "18:10",
+    "arr": "02:40",
+    "plus": 1,
+    "dur": 450,
+    "via": [
+     "BRU"
+    ],
+    "lay": [
+     75
+    ],
+    "src": [
+     "Kiwi.com",
+     "Skiplagged"
+    ],
+    "url": ""
+   },
+   {
+    "price": 1234,
+    "stops": 1,
+    "airline": "Austrian and Brussels Airlines",
+    "fn": "OS 297 + SN 3293",
+    "dep": "17:25",
+    "arr": "02:40",
+    "plus": 1,
+    "dur": 495,
+    "via": [
+     "BRU"
+    ],
+    "lay": [
+     120
+    ],
+    "src": [
+     "Skiplagged"
+    ],
+    "url": ""
+   },
+   {
+    "price": 1242,
+    "stops": 1,
+    "airline": "Austrian and ITA",
+    "fn": "OS 557 + AZ 810",
+    "dep": "19:05",
+    "arr": "03:10",
+    "plus": 1,
+    "dur": 425,
+    "via": [
+     "FCO"
+    ],
+    "lay": [
+     130
+    ],
+    "src": [
+     "Skiplagged"
+    ],
+    "url": ""
+   },
+   {
+    "price": 1260,
+    "stops": 1,
+    "airline": "Brussels Airlines",
+    "fn": "SN 6006 + SN 3293",
+    "dep": "17:25",
+    "arr": "02:40",
+    "plus": 1,
+    "dur": 495,
+    "via": [
+     "BRU"
+    ],
+    "lay": [
+     120
+    ],
+    "src": [
+     "Kiwi.com",
+     "Skiplagged"
+    ],
+    "url": ""
+   },
+   {
+    "price": 1366,
+    "stops": 1,
+    "airline": "Brussels Airlines",
+    "fn": "SN 2902 + SN 3293",
+    "dep": "09:20",
+    "arr": "02:40",
+    "plus": 1,
+    "dur": 980,
+    "via": [
+     "BRU"
+    ],
+    "lay": [
+     610
+    ],
+    "src": [
+     "Skiplagged"
+    ],
+    "url": ""
+   },
+   {
+    "price": 1417,
+    "stops": 1,
+    "airline": "ITA",
+    "fn": "AZ 7553 + AZ 810",
+    "dep": "19:05",
+    "arr": "03:10",
+    "plus": 1,
+    "dur": 425,
+    "via": [
+     "FCO"
+    ],
+    "lay": [
+     130
+    ],
+    "src": [
+     "Kiwi.com",
+     "Skiplagged"
+    ],
+    "url": ""
+   },
+   {
+    "price": 1438,
+    "stops": 1,
+    "airline": "Lufthansa",
+    "fn": "LH 5479 + LH 690",
+    "dep": "14:55",
+    "arr": "23:15",
+    "plus": 0,
+    "dur": 440,
+    "via": [
+     "FRA"
+    ],
+    "lay": [
+     95
+    ],
+    "src": [
+     "Kiwi.com",
+     "Skiplagged"
+    ],
+    "url": ""
+   },
+   {
+    "price": 1442,
+    "stops": 1,
+    "airline": "Lufthansa",
+    "fn": "LH 1233 + LH 690",
+    "dep": "13:20",
+    "arr": "23:15",
+    "plus": 0,
+    "dur": 535,
+    "via": [
+     "FRA"
+    ],
+    "lay": [
+     200
+    ],
+    "src": [
+     "Kiwi.com",
+     "Skiplagged"
+    ],
+    "url": ""
+   },
+   {
+    "price": 1448,
+    "stops": 1,
+    "airline": "Austrian and Lufthansa",
+    "fn": "OS 213 + LH 690",
+    "dep": "14:55",
+    "arr": "23:15",
+    "plus": 0,
+    "dur": 440,
+    "via": [
+     "FRA"
+    ],
+    "lay": [
+     95
+    ],
+    "src": [
+     "Skiplagged"
+    ],
+    "url": ""
+   },
+   {
+    "price": 1452,
+    "stops": 1,
+    "airline": "ITA",
+    "fn": "AZ 7555 + AZ 810",
+    "dep": "06:35",
+    "arr": "03:10",
+    "plus": 1,
+    "dur": 1175,
+    "via": [
+     "FCO"
+    ],
+    "lay": [
+     880
+    ],
+    "src": [
+     "Skiplagged"
+    ],
+    "url": ""
+   },
+   {
+    "price": 1462,
+    "stops": 1,
+    "airline": "Lufthansa",
+    "fn": "LH 5473 + LH 694",
+    "dep": "08:00",
+    "arr": "19:10",
+    "plus": 0,
+    "dur": 610,
+    "via": [
+     "FRA"
+    ],
+    "lay": [
+     265
+    ],
+    "src": [
+     "Kiwi.com",
+     "Skiplagged"
+    ],
+    "url": ""
+   },
+   {
+    "price": 1466,
+    "stops": 1,
+    "airline": "Lufthansa",
+    "fn": "LH 1225 + LH 694",
+    "dep": "09:00",
+    "arr": "19:10",
+    "plus": 0,
+    "dur": 550,
+    "via": [
+     "FRA"
+    ],
+    "lay": [
+     215
+    ],
+    "src": [
+     "Kiwi.com",
+     "Skiplagged"
+    ],
+    "url": ""
+   },
+   {
+    "price": 1496,
+    "stops": 1,
+    "airline": "Lufthansa",
+    "fn": "LH 5475 + LH 694",
+    "dep": "10:30",
+    "arr": "19:10",
+    "plus": 0,
+    "dur": 460,
+    "via": [
+     "FRA"
+    ],
+    "lay": [
+     115
+    ],
+    "src": [
+     "Kiwi.com",
+     "Skiplagged"
+    ],
+    "url": ""
+   },
+   {
+    "price": 1506,
+    "stops": 1,
+    "airline": "Austrian and Lufthansa",
+    "fn": "OS 207 + LH 694",
+    "dep": "10:30",
+    "arr": "19:10",
+    "plus": 0,
+    "dur": 460,
+    "via": [
+     "FRA"
+    ],
+    "lay": [
+     115
+    ],
+    "src": [
+     "Skiplagged"
+    ],
+    "url": ""
+   },
+   {
+    "price": 1518,
+    "stops": 1,
+    "airline": "Condor",
+    "fn": "DE 4363 + DE 4308",
+    "dep": "11:40",
+    "arr": "20:10",
+    "plus": 0,
+    "dur": 450,
+    "via": [
+     "FRA"
+    ],
+    "lay": [
+     95
+    ],
+    "src": [
+     "Skiplagged"
+    ],
+    "url": ""
+   },
+   {
+    "price": 1525,
+    "stops": 1,
+    "airline": "Condor",
+    "fn": "DE 4361 + DE 4308",
+    "dep": "07:35",
+    "arr": "20:10",
+    "plus": 0,
+    "dur": 695,
+    "via": [
+     "FRA"
+    ],
+    "lay": [
+     335
+    ],
+    "src": [
+     "Skiplagged"
+    ],
+    "url": ""
+   },
+   {
+    "price": 1532,
+    "stops": 1,
+    "airline": "Austrian and Lufthansa",
+    "fn": "OS 201 + LH 686",
+    "dep": "07:00",
+    "arr": "15:25",
+    "plus": 0,
+    "dur": 445,
+    "via": [
+     "FRA"
+    ],
+    "lay": [
+     100
+    ],
+    "src": [
+     "Skiplagged"
+    ],
+    "url": ""
+   },
+   {
+    "price": 1568,
+    "stops": 1,
+    "airline": "Lufthansa",
+    "fn": "LH 5471 + LH 686",
+    "dep": "07:00",
+    "arr": "15:25",
+    "plus": 0,
+    "dur": 445,
+    "via": [
+     "FRA"
+    ],
+    "lay": [
+     100
+    ],
+    "src": [
+     "Kiwi.com"
+    ],
+    "url": "https://kiwi.com/u/76v2qnm4ts"
+   }
+  ]
+ },
+ "TLV-VIE_0816": {
+  "from": "TLV",
+  "to": "VIE",
+  "date": "2027-08-16",
+  "pax": 4,
+  "fetched": "2026-12-28T20:08Z",
+  "full": false,
+  "source": "Kiwi.com + Skiplagged (one ticket per direction; Skiplagged USD prices converted by Skiplagged)",
+  "flights": [
+   {
+    "price": 749,
+    "stops": 0,
+    "airline": "Austrian",
+    "fn": "OS 82",
+    "dep": "18:40",
+    "arr": "21:25",
+    "plus": 0,
+    "dur": 225,
+    "via": [],
+    "lay": [],
+    "src": [
+     "Kiwi.com",
+     "Skiplagged"
+    ],
+    "url": ""
+   },
+   {
+    "price": 949,
+    "stops": 1,
+    "airline": "Iberia",
+    "fn": "IB 1874 + IB 795",
+    "dep": "05:30",
+    "arr": "19:00",
+    "plus": 0,
+    "dur": 870,
+    "via": [
+     "MAD"
+    ],
+    "lay": [
+     365
+    ],
+    "src": [
+     "Kiwi.com",
+     "Skiplagged"
+    ],
+    "url": ""
+   },
+   {
+    "price": 1061,
+    "stops": 0,
+    "airline": "Austrian",
+    "fn": "OS 80",
+    "dep": "15:30",
+    "arr": "18:15",
+    "plus": 0,
+    "dur": 225,
+    "via": [],
+    "lay": [],
+    "src": [
+     "Kiwi.com",
+     "Skiplagged"
+    ],
+    "url": ""
+   },
+   {
+    "price": 1061,
+    "stops": 0,
+    "airline": "Austrian",
+    "fn": "OS 84",
+    "dep": "06:00",
+    "arr": "08:45",
+    "plus": 0,
+    "dur": 225,
+    "via": [],
+    "lay": [],
+    "src": [
+     "Kiwi.com",
+     "Skiplagged"
+    ],
+    "url": ""
+   },
+   {
+    "price": 1072,
+    "stops": 1,
+    "airline": "Lufthansa",
+    "fn": "LH 691 + LH 5474",
+    "dep": "04:45",
+    "arr": "11:45",
+    "plus": 0,
+    "dur": 480,
+    "via": [
+     "FRA"
+    ],
+    "lay": [
+     115
+    ],
+    "src": [
+     "Kiwi.com"
+    ],
+    "url": "https://kiwi.com/u/hur7vrs38q"
+   },
+   {
+    "price": 1072,
+    "stops": 1,
+    "airline": "Lufthansa",
+    "fn": "LH 691 + LH 1232",
+    "dep": "04:45",
+    "arr": "12:35",
+    "plus": 0,
+    "dur": 530,
+    "via": [
+     "FRA"
+    ],
+    "lay": [
+     170
+    ],
+    "src": [
+     "Kiwi.com",
+     "Skiplagged"
+    ],
+    "url": "https://kiwi.com/u/tjsb3266yr"
+   },
+   {
+    "price": 1072,
+    "stops": 1,
+    "airline": "Lufthansa",
+    "fn": "LH 691 + LH 5476",
+    "dep": "04:45",
+    "arr": "14:15",
+    "plus": 0,
+    "dur": 630,
+    "via": [
+     "FRA"
+    ],
+    "lay": [
+     265
+    ],
+    "src": [
+     "Kiwi.com"
+    ],
+    "url": "https://kiwi.com/u/zpw9drtg2r"
+   },
+   {
+    "price": 1114,
+    "stops": 1,
+    "airline": "Lufthansa and Austrian",
+    "fn": "LH 687 + OS 220",
+    "dep": "16:30",
+    "arr": "23:05",
+    "plus": 0,
+    "dur": 455,
+    "via": [
+     "FRA"
+    ],
+    "lay": [
+     95
+    ],
+    "src": [
+     "Skiplagged"
+    ],
+    "url": ""
+   },
+   {
+    "price": 1114,
+    "stops": 1,
+    "airline": "Lufthansa and Austrian",
+    "fn": "LH 691 + OS 204",
+    "dep": "04:45",
+    "arr": "11:45",
+    "plus": 0,
+    "dur": 480,
+    "via": [
+     "FRA"
+    ],
+    "lay": [
+     115
+    ],
+    "src": [
+     "Skiplagged"
+    ],
+    "url": ""
+   },
+   {
+    "price": 1114,
+    "stops": 1,
+    "airline": "Lufthansa and Austrian",
+    "fn": "LH 691 + OS 208",
+    "dep": "04:45",
+    "arr": "14:15",
+    "plus": 0,
+    "dur": 630,
+    "via": [
+     "FRA"
+    ],
+    "lay": [
+     265
+    ],
+    "src": [
+     "Skiplagged"
+    ],
+    "url": ""
+   },
+   {
+    "price": 1114,
+    "stops": 1,
+    "airline": "Lufthansa and Austrian",
+    "fn": "LH 691 + OS 210",
+    "dep": "04:45",
+    "arr": "15:05",
+    "plus": 0,
+    "dur": 680,
+    "via": [
+     "FRA"
+    ],
+    "lay": [
+     315
+    ],
+    "src": [
+     "Skiplagged"
+    ],
+    "url": ""
+   },
+   {
+    "price": 1136,
+    "stops": 1,
+    "airline": "Lufthansa",
+    "fn": "LH 687 + LH 5484",
+    "dep": "16:30",
+    "arr": "23:05",
+    "plus": 0,
+    "dur": 455,
+    "via": [
+     "FRA"
+    ],
+    "lay": [
+     95
+    ],
+    "src": [
+     "Kiwi.com"
+    ],
+    "url": "https://kiwi.com/u/8hgwkhx9wn"
+   },
+   {
+    "price": 1247,
+    "stops": 1,
+    "airline": "Aegean",
+    "fn": "A3 929 + A3 860",
+    "dep": "05:00",
+    "arr": "10:40",
+    "plus": 0,
+    "dur": 400,
+    "via": [
+     "ATH"
+    ],
+    "lay": [
+     130
+    ],
+    "src": [
+     "Kiwi.com",
+     "Skiplagged"
+    ],
+    "url": ""
+   },
+   {
+    "price": 1253,
+    "stops": 1,
+    "airline": "ITA and Austrian",
+    "fn": "AZ 807 + OS 558",
+    "dep": "14:30",
+    "arr": "23:05",
+    "plus": 0,
+    "dur": 575,
+    "via": [
+     "FCO"
+    ],
+    "lay": [
+     255
+    ],
+    "src": [
+     "Skiplagged"
+    ],
+    "url": ""
+   },
+   {
+    "price": 1280,
+    "stops": 1,
+    "airline": "Lufthansa",
+    "fn": "LH 695 + LH 1238",
+    "dep": "08:00",
+    "arr": "17:20",
+    "plus": 0,
+    "dur": 620,
+    "via": [
+     "FRA"
+    ],
+    "lay": [
+     260
+    ],
+    "src": [
+     "Kiwi.com",
+     "Skiplagged"
+    ],
+    "url": "https://kiwi.com/u/dvrpdj8u2n"
+   },
+   {
+    "price": 1281,
+    "stops": 1,
+    "airline": "Lufthansa",
+    "fn": "LH 695 + LH 5476",
+    "dep": "08:00",
+    "arr": "14:15",
+    "plus": 0,
+    "dur": 435,
+    "via": [
+     "FRA"
+    ],
+    "lay": [
+     70
+    ],
+    "src": [
+     "Kiwi.com"
+    ],
+    "url": "https://kiwi.com/u/39cftmtmb9"
+   },
+   {
+    "price": 1281,
+    "stops": 1,
+    "airline": "Lufthansa",
+    "fn": "LH 695 + LH 5478",
+    "dep": "08:00",
+    "arr": "15:05",
+    "plus": 0,
+    "dur": 485,
+    "via": [
+     "FRA"
+    ],
+    "lay": [
+     120
+    ],
+    "src": [
+     "Kiwi.com"
+    ],
+    "url": "https://kiwi.com/u/u4cfdkqqm2"
+   },
+   {
+    "price": 1297,
+    "stops": 1,
+    "airline": "Lufthansa and Austrian",
+    "fn": "LH 695 + OS 208",
+    "dep": "08:00",
+    "arr": "14:15",
+    "plus": 0,
+    "dur": 435,
+    "via": [
+     "FRA"
+    ],
+    "lay": [
+     70
+    ],
+    "src": [
+     "Skiplagged"
+    ],
+    "url": ""
+   },
+   {
+    "price": 1297,
+    "stops": 1,
+    "airline": "Lufthansa and Austrian",
+    "fn": "LH 695 + OS 210",
+    "dep": "08:00",
+    "arr": "15:05",
+    "plus": 0,
+    "dur": 485,
+    "via": [
+     "FRA"
+    ],
+    "lay": [
+     120
+    ],
+    "src": [
+     "Skiplagged"
+    ],
+    "url": ""
+   },
+   {
+    "price": 1427,
+    "stops": 1,
+    "airline": "ITA and Austrian",
+    "fn": "AZ 809 + OS 552",
+    "dep": "05:15",
+    "arr": "10:30",
+    "plus": 0,
+    "dur": 375,
+    "via": [
+     "FCO"
+    ],
+    "lay": [
+     55
+    ],
+    "src": [
+     "Skiplagged"
+    ],
+    "url": ""
+   },
+   {
+    "price": 1476,
+    "stops": 1,
+    "airline": "Brussels Airlines and Austrian",
+    "fn": "SN 3294 + OS 292",
+    "dep": "04:45",
+    "arr": "11:35",
+    "plus": 0,
+    "dur": 470,
+    "via": [
+     "BRU"
+    ],
+    "lay": [
+     75
+    ],
+    "src": [
+     "Skiplagged"
+    ],
+    "url": ""
+   },
+   {
+    "price": 1572,
+    "stops": 1,
+    "airline": "Condor",
+    "fn": "DE 4309 + DE 4360",
+    "dep": "06:10",
+    "arr": "21:55",
+    "plus": 0,
+    "dur": 1005,
+    "via": [
+     "FRA"
+    ],
+    "lay": [
+     655
+    ],
+    "src": [
+     "Skiplagged"
+    ],
+    "url": ""
+   },
+   {
+    "price": 1655,
+    "stops": 1,
+    "airline": "Condor",
+    "fn": "DE 4309 + DE 4364",
+    "dep": "06:10",
+    "arr": "15:50",
+    "plus": 0,
+    "dur": 640,
+    "via": [
+     "FRA"
+    ],
+    "lay": [
+     290
+    ],
+    "src": [
+     "Skiplagged"
+    ],
+    "url": ""
+   },
+   {
+    "price": 1747,
+    "stops": 1,
+    "airline": "Lufthansa and Austrian",
+    "fn": "LH 683 + OS 184",
+    "dep": "07:00",
+    "arr": "12:35",
+    "plus": 0,
+    "dur": 395,
+    "via": [
+     "MUC"
+    ],
+    "lay": [
+     80
+    ],
+    "src": [
+     "Skiplagged"
+    ],
+    "url": ""
+   },
+   {
+    "price": 1807,
+    "stops": 0,
+    "airline": "El Al",
+    "fn": "LY 363",
+    "dep": "17:35",
+    "arr": "20:20",
+    "plus": 0,
+    "dur": 225,
+    "via": [],
+    "lay": [],
+    "src": [
+     "Skiplagged"
+    ],
+    "url": ""
+   },
+   {
+    "price": 1950,
+    "stops": 1,
+    "airline": "El Al and Austrian",
+    "fn": "LY 5141 + OS 796",
+    "dep": "13:00",
+    "arr": "19:30",
+    "plus": 0,
+    "dur": 450,
+    "via": [
+     "LCA"
+    ],
+    "lay": [
+     180
+    ],
+    "src": [
+     "Skiplagged"
+    ],
+    "url": ""
+   }
+  ]
+ },
+ "VIE-TLV_0825": {
+  "from": "VIE",
+  "to": "TLV",
+  "date": "2027-08-25",
+  "pax": 4,
+  "fetched": "2026-12-28T20:08Z",
+  "full": false,
+  "source": "Kiwi.com + Skiplagged (one ticket per direction; Skiplagged USD prices converted by Skiplagged)",
+  "flights": [
+   {
+    "price": 919,
+    "stops": 1,
+    "airline": "Iberia",
+    "fn": "IB 798 + IB 1871",
+    "dep": "07:00",
+    "arr": "17:35",
+    "plus": 0,
+    "dur": 575,
+    "via": [
+     "MAD"
+    ],
+    "lay": [
+     90
+    ],
+    "src": [
+     "Kiwi.com",
+     "Skiplagged"
+    ],
+    "url": ""
+   },
+   {
+    "price": 919,
+    "stops": 1,
+    "airline": "Iberia",
+    "fn": "IB 792 + IB 1873",
+    "dep": "12:20",
+    "arr": "23:20",
+    "plus": 0,
+    "dur": 600,
+    "via": [
+     "MAD"
+    ],
+    "lay": [
+     120
+    ],
+    "src": [
+     "Kiwi.com",
+     "Skiplagged"
+    ],
+    "url": ""
+   },
+   {
+    "price": 919,
+    "stops": 1,
+    "airline": "Iberia",
+    "fn": "IB 798 + IB 1873",
+    "dep": "07:00",
+    "arr": "23:20",
+    "plus": 0,
+    "dur": 920,
+    "via": [
+     "MAD"
+    ],
+    "lay": [
+     440
+    ],
+    "src": [
+     "Skiplagged"
+    ],
+    "url": ""
+   },
+   {
+    "price": 1129,
+    "stops": 1,
+    "airline": "KLM",
+    "fn": "KL 1904 + KL 461",
+    "dep": "14:20",
+    "arr": "02:35",
+    "plus": 1,
+    "dur": 675,
+    "via": [
+     "AMS"
+    ],
+    "lay": [
+     300
+    ],
+    "src": [
+     "Kiwi.com",
+     "Skiplagged"
+    ],
+    "url": ""
+   },
+   {
+    "price": 1129,
+    "stops": 1,
+    "airline": "KLM",
+    "fn": "KL 1902 + KL 461",
+    "dep": "09:30",
+    "arr": "02:35",
+    "plus": 1,
+    "dur": 965,
+    "via": [
+     "AMS"
+    ],
+    "lay": [
+     590
+    ],
+    "src": [
+     "Skiplagged"
+    ],
+    "url": ""
+   },
+   {
+    "price": 1234,
+    "stops": 1,
+    "airline": "Austrian and Brussels Airlines",
+    "fn": "OS 297 + SN 3293",
+    "dep": "17:25",
+    "arr": "02:40",
+    "plus": 1,
+    "dur": 495,
+    "via": [
+     "BRU"
+    ],
+    "lay": [
+     120
+    ],
+    "src": [
+     "Skiplagged"
+    ],
+    "url": ""
+   },
+   {
+    "price": 1252,
+    "stops": 1,
+    "airline": "Aegean",
+    "fn": "A3 861 + A3 926",
+    "dep": "11:40",
+    "arr": "19:00",
+    "plus": 0,
+    "dur": 380,
+    "via": [
+     "ATH"
+    ],
+    "lay": [
+     135
+    ],
+    "src": [
+     "Skiplagged"
+    ],
+    "url": ""
+   },
+   {
+    "price": 1255,
+    "stops": 1,
+    "airline": "Brussels Airlines",
+    "fn": "SN 6006 + SN 3293",
+    "dep": "17:25",
+    "arr": "02:40",
+    "plus": 1,
+    "dur": 495,
+    "via": [
+     "BRU"
+    ],
+    "lay": [
+     120
+    ],
+    "src": [
+     "Kiwi.com",
+     "Skiplagged"
+    ],
+    "url": ""
+   },
+   {
+    "price": 1291,
+    "stops": 1,
+    "airline": "Lufthansa",
+    "fn": "LH 5471 + LH 686",
+    "dep": "07:00",
+    "arr": "15:25",
+    "plus": 0,
+    "dur": 445,
+    "via": [
+     "FRA"
+    ],
+    "lay": [
+     100
+    ],
+    "src": [
+     "Kiwi.com",
+     "Skiplagged"
+    ],
+    "url": ""
+   },
+   {
+    "price": 1299,
+    "stops": 1,
+    "airline": "Austrian and Lufthansa",
+    "fn": "OS 201 + LH 686",
+    "dep": "07:00",
+    "arr": "15:25",
+    "plus": 0,
+    "dur": 445,
+    "via": [
+     "FRA"
+    ],
+    "lay": [
+     100
+    ],
+    "src": [
+     "Skiplagged"
+    ],
+    "url": ""
+   },
+   {
+    "price": 1305,
+    "stops": 1,
+    "airline": "LOT",
+    "fn": "LO 226 + LO 151",
+    "dep": "19:35",
+    "arr": "03:50",
+    "plus": 1,
+    "dur": 435,
+    "via": [
+     "WAW"
+    ],
+    "lay": [
+     130
+    ],
+    "src": [
+     "Kiwi.com",
+     "Skiplagged"
+    ],
+    "url": ""
+   },
+   {
+    "price": 1308,
+    "stops": 1,
+    "airline": "LOT",
+    "fn": "LO 224 + LO 151",
+    "dep": "09:15",
+    "arr": "03:50",
+    "plus": 1,
+    "dur": 1055,
+    "via": [
+     "WAW"
+    ],
+    "lay": [
+     750
+    ],
+    "src": [
+     "Skiplagged"
+    ],
+    "url": ""
+   },
+   {
+    "price": 1342,
+    "stops": 1,
+    "airline": "Brussels Airlines",
+    "fn": "SN 2906 + SN 3293",
+    "dep": "18:10",
+    "arr": "02:40",
+    "plus": 1,
+    "dur": 450,
+    "via": [
+     "BRU"
+    ],
+    "lay": [
+     75
+    ],
+    "src": [
+     "Kiwi.com",
+     "Skiplagged"
+    ],
+    "url": ""
+   },
+   {
+    "price": 1400,
+    "stops": 1,
+    "airline": "Austrian and ITA",
+    "fn": "OS 557 + AZ 810",
+    "dep": "19:05",
+    "arr": "03:10",
+    "plus": 1,
+    "dur": 425,
+    "via": [
+     "FCO"
+    ],
+    "lay": [
+     130
+    ],
+    "src": [
+     "Skiplagged"
+    ],
+    "url": ""
+   },
+   {
+    "price": 1400,
+    "stops": 1,
+    "airline": "Austrian and ITA",
+    "fn": "OS 551 + AZ 812",
+    "dep": "06:35",
+    "arr": "20:20",
+    "plus": 0,
+    "dur": 765,
+    "via": [
+     "FCO"
+    ],
+    "lay": [
+     470
+    ],
+    "src": [
+     "Skiplagged"
+    ],
+    "url": ""
+   },
+   {
+    "price": 1400,
+    "stops": 1,
+    "airline": "Austrian and ITA",
+    "fn": "OS 551 + AZ 810",
+    "dep": "06:35",
+    "arr": "03:10",
+    "plus": 1,
+    "dur": 1175,
+    "via": [
+     "FCO"
+    ],
+    "lay": [
+     880
+    ],
+    "src": [
+     "Skiplagged"
+    ],
+    "url": ""
+   },
+   {
+    "price": 1430,
+    "stops": 1,
+    "airline": "Brussels Airlines",
+    "fn": "SN 6002 + SN 3293",
+    "dep": "07:20",
+    "arr": "02:40",
+    "plus": 1,
+    "dur": 1100,
+    "via": [
+     "BRU"
+    ],
+    "lay": [
+     725
+    ],
+    "src": [
+     "Skiplagged"
+    ],
+    "url": ""
+   },
+   {
+    "price": 1445,
+    "stops": 1,
+    "airline": "Tap Air Portugal",
+    "fn": "TP 1271 + TP 1603",
+    "dep": "13:25",
+    "arr": "03:15",
+    "plus": 1,
+    "dur": 770,
+    "via": [
+     "LIS"
+    ],
+    "lay": [
+     220
+    ],
+    "src": [
+     "Skiplagged"
+    ],
+    "url": ""
+   },
+   {
+    "price": 1458,
+    "stops": 1,
+    "airline": "Austrian and Brussels Airlines",
+    "fn": "OS 295 + SN 3293",
+    "dep": "15:25",
+    "arr": "02:40",
+    "plus": 1,
+    "dur": 615,
+    "via": [
+     "BRU"
+    ],
+    "lay": [
+     240
+    ],
+    "src": [
+     "Skiplagged"
+    ],
+    "url": ""
+   },
+   {
+    "price": 1464,
+    "stops": 0,
+    "airline": "El Al",
+    "fn": "LY 362",
+    "dep": "10:25",
+    "arr": "14:45",
+    "plus": 0,
+    "dur": 200,
+    "via": [],
+    "lay": [],
+    "src": [
+     "Kiwi.com",
+     "Skiplagged"
+    ],
+    "url": ""
+   },
+   {
+    "price": 1466,
+    "stops": 1,
+    "airline": "LOT",
+    "fn": "LO 224 + LO 155",
+    "dep": "09:15",
+    "arr": "19:50",
+    "plus": 0,
+    "dur": 575,
+    "via": [
+     "WAW"
+    ],
+    "lay": [
+     270
+    ],
+    "src": [
+     "Skiplagged"
+    ],
+    "url": ""
+   },
+   {
+    "price": 1481,
+    "stops": 1,
+    "airline": "Lufthansa",
+    "fn": "LH 5479 + LH 690",
+    "dep": "14:55",
+    "arr": "23:15",
+    "plus": 0,
+    "dur": 440,
+    "via": [
+     "FRA"
+    ],
+    "lay": [
+     95
+    ],
+    "src": [
+     "Skiplagged"
+    ],
+    "url": ""
+   },
+   {
+    "price": 1485,
+    "stops": 1,
+    "airline": "Lufthansa",
+    "fn": "LH 1233 + LH 690",
+    "dep": "13:20",
+    "arr": "23:15",
+    "plus": 0,
+    "dur": 535,
+    "via": [
+     "FRA"
+    ],
+    "lay": [
+     200
+    ],
+    "src": [
+     "Skiplagged"
+    ],
+    "url": ""
+   },
+   {
+    "price": 1492,
+    "stops": 1,
+    "airline": "Austrian and Lufthansa",
+    "fn": "OS 213 + LH 690",
+    "dep": "14:55",
+    "arr": "23:15",
+    "plus": 0,
+    "dur": 440,
+    "via": [
+     "FRA"
+    ],
+    "lay": [
+     95
+    ],
+    "src": [
+     "Skiplagged"
+    ],
+    "url": ""
+   }
+  ]
+ },
+ "TLV-VIE_0817": {
+  "from": "TLV",
+  "to": "VIE",
+  "date": "2027-08-17",
+  "pax": 4,
+  "fetched": "2026-12-28T20:08Z",
+  "full": false,
+  "source": "Kiwi.com + Skiplagged (one ticket per direction; Skiplagged USD prices converted by Skiplagged)",
+  "flights": [
+   {
+    "price": 829,
+    "stops": 1,
+    "airline": "Iberia",
+    "fn": "IB 1874 + IB 795",
+    "dep": "05:30",
+    "arr": "19:00",
+    "plus": 0,
+    "dur": 870,
+    "via": [
+     "MAD"
+    ],
+    "lay": [
+     365
+    ],
+    "src": [
+     "Skiplagged"
+    ],
+    "url": ""
+   },
+   {
+    "price": 861,
+    "stops": 1,
+    "airline": "Aegean",
+    "fn": "A3 929 + A3 860",
+    "dep": "05:00",
+    "arr": "10:40",
+    "plus": 0,
+    "dur": 400,
+    "via": [
+     "ATH"
+    ],
+    "lay": [
+     130
+    ],
+    "src": [
+     "Skiplagged"
+    ],
+    "url": ""
+   },
+   {
+    "price": 948,
+    "stops": 1,
+    "airline": "Lufthansa",
+    "fn": "LH 681 + LH 5468",
+    "dep": "17:05",
+    "arr": "22:45",
+    "plus": 0,
+    "dur": 400,
+    "via": [
+     "MUC"
+    ],
+    "lay": [
+     75
+    ],
+    "src": [
+     "Kiwi.com"
+    ],
+    "url": "https://kiwi.com/u/ysufxt3q9z"
+   },
+   {
+    "price": 991,
+    "stops": 0,
+    "airline": "Austrian",
+    "fn": "OS 84",
+    "dep": "06:00",
+    "arr": "08:45",
+    "plus": 0,
+    "dur": 225,
+    "via": [],
+    "lay": [],
+    "src": [
+     "Kiwi.com",
+     "Skiplagged"
+    ],
+    "url": ""
+   },
+   {
+    "price": 1048,
+    "stops": 1,
+    "airline": "Lufthansa and Austrian",
+    "fn": "LH 681 + OS 190",
+    "dep": "17:05",
+    "arr": "22:45",
+    "plus": 0,
+    "dur": 400,
+    "via": [
+     "MUC"
+    ],
+    "lay": [
+     75
+    ],
+    "src": [
+     "Skiplagged"
+    ],
+    "url": ""
+   },
+   {
+    "price": 1068,
+    "stops": 1,
+    "airline": "Condor",
+    "fn": "DE 4309 + DE 4360",
+    "dep": "06:10",
+    "arr": "21:55",
+    "plus": 0,
+    "dur": 1005,
+    "via": [
+     "FRA"
+    ],
+    "lay": [
+     655
+    ],
+    "src": [
+     "Skiplagged"
+    ],
+    "url": ""
+   },
+   {
+    "price": 1072,
+    "stops": 1,
+    "airline": "Lufthansa",
+    "fn": "LH 695 + LH 5476",
+    "dep": "08:00",
+    "arr": "14:15",
+    "plus": 0,
+    "dur": 435,
+    "via": [
+     "FRA"
+    ],
+    "lay": [
+     70
+    ],
+    "src": [
+     "Kiwi.com"
+    ],
+    "url": "https://kiwi.com/u/qq9b9jpy4t"
+   },
+   {
+    "price": 1072,
+    "stops": 1,
+    "airline": "Lufthansa",
+    "fn": "LH 695 + LH 1238",
+    "dep": "08:00",
+    "arr": "17:20",
+    "plus": 0,
+    "dur": 620,
+    "via": [
+     "FRA"
+    ],
+    "lay": [
+     260
+    ],
+    "src": [
+     "Kiwi.com",
+     "Skiplagged"
+    ],
+    "url": "https://kiwi.com/u/ddxt2sj7rb"
+   },
+   {
+    "price": 1079,
+    "stops": 1,
+    "airline": "Lufthansa and Austrian",
+    "fn": "LH 695 + OS 208",
+    "dep": "08:00",
+    "arr": "14:15",
+    "plus": 0,
+    "dur": 435,
+    "via": [
+     "FRA"
+    ],
+    "lay": [
+     70
+    ],
+    "src": [
+     "Skiplagged"
+    ],
+    "url": ""
+   },
+   {
+    "price": 1110,
+    "stops": 1,
+    "airline": "Lufthansa and Austrian",
+    "fn": "LH 691 + OS 204",
+    "dep": "04:45",
+    "arr": "11:45",
+    "plus": 0,
+    "dur": 480,
+    "via": [
+     "FRA"
+    ],
+    "lay": [
+     115
+    ],
+    "src": [
+     "Skiplagged"
+    ],
+    "url": ""
+   },
+   {
+    "price": 1110,
+    "stops": 1,
+    "airline": "Lufthansa",
+    "fn": "LH 691 + LH 1232",
+    "dep": "04:45",
+    "arr": "12:35",
+    "plus": 0,
+    "dur": 530,
+    "via": [
+     "FRA"
+    ],
+    "lay": [
+     170
+    ],
+    "src": [
+     "Kiwi.com",
+     "Skiplagged"
+    ],
+    "url": ""
+   },
+   {
+    "price": 1110,
+    "stops": 1,
+    "airline": "Lufthansa and Austrian",
+    "fn": "LH 691 + OS 208",
+    "dep": "04:45",
+    "arr": "14:15",
+    "plus": 0,
+    "dur": 630,
+    "via": [
+     "FRA"
+    ],
+    "lay": [
+     265
+    ],
+    "src": [
+     "Skiplagged"
+    ],
+    "url": ""
+   },
+   {
+    "price": 1114,
+    "stops": 1,
+    "airline": "Lufthansa and Austrian",
+    "fn": "LH 695 + OS 214",
+    "dep": "08:00",
+    "arr": "18:40",
+    "plus": 0,
+    "dur": 700,
+    "via": [
+     "FRA"
+    ],
+    "lay": [
+     335
+    ],
+    "src": [
+     "Skiplagged"
+    ],
+    "url": ""
+   },
+   {
+    "price": 1114,
+    "stops": 1,
+    "airline": "Lufthansa",
+    "fn": "LH 695 + LH 1242",
+    "dep": "08:00",
+    "arr": "19:30",
+    "plus": 0,
+    "dur": 750,
+    "via": [
+     "FRA"
+    ],
+    "lay": [
+     390
+    ],
+    "src": [
+     "Skiplagged"
+    ],
+    "url": ""
+   },
+   {
+    "price": 1114,
+    "stops": 1,
+    "airline": "Lufthansa",
+    "fn": "LH 691 + LH 1238",
+    "dep": "04:45",
+    "arr": "17:20",
+    "plus": 0,
+    "dur": 815,
+    "via": [
+     "FRA"
+    ],
+    "lay": [
+     455
+    ],
+    "src": [
+     "Skiplagged"
+    ],
+    "url": ""
+   },
+   {
+    "price": 1119,
+    "stops": 0,
+    "airline": "Austrian",
+    "fn": "OS 80",
+    "dep": "15:30",
+    "arr": "18:15",
+    "plus": 0,
+    "dur": 225,
+    "via": [],
+    "lay": [],
+    "src": [
+     "Kiwi.com",
+     "Skiplagged"
+    ],
+    "url": "https://kiwi.com/u/ryjxtbr4rz"
+   },
+   {
+    "price": 1136,
+    "stops": 1,
+    "airline": "Lufthansa",
+    "fn": "LH 691 + LH 5474",
+    "dep": "04:45",
+    "arr": "11:45",
+    "plus": 0,
+    "dur": 480,
+    "via": [
+     "FRA"
+    ],
+    "lay": [
+     115
+    ],
+    "src": [
+     "Kiwi.com"
+    ],
+    "url": "https://kiwi.com/u/fr36uus2xy"
+   },
+   {
+    "price": 1136,
+    "stops": 1,
+    "airline": "Lufthansa",
+    "fn": "LH 691 + LH 5476",
+    "dep": "04:45",
+    "arr": "14:15",
+    "plus": 0,
+    "dur": 630,
+    "via": [
+     "FRA"
+    ],
+    "lay": [
+     265
+    ],
+    "src": [
+     "Kiwi.com"
+    ],
+    "url": "https://kiwi.com/u/vvvzqumrxj"
+   },
+   {
+    "price": 1147,
+    "stops": 1,
+    "airline": "Condor",
+    "fn": "DE 4309 + DE 4364",
+    "dep": "06:10",
+    "arr": "15:50",
+    "plus": 0,
+    "dur": 640,
+    "via": [
+     "FRA"
+    ],
+    "lay": [
+     290
+    ],
+    "src": [
+     "Skiplagged"
+    ],
+    "url": ""
+   },
+   {
+    "price": 1237,
+    "stops": 1,
+    "airline": "Brussels Airlines",
+    "fn": "SN 3294 + SN 6001",
+    "dep": "04:45",
+    "arr": "11:35",
+    "plus": 0,
+    "dur": 470,
+    "via": [
+     "BRU"
+    ],
+    "lay": [
+     75
+    ],
+    "src": [
+     "Kiwi.com"
+    ],
+    "url": "https://kiwi.com/u/v65hytyd9n"
+   },
+   {
+    "price": 1246,
+    "stops": 1,
+    "airline": "Lufthansa and Austrian",
+    "fn": "LH 683 + OS 184",
+    "dep": "07:00",
+    "arr": "12:35",
+    "plus": 0,
+    "dur": 395,
+    "via": [
+     "MUC"
+    ],
+    "lay": [
+     80
+    ],
+    "src": [
+     "Skiplagged"
+    ],
+    "url": ""
+   },
+   {
+    "price": 1246,
+    "stops": 1,
+    "airline": "Lufthansa and Austrian",
+    "fn": "LH 683 + OS 186",
+    "dep": "07:00",
+    "arr": "16:35",
+    "plus": 0,
+    "dur": 635,
+    "via": [
+     "MUC"
+    ],
+    "lay": [
+     320
+    ],
+    "src": [
+     "Skiplagged"
+    ],
+    "url": ""
+   },
+   {
+    "price": 1253,
+    "stops": 1,
+    "airline": "ITA and Austrian",
+    "fn": "AZ 807 + OS 558",
+    "dep": "14:30",
+    "arr": "23:05",
+    "plus": 0,
+    "dur": 575,
+    "via": [
+     "FCO"
+    ],
+    "lay": [
+     255
+    ],
+    "src": [
+     "Skiplagged"
+    ],
+    "url": ""
+   },
+   {
+    "price": 1254,
+    "stops": 1,
+    "airline": "Brussels Airlines and Austrian",
+    "fn": "SN 3294 + OS 292",
+    "dep": "04:45",
+    "arr": "11:35",
+    "plus": 0,
+    "dur": 470,
+    "via": [
+     "BRU"
+    ],
+    "lay": [
+     75
+    ],
+    "src": [
+     "Skiplagged"
+    ],
+    "url": ""
+   },
+   {
+    "price": 1283,
+    "stops": 1,
+    "airline": "Lufthansa",
+    "fn": "LH 683 + LH 5462",
+    "dep": "07:00",
+    "arr": "12:35",
+    "plus": 0,
+    "dur": 395,
+    "via": [
+     "MUC"
+    ],
+    "lay": [
+     80
+    ],
+    "src": [
+     "Kiwi.com"
+    ],
+    "url": "https://kiwi.com/u/bnbvny4fuj"
+   },
+   {
+    "price": 1344,
+    "stops": 0,
+    "airline": "El Al",
+    "fn": "LY 363",
+    "dep": "17:35",
+    "arr": "20:20",
+    "plus": 0,
+    "dur": 225,
+    "via": [],
+    "lay": [],
+    "src": [
+     "Skiplagged"
+    ],
+    "url": ""
+   },
+   {
+    "price": 1427,
+    "stops": 1,
+    "airline": "ITA and Austrian",
+    "fn": "AZ 809 + OS 552",
+    "dep": "05:15",
+    "arr": "10:30",
+    "plus": 0,
+    "dur": 375,
+    "via": [
+     "FCO"
+    ],
+    "lay": [
+     55
+    ],
+    "src": [
+     "Skiplagged"
+    ],
+    "url": ""
+   },
+   {
+    "price": 1555,
+    "stops": 1,
+    "airline": "KLM",
+    "fn": "KL 462 + KL 1903",
+    "dep": "04:45",
+    "arr": "13:35",
+    "plus": 0,
+    "dur": 590,
+    "via": [
+     "AMS"
+    ],
+    "lay": [
+     190
+    ],
+    "src": [
+     "Skiplagged"
+    ],
+    "url": ""
+   },
+   {
+    "price": 1726,
+    "stops": 1,
+    "airline": "SWISS and Austrian",
+    "fn": "LX 257 + OS 132",
+    "dep": "04:50",
+    "arr": "10:10",
+    "plus": 0,
+    "dur": 380,
+    "via": [
+     "ZRH"
+    ],
+    "lay": [
+     40
+    ],
+    "src": [
+     "Skiplagged"
+    ],
+    "url": ""
+   },
+   {
+    "price": 1726,
+    "stops": 1,
+    "airline": "SWISS and Austrian",
+    "fn": "LX 257 + OS 134",
+    "dep": "04:50",
+    "arr": "12:00",
+    "plus": 0,
+    "dur": 490,
+    "via": [
+     "ZRH"
+    ],
+    "lay": [
+     150
+    ],
+    "src": [
+     "Skiplagged"
+    ],
+    "url": ""
+   },
+   {
+    "price": 1950,
+    "stops": 1,
+    "airline": "El Al and Austrian",
+    "fn": "LY 5141 + OS 796",
+    "dep": "12:45",
+    "arr": "19:30",
+    "plus": 0,
+    "dur": 465,
+    "via": [
+     "LCA"
+    ],
+    "lay": [
+     195
+    ],
+    "src": [
+     "Skiplagged"
+    ],
+    "url": ""
+   }
+  ]
+ },
+ "VIE-TLV_0826": {
+  "from": "VIE",
+  "to": "TLV",
+  "date": "2027-08-26",
+  "pax": 4,
+  "fetched": "2026-12-28T20:08Z",
+  "full": false,
+  "source": "Kiwi.com + Skiplagged (one ticket per direction; Skiplagged USD prices converted by Skiplagged)",
+  "flights": [
+   {
+    "price": 1045,
+    "stops": 1,
+    "airline": "Brussels Airlines",
+    "fn": "SN 6006 + SN 3293",
+    "dep": "17:25",
+    "arr": "02:40",
+    "plus": 1,
+    "dur": 495,
+    "via": [
+     "BRU"
+    ],
+    "lay": [
+     120
+    ],
+    "src": [
+     "Kiwi.com",
+     "Skiplagged"
+    ],
+    "url": ""
+   },
+   {
+    "price": 1063,
+    "stops": 1,
+    "airline": "Brussels Airlines",
+    "fn": "SN 2906 + SN 3293",
+    "dep": "18:10",
+    "arr": "02:40",
+    "plus": 1,
+    "dur": 450,
+    "via": [
+     "BRU"
+    ],
+    "lay": [
+     75
+    ],
+    "src": [
+     "Kiwi.com",
+     "Skiplagged"
+    ],
+    "url": ""
+   },
+   {
+    "price": 1063,
+    "stops": 1,
+    "airline": "Austrian and Brussels Airlines",
+    "fn": "OS 297 + SN 3293",
+    "dep": "17:25",
+    "arr": "02:40",
+    "plus": 1,
+    "dur": 495,
+    "via": [
+     "BRU"
+    ],
+    "lay": [
+     120
+    ],
+    "src": [
+     "Skiplagged"
+    ],
+    "url": ""
+   },
+   {
+    "price": 1063,
+    "stops": 1,
+    "airline": "Austrian and Brussels Airlines",
+    "fn": "OS 295 + SN 3293",
+    "dep": "15:25",
+    "arr": "02:40",
+    "plus": 1,
+    "dur": 615,
+    "via": [
+     "BRU"
+    ],
+    "lay": [
+     240
+    ],
+    "src": [
+     "Skiplagged"
+    ],
+    "url": ""
+   },
+   {
+    "price": 1063,
+    "stops": 1,
+    "airline": "Brussels Airlines",
+    "fn": "SN 2902 + SN 3293",
+    "dep": "09:20",
+    "arr": "02:40",
+    "plus": 1,
+    "dur": 980,
+    "via": [
+     "BRU"
+    ],
+    "lay": [
+     610
+    ],
+    "src": [
+     "Skiplagged"
+    ],
+    "url": ""
+   },
+   {
+    "price": 1063,
+    "stops": 1,
+    "airline": "Austrian and Brussels Airlines",
+    "fn": "OS 291 + SN 3293",
+    "dep": "07:20",
+    "arr": "02:40",
+    "plus": 1,
+    "dur": 1100,
+    "via": [
+     "BRU"
+    ],
+    "lay": [
+     725
+    ],
+    "src": [
+     "Skiplagged"
+    ],
+    "url": ""
+   },
+   {
+    "price": 1108,
+    "stops": 1,
+    "airline": "SKY express",
+    "fn": "GQ 841 + GQ 720",
+    "dep": "14:00",
+    "arr": "22:30",
+    "plus": 0,
+    "dur": 450,
+    "via": [
+     "ATH"
+    ],
+    "lay": [
+     210
+    ],
+    "src": [
+     "Kiwi.com",
+     "Skiplagged"
+    ],
+    "url": ""
+   },
+   {
+    "price": 1114,
+    "stops": 1,
+    "airline": "Iberia",
+    "fn": "IB 798 + IB 1873",
+    "dep": "07:00",
+    "arr": "23:20",
+    "plus": 0,
+    "dur": 920,
+    "via": [
+     "MAD"
+    ],
+    "lay": [
+     440
+    ],
+    "src": [
+     "Kiwi.com",
+     "Skiplagged"
+    ],
+    "url": ""
+   },
+   {
+    "price": 1237,
+    "stops": 1,
+    "airline": "Iberia",
+    "fn": "IB 792 + IB 1873",
+    "dep": "12:20",
+    "arr": "23:20",
+    "plus": 0,
+    "dur": 600,
+    "via": [
+     "MAD"
+    ],
+    "lay": [
+     120
+    ],
+    "src": [
+     "Skiplagged"
+    ],
+    "url": ""
+   },
+   {
+    "price": 1261,
+    "stops": 1,
+    "airline": "KLM",
+    "fn": "KL 1904 + KL 461",
+    "dep": "14:20",
+    "arr": "02:35",
+    "plus": 1,
+    "dur": 675,
+    "via": [
+     "AMS"
+    ],
+    "lay": [
+     300
+    ],
+    "src": [
+     "Kiwi.com",
+     "Skiplagged"
+    ],
+    "url": ""
+   },
+   {
+    "price": 1276,
+    "stops": 1,
+    "airline": "Brussels Airlines",
+    "fn": "SN 6004 + SN 3293",
+    "dep": "15:25",
+    "arr": "02:40",
+    "plus": 1,
+    "dur": 615,
+    "via": [
+     "BRU"
+    ],
+    "lay": [
+     240
+    ],
+    "src": [
+     "Kiwi.com",
+     "Skiplagged"
+    ],
+    "url": ""
+   },
+   {
+    "price": 1400,
+    "stops": 1,
+    "airline": "Austrian and ITA",
+    "fn": "OS 551 + AZ 810",
+    "dep": "06:35",
+    "arr": "03:10",
+    "plus": 1,
+    "dur": 1175,
+    "via": [
+     "FCO"
+    ],
+    "lay": [
+     880
+    ],
+    "src": [
+     "Skiplagged"
+    ],
+    "url": ""
+   },
+   {
+    "price": 1414,
+    "stops": 1,
+    "airline": "KLM",
+    "fn": "KL 1902 + KL 461",
+    "dep": "09:30",
+    "arr": "02:35",
+    "plus": 1,
+    "dur": 965,
+    "via": [
+     "AMS"
+    ],
+    "lay": [
+     590
+    ],
+    "src": [
+     "Skiplagged"
+    ],
+    "url": ""
+   },
+   {
+    "price": 1419,
+    "stops": 1,
+    "airline": "Aegean",
+    "fn": "A3 861 + A3 926",
+    "dep": "11:40",
+    "arr": "19:00",
+    "plus": 0,
+    "dur": 380,
+    "via": [
+     "ATH"
+    ],
+    "lay": [
+     135
+    ],
+    "src": [
+     "Skiplagged"
+    ],
+    "url": ""
+   },
+   {
+    "price": 1518,
+    "stops": 1,
+    "airline": "Condor",
+    "fn": "DE 4363 + DE 4308",
+    "dep": "11:40",
+    "arr": "20:10",
+    "plus": 0,
+    "dur": 450,
+    "via": [
+     "FRA"
+    ],
+    "lay": [
+     95
+    ],
+    "src": [
+     "Skiplagged"
+    ],
+    "url": ""
+   },
+   {
+    "price": 1518,
+    "stops": 1,
+    "airline": "Condor",
+    "fn": "DE 4361 + DE 4308",
+    "dep": "07:35",
+    "arr": "20:10",
+    "plus": 0,
+    "dur": 695,
+    "via": [
+     "FRA"
+    ],
+    "lay": [
+     335
+    ],
+    "src": [
+     "Skiplagged"
+    ],
+    "url": ""
+   },
+   {
+    "price": 1532,
+    "stops": 1,
+    "airline": "Austrian and Lufthansa",
+    "fn": "OS 213 + LH 690",
+    "dep": "14:55",
+    "arr": "23:15",
+    "plus": 0,
+    "dur": 440,
+    "via": [
+     "FRA"
+    ],
+    "lay": [
+     95
+    ],
+    "src": [
+     "Skiplagged"
+    ],
+    "url": ""
+   },
+   {
+    "price": 1532,
+    "stops": 1,
+    "airline": "Lufthansa",
+    "fn": "LH 1225 + LH 694",
+    "dep": "09:00",
+    "arr": "19:10",
+    "plus": 0,
+    "dur": 550,
+    "via": [
+     "FRA"
+    ],
+    "lay": [
+     215
+    ],
+    "src": [
+     "Skiplagged"
+    ],
+    "url": ""
+   },
+   {
+    "price": 1532,
+    "stops": 1,
+    "airline": "Austrian and Lufthansa",
+    "fn": "OS 203 + LH 694",
+    "dep": "08:00",
+    "arr": "19:10",
+    "plus": 0,
+    "dur": 610,
+    "via": [
+     "FRA"
+    ],
+    "lay": [
+     265
+    ],
+    "src": [
+     "Skiplagged"
+    ],
+    "url": ""
+   },
+   {
+    "price": 1533,
+    "stops": 1,
+    "airline": "Lufthansa",
+    "fn": "LH 5479 + LH 690",
+    "dep": "14:55",
+    "arr": "23:15",
+    "plus": 0,
+    "dur": 440,
+    "via": [
+     "FRA"
+    ],
+    "lay": [
+     95
+    ],
+    "src": [
+     "Kiwi.com",
+     "Skiplagged"
+    ],
+    "url": ""
+   },
+   {
+    "price": 1533,
+    "stops": 1,
+    "airline": "Lufthansa",
+    "fn": "LH 5473 + LH 694",
+    "dep": "08:00",
+    "arr": "19:10",
+    "plus": 0,
+    "dur": 610,
+    "via": [
+     "FRA"
+    ],
+    "lay": [
+     265
+    ],
+    "src": [
+     "Skiplagged"
+    ],
+    "url": ""
+   }
+  ]
+ },
+ "TLV-VIE_0818": {
+  "from": "TLV",
+  "to": "VIE",
+  "date": "2027-08-18",
+  "pax": 4,
+  "fetched": "2026-12-28T20:09Z",
+  "full": false,
+  "source": "Kiwi.com + Skiplagged (one ticket per direction; Skiplagged USD prices converted by Skiplagged)",
+  "flights": [
+   {
+    "price": 868,
+    "stops": 0,
+    "airline": "Austrian",
+    "fn": "OS 84",
+    "dep": "06:00",
+    "arr": "08:45",
+    "plus": 0,
+    "dur": 225,
+    "via": [],
+    "lay": [],
+    "src": [
+     "Kiwi.com",
+     "Skiplagged"
+    ],
+    "url": ""
+   },
+   {
+    "price": 911,
+    "stops": 1,
+    "airline": "Iberia",
+    "fn": "IB 1874 + IB 795",
+    "dep": "05:30",
+    "arr": "19:00",
+    "plus": 0,
+    "dur": 870,
+    "via": [
+     "MAD"
+    ],
+    "lay": [
+     365
+    ],
+    "src": [
+     "Skiplagged"
+    ],
+    "url": ""
+   },
+   {
+    "price": 951,
+    "stops": 1,
+    "airline": "Lufthansa",
+    "fn": "LH 687 + LH 5484",
+    "dep": "16:30",
+    "arr": "23:05",
+    "plus": 0,
+    "dur": 455,
+    "via": [
+     "FRA"
+    ],
+    "lay": [
+     95
+    ],
+    "src": [
+     "Kiwi.com",
+     "Skiplagged"
+    ],
+    "url": ""
+   },
+   {
+    "price": 958,
+    "stops": 1,
+    "airline": "Lufthansa and Austrian",
+    "fn": "LH 687 + OS 220",
+    "dep": "16:30",
+    "arr": "23:05",
+    "plus": 0,
+    "dur": 455,
+    "via": [
+     "FRA"
+    ],
+    "lay": [
+     95
+    ],
+    "src": [
+     "Skiplagged"
+    ],
+    "url": ""
+   },
+   {
+    "price": 1061,
+    "stops": 0,
+    "airline": "Austrian",
+    "fn": "OS 80",
+    "dep": "15:30",
+    "arr": "18:15",
+    "plus": 0,
+    "dur": 225,
+    "via": [],
+    "lay": [],
+    "src": [
+     "Kiwi.com",
+     "Skiplagged"
+    ],
+    "url": ""
+   },
+   {
+    "price": 1070,
+    "stops": 1,
+    "airline": "Lufthansa",
+    "fn": "LH 681 + LH 5468",
+    "dep": "17:05",
+    "arr": "22:45",
+    "plus": 0,
+    "dur": 400,
+    "via": [
+     "MUC"
+    ],
+    "lay": [
+     75
+    ],
+    "src": [
+     "Kiwi.com",
+     "Skiplagged"
+    ],
+    "url": ""
+   },
+   {
+    "price": 1071,
+    "stops": 1,
+    "airline": "Lufthansa and Austrian",
+    "fn": "LH 681 + OS 190",
+    "dep": "17:05",
+    "arr": "22:45",
+    "plus": 0,
+    "dur": 400,
+    "via": [
+     "MUC"
+    ],
+    "lay": [
+     75
+    ],
+    "src": [
+     "Skiplagged"
+    ],
+    "url": ""
+   },
+   {
+    "price": 1098,
+    "stops": 1,
+    "airline": "Lufthansa",
+    "fn": "LH 695 + LH 5476",
+    "dep": "08:00",
+    "arr": "14:15",
+    "plus": 0,
+    "dur": 435,
+    "via": [
+     "FRA"
+    ],
+    "lay": [
+     70
+    ],
+    "src": [
+     "Kiwi.com",
+     "Skiplagged"
+    ],
+    "url": ""
+   },
+   {
+    "price": 1098,
+    "stops": 1,
+    "airline": "Lufthansa and Austrian",
+    "fn": "LH 695 + OS 208",
+    "dep": "08:00",
+    "arr": "14:15",
+    "plus": 0,
+    "dur": 435,
+    "via": [
+     "FRA"
+    ],
+    "lay": [
+     70
+    ],
+    "src": [
+     "Skiplagged"
+    ],
+    "url": ""
+   },
+   {
+    "price": 1098,
+    "stops": 1,
+    "airline": "Lufthansa",
+    "fn": "LH 695 + LH 1238",
+    "dep": "08:00",
+    "arr": "17:20",
+    "plus": 0,
+    "dur": 620,
+    "via": [
+     "FRA"
+    ],
+    "lay": [
+     260
+    ],
+    "src": [
+     "Kiwi.com",
+     "Skiplagged"
+    ],
+    "url": ""
+   },
+   {
+    "price": 1110,
+    "stops": 1,
+    "airline": "Lufthansa and Austrian",
+    "fn": "LH 691 + OS 204",
+    "dep": "04:45",
+    "arr": "11:45",
+    "plus": 0,
+    "dur": 480,
+    "via": [
+     "FRA"
+    ],
+    "lay": [
+     115
+    ],
+    "src": [
+     "Skiplagged"
+    ],
+    "url": ""
+   },
+   {
+    "price": 1110,
+    "stops": 1,
+    "airline": "Lufthansa",
+    "fn": "LH 691 + LH 1232",
+    "dep": "04:45",
+    "arr": "12:35",
+    "plus": 0,
+    "dur": 530,
+    "via": [
+     "FRA"
+    ],
+    "lay": [
+     170
+    ],
+    "src": [
+     "Kiwi.com",
+     "Skiplagged"
+    ],
+    "url": ""
+   },
+   {
+    "price": 1110,
+    "stops": 1,
+    "airline": "Lufthansa and Austrian",
+    "fn": "LH 691 + OS 208",
+    "dep": "04:45",
+    "arr": "14:15",
+    "plus": 0,
+    "dur": 630,
+    "via": [
+     "FRA"
+    ],
+    "lay": [
+     265
+    ],
+    "src": [
+     "Skiplagged"
+    ],
+    "url": ""
+   },
+   {
+    "price": 1114,
+    "stops": 1,
+    "airline": "Lufthansa and Austrian",
+    "fn": "LH 695 + OS 214",
+    "dep": "08:00",
+    "arr": "18:40",
+    "plus": 0,
+    "dur": 700,
+    "via": [
+     "FRA"
+    ],
+    "lay": [
+     335
+    ],
+    "src": [
+     "Skiplagged"
+    ],
+    "url": ""
+   },
+   {
+    "price": 1114,
+    "stops": 1,
+    "airline": "Lufthansa",
+    "fn": "LH 695 + LH 1242",
+    "dep": "08:00",
+    "arr": "19:30",
+    "plus": 0,
+    "dur": 750,
+    "via": [
+     "FRA"
+    ],
+    "lay": [
+     390
+    ],
+    "src": [
+     "Skiplagged"
+    ],
+    "url": ""
+   },
+   {
+    "price": 1115,
+    "stops": 1,
+    "airline": "Lufthansa",
+    "fn": "LH 691 + LH 5474",
+    "dep": "04:45",
+    "arr": "11:45",
+    "plus": 0,
+    "dur": 480,
+    "via": [
+     "FRA"
+    ],
+    "lay": [
+     115
+    ],
+    "src": [
+     "Kiwi.com",
+     "Skiplagged"
+    ],
+    "url": ""
+   },
+   {
+    "price": 1115,
+    "stops": 1,
+    "airline": "Lufthansa",
+    "fn": "LH 691 + LH 5476",
+    "dep": "04:45",
+    "arr": "14:15",
+    "plus": 0,
+    "dur": 630,
+    "via": [
+     "FRA"
+    ],
+    "lay": [
+     265
+    ],
+    "src": [
+     "Kiwi.com",
+     "Skiplagged"
+    ],
+    "url": ""
+   },
+   {
+    "price": 1147,
+    "stops": 1,
+    "airline": "Condor",
+    "fn": "DE 4309 + DE 4360",
+    "dep": "06:10",
+    "arr": "21:55",
+    "plus": 0,
+    "dur": 1005,
+    "via": [
+     "FRA"
+    ],
+    "lay": [
+     655
+    ],
+    "src": [
+     "Skiplagged"
+    ],
+    "url": ""
+   },
+   {
+    "price": 1205,
+    "stops": 1,
+    "airline": "Lufthansa and Austrian",
+    "fn": "LH 683 + OS 184",
+    "dep": "07:00",
+    "arr": "12:35",
+    "plus": 0,
+    "dur": 395,
+    "via": [
+     "MUC"
+    ],
+    "lay": [
+     80
+    ],
+    "src": [
+     "Skiplagged"
+    ],
+    "url": ""
+   },
+   {
+    "price": 1218,
+    "stops": 1,
+    "airline": "Lufthansa",
+    "fn": "LH 683 + LH 5462",
+    "dep": "07:00",
+    "arr": "12:35",
+    "plus": 0,
+    "dur": 395,
+    "via": [
+     "MUC"
+    ],
+    "lay": [
+     80
+    ],
+    "src": [
+     "Kiwi.com",
+     "Skiplagged"
+    ],
+    "url": ""
+   },
+   {
+    "price": 1218,
+    "stops": 1,
+    "airline": "Lufthansa",
+    "fn": "LH 683 + LH 5464",
+    "dep": "07:00",
+    "arr": "16:35",
+    "plus": 0,
+    "dur": 635,
+    "via": [
+     "MUC"
+    ],
+    "lay": [
+     320
+    ],
+    "src": [
+     "Kiwi.com",
+     "Skiplagged"
+    ],
+    "url": ""
+   },
+   {
+    "price": 1229,
+    "stops": 1,
+    "airline": "Condor",
+    "fn": "DE 4309 + DE 4364",
+    "dep": "06:10",
+    "arr": "15:50",
+    "plus": 0,
+    "dur": 640,
+    "via": [
+     "FRA"
+    ],
+    "lay": [
+     290
+    ],
+    "src": [
+     "Skiplagged"
+    ],
+    "url": ""
+   },
+   {
+    "price": 1247,
+    "stops": 1,
+    "airline": "Aegean",
+    "fn": "A3 929 + A3 860",
+    "dep": "05:00",
+    "arr": "10:40",
+    "plus": 0,
+    "dur": 400,
+    "via": [
+     "ATH"
+    ],
+    "lay": [
+     130
+    ],
+    "src": [
+     "Skiplagged"
+    ],
+    "url": ""
+   },
+   {
+    "price": 1253,
+    "stops": 1,
+    "airline": "ITA and Austrian",
+    "fn": "AZ 809 + OS 552",
+    "dep": "05:15",
+    "arr": "10:30",
+    "plus": 0,
+    "dur": 375,
+    "via": [
+     "FCO"
+    ],
+    "lay": [
+     55
+    ],
+    "src": [
+     "Skiplagged"
+    ],
+    "url": ""
+   }
+  ]
+ },
+ "VIE-TLV_0827": {
+  "from": "VIE",
+  "to": "TLV",
+  "date": "2027-08-27",
+  "pax": 4,
+  "fetched": "2026-12-28T20:09Z",
+  "full": false,
+  "source": "Kiwi.com + Skiplagged (one ticket per direction; Skiplagged USD prices converted by Skiplagged)",
+  "flights": [
+   {
+    "price": 887,
+    "stops": 1,
+    "airline": "Iberia",
+    "fn": "IB 798 + IB 1873",
+    "dep": "07:00",
+    "arr": "23:20",
+    "plus": 0,
+    "dur": 920,
+    "via": [
+     "MAD"
+    ],
+    "lay": [
+     440
+    ],
+    "src": [
+     "Skiplagged"
+    ],
+    "url": ""
+   },
+   {
+    "price": 919,
+    "stops": 1,
+    "airline": "Iberia",
+    "fn": "IB 798 + IB 1871",
+    "dep": "07:00",
+    "arr": "17:35",
+    "plus": 0,
+    "dur": 575,
+    "via": [
+     "MAD"
+    ],
+    "lay": [
+     90
+    ],
+    "src": [
+     "Kiwi.com",
+     "Skiplagged"
+    ],
+    "url": ""
+   },
+   {
+    "price": 1242,
+    "stops": 1,
+    "airline": "Austrian and ITA",
+    "fn": "OS 551 + AZ 810",
+    "dep": "06:35",
+    "arr": "03:10",
+    "plus": 1,
+    "dur": 1175,
+    "via": [
+     "FCO"
+    ],
+    "lay": [
+     880
+    ],
+    "src": [
+     "Skiplagged"
+    ],
+    "url": ""
+   },
+   {
+    "price": 1257,
+    "stops": 1,
+    "airline": "Brussels Airlines",
+    "fn": "SN 2906 + SN 3293",
+    "dep": "18:10",
+    "arr": "02:40",
+    "plus": 1,
+    "dur": 450,
+    "via": [
+     "BRU"
+    ],
+    "lay": [
+     75
+    ],
+    "src": [
+     "Kiwi.com",
+     "Skiplagged"
+    ],
+    "url": ""
+   },
+   {
+    "price": 1261,
+    "stops": 1,
+    "airline": "KLM",
+    "fn": "KL 1902 + KL 461",
+    "dep": "09:30",
+    "arr": "02:35",
+    "plus": 1,
+    "dur": 965,
+    "via": [
+     "AMS"
+    ],
+    "lay": [
+     590
+    ],
+    "src": [
+     "Kiwi.com",
+     "Skiplagged"
+    ],
+    "url": ""
+   },
+   {
+    "price": 1359,
+    "stops": 1,
+    "airline": "Brussels Airlines",
+    "fn": "SN 6006 + SN 3293",
+    "dep": "17:25",
+    "arr": "02:40",
+    "plus": 1,
+    "dur": 495,
+    "via": [
+     "BRU"
+    ],
+    "lay": [
+     120
+    ],
+    "src": [
+     "Kiwi.com",
+     "Skiplagged"
+    ],
+    "url": ""
+   },
+   {
+    "price": 1400,
+    "stops": 1,
+    "airline": "Austrian and ITA",
+    "fn": "OS 551 + AZ 812",
+    "dep": "06:35",
+    "arr": "20:20",
+    "plus": 0,
+    "dur": 765,
+    "via": [
+     "FCO"
+    ],
+    "lay": [
+     470
+    ],
+    "src": [
+     "Skiplagged"
+    ],
+    "url": ""
+   },
+   {
+    "price": 1414,
+    "stops": 1,
+    "airline": "KLM",
+    "fn": "KL 1904 + KL 461",
+    "dep": "14:20",
+    "arr": "02:35",
+    "plus": 1,
+    "dur": 675,
+    "via": [
+     "AMS"
+    ],
+    "lay": [
+     300
+    ],
+    "src": [
+     "Kiwi.com",
+     "Skiplagged"
+    ],
+    "url": ""
+   },
+   {
+    "price": 1458,
+    "stops": 1,
+    "airline": "Austrian and Brussels Airlines",
+    "fn": "OS 297 + SN 3293",
+    "dep": "17:25",
+    "arr": "02:40",
+    "plus": 1,
+    "dur": 495,
+    "via": [
+     "BRU"
+    ],
+    "lay": [
+     120
+    ],
+    "src": [
+     "Skiplagged"
+    ],
+    "url": ""
+   },
+   {
+    "price": 1458,
+    "stops": 1,
+    "airline": "Austrian and Brussels Airlines",
+    "fn": "OS 295 + SN 3293",
+    "dep": "15:25",
+    "arr": "02:40",
+    "plus": 1,
+    "dur": 615,
+    "via": [
+     "BRU"
+    ],
+    "lay": [
+     240
+    ],
+    "src": [
+     "Skiplagged"
+    ],
+    "url": ""
+   },
+   {
+    "price": 1458,
+    "stops": 1,
+    "airline": "Brussels Airlines",
+    "fn": "SN 2902 + SN 3293",
+    "dep": "09:20",
+    "arr": "02:40",
+    "plus": 1,
+    "dur": 980,
+    "via": [
+     "BRU"
+    ],
+    "lay": [
+     610
+    ],
+    "src": [
+     "Skiplagged"
+    ],
+    "url": ""
+   },
+   {
+    "price": 1518,
+    "stops": 1,
+    "airline": "Condor",
+    "fn": "DE 4363 + DE 4308",
+    "dep": "11:40",
+    "arr": "20:10",
+    "plus": 0,
+    "dur": 450,
+    "via": [
+     "FRA"
+    ],
+    "lay": [
+     95
+    ],
+    "src": [
+     "Skiplagged"
+    ],
+    "url": ""
+   },
+   {
+    "price": 1518,
+    "stops": 1,
+    "airline": "Condor",
+    "fn": "DE 4361 + DE 4308",
+    "dep": "07:35",
+    "arr": "20:10",
+    "plus": 0,
+    "dur": 695,
+    "via": [
+     "FRA"
+    ],
+    "lay": [
+     335
+    ],
+    "src": [
+     "Skiplagged"
+    ],
+    "url": ""
+   },
+   {
+    "price": 1533,
+    "stops": 1,
+    "airline": "Lufthansa",
+    "fn": "LH 5477 + LH 694",
+    "dep": "11:30",
+    "arr": "19:10",
+    "plus": 0,
+    "dur": 400,
+    "via": [
+     "FRA"
+    ],
+    "lay": [
+     55
+    ],
+    "src": [
+     "Kiwi.com",
+     "Skiplagged"
+    ],
+    "url": ""
+   },
+   {
+    "price": 1533,
+    "stops": 1,
+    "airline": "Lufthansa",
+    "fn": "LH 1225 + LH 694",
+    "dep": "09:00",
+    "arr": "19:10",
+    "plus": 0,
+    "dur": 550,
+    "via": [
+     "FRA"
+    ],
+    "lay": [
+     215
+    ],
+    "src": [
+     "Kiwi.com",
+     "Skiplagged"
+    ],
+    "url": ""
+   },
+   {
+    "price": 1581,
+    "stops": 1,
+    "airline": "Austrian and ITA",
+    "fn": "OS 557 + AZ 810",
+    "dep": "19:05",
+    "arr": "03:10",
+    "plus": 1,
+    "dur": 425,
+    "via": [
+     "FCO"
+    ],
+    "lay": [
+     130
+    ],
+    "src": [
+     "Skiplagged"
+    ],
+    "url": ""
+   },
+   {
+    "price": 1653,
+    "stops": 1,
+    "airline": "ITA",
+    "fn": "AZ 7555 + AZ 812",
+    "dep": "06:35",
+    "arr": "20:20",
+    "plus": 0,
+    "dur": 765,
+    "via": [
+     "FCO"
+    ],
+    "lay": [
+     470
+    ],
+    "src": [
+     "Skiplagged"
+    ],
+    "url": ""
+   },
+   {
+    "price": 1656,
+    "stops": 1,
+    "airline": "LOT",
+    "fn": "LO 224 + LO 155",
+    "dep": "09:15",
+    "arr": "19:50",
+    "plus": 0,
+    "dur": 575,
+    "via": [
+     "WAW"
+    ],
+    "lay": [
+     270
+    ],
+    "src": [
+     "Skiplagged"
+    ],
+    "url": ""
+   },
+   {
+    "price": 1694,
+    "stops": 1,
+    "airline": "Brussels Airlines",
+    "fn": "SN 6004 + SN 3293",
+    "dep": "15:25",
+    "arr": "02:40",
+    "plus": 1,
+    "dur": 615,
+    "via": [
+     "BRU"
+    ],
+    "lay": [
+     240
+    ],
+    "src": [
+     "Skiplagged"
+    ],
+    "url": ""
+   },
+   {
+    "price": 1700,
+    "stops": 1,
+    "airline": "Austrian and SWISS",
+    "fn": "OS 147 + LX 256",
+    "dep": "20:05",
+    "arr": "03:30",
+    "plus": 1,
+    "dur": 385,
+    "via": [
+     "ZRH"
+    ],
+    "lay": [
+     70
+    ],
+    "src": [
+     "Skiplagged"
+    ],
+    "url": ""
+   },
+   {
+    "price": 1700,
+    "stops": 1,
+    "airline": "Austrian and SWISS",
+    "fn": "OS 145 + LX 256",
+    "dep": "18:40",
+    "arr": "03:30",
+    "plus": 1,
+    "dur": 470,
+    "via": [
+     "ZRH"
+    ],
+    "lay": [
+     155
+    ],
+    "src": [
+     "Skiplagged"
+    ],
+    "url": ""
+   },
+   {
+    "price": 1710,
+    "stops": 1,
+    "airline": "Austrian and Lufthansa",
+    "fn": "OS 209 + LH 694",
+    "dep": "11:30",
+    "arr": "19:10",
+    "plus": 0,
+    "dur": 400,
+    "via": [
+     "FRA"
+    ],
+    "lay": [
+     55
+    ],
+    "src": [
+     "Skiplagged"
+    ],
+    "url": ""
+   }
+  ]
+ },
+ "TLV-VIE_0819": {
+  "from": "TLV",
+  "to": "VIE",
+  "date": "2027-08-19",
+  "pax": 4,
+  "fetched": "2026-12-28T20:09Z",
+  "full": false,
+  "source": "Kiwi.com + Skiplagged (one ticket per direction; Skiplagged USD prices converted by Skiplagged)",
+  "flights": [
+   {
+    "price": 749,
+    "stops": 0,
+    "airline": "Austrian",
+    "fn": "OS 82",
+    "dep": "18:40",
+    "arr": "21:25",
+    "plus": 0,
+    "dur": 225,
+    "via": [],
+    "lay": [],
+    "src": [
+     "Kiwi.com",
+     "Skiplagged"
+    ],
+    "url": ""
+   },
+   {
+    "price": 809,
+    "stops": 0,
+    "airline": "Austrian",
+    "fn": "OS 80",
+    "dep": "15:30",
+    "arr": "18:15",
+    "plus": 0,
+    "dur": 225,
+    "via": [],
+    "lay": [],
+    "src": [
+     "Kiwi.com",
+     "Skiplagged"
+    ],
+    "url": "https://kiwi.com/u/9rfq4qjx33"
+   },
+   {
+    "price": 908,
+    "stops": 0,
+    "airline": "Austrian",
+    "fn": "OS 84",
+    "dep": "06:00",
+    "arr": "08:45",
+    "plus": 0,
+    "dur": 225,
+    "via": [],
+    "lay": [],
+    "src": [
+     "Kiwi.com",
+     "Skiplagged"
+    ],
+    "url": ""
+   },
+   {
+    "price": 949,
+    "stops": 1,
+    "airline": "Iberia",
+    "fn": "IB 1874 + IB 795",
+    "dep": "05:30",
+    "arr": "19:00",
+    "plus": 0,
+    "dur": 870,
+    "via": [
+     "MAD"
+    ],
+    "lay": [
+     365
+    ],
+    "src": [
+     "Skiplagged"
+    ],
+    "url": ""
+   },
+   {
+    "price": 958,
+    "stops": 1,
+    "airline": "Lufthansa and Austrian",
+    "fn": "LH 687 + OS 220",
+    "dep": "16:30",
+    "arr": "23:05",
+    "plus": 0,
+    "dur": 455,
+    "via": [
+     "FRA"
+    ],
+    "lay": [
+     95
+    ],
+    "src": [
+     "Skiplagged"
+    ],
+    "url": ""
+   },
+   {
+    "price": 966,
+    "stops": 1,
+    "airline": "Lufthansa",
+    "fn": "LH 687 + LH 5484",
+    "dep": "16:30",
+    "arr": "23:05",
+    "plus": 0,
+    "dur": 455,
+    "via": [
+     "FRA"
+    ],
+    "lay": [
+     95
+    ],
+    "src": [
+     "Kiwi.com"
+    ],
+    "url": "https://kiwi.com/u/3p8bs75kjn"
+   },
+   {
+    "price": 1078,
+    "stops": 1,
+    "airline": "Lufthansa and Austrian",
+    "fn": "LH 681 + OS 190",
+    "dep": "17:05",
+    "arr": "22:45",
+    "plus": 0,
+    "dur": 400,
+    "via": [
+     "MUC"
+    ],
+    "lay": [
+     75
+    ],
+    "src": [
+     "Skiplagged"
+    ],
+    "url": ""
+   },
+   {
+    "price": 1100,
+    "stops": 1,
+    "airline": "Aegean",
+    "fn": "A3 929 + A3 860",
+    "dep": "05:00",
+    "arr": "10:40",
+    "plus": 0,
+    "dur": 400,
+    "via": [
+     "ATH"
+    ],
+    "lay": [
+     130
+    ],
+    "src": [
+     "Skiplagged"
+    ],
+    "url": ""
+   },
+   {
+    "price": 1103,
+    "stops": 1,
+    "airline": "Lufthansa",
+    "fn": "LH 681 + LH 5468",
+    "dep": "17:05",
+    "arr": "22:45",
+    "plus": 0,
+    "dur": 400,
+    "via": [
+     "MUC"
+    ],
+    "lay": [
+     75
+    ],
+    "src": [
+     "Kiwi.com"
+    ],
+    "url": "https://kiwi.com/u/2zvwdu3ub7"
+   },
+   {
+    "price": 1110,
+    "stops": 1,
+    "airline": "Lufthansa and Austrian",
+    "fn": "LH 695 + OS 208",
+    "dep": "08:00",
+    "arr": "14:15",
+    "plus": 0,
+    "dur": 435,
+    "via": [
+     "FRA"
+    ],
+    "lay": [
+     70
+    ],
+    "src": [
+     "Skiplagged"
+    ],
+    "url": ""
+   },
+   {
+    "price": 1110,
+    "stops": 1,
+    "airline": "Lufthansa and Austrian",
+    "fn": "LH 691 + OS 204",
+    "dep": "04:45",
+    "arr": "11:45",
+    "plus": 0,
+    "dur": 480,
+    "via": [
+     "FRA"
+    ],
+    "lay": [
+     115
+    ],
+    "src": [
+     "Skiplagged"
+    ],
+    "url": ""
+   },
+   {
+    "price": 1110,
+    "stops": 1,
+    "airline": "Lufthansa",
+    "fn": "LH 695 + LH 1238",
+    "dep": "08:00",
+    "arr": "17:20",
+    "plus": 0,
+    "dur": 620,
+    "via": [
+     "FRA"
+    ],
+    "lay": [
+     260
+    ],
+    "src": [
+     "Kiwi.com",
+     "Skiplagged"
+    ],
+    "url": ""
+   },
+   {
+    "price": 1110,
+    "stops": 1,
+    "airline": "Lufthansa and Austrian",
+    "fn": "LH 691 + OS 208",
+    "dep": "04:45",
+    "arr": "14:15",
+    "plus": 0,
+    "dur": 630,
+    "via": [
+     "FRA"
+    ],
+    "lay": [
+     265
+    ],
+    "src": [
+     "Skiplagged"
+    ],
+    "url": ""
+   },
+   {
+    "price": 1134,
+    "stops": 1,
+    "airline": "Lufthansa",
+    "fn": "LH 695 + LH 5476",
+    "dep": "08:00",
+    "arr": "14:15",
+    "plus": 0,
+    "dur": 435,
+    "via": [
+     "FRA"
+    ],
+    "lay": [
+     70
+    ],
+    "src": [
+     "Kiwi.com"
+    ],
+    "url": "https://kiwi.com/u/xk93mu66b2"
+   },
+   {
+    "price": 1134,
+    "stops": 1,
+    "airline": "Lufthansa",
+    "fn": "LH 691 + LH 5474",
+    "dep": "04:45",
+    "arr": "11:45",
+    "plus": 0,
+    "dur": 480,
+    "via": [
+     "FRA"
+    ],
+    "lay": [
+     115
+    ],
+    "src": [
+     "Kiwi.com"
+    ],
+    "url": "https://kiwi.com/u/u3qk67gqmj"
+   },
+   {
+    "price": 1134,
+    "stops": 1,
+    "airline": "Lufthansa",
+    "fn": "LH 691 + LH 5476",
+    "dep": "04:45",
+    "arr": "14:15",
+    "plus": 0,
+    "dur": 630,
+    "via": [
+     "FRA"
+    ],
+    "lay": [
+     265
+    ],
+    "src": [
+     "Kiwi.com"
+    ],
+    "url": "https://kiwi.com/u/w9vv2s4b8j"
+   },
+   {
+    "price": 1139,
+    "stops": 1,
+    "airline": "ITA and Austrian",
+    "fn": "AZ 807 + OS 558",
+    "dep": "14:30",
+    "arr": "23:05",
+    "plus": 0,
+    "dur": 575,
+    "via": [
+     "FCO"
+    ],
+    "lay": [
+     255
+    ],
+    "src": [
+     "Skiplagged"
+    ],
+    "url": ""
+   },
+   {
+    "price": 1147,
+    "stops": 1,
+    "airline": "Condor",
+    "fn": "DE 4309 + DE 4360",
+    "dep": "06:10",
+    "arr": "21:55",
+    "plus": 0,
+    "dur": 1005,
+    "via": [
+     "FRA"
+    ],
+    "lay": [
+     655
+    ],
+    "src": [
+     "Skiplagged"
+    ],
+    "url": ""
+   },
+   {
+    "price": 1206,
+    "stops": 1,
+    "airline": "Lufthansa",
+    "fn": "LH 691 + LH 1232",
+    "dep": "04:45",
+    "arr": "12:35",
+    "plus": 0,
+    "dur": 530,
+    "via": [
+     "FRA"
+    ],
+    "lay": [
+     170
+    ],
+    "src": [
+     "Kiwi.com",
+     "Skiplagged"
+    ],
+    "url": ""
+   },
+   {
+    "price": 1229,
+    "stops": 1,
+    "airline": "Condor",
+    "fn": "DE 4309 + DE 4364",
+    "dep": "06:10",
+    "arr": "15:50",
+    "plus": 0,
+    "dur": 640,
+    "via": [
+     "FRA"
+    ],
+    "lay": [
+     290
+    ],
+    "src": [
+     "Skiplagged"
+    ],
+    "url": ""
+   },
+   {
+    "price": 1253,
+    "stops": 1,
+    "airline": "ITA and Austrian",
+    "fn": "AZ 809 + OS 552",
+    "dep": "05:15",
+    "arr": "10:30",
+    "plus": 0,
+    "dur": 375,
+    "via": [
+     "FCO"
+    ],
+    "lay": [
+     55
+    ],
+    "src": [
+     "Skiplagged"
+    ],
+    "url": ""
+   },
+   {
+    "price": 1254,
+    "stops": 1,
+    "airline": "Brussels Airlines and Austrian",
+    "fn": "SN 3294 + OS 292",
+    "dep": "04:45",
+    "arr": "11:35",
+    "plus": 0,
+    "dur": 470,
+    "via": [
+     "BRU"
+    ],
+    "lay": [
+     75
+    ],
+    "src": [
+     "Skiplagged"
+    ],
+    "url": ""
+   },
+   {
+    "price": 1261,
+    "stops": 1,
+    "airline": "Lufthansa and Austrian",
+    "fn": "LH 683 + OS 184",
+    "dep": "07:00",
+    "arr": "12:35",
+    "plus": 0,
+    "dur": 395,
+    "via": [
+     "MUC"
+    ],
+    "lay": [
+     80
+    ],
+    "src": [
+     "Skiplagged"
+    ],
+    "url": ""
+   },
+   {
+    "price": 1303,
+    "stops": 1,
+    "airline": "Lufthansa",
+    "fn": "LH 683 + LH 5462",
+    "dep": "07:00",
+    "arr": "12:35",
+    "plus": 0,
+    "dur": 395,
+    "via": [
+     "MUC"
+    ],
+    "lay": [
+     80
+    ],
+    "src": [
+     "Kiwi.com"
+    ],
+    "url": "https://kiwi.com/u/7jkdvu5bng"
+   },
+   {
+    "price": 1344,
+    "stops": 0,
+    "airline": "El Al",
+    "fn": "LY 361",
+    "dep": "06:25",
+    "arr": "09:10",
+    "plus": 0,
+    "dur": 225,
+    "via": [],
+    "lay": [],
+    "src": [
+     "Skiplagged"
+    ],
+    "url": ""
+   },
+   {
+    "price": 1344,
+    "stops": 0,
+    "airline": "El Al",
+    "fn": "LY 363",
+    "dep": "17:35",
+    "arr": "20:20",
+    "plus": 0,
+    "dur": 225,
+    "via": [],
+    "lay": [],
+    "src": [
+     "Skiplagged"
+    ],
+    "url": ""
+   },
+   {
+    "price": 1464,
+    "stops": 1,
+    "airline": "SWISS and Austrian",
+    "fn": "LX 257 + OS 132",
+    "dep": "04:50",
+    "arr": "10:10",
+    "plus": 0,
+    "dur": 380,
+    "via": [
+     "ZRH"
+    ],
+    "lay": [
+     40
+    ],
+    "src": [
+     "Skiplagged"
+    ],
+    "url": ""
+   },
+   {
+    "price": 1585,
+    "stops": 1,
+    "airline": "Eurowings and Austrian",
+    "fn": "EW 9975 + OS 166",
+    "dep": "12:55",
+    "arr": "20:05",
+    "plus": 0,
+    "dur": 490,
+    "via": [
+     "DUS"
+    ],
+    "lay": [
+     115
+    ],
+    "src": [
+     "Skiplagged"
+    ],
+    "url": ""
+   }
+  ]
+ },
+ "VIE-TLV_0828": {
+  "from": "VIE",
+  "to": "TLV",
+  "date": "2027-08-28",
+  "pax": 4,
+  "fetched": "2026-12-28T20:09Z",
+  "full": false,
+  "source": "Kiwi.com + Skiplagged (one ticket per direction; Skiplagged USD prices converted by Skiplagged)",
+  "flights": [
+   {
+    "price": 887,
+    "stops": 1,
+    "airline": "Iberia",
+    "fn": "IB 798 + IB 1873",
+    "dep": "07:00",
+    "arr": "23:20",
+    "plus": 0,
+    "dur": 920,
+    "via": [
+     "MAD"
+    ],
+    "lay": [
+     440
+    ],
+    "src": [
+     "Kiwi.com",
+     "Skiplagged"
+    ],
+    "url": ""
+   },
+   {
+    "price": 925,
+    "stops": 1,
+    "airline": "SKY express",
+    "fn": "GQ 841 + GQ 720",
+    "dep": "15:00",
+    "arr": "22:30",
+    "plus": 0,
+    "dur": 390,
+    "via": [
+     "ATH"
+    ],
+    "lay": [
+     150
+    ],
+    "src": [
+     "Kiwi.com",
+     "Skiplagged"
+    ],
+    "url": ""
+   },
+   {
+    "price": 998,
+    "stops": 1,
+    "airline": "Iberia",
+    "fn": "IB 792 + IB 1873",
+    "dep": "12:20",
+    "arr": "23:20",
+    "plus": 0,
+    "dur": 600,
+    "via": [
+     "MAD"
+    ],
+    "lay": [
+     120
+    ],
+    "src": [
+     "Kiwi.com",
+     "Skiplagged"
+    ],
+    "url": ""
+   },
+   {
+    "price": 1129,
+    "stops": 1,
+    "airline": "KLM",
+    "fn": "KL 1904 + KL 461",
+    "dep": "14:20",
+    "arr": "02:35",
+    "plus": 1,
+    "dur": 675,
+    "via": [
+     "AMS"
+    ],
+    "lay": [
+     300
+    ],
+    "src": [
+     "Kiwi.com",
+     "Skiplagged"
+    ],
+    "url": ""
+   },
+   {
+    "price": 1129,
+    "stops": 1,
+    "airline": "KLM",
+    "fn": "KL 1902 + KL 461",
+    "dep": "09:30",
+    "arr": "02:35",
+    "plus": 1,
+    "dur": 965,
+    "via": [
+     "AMS"
+    ],
+    "lay": [
+     590
+    ],
+    "src": [
+     "Kiwi.com",
+     "Skiplagged"
+    ],
+    "url": ""
+   },
+   {
+    "price": 1141,
+    "stops": 1,
+    "airline": "KLM",
+    "fn": "KL 1900 + KL 461",
+    "dep": "07:00",
+    "arr": "02:35",
+    "plus": 1,
+    "dur": 1115,
+    "via": [
+     "AMS"
+    ],
+    "lay": [
+     740
+    ],
+    "src": [
+     "Kiwi.com"
+    ],
+    "url": "https://kiwi.com/u/34nxkk4h6v"
+   },
+   {
+    "price": 1400,
+    "stops": 1,
+    "airline": "Austrian and ITA",
+    "fn": "OS 557 + AZ 810",
+    "dep": "19:05",
+    "arr": "03:10",
+    "plus": 1,
+    "dur": 425,
+    "via": [
+     "FCO"
+    ],
+    "lay": [
+     130
+    ],
+    "src": [
+     "Skiplagged"
+    ],
+    "url": ""
+   },
+   {
+    "price": 1445,
+    "stops": 1,
+    "airline": "Tap Air Portugal",
+    "fn": "TP 1271 + TP 1603",
+    "dep": "13:25",
+    "arr": "03:15",
+    "plus": 1,
+    "dur": 770,
+    "via": [
+     "LIS"
+    ],
+    "lay": [
+     220
+    ],
+    "src": [
+     "Skiplagged"
+    ],
+    "url": ""
+   },
+   {
+    "price": 1458,
+    "stops": 1,
+    "airline": "Austrian and Brussels Airlines",
+    "fn": "OS 297 + SN 3293",
+    "dep": "17:25",
+    "arr": "02:40",
+    "plus": 1,
+    "dur": 495,
+    "via": [
+     "BRU"
+    ],
+    "lay": [
+     120
+    ],
+    "src": [
+     "Skiplagged"
+    ],
+    "url": ""
+   },
+   {
+    "price": 1458,
+    "stops": 1,
+    "airline": "Brussels Airlines",
+    "fn": "SN 2902 + SN 3293",
+    "dep": "09:20",
+    "arr": "02:40",
+    "plus": 1,
+    "dur": 980,
+    "via": [
+     "BRU"
+    ],
+    "lay": [
+     610
+    ],
+    "src": [
+     "Skiplagged"
+    ],
+    "url": ""
+   },
+   {
+    "price": 1475,
+    "stops": 1,
+    "airline": "Eurowings",
+    "fn": "EW 9751 + EW 9974",
+    "dep": "09:15",
+    "arr": "17:20",
+    "plus": 0,
+    "dur": 425,
+    "via": [
+     "DUS"
+    ],
+    "lay": [
+     75
+    ],
+    "src": [
+     "Skiplagged"
+    ],
+    "url": ""
+   },
+   {
+    "price": 1496,
+    "stops": 1,
+    "airline": "Brussels Airlines",
+    "fn": "SN 6006 + SN 3293",
+    "dep": "17:25",
+    "arr": "02:40",
+    "plus": 1,
+    "dur": 495,
+    "via": [
+     "BRU"
+    ],
+    "lay": [
+     120
+    ],
+    "src": [
+     "Kiwi.com",
+     "Skiplagged"
+    ],
+    "url": ""
+   },
+   {
+    "price": 1518,
+    "stops": 1,
+    "airline": "Condor",
+    "fn": "DE 4363 + DE 4308",
+    "dep": "11:40",
+    "arr": "20:10",
+    "plus": 0,
+    "dur": 450,
+    "via": [
+     "FRA"
+    ],
+    "lay": [
+     95
+    ],
+    "src": [
+     "Skiplagged"
+    ],
+    "url": ""
+   },
+   {
+    "price": 1518,
+    "stops": 1,
+    "airline": "Condor",
+    "fn": "DE 4361 + DE 4308",
+    "dep": "07:35",
+    "arr": "20:10",
+    "plus": 0,
+    "dur": 695,
+    "via": [
+     "FRA"
+    ],
+    "lay": [
+     335
+    ],
+    "src": [
+     "Skiplagged"
+    ],
+    "url": ""
+   },
+   {
+    "price": 1532,
+    "stops": 1,
+    "airline": "Austrian and Lufthansa",
+    "fn": "OS 201 + LH 686",
+    "dep": "07:00",
+    "arr": "15:25",
+    "plus": 0,
+    "dur": 445,
+    "via": [
+     "FRA"
+    ],
+    "lay": [
+     100
+    ],
+    "src": [
+     "Skiplagged"
+    ],
+    "url": ""
+   },
+   {
+    "price": 1532,
+    "stops": 1,
+    "airline": "Austrian and Lufthansa",
+    "fn": "OS 199 + LH 686",
+    "dep": "06:00",
+    "arr": "15:25",
+    "plus": 0,
+    "dur": 505,
+    "via": [
+     "FRA"
+    ],
+    "lay": [
+     160
+    ],
+    "src": [
+     "Skiplagged"
+    ],
+    "url": ""
+   },
+   {
+    "price": 1535,
+    "stops": 1,
+    "airline": "Lufthansa",
+    "fn": "LH 5471 + LH 686",
+    "dep": "07:00",
+    "arr": "15:25",
+    "plus": 0,
+    "dur": 445,
+    "via": [
+     "FRA"
+    ],
+    "lay": [
+     100
+    ],
+    "src": [
+     "Kiwi.com",
+     "Skiplagged"
+    ],
+    "url": ""
+   },
+   {
+    "price": 1535,
+    "stops": 1,
+    "airline": "Lufthansa",
+    "fn": "LH 5485 + LH 686",
+    "dep": "06:00",
+    "arr": "15:25",
+    "plus": 0,
+    "dur": 505,
+    "via": [
+     "FRA"
+    ],
+    "lay": [
+     160
+    ],
+    "src": [
+     "Skiplagged"
+    ],
+    "url": ""
+   },
+   {
+    "price": 1581,
+    "stops": 1,
+    "airline": "Austrian and ITA",
+    "fn": "OS 551 + AZ 806",
+    "dep": "06:35",
+    "arr": "13:30",
+    "plus": 0,
+    "dur": 355,
+    "via": [
+     "FCO"
+    ],
+    "lay": [
+     60
+    ],
+    "src": [
+     "Skiplagged"
+    ],
+    "url": ""
+   },
+   {
+    "price": 1652,
+    "stops": 1,
+    "airline": "LOT",
+    "fn": "LO 222 + LO 151",
+    "dep": "14:00",
+    "arr": "03:50",
+    "plus": 1,
+    "dur": 770,
+    "via": [
+     "WAW"
+    ],
+    "lay": [
+     465
+    ],
+    "src": [
+     "Skiplagged"
+    ],
+    "url": ""
+   },
+   {
+    "price": 1659,
+    "stops": 1,
+    "airline": "ITA",
+    "fn": "AZ 7553 + AZ 810",
+    "dep": "19:05",
+    "arr": "03:10",
+    "plus": 1,
+    "dur": 425,
+    "via": [
+     "FCO"
+    ],
+    "lay": [
+     130
+    ],
+    "src": [
+     "Skiplagged"
+    ],
+    "url": ""
+   }
+  ]
+ },
+ "TLV-VIE_0820": {
+  "from": "TLV",
+  "to": "VIE",
+  "date": "2027-08-20",
+  "pax": 4,
+  "fetched": "2026-12-28T20:10Z",
+  "full": false,
+  "source": "Kiwi.com + Skiplagged (one ticket per direction; Skiplagged USD prices converted by Skiplagged)",
+  "flights": [
+   {
+    "price": 749,
+    "stops": 0,
+    "airline": "Austrian",
+    "fn": "OS 82",
+    "dep": "18:40",
+    "arr": "21:25",
+    "plus": 0,
+    "dur": 225,
+    "via": [],
+    "lay": [],
+    "src": [
+     "Kiwi.com",
+     "Skiplagged"
+    ],
+    "url": ""
+   },
+   {
+    "price": 778,
+    "stops": 0,
+    "airline": "Austrian",
+    "fn": "OS 80",
+    "dep": "15:30",
+    "arr": "18:15",
+    "plus": 0,
+    "dur": 225,
+    "via": [],
+    "lay": [],
+    "src": [
+     "Kiwi.com",
+     "Skiplagged"
+    ],
+    "url": ""
+   },
+   {
+    "price": 874,
+    "stops": 0,
+    "airline": "Austrian",
+    "fn": "OS 84",
+    "dep": "06:00",
+    "arr": "08:45",
+    "plus": 0,
+    "dur": 225,
+    "via": [],
+    "lay": [],
+    "src": [
+     "Kiwi.com",
+     "Skiplagged"
+    ],
+    "url": ""
+   },
+   {
+    "price": 949,
+    "stops": 1,
+    "airline": "Iberia",
+    "fn": "IB 1874 + IB 793",
+    "dep": "05:30",
+    "arr": "15:00",
+    "plus": 0,
+    "dur": 630,
+    "via": [
+     "MAD"
+    ],
+    "lay": [
+     125
+    ],
+    "src": [
+     "Kiwi.com",
+     "Skiplagged"
+    ],
+    "url": ""
+   },
+   {
+    "price": 1008,
+    "stops": 1,
+    "airline": "KLM",
+    "fn": "KL 462 + KL 1903",
+    "dep": "04:45",
+    "arr": "13:35",
+    "plus": 0,
+    "dur": 590,
+    "via": [
+     "AMS"
+    ],
+    "lay": [
+     190
+    ],
+    "src": [
+     "Skiplagged"
+    ],
+    "url": ""
+   },
+   {
+    "price": 1074,
+    "stops": 1,
+    "airline": "Lufthansa",
+    "fn": "LH 691 + LH 1232",
+    "dep": "04:45",
+    "arr": "12:35",
+    "plus": 0,
+    "dur": 530,
+    "via": [
+     "FRA"
+    ],
+    "lay": [
+     170
+    ],
+    "src": [
+     "Kiwi.com",
+     "Skiplagged"
+    ],
+    "url": ""
+   },
+   {
+    "price": 1083,
+    "stops": 1,
+    "airline": "Lufthansa",
+    "fn": "LH 695 + LH 1238",
+    "dep": "08:00",
+    "arr": "17:20",
+    "plus": 0,
+    "dur": 620,
+    "via": [
+     "FRA"
+    ],
+    "lay": [
+     260
+    ],
+    "src": [
+     "Kiwi.com",
+     "Skiplagged"
+    ],
+    "url": ""
+   },
+   {
+    "price": 1100,
+    "stops": 1,
+    "airline": "Aegean",
+    "fn": "A3 929 + A3 860",
+    "dep": "05:00",
+    "arr": "10:40",
+    "plus": 0,
+    "dur": 400,
+    "via": [
+     "ATH"
+    ],
+    "lay": [
+     130
+    ],
+    "src": [
+     "Skiplagged"
+    ],
+    "url": ""
+   },
+   {
+    "price": 1103,
+    "stops": 1,
+    "airline": "Lufthansa and Austrian",
+    "fn": "LH 695 + OS 210",
+    "dep": "08:00",
+    "arr": "15:15",
+    "plus": 0,
+    "dur": 495,
+    "via": [
+     "FRA"
+    ],
+    "lay": [
+     130
+    ],
+    "src": [
+     "Skiplagged"
+    ],
+    "url": ""
+   },
+   {
+    "price": 1110,
+    "stops": 1,
+    "airline": "Lufthansa and Austrian",
+    "fn": "LH 695 + OS 208",
+    "dep": "08:00",
+    "arr": "14:15",
+    "plus": 0,
+    "dur": 435,
+    "via": [
+     "FRA"
+    ],
+    "lay": [
+     70
+    ],
+    "src": [
+     "Skiplagged"
+    ],
+    "url": ""
+   },
+   {
+    "price": 1110,
+    "stops": 1,
+    "airline": "Lufthansa and Austrian",
+    "fn": "LH 691 + OS 204",
+    "dep": "04:45",
+    "arr": "11:45",
+    "plus": 0,
+    "dur": 480,
+    "via": [
+     "FRA"
+    ],
+    "lay": [
+     115
+    ],
+    "src": [
+     "Skiplagged"
+    ],
+    "url": ""
+   },
+   {
+    "price": 1110,
+    "stops": 1,
+    "airline": "Lufthansa and Austrian",
+    "fn": "LH 691 + OS 208",
+    "dep": "04:45",
+    "arr": "14:15",
+    "plus": 0,
+    "dur": 630,
+    "via": [
+     "FRA"
+    ],
+    "lay": [
+     265
+    ],
+    "src": [
+     "Skiplagged"
+    ],
+    "url": ""
+   },
+   {
+    "price": 1114,
+    "stops": 1,
+    "airline": "Lufthansa and Austrian",
+    "fn": "LH 691 + OS 210",
+    "dep": "04:45",
+    "arr": "15:15",
+    "plus": 0,
+    "dur": 690,
+    "via": [
+     "FRA"
+    ],
+    "lay": [
+     325
+    ],
+    "src": [
+     "Skiplagged"
+    ],
+    "url": ""
+   },
+   {
+    "price": 1114,
+    "stops": 1,
+    "airline": "Lufthansa and Austrian",
+    "fn": "LH 695 + OS 214",
+    "dep": "08:00",
+    "arr": "18:40",
+    "plus": 0,
+    "dur": 700,
+    "via": [
+     "FRA"
+    ],
+    "lay": [
+     335
+    ],
+    "src": [
+     "Skiplagged"
+    ],
+    "url": ""
+   },
+   {
+    "price": 1114,
+    "stops": 1,
+    "airline": "Lufthansa",
+    "fn": "LH 695 + LH 1242",
+    "dep": "08:00",
+    "arr": "19:30",
+    "plus": 0,
+    "dur": 750,
+    "via": [
+     "FRA"
+    ],
+    "lay": [
+     390
+    ],
+    "src": [
+     "Skiplagged"
+    ],
+    "url": ""
+   },
+   {
+    "price": 1118,
+    "stops": 1,
+    "airline": "Lufthansa",
+    "fn": "LH 695 + LH 5478",
+    "dep": "08:00",
+    "arr": "15:15",
+    "plus": 0,
+    "dur": 495,
+    "via": [
+     "FRA"
+    ],
+    "lay": [
+     130
+    ],
+    "src": [
+     "Kiwi.com"
+    ],
+    "url": "https://kiwi.com/u/z9nb677tmb"
+   },
+   {
+    "price": 1129,
+    "stops": 1,
+    "airline": "Lufthansa",
+    "fn": "LH 691 + LH 5474",
+    "dep": "04:45",
+    "arr": "11:45",
+    "plus": 0,
+    "dur": 480,
+    "via": [
+     "FRA"
+    ],
+    "lay": [
+     115
+    ],
+    "src": [
+     "Kiwi.com"
+    ],
+    "url": "https://kiwi.com/u/ck3hfgj5s7"
+   },
+   {
+    "price": 1131,
+    "stops": 1,
+    "airline": "Lufthansa",
+    "fn": "LH 691 + LH 5476",
+    "dep": "04:45",
+    "arr": "14:15",
+    "plus": 0,
+    "dur": 630,
+    "via": [
+     "FRA"
+    ],
+    "lay": [
+     265
+    ],
+    "src": [
+     "Kiwi.com"
+    ],
+    "url": "https://kiwi.com/u/7n85dbvt23"
+   },
+   {
+    "price": 1136,
+    "stops": 1,
+    "airline": "Lufthansa",
+    "fn": "LH 695 + LH 5476",
+    "dep": "08:00",
+    "arr": "14:15",
+    "plus": 0,
+    "dur": 435,
+    "via": [
+     "FRA"
+    ],
+    "lay": [
+     70
+    ],
+    "src": [
+     "Kiwi.com"
+    ],
+    "url": "https://kiwi.com/u/uxk2bdxhyj"
+   },
+   {
+    "price": 1147,
+    "stops": 1,
+    "airline": "Condor",
+    "fn": "DE 4309 + DE 4360",
+    "dep": "06:10",
+    "arr": "21:55",
+    "plus": 0,
+    "dur": 1005,
+    "via": [
+     "FRA"
+    ],
+    "lay": [
+     655
+    ],
+    "src": [
+     "Skiplagged"
+    ],
+    "url": ""
+   },
+   {
+    "price": 1229,
+    "stops": 1,
+    "airline": "Condor",
+    "fn": "DE 4309 + DE 4364",
+    "dep": "06:10",
+    "arr": "15:50",
+    "plus": 0,
+    "dur": 640,
+    "via": [
+     "FRA"
+    ],
+    "lay": [
+     290
+    ],
+    "src": [
+     "Skiplagged"
+    ],
+    "url": ""
+   },
+   {
+    "price": 1346,
+    "stops": 1,
+    "airline": "Aegean and Austrian",
+    "fn": "A3 929 + OS 802",
+    "dep": "05:00",
+    "arr": "17:30",
+    "plus": 0,
+    "dur": 810,
+    "via": [
+     "ATH"
+    ],
+    "lay": [
+     545
+    ],
+    "src": [
+     "Skiplagged"
+    ],
+    "url": ""
+   },
+   {
+    "price": 1415,
+    "stops": 1,
+    "airline": "Lufthansa and Austrian",
+    "fn": "LH 683 + OS 184",
+    "dep": "07:00",
+    "arr": "12:35",
+    "plus": 0,
+    "dur": 395,
+    "via": [
+     "MUC"
+    ],
+    "lay": [
+     80
+    ],
+    "src": [
+     "Skiplagged"
+    ],
+    "url": ""
+   },
+   {
+    "price": 1427,
+    "stops": 1,
+    "airline": "ITA and Austrian",
+    "fn": "AZ 807 + OS 558",
+    "dep": "14:30",
+    "arr": "23:05",
+    "plus": 0,
+    "dur": 575,
+    "via": [
+     "FCO"
+    ],
+    "lay": [
+     255
+    ],
+    "src": [
+     "Skiplagged"
+    ],
+    "url": ""
+   },
+   {
+    "price": 1465,
+    "stops": 1,
+    "airline": "Lufthansa",
+    "fn": "LH 683 + LH 5462",
+    "dep": "07:00",
+    "arr": "12:35",
+    "plus": 0,
+    "dur": 395,
+    "via": [
+     "MUC"
+    ],
+    "lay": [
+     80
+    ],
+    "src": [
+     "Kiwi.com"
+    ],
+    "url": "https://kiwi.com/u/bx35mj3xjn"
+   },
+   {
+    "price": 1483,
+    "stops": 1,
+    "airline": "Lufthansa and Austrian",
+    "fn": "LH 683 + OS 186",
+    "dep": "07:00",
+    "arr": "16:35",
+    "plus": 0,
+    "dur": 635,
+    "via": [
+     "MUC"
+    ],
+    "lay": [
+     320
+    ],
+    "src": [
+     "Skiplagged"
+    ],
+    "url": ""
+   },
+   {
+    "price": 1545,
+    "stops": 0,
+    "airline": "El Al",
+    "fn": "LY 361",
+    "dep": "07:35",
+    "arr": "10:20",
+    "plus": 0,
+    "dur": 225,
+    "via": [],
+    "lay": [],
+    "src": [
+     "Skiplagged"
+    ],
+    "url": ""
+   },
+   {
+    "price": 1812,
+    "stops": 1,
+    "airline": "Aegean and Austrian",
+    "fn": "A3 529 + OS 794",
+    "dep": "05:20",
+    "arr": "16:40",
+    "plus": 0,
+    "dur": 740,
+    "via": [
+     "LCA"
+    ],
+    "lay": [
+     480
+    ],
+    "src": [
+     "Skiplagged"
+    ],
+    "url": ""
+   },
+   {
+    "price": 1812,
+    "stops": 1,
+    "airline": "Aegean and Austrian",
+    "fn": "A3 529 + OS 796",
+    "dep": "05:20",
+    "arr": "19:30",
+    "plus": 0,
+    "dur": 910,
+    "via": [
+     "LCA"
+    ],
+    "lay": [
+     650
+    ],
+    "src": [
+     "Skiplagged"
+    ],
+    "url": ""
+   },
+   {
+    "price": 2090,
+    "stops": 1,
+    "airline": "El Al and Austrian",
+    "fn": "LY 541 + OS 802",
+    "dep": "07:05",
+    "arr": "17:30",
+    "plus": 0,
+    "dur": 685,
+    "via": [
+     "ATH"
+    ],
+    "lay": [
+     415
+    ],
+    "src": [
+     "Skiplagged"
+    ],
+    "url": ""
+   },
+   {
+    "price": 2334,
+    "stops": 1,
+    "airline": "Condor and Austrian",
+    "fn": "DE 4309 + OS 208",
+    "dep": "06:10",
+    "arr": "14:15",
+    "plus": 0,
+    "dur": 545,
+    "via": [
+     "FRA"
+    ],
+    "lay": [
+     190
+    ],
+    "src": [
+     "Skiplagged"
+    ],
+    "url": ""
+   },
+   {
+    "price": 2334,
+    "stops": 1,
+    "airline": "Condor and Austrian",
+    "fn": "DE 4309 + OS 210",
+    "dep": "06:10",
+    "arr": "15:15",
+    "plus": 0,
+    "dur": 605,
+    "via": [
+     "FRA"
+    ],
+    "lay": [
+     250
+    ],
+    "src": [
+     "Skiplagged"
+    ],
+    "url": ""
+   },
+   {
+    "price": 2334,
+    "stops": 1,
+    "airline": "Condor and Austrian",
+    "fn": "DE 4309 + OS 214",
+    "dep": "06:10",
+    "arr": "18:40",
+    "plus": 0,
+    "dur": 810,
+    "via": [
+     "FRA"
+    ],
+    "lay": [
+     455
+    ],
+    "src": [
+     "Skiplagged"
+    ],
+    "url": ""
+   },
+   {
+    "price": 2841,
+    "stops": 1,
+    "airline": "El Al and Austrian",
+    "fn": "LY 5031 + OS 872",
+    "dep": "11:50",
+    "arr": "20:30",
+    "plus": 0,
+    "dur": 580,
+    "via": [
+     "RHO"
+    ],
+    "lay": [
+     315
+    ],
+    "src": [
+     "Skiplagged"
+    ],
+    "url": ""
+   },
+   {
+    "price": 2841,
+    "stops": 1,
+    "airline": "El Al and Austrian",
+    "fn": "LY 5035 + OS 872",
+    "dep": "07:00",
+    "arr": "20:30",
+    "plus": 0,
+    "dur": 870,
+    "via": [
+     "RHO"
+    ],
+    "lay": [
+     605
+    ],
+    "src": [
+     "Skiplagged"
+    ],
+    "url": ""
+   },
+   {
+    "price": 5743,
+    "stops": 1,
+    "airline": "LOT and Austrian",
+    "fn": "LO 2112 + OS 680",
+    "dep": "05:40",
+    "arr": "15:50",
+    "plus": 0,
+    "dur": 670,
+    "via": [
+     "KRK"
+    ],
+    "lay": [
+     380
+    ],
+    "src": [
+     "Skiplagged"
+    ],
+    "url": ""
+   },
+   {
+    "price": 5959,
+    "stops": 1,
+    "airline": "El Al and Austrian",
+    "fn": "LY 573 + OS 694",
+    "dep": "06:30",
+    "arr": "12:55",
+    "plus": 0,
+    "dur": 445,
+    "via": [
+     "OTP"
+    ],
+    "lay": [
+     180
+    ],
+    "src": [
+     "Skiplagged"
+    ],
+    "url": ""
+   },
+   {
+    "price": 5959,
+    "stops": 1,
+    "airline": "El Al and Austrian",
+    "fn": "LY 573 + OS 698",
+    "dep": "06:30",
+    "arr": "19:35",
+    "plus": 0,
+    "dur": 845,
+    "via": [
+     "OTP"
+    ],
+    "lay": [
+     580
+    ],
+    "src": [
+     "Skiplagged"
+    ],
+    "url": ""
+   },
+   {
+    "price": 6176,
+    "stops": 1,
+    "airline": "El Al and Austrian",
+    "fn": "LY 575 + OS 698",
+    "dep": "14:40",
+    "arr": "19:35",
+    "plus": 0,
+    "dur": 355,
+    "via": [
+     "OTP"
+    ],
+    "lay": [
+     90
+    ],
+    "src": [
+     "Skiplagged"
+    ],
+    "url": ""
+   },
+   {
+    "price": 7969,
+    "stops": 1,
+    "airline": "El Al and Austrian",
+    "fn": "LY 323 + OS 364",
+    "dep": "10:00",
+    "arr": "17:50",
+    "plus": 0,
+    "dur": 530,
+    "via": [
+     "CDG"
+    ],
+    "lay": [
+     125
+    ],
+    "src": [
+     "Skiplagged"
+    ],
+    "url": ""
+   },
+   {
+    "price": 7969,
+    "stops": 1,
+    "airline": "El Al and Austrian",
+    "fn": "LY 323 + OS 366",
+    "dep": "10:00",
+    "arr": "19:50",
+    "plus": 0,
+    "dur": 650,
+    "via": [
+     "CDG"
+    ],
+    "lay": [
+     245
+    ],
+    "src": [
+     "Skiplagged"
+    ],
+    "url": ""
+   }
+  ]
+ },
+ "VIE-TLV_0829": {
+  "from": "VIE",
+  "to": "TLV",
+  "date": "2027-08-29",
+  "pax": 4,
+  "fetched": "2026-12-28T20:10Z",
+  "full": false,
+  "source": "Kiwi.com + Skiplagged (one ticket per direction; Skiplagged USD prices converted by Skiplagged)",
+  "flights": [
+   {
+    "price": 1114,
+    "stops": 1,
+    "airline": "Iberia",
+    "fn": "IB 798 + IB 1873",
+    "dep": "07:00",
+    "arr": "23:20",
+    "plus": 0,
+    "dur": 920,
+    "via": [
+     "MAD"
+    ],
+    "lay": [
+     440
+    ],
+    "src": [
+     "Skiplagged"
+    ],
+    "url": ""
+   },
+   {
+    "price": 1129,
+    "stops": 1,
+    "airline": "KLM",
+    "fn": "KL 1904 + KL 461",
+    "dep": "14:20",
+    "arr": "02:35",
+    "plus": 1,
+    "dur": 675,
+    "via": [
+     "AMS"
+    ],
+    "lay": [
+     300
+    ],
+    "src": [
+     "Kiwi.com",
+     "Skiplagged"
+    ],
+    "url": ""
+   },
+   {
+    "price": 1129,
+    "stops": 1,
+    "airline": "KLM",
+    "fn": "KL 1902 + KL 461",
+    "dep": "09:30",
+    "arr": "02:35",
+    "plus": 1,
+    "dur": 965,
+    "via": [
+     "AMS"
+    ],
+    "lay": [
+     590
+    ],
+    "src": [
+     "Kiwi.com",
+     "Skiplagged"
+    ],
+    "url": ""
+   },
+   {
+    "price": 1152,
+    "stops": 1,
+    "airline": "Iberia",
+    "fn": "IB 792 + IB 1873",
+    "dep": "12:20",
+    "arr": "23:20",
+    "plus": 0,
+    "dur": 600,
+    "via": [
+     "MAD"
+    ],
+    "lay": [
+     120
+    ],
+    "src": [
+     "Kiwi.com",
+     "Skiplagged"
+    ],
+    "url": ""
+   },
+   {
+    "price": 1196,
+    "stops": 1,
+    "airline": "KLM",
+    "fn": "KL 1900 + KL 461",
+    "dep": "07:00",
+    "arr": "02:35",
+    "plus": 1,
+    "dur": 1115,
+    "via": [
+     "AMS"
+    ],
+    "lay": [
+     740
+    ],
+    "src": [
+     "Kiwi.com"
+    ],
+    "url": "https://kiwi.com/u/gud2dxv7wk"
+   },
+   {
+    "price": 1458,
+    "stops": 1,
+    "airline": "Brussels Airlines",
+    "fn": "SN 2906 + SN 3293",
+    "dep": "18:10",
+    "arr": "02:40",
+    "plus": 1,
+    "dur": 450,
+    "via": [
+     "BRU"
+    ],
+    "lay": [
+     75
+    ],
+    "src": [
+     "Kiwi.com",
+     "Skiplagged"
+    ],
+    "url": ""
+   },
+   {
+    "price": 1518,
+    "stops": 1,
+    "airline": "Condor",
+    "fn": "DE 4363 + DE 4308",
+    "dep": "11:40",
+    "arr": "20:10",
+    "plus": 0,
+    "dur": 450,
+    "via": [
+     "FRA"
+    ],
+    "lay": [
+     95
+    ],
+    "src": [
+     "Kiwi.com",
+     "Skiplagged"
+    ],
+    "url": ""
+   },
+   {
+    "price": 1518,
+    "stops": 1,
+    "airline": "Condor",
+    "fn": "DE 4361 + DE 4308",
+    "dep": "07:35",
+    "arr": "20:10",
+    "plus": 0,
+    "dur": 695,
+    "via": [
+     "FRA"
+    ],
+    "lay": [
+     335
+    ],
+    "src": [
+     "Skiplagged"
+    ],
+    "url": ""
+   },
+   {
+    "price": 1581,
+    "stops": 1,
+    "airline": "Austrian and ITA",
+    "fn": "OS 551 + AZ 806",
+    "dep": "06:35",
+    "arr": "13:30",
+    "plus": 0,
+    "dur": 355,
+    "via": [
+     "FCO"
+    ],
+    "lay": [
+     60
+    ],
+    "src": [
+     "Skiplagged"
+    ],
+    "url": ""
+   },
+   {
+    "price": 1655,
+    "stops": 0,
+    "airline": "Austrian",
+    "fn": "OS 83",
+    "dep": "20:20",
+    "arr": "00:45",
+    "plus": 1,
+    "dur": 205,
+    "via": [],
+    "lay": [],
+    "src": [
+     "Kiwi.com",
+     "Skiplagged"
+    ],
+    "url": ""
+   },
+   {
+    "price": 1661,
+    "stops": 1,
+    "airline": "Brussels Airlines",
+    "fn": "SN 6002 + SN 3293",
+    "dep": "07:20",
+    "arr": "02:40",
+    "plus": 1,
+    "dur": 1100,
+    "via": [
+     "BRU"
+    ],
+    "lay": [
+     725
+    ],
+    "src": [
+     "Skiplagged"
+    ],
+    "url": ""
+   },
+   {
+    "price": 1690,
+    "stops": 1,
+    "airline": "X1",
+    "fn": "X1 2073 + X1 2704",
+    "dep": "09:45",
+    "arr": "19:00",
+    "plus": 0,
+    "dur": 495,
+    "via": [
+     "RMO"
+    ],
+    "lay": [
+     220
+    ],
+    "src": [
+     "Skiplagged"
+    ],
+    "url": ""
+   },
+   {
+    "price": 1694,
+    "stops": 1,
+    "airline": "Brussels Airlines",
+    "fn": "SN 6006 + SN 3293",
+    "dep": "17:25",
+    "arr": "02:40",
+    "plus": 1,
+    "dur": 495,
+    "via": [
+     "BRU"
+    ],
+    "lay": [
+     120
+    ],
+    "src": [
+     "Skiplagged"
+    ],
+    "url": ""
+   },
+   {
+    "price": 1725,
+    "stops": 1,
+    "airline": "Austrian and Brussels Airlines",
+    "fn": "OS 297 + SN 3293",
+    "dep": "17:25",
+    "arr": "02:40",
+    "plus": 1,
+    "dur": 495,
+    "via": [
+     "BRU"
+    ],
+    "lay": [
+     120
+    ],
+    "src": [
+     "Skiplagged"
+    ],
+    "url": ""
+   },
+   {
+    "price": 1725,
+    "stops": 1,
+    "airline": "Brussels Airlines",
+    "fn": "SN 2902 + SN 3293",
+    "dep": "09:20",
+    "arr": "02:40",
+    "plus": 1,
+    "dur": 980,
+    "via": [
+     "BRU"
+    ],
+    "lay": [
+     610
+    ],
+    "src": [
+     "Skiplagged"
+    ],
+    "url": ""
+   },
+   {
+    "price": 1734,
+    "stops": 1,
+    "airline": "ITA",
+    "fn": "AZ 7555 + AZ 806",
+    "dep": "06:35",
+    "arr": "13:30",
+    "plus": 0,
+    "dur": 355,
+    "via": [
+     "FCO"
+    ],
+    "lay": [
+     60
+    ],
+    "src": [
+     "Kiwi.com"
+    ],
+    "url": "https://kiwi.com/u/fz8krs7cjh"
+   },
+   {
+    "price": 1745,
+    "stops": 1,
+    "airline": "Austrian and Lufthansa",
+    "fn": "OS 213 + LH 690",
+    "dep": "14:55",
+    "arr": "23:15",
+    "plus": 0,
+    "dur": 440,
+    "via": [
+     "FRA"
+    ],
+    "lay": [
+     95
+    ],
+    "src": [
+     "Skiplagged"
+    ],
+    "url": ""
+   },
+   {
+    "price": 1750,
+    "stops": 1,
+    "airline": "Austrian and Lufthansa",
+    "fn": "OS 201 + LH 686",
+    "dep": "06:50",
+    "arr": "15:25",
+    "plus": 0,
+    "dur": 455,
+    "via": [
+     "FRA"
+    ],
+    "lay": [
+     110
+    ],
+    "src": [
+     "Skiplagged"
+    ],
+    "url": ""
+   },
+   {
+    "price": 1751,
+    "stops": 1,
+    "airline": "Lufthansa",
+    "fn": "LH 5479 + LH 690",
+    "dep": "14:55",
+    "arr": "23:15",
+    "plus": 0,
+    "dur": 440,
+    "via": [
+     "FRA"
+    ],
+    "lay": [
+     95
+    ],
+    "src": [
+     "Skiplagged"
+    ],
+    "url": ""
+   },
+   {
+    "price": 1759,
+    "stops": 1,
+    "airline": "Lufthansa",
+    "fn": "LH 5471 + LH 686",
+    "dep": "06:50",
+    "arr": "15:25",
+    "plus": 0,
+    "dur": 455,
+    "via": [
+     "FRA"
+    ],
+    "lay": [
+     110
+    ],
+    "src": [
+     "Skiplagged"
+    ],
+    "url": ""
+   },
+   {
+    "price": 1799,
+    "stops": 1,
+    "airline": "Austrian and Lufthansa",
+    "fn": "OS 209 + LH 694",
+    "dep": "11:20",
+    "arr": "19:10",
+    "plus": 0,
+    "dur": 410,
+    "via": [
+     "FRA"
+    ],
+    "lay": [
+     65
+    ],
+    "src": [
+     "Skiplagged"
+    ],
+    "url": ""
+   },
+   {
+    "price": 1799,
+    "stops": 1,
+    "airline": "Lufthansa",
+    "fn": "LH 1233 + LH 690",
+    "dep": "13:20",
+    "arr": "23:15",
+    "plus": 0,
+    "dur": 535,
+    "via": [
+     "FRA"
+    ],
+    "lay": [
+     200
+    ],
+    "src": [
+     "Skiplagged"
+    ],
+    "url": ""
+   },
+   {
+    "price": 1799,
+    "stops": 1,
+    "airline": "Lufthansa",
+    "fn": "LH 1225 + LH 694",
+    "dep": "09:00",
+    "arr": "19:10",
+    "plus": 0,
+    "dur": 550,
+    "via": [
+     "FRA"
+    ],
+    "lay": [
+     215
+    ],
+    "src": [
+     "Skiplagged"
+    ],
+    "url": ""
+   }
+  ]
+ },
+ "TLV-VIE_0821": {
+  "from": "TLV",
+  "to": "VIE",
+  "date": "2027-08-21",
+  "pax": 4,
+  "fetched": "2026-12-28T20:10Z",
+  "full": false,
+  "source": "Kiwi.com + Skiplagged (one ticket per direction; Skiplagged USD prices converted by Skiplagged)",
+  "flights": [
+   {
+    "price": 749,
+    "stops": 0,
+    "airline": "Austrian",
+    "fn": "OS 84",
+    "dep": "06:00",
+    "arr": "08:45",
+    "plus": 0,
+    "dur": 225,
+    "via": [],
+    "lay": [],
+    "src": [
+     "Kiwi.com",
+     "Skiplagged"
+    ],
+    "url": ""
+   },
+   {
+    "price": 749,
+    "stops": 0,
+    "airline": "Austrian",
+    "fn": "OS 80",
+    "dep": "15:30",
+    "arr": "18:15",
+    "plus": 0,
+    "dur": 225,
+    "via": [],
+    "lay": [],
+    "src": [
+     "Kiwi.com",
+     "Skiplagged"
+    ],
+    "url": ""
+   },
+   {
+    "price": 829,
+    "stops": 1,
+    "airline": "Iberia",
+    "fn": "IB 1874 + IB 795",
+    "dep": "05:30",
+    "arr": "19:00",
+    "plus": 0,
+    "dur": 870,
+    "via": [
+     "MAD"
+    ],
+    "lay": [
+     365
+    ],
+    "src": [
+     "Skiplagged"
+    ],
+    "url": ""
+   },
+   {
+    "price": 916,
+    "stops": 1,
+    "airline": "Brussels Airlines",
+    "fn": "SN 3294 + SN 6001",
+    "dep": "04:45",
+    "arr": "11:35",
+    "plus": 0,
+    "dur": 470,
+    "via": [
+     "BRU"
+    ],
+    "lay": [
+     75
+    ],
+    "src": [
+     "Kiwi.com",
+     "Skiplagged"
+    ],
+    "url": ""
+   },
+   {
+    "price": 918,
+    "stops": 1,
+    "airline": "Brussels Airlines and Austrian",
+    "fn": "SN 3294 + OS 292",
+    "dep": "04:45",
+    "arr": "11:35",
+    "plus": 0,
+    "dur": 470,
+    "via": [
+     "BRU"
+    ],
+    "lay": [
+     75
+    ],
+    "src": [
+     "Skiplagged"
+    ],
+    "url": ""
+   },
+   {
+    "price": 949,
+    "stops": 1,
+    "airline": "Lufthansa",
+    "fn": "LH 695 + LH 5476",
+    "dep": "08:00",
+    "arr": "14:15",
+    "plus": 0,
+    "dur": 435,
+    "via": [
+     "FRA"
+    ],
+    "lay": [
+     70
+    ],
+    "src": [
+     "Kiwi.com",
+     "Skiplagged"
+    ],
+    "url": ""
+   },
+   {
+    "price": 949,
+    "stops": 1,
+    "airline": "Lufthansa",
+    "fn": "LH 691 + LH 1232",
+    "dep": "04:45",
+    "arr": "12:35",
+    "plus": 0,
+    "dur": 530,
+    "via": [
+     "FRA"
+    ],
+    "lay": [
+     170
+    ],
+    "src": [
+     "Kiwi.com",
+     "Skiplagged"
+    ],
+    "url": ""
+   },
+   {
+    "price": 949,
+    "stops": 1,
+    "airline": "Lufthansa",
+    "fn": "LH 695 + LH 1238",
+    "dep": "08:00",
+    "arr": "17:20",
+    "plus": 0,
+    "dur": 620,
+    "via": [
+     "FRA"
+    ],
+    "lay": [
+     260
+    ],
+    "src": [
+     "Kiwi.com",
+     "Skiplagged"
+    ],
+    "url": ""
+   },
+   {
+    "price": 949,
+    "stops": 1,
+    "airline": "Lufthansa",
+    "fn": "LH 691 + LH 5476",
+    "dep": "04:45",
+    "arr": "14:15",
+    "plus": 0,
+    "dur": 630,
+    "via": [
+     "FRA"
+    ],
+    "lay": [
+     265
+    ],
+    "src": [
+     "Kiwi.com",
+     "Skiplagged"
+    ],
+    "url": ""
+   },
+   {
+    "price": 961,
+    "stops": 1,
+    "airline": "Lufthansa and Austrian",
+    "fn": "LH 695 + OS 208",
+    "dep": "08:00",
+    "arr": "14:15",
+    "plus": 0,
+    "dur": 435,
+    "via": [
+     "FRA"
+    ],
+    "lay": [
+     70
+    ],
+    "src": [
+     "Skiplagged"
+    ],
+    "url": ""
+   },
+   {
+    "price": 961,
+    "stops": 1,
+    "airline": "Lufthansa and Austrian",
+    "fn": "LH 691 + OS 208",
+    "dep": "04:45",
+    "arr": "14:15",
+    "plus": 0,
+    "dur": 630,
+    "via": [
+     "FRA"
+    ],
+    "lay": [
+     265
+    ],
+    "src": [
+     "Skiplagged"
+    ],
+    "url": ""
+   },
+   {
+    "price": 961,
+    "stops": 1,
+    "airline": "Lufthansa and Austrian",
+    "fn": "LH 695 + OS 214",
+    "dep": "08:00",
+    "arr": "18:40",
+    "plus": 0,
+    "dur": 700,
+    "via": [
+     "FRA"
+    ],
+    "lay": [
+     335
+    ],
+    "src": [
+     "Skiplagged"
+    ],
+    "url": ""
+   },
+   {
+    "price": 961,
+    "stops": 1,
+    "airline": "Lufthansa",
+    "fn": "LH 695 + LH 1242",
+    "dep": "08:00",
+    "arr": "19:30",
+    "plus": 0,
+    "dur": 750,
+    "via": [
+     "FRA"
+    ],
+    "lay": [
+     390
+    ],
+    "src": [
+     "Skiplagged"
+    ],
+    "url": ""
+   },
+   {
+    "price": 961,
+    "stops": 1,
+    "airline": "Lufthansa",
+    "fn": "LH 691 + LH 1238",
+    "dep": "04:45",
+    "arr": "17:20",
+    "plus": 0,
+    "dur": 815,
+    "via": [
+     "FRA"
+    ],
+    "lay": [
+     455
+    ],
+    "src": [
+     "Skiplagged"
+    ],
+    "url": ""
+   },
+   {
+    "price": 1033,
+    "stops": 1,
+    "airline": "Iberia",
+    "fn": "IB 1874 + IB 797",
+    "dep": "05:30",
+    "arr": "22:55",
+    "plus": 0,
+    "dur": 1105,
+    "via": [
+     "MAD"
+    ],
+    "lay": [
+     600
+    ],
+    "src": [
+     "Skiplagged"
+    ],
+    "url": ""
+   },
+   {
+    "price": 1046,
+    "stops": 1,
+    "airline": "Brussels Airlines",
+    "fn": "SN 3294 + SN 6005",
+    "dep": "04:45",
+    "arr": "21:35",
+    "plus": 0,
+    "dur": 1070,
+    "via": [
+     "BRU"
+    ],
+    "lay": [
+     680
+    ],
+    "src": [
+     "Skiplagged"
+    ],
+    "url": ""
+   },
+   {
+    "price": 1085,
+    "stops": 1,
+    "airline": "Lufthansa",
+    "fn": "LH 691 + LH 5474",
+    "dep": "04:45",
+    "arr": "11:45",
+    "plus": 0,
+    "dur": 480,
+    "via": [
+     "FRA"
+    ],
+    "lay": [
+     115
+    ],
+    "src": [
+     "Kiwi.com",
+     "Skiplagged"
+    ],
+    "url": ""
+   },
+   {
+    "price": 1114,
+    "stops": 1,
+    "airline": "Lufthansa and Austrian",
+    "fn": "LH 691 + OS 204",
+    "dep": "04:45",
+    "arr": "11:45",
+    "plus": 0,
+    "dur": 480,
+    "via": [
+     "FRA"
+    ],
+    "lay": [
+     115
+    ],
+    "src": [
+     "Skiplagged"
+    ],
+    "url": ""
+   },
+   {
+    "price": 1139,
+    "stops": 1,
+    "airline": "ITA and Austrian",
+    "fn": "AZ 807 + OS 558",
+    "dep": "14:30",
+    "arr": "23:05",
+    "plus": 0,
+    "dur": 575,
+    "via": [
+     "FCO"
+    ],
+    "lay": [
+     255
+    ],
+    "src": [
+     "Skiplagged"
+    ],
+    "url": ""
+   },
+   {
+    "price": 1147,
+    "stops": 1,
+    "airline": "Condor",
+    "fn": "DE 4309 + DE 4360",
+    "dep": "06:10",
+    "arr": "21:55",
+    "plus": 0,
+    "dur": 1005,
+    "via": [
+     "FRA"
+    ],
+    "lay": [
+     655
+    ],
+    "src": [
+     "Skiplagged"
+    ],
+    "url": ""
+   },
+   {
+    "price": 1246,
+    "stops": 1,
+    "airline": "Lufthansa",
+    "fn": "LH 683 + LH 5462",
+    "dep": "07:00",
+    "arr": "12:35",
+    "plus": 0,
+    "dur": 395,
+    "via": [
+     "MUC"
+    ],
+    "lay": [
+     80
+    ],
+    "src": [
+     "Kiwi.com"
+    ],
+    "url": "https://kiwi.com/u/h3bcgtk5p6"
+   },
+   {
+    "price": 1321,
+    "stops": 1,
+    "airline": "SWISS",
+    "fn": "LX 257 + LX 3552",
+    "dep": "04:50",
+    "arr": "10:10",
+    "plus": 0,
+    "dur": 380,
+    "via": [
+     "ZRH"
+    ],
+    "lay": [
+     40
+    ],
+    "src": [
+     "Kiwi.com"
+    ],
+    "url": "https://kiwi.com/u/zfpupwtg42"
+   }
+  ]
+ },
+ "VIE-TLV_0830": {
+  "from": "VIE",
+  "to": "TLV",
+  "date": "2027-08-30",
+  "pax": 4,
+  "fetched": "2026-12-28T20:11Z",
+  "full": false,
+  "source": "Kiwi.com + Skiplagged (one ticket per direction; Skiplagged USD prices converted by Skiplagged)",
+  "flights": [
+   {
+    "price": 1035,
+    "stops": 1,
+    "airline": "Iberia",
+    "fn": "IB 792 + IB 1873",
+    "dep": "12:20",
+    "arr": "23:20",
+    "plus": 0,
+    "dur": 600,
+    "via": [
+     "MAD"
+    ],
+    "lay": [
+     120
+    ],
+    "src": [
+     "Kiwi.com",
+     "Skiplagged"
+    ],
+    "url": ""
+   },
+   {
+    "price": 1035,
+    "stops": 1,
+    "airline": "Iberia",
+    "fn": "IB 798 + IB 1873",
+    "dep": "07:00",
+    "arr": "23:20",
+    "plus": 0,
+    "dur": 920,
+    "via": [
+     "MAD"
+    ],
+    "lay": [
+     440
+    ],
+    "src": [
+     "Kiwi.com",
+     "Skiplagged"
+    ],
+    "url": ""
+   },
+   {
+    "price": 1129,
+    "stops": 1,
+    "airline": "KLM",
+    "fn": "KL 1904 + KL 461",
+    "dep": "14:20",
+    "arr": "02:35",
+    "plus": 1,
+    "dur": 675,
+    "via": [
+     "AMS"
+    ],
+    "lay": [
+     300
+    ],
+    "src": [
+     "Skiplagged"
+    ],
+    "url": ""
+   },
+   {
+    "price": 1129,
+    "stops": 1,
+    "airline": "KLM",
+    "fn": "KL 1902 + KL 461",
+    "dep": "09:30",
+    "arr": "02:35",
+    "plus": 1,
+    "dur": 965,
+    "via": [
+     "AMS"
+    ],
+    "lay": [
+     590
+    ],
+    "src": [
+     "Kiwi.com",
+     "Skiplagged"
+    ],
+    "url": ""
+   },
+   {
+    "price": 1141,
+    "stops": 1,
+    "airline": "KLM",
+    "fn": "KL 1900 + KL 461",
+    "dep": "07:00",
+    "arr": "02:35",
+    "plus": 1,
+    "dur": 1115,
+    "via": [
+     "AMS"
+    ],
+    "lay": [
+     740
+    ],
+    "src": [
+     "Kiwi.com"
+    ],
+    "url": "https://kiwi.com/u/udzyf4nt5y"
+   },
+   {
+    "price": 1152,
+    "stops": 1,
+    "airline": "Iberia",
+    "fn": "IB 798 + IB 1871",
+    "dep": "07:00",
+    "arr": "17:35",
+    "plus": 0,
+    "dur": 575,
+    "via": [
+     "MAD"
+    ],
+    "lay": [
+     90
+    ],
+    "src": [
+     "Kiwi.com",
+     "Skiplagged"
+    ],
+    "url": ""
+   },
+   {
+    "price": 1252,
+    "stops": 1,
+    "airline": "Aegean",
+    "fn": "A3 861 + A3 926",
+    "dep": "11:40",
+    "arr": "19:00",
+    "plus": 0,
+    "dur": 380,
+    "via": [
+     "ATH"
+    ],
+    "lay": [
+     135
+    ],
+    "src": [
+     "Skiplagged"
+    ],
+    "url": ""
+   },
+   {
+    "price": 1400,
+    "stops": 1,
+    "airline": "Austrian and ITA",
+    "fn": "OS 551 + AZ 806",
+    "dep": "06:35",
+    "arr": "13:30",
+    "plus": 0,
+    "dur": 355,
+    "via": [
+     "FCO"
+    ],
+    "lay": [
+     60
+    ],
+    "src": [
+     "Skiplagged"
+    ],
+    "url": ""
+   },
+   {
+    "price": 1400,
+    "stops": 1,
+    "airline": "Austrian and ITA",
+    "fn": "OS 551 + AZ 812",
+    "dep": "06:35",
+    "arr": "20:20",
+    "plus": 0,
+    "dur": 765,
+    "via": [
+     "FCO"
+    ],
+    "lay": [
+     470
+    ],
+    "src": [
+     "Skiplagged"
+    ],
+    "url": ""
+   },
+   {
+    "price": 1431,
+    "stops": 1,
+    "airline": "Brussels Airlines",
+    "fn": "SN 6006 + SN 3293",
+    "dep": "17:25",
+    "arr": "02:40",
+    "plus": 1,
+    "dur": 495,
+    "via": [
+     "BRU"
+    ],
+    "lay": [
+     120
+    ],
+    "src": [
+     "Kiwi.com",
+     "Skiplagged"
+    ],
+    "url": ""
+   },
+   {
+    "price": 1458,
+    "stops": 1,
+    "airline": "Brussels Airlines",
+    "fn": "SN 2906 + SN 3293",
+    "dep": "18:10",
+    "arr": "02:40",
+    "plus": 1,
+    "dur": 450,
+    "via": [
+     "BRU"
+    ],
+    "lay": [
+     75
+    ],
+    "src": [
+     "Kiwi.com",
+     "Skiplagged"
+    ],
+    "url": ""
+   },
+   {
+    "price": 1458,
+    "stops": 1,
+    "airline": "Austrian and Brussels Airlines",
+    "fn": "OS 297 + SN 3293",
+    "dep": "17:25",
+    "arr": "02:40",
+    "plus": 1,
+    "dur": 495,
+    "via": [
+     "BRU"
+    ],
+    "lay": [
+     120
+    ],
+    "src": [
+     "Skiplagged"
+    ],
+    "url": ""
+   },
+   {
+    "price": 1458,
+    "stops": 1,
+    "airline": "Austrian and Brussels Airlines",
+    "fn": "OS 295 + SN 3293",
+    "dep": "15:25",
+    "arr": "02:40",
+    "plus": 1,
+    "dur": 615,
+    "via": [
+     "BRU"
+    ],
+    "lay": [
+     240
+    ],
+    "src": [
+     "Skiplagged"
+    ],
+    "url": ""
+   },
+   {
+    "price": 1469,
+    "stops": 1,
+    "airline": "Lufthansa",
+    "fn": "LH 5471 + LH 686",
+    "dep": "07:00",
+    "arr": "15:25",
+    "plus": 0,
+    "dur": 445,
+    "via": [
+     "FRA"
+    ],
+    "lay": [
+     100
+    ],
+    "src": [
+     "Kiwi.com",
+     "Skiplagged"
+    ],
+    "url": ""
+   },
+   {
+    "price": 1485,
+    "stops": 1,
+    "airline": "Lufthansa",
+    "fn": "LH 5479 + LH 690",
+    "dep": "14:55",
+    "arr": "23:15",
+    "plus": 0,
+    "dur": 440,
+    "via": [
+     "FRA"
+    ],
+    "lay": [
+     95
+    ],
+    "src": [
+     "Kiwi.com",
+     "Skiplagged"
+    ],
+    "url": ""
+   },
+   {
+    "price": 1490,
+    "stops": 1,
+    "airline": "Austrian and Lufthansa",
+    "fn": "OS 213 + LH 690",
+    "dep": "14:55",
+    "arr": "23:15",
+    "plus": 0,
+    "dur": 440,
+    "via": [
+     "FRA"
+    ],
+    "lay": [
+     95
+    ],
+    "src": [
+     "Skiplagged"
+    ],
+    "url": ""
+   },
+   {
+    "price": 1505,
+    "stops": 1,
+    "airline": "Lufthansa",
+    "fn": "LH 5485 + LH 686",
+    "dep": "06:00",
+    "arr": "15:25",
+    "plus": 0,
+    "dur": 505,
+    "via": [
+     "FRA"
+    ],
+    "lay": [
+     160
+    ],
+    "src": [
+     "Skiplagged"
+    ],
+    "url": ""
+   },
+   {
+    "price": 1518,
+    "stops": 1,
+    "airline": "Condor",
+    "fn": "DE 4363 + DE 4308",
+    "dep": "11:40",
+    "arr": "20:10",
+    "plus": 0,
+    "dur": 450,
+    "via": [
+     "FRA"
+    ],
+    "lay": [
+     95
+    ],
+    "src": [
+     "Skiplagged"
+    ],
+    "url": ""
+   },
+   {
+    "price": 1518,
+    "stops": 1,
+    "airline": "Condor",
+    "fn": "DE 4361 + DE 4308",
+    "dep": "07:35",
+    "arr": "20:10",
+    "plus": 0,
+    "dur": 695,
+    "via": [
+     "FRA"
+    ],
+    "lay": [
+     335
+    ],
+    "src": [
+     "Skiplagged"
+    ],
+    "url": ""
+   },
+   {
+    "price": 1532,
+    "stops": 1,
+    "airline": "Austrian and Lufthansa",
+    "fn": "OS 209 + LH 694",
+    "dep": "11:20",
+    "arr": "19:10",
+    "plus": 0,
+    "dur": 410,
+    "via": [
+     "FRA"
+    ],
+    "lay": [
+     65
+    ],
+    "src": [
+     "Skiplagged"
+    ],
+    "url": ""
+   },
+   {
+    "price": 1532,
+    "stops": 1,
+    "airline": "Austrian and Lufthansa",
+    "fn": "OS 201 + LH 686",
+    "dep": "07:00",
+    "arr": "15:25",
+    "plus": 0,
+    "dur": 445,
+    "via": [
+     "FRA"
+    ],
+    "lay": [
+     100
+    ],
+    "src": [
+     "Skiplagged"
+    ],
+    "url": ""
+   },
+   {
+    "price": 1532,
+    "stops": 1,
+    "airline": "Austrian and Lufthansa",
+    "fn": "OS 199 + LH 686",
+    "dep": "06:00",
+    "arr": "15:25",
+    "plus": 0,
+    "dur": 505,
+    "via": [
+     "FRA"
+    ],
+    "lay": [
+     160
+    ],
+    "src": [
+     "Skiplagged"
+    ],
+    "url": ""
+   },
+   {
+    "price": 1568,
+    "stops": 1,
+    "airline": "Lufthansa",
+    "fn": "LH 5477 + LH 694",
+    "dep": "11:20",
+    "arr": "19:10",
+    "plus": 0,
+    "dur": 410,
+    "via": [
+     "FRA"
+    ],
+    "lay": [
+     65
+    ],
+    "src": [
+     "Kiwi.com"
+    ],
+    "url": "https://kiwi.com/u/jcvfmtmrq5"
+   }
+  ]
+ },
+ "TLV-VIE_0822": {
+  "from": "TLV",
+  "to": "VIE",
+  "date": "2027-08-22",
+  "pax": 4,
+  "fetched": "2026-12-28T20:11Z",
+  "full": false,
+  "source": "Kiwi.com + Skiplagged (one ticket per direction; Skiplagged USD prices converted by Skiplagged)",
+  "flights": [
+   {
+    "price": 686,
+    "stops": 1,
+    "airline": "SKY express",
+    "fn": "GQ 721 + GQ 840",
+    "dep": "06:30",
+    "arr": "13:00",
+    "plus": 0,
+    "dur": 450,
+    "via": [
+     "ATH"
+    ],
+    "lay": [
+     175
+    ],
+    "src": [
+     "Kiwi.com",
+     "Skiplagged"
+    ],
+    "url": ""
+   },
+   {
+    "price": 749,
+    "stops": 0,
+    "airline": "Austrian",
+    "fn": "OS 82",
+    "dep": "18:40",
+    "arr": "21:25",
+    "plus": 0,
+    "dur": 225,
+    "via": [],
+    "lay": [],
+    "src": [
+     "Kiwi.com",
+     "Skiplagged"
+    ],
+    "url": ""
+   },
+   {
+    "price": 874,
+    "stops": 1,
+    "airline": "Iberia",
+    "fn": "IB 1874 + IB 795",
+    "dep": "05:30",
+    "arr": "19:00",
+    "plus": 0,
+    "dur": 870,
+    "via": [
+     "MAD"
+    ],
+    "lay": [
+     365
+    ],
+    "src": [
+     "Kiwi.com",
+     "Skiplagged"
+    ],
+    "url": ""
+   },
+   {
+    "price": 1038,
+    "stops": 0,
+    "airline": "Austrian",
+    "fn": "OS 80",
+    "dep": "15:30",
+    "arr": "18:15",
+    "plus": 0,
+    "dur": 225,
+    "via": [],
+    "lay": [],
+    "src": [
+     "Kiwi.com",
+     "Skiplagged"
+    ],
+    "url": ""
+   },
+   {
+    "price": 1047,
+    "stops": 1,
+    "airline": "Lufthansa",
+    "fn": "LH 691 + LH 1232",
+    "dep": "04:45",
+    "arr": "12:35",
+    "plus": 0,
+    "dur": 530,
+    "via": [
+     "FRA"
+    ],
+    "lay": [
+     170
+    ],
+    "src": [
+     "Kiwi.com",
+     "Skiplagged"
+    ],
+    "url": ""
+   },
+   {
+    "price": 1061,
+    "stops": 0,
+    "airline": "Austrian",
+    "fn": "OS 84",
+    "dep": "06:00",
+    "arr": "08:45",
+    "plus": 0,
+    "dur": 225,
+    "via": [],
+    "lay": [],
+    "src": [
+     "Kiwi.com",
+     "Skiplagged"
+    ],
+    "url": ""
+   },
+   {
+    "price": 1067,
+    "stops": 0,
+    "airline": "El Al",
+    "fn": "LY 363",
+    "dep": "17:35",
+    "arr": "20:20",
+    "plus": 0,
+    "dur": 225,
+    "via": [],
+    "lay": [],
+    "src": [
+     "Kiwi.com",
+     "Skiplagged"
+    ],
+    "url": "https://kiwi.com/u/9zqkwx65ju"
+   },
+   {
+    "price": 1103,
+    "stops": 1,
+    "airline": "Lufthansa",
+    "fn": "LH 695 + LH 1238",
+    "dep": "08:00",
+    "arr": "17:20",
+    "plus": 0,
+    "dur": 620,
+    "via": [
+     "FRA"
+    ],
+    "lay": [
+     260
+    ],
+    "src": [
+     "Kiwi.com",
+     "Skiplagged"
+    ],
+    "url": "https://kiwi.com/u/9x7dfujbdv"
+   },
+   {
+    "price": 1104,
+    "stops": 1,
+    "airline": "Lufthansa",
+    "fn": "LH 681 + LH 5468",
+    "dep": "17:05",
+    "arr": "22:45",
+    "plus": 0,
+    "dur": 400,
+    "via": [
+     "MUC"
+    ],
+    "lay": [
+     75
+    ],
+    "src": [
+     "Kiwi.com"
+    ],
+    "url": "https://kiwi.com/u/wxum66hvgm"
+   },
+   {
+    "price": 1110,
+    "stops": 1,
+    "airline": "Lufthansa and Austrian",
+    "fn": "LH 695 + OS 208",
+    "dep": "08:00",
+    "arr": "14:15",
+    "plus": 0,
+    "dur": 435,
+    "via": [
+     "FRA"
+    ],
+    "lay": [
+     70
+    ],
+    "src": [
+     "Skiplagged"
+    ],
+    "url": ""
+   },
+   {
+    "price": 1110,
+    "stops": 1,
+    "airline": "Lufthansa and Austrian",
+    "fn": "LH 687 + OS 220",
+    "dep": "16:30",
+    "arr": "23:05",
+    "plus": 0,
+    "dur": 455,
+    "via": [
+     "FRA"
+    ],
+    "lay": [
+     95
+    ],
+    "src": [
+     "Skiplagged"
+    ],
+    "url": ""
+   },
+   {
+    "price": 1110,
+    "stops": 1,
+    "airline": "Lufthansa and Austrian",
+    "fn": "LH 691 + OS 204",
+    "dep": "04:45",
+    "arr": "11:45",
+    "plus": 0,
+    "dur": 480,
+    "via": [
+     "FRA"
+    ],
+    "lay": [
+     115
+    ],
+    "src": [
+     "Skiplagged"
+    ],
+    "url": ""
+   },
+   {
+    "price": 1110,
+    "stops": 1,
+    "airline": "Lufthansa and Austrian",
+    "fn": "LH 695 + OS 210",
+    "dep": "08:00",
+    "arr": "15:05",
+    "plus": 0,
+    "dur": 485,
+    "via": [
+     "FRA"
+    ],
+    "lay": [
+     120
+    ],
+    "src": [
+     "Skiplagged"
+    ],
+    "url": ""
+   },
+   {
+    "price": 1132,
+    "stops": 1,
+    "airline": "Lufthansa",
+    "fn": "LH 695 + LH 5478",
+    "dep": "08:00",
+    "arr": "15:05",
+    "plus": 0,
+    "dur": 485,
+    "via": [
+     "FRA"
+    ],
+    "lay": [
+     120
+    ],
+    "src": [
+     "Kiwi.com"
+    ],
+    "url": "https://kiwi.com/u/rujurn6r6c"
+   },
+   {
+    "price": 1136,
+    "stops": 1,
+    "airline": "Lufthansa",
+    "fn": "LH 695 + LH 5476",
+    "dep": "08:00",
+    "arr": "14:15",
+    "plus": 0,
+    "dur": 435,
+    "via": [
+     "FRA"
+    ],
+    "lay": [
+     70
+    ],
+    "src": [
+     "Kiwi.com"
+    ],
+    "url": "https://kiwi.com/u/rsbyfhm6tv"
+   },
+   {
+    "price": 1136,
+    "stops": 1,
+    "airline": "Lufthansa",
+    "fn": "LH 687 + LH 5484",
+    "dep": "16:30",
+    "arr": "23:05",
+    "plus": 0,
+    "dur": 455,
+    "via": [
+     "FRA"
+    ],
+    "lay": [
+     95
+    ],
+    "src": [
+     "Kiwi.com"
+    ],
+    "url": "https://kiwi.com/u/3ymwh6p62y"
+   },
+   {
+    "price": 1136,
+    "stops": 1,
+    "airline": "Lufthansa",
+    "fn": "LH 691 + LH 5474",
+    "dep": "04:45",
+    "arr": "11:45",
+    "plus": 0,
+    "dur": 480,
+    "via": [
+     "FRA"
+    ],
+    "lay": [
+     115
+    ],
+    "src": [
+     "Kiwi.com"
+    ],
+    "url": "https://kiwi.com/u/758tuqvfrm"
+   },
+   {
+    "price": 1147,
+    "stops": 1,
+    "airline": "Lufthansa and Austrian",
+    "fn": "LH 681 + OS 190",
+    "dep": "17:05",
+    "arr": "22:45",
+    "plus": 0,
+    "dur": 400,
+    "via": [
+     "MUC"
+    ],
+    "lay": [
+     75
+    ],
+    "src": [
+     "Skiplagged"
+    ],
+    "url": ""
+   },
+   {
+    "price": 1147,
+    "stops": 1,
+    "airline": "Condor",
+    "fn": "DE 4309 + DE 4360",
+    "dep": "06:10",
+    "arr": "21:55",
+    "plus": 0,
+    "dur": 1005,
+    "via": [
+     "FRA"
+    ],
+    "lay": [
+     655
+    ],
+    "src": [
+     "Skiplagged"
+    ],
+    "url": ""
+   },
+   {
+    "price": 1229,
+    "stops": 1,
+    "airline": "Condor",
+    "fn": "DE 4309 + DE 4364",
+    "dep": "06:10",
+    "arr": "15:50",
+    "plus": 0,
+    "dur": 640,
+    "via": [
+     "FRA"
+    ],
+    "lay": [
+     290
+    ],
+    "src": [
+     "Skiplagged"
+    ],
+    "url": ""
+   },
+   {
+    "price": 1247,
+    "stops": 1,
+    "airline": "Aegean",
+    "fn": "A3 929 + A3 860",
+    "dep": "05:00",
+    "arr": "10:40",
+    "plus": 0,
+    "dur": 400,
+    "via": [
+     "ATH"
+    ],
+    "lay": [
+     130
+    ],
+    "src": [
+     "Skiplagged"
+    ],
+    "url": ""
+   },
+   {
+    "price": 1261,
+    "stops": 1,
+    "airline": "Lufthansa and Austrian",
+    "fn": "LH 683 + OS 184",
+    "dep": "07:00",
+    "arr": "12:35",
+    "plus": 0,
+    "dur": 395,
+    "via": [
+     "MUC"
+    ],
+    "lay": [
+     80
+    ],
+    "src": [
+     "Skiplagged"
+    ],
+    "url": ""
+   },
+   {
+    "price": 1627,
+    "stops": 1,
+    "airline": "ITA and Austrian",
+    "fn": "AZ 809 + OS 552",
+    "dep": "05:15",
+    "arr": "10:30",
+    "plus": 0,
+    "dur": 375,
+    "via": [
+     "FCO"
+    ],
+    "lay": [
+     55
+    ],
+    "src": [
+     "Skiplagged"
+    ],
+    "url": ""
+   }
+  ]
+ },
+ "VIE-TLV_0831": {
+  "from": "VIE",
+  "to": "TLV",
+  "date": "2027-08-31",
+  "pax": 4,
+  "fetched": "2026-12-28T20:11Z",
+  "full": false,
+  "source": "Kiwi.com + Skiplagged (one ticket per direction; Skiplagged USD prices converted by Skiplagged)",
+  "flights": [
+   {
+    "price": 766,
+    "stops": 1,
+    "airline": "SKY express",
+    "fn": "GQ 841 + GQ 720",
+    "dep": "14:00",
+    "arr": "22:30",
+    "plus": 0,
+    "dur": 450,
+    "via": [
+     "ATH"
+    ],
+    "lay": [
+     210
+    ],
+    "src": [
+     "Kiwi.com",
+     "Skiplagged"
+    ],
+    "url": ""
+   },
+   {
+    "price": 1063,
+    "stops": 1,
+    "airline": "Brussels Airlines",
+    "fn": "SN 2906 + SN 3293",
+    "dep": "18:10",
+    "arr": "02:40",
+    "plus": 1,
+    "dur": 450,
+    "via": [
+     "BRU"
+    ],
+    "lay": [
+     75
+    ],
+    "src": [
+     "Kiwi.com",
+     "Skiplagged"
+    ],
+    "url": ""
+   },
+   {
+    "price": 1063,
+    "stops": 1,
+    "airline": "Austrian and Brussels Airlines",
+    "fn": "OS 297 + SN 3293",
+    "dep": "17:25",
+    "arr": "02:40",
+    "plus": 1,
+    "dur": 495,
+    "via": [
+     "BRU"
+    ],
+    "lay": [
+     120
+    ],
+    "src": [
+     "Skiplagged"
+    ],
+    "url": ""
+   },
+   {
+    "price": 1078,
+    "stops": 1,
+    "airline": "Brussels Airlines",
+    "fn": "SN 6006 + SN 3293",
+    "dep": "17:25",
+    "arr": "02:40",
+    "plus": 1,
+    "dur": 495,
+    "via": [
+     "BRU"
+    ],
+    "lay": [
+     120
+    ],
+    "src": [
+     "Kiwi.com",
+     "Skiplagged"
+    ],
+    "url": ""
+   },
+   {
+    "price": 1101,
+    "stops": 1,
+    "airline": "Iberia",
+    "fn": "IB 798 + IB 1873",
+    "dep": "07:00",
+    "arr": "23:20",
+    "plus": 0,
+    "dur": 920,
+    "via": [
+     "MAD"
+    ],
+    "lay": [
+     440
+    ],
+    "src": [
+     "Kiwi.com",
+     "Skiplagged"
+    ],
+    "url": ""
+   },
+   {
+    "price": 1110,
+    "stops": 1,
+    "airline": "Aegean",
+    "fn": "A3 861 + A3 926",
+    "dep": "11:40",
+    "arr": "19:00",
+    "plus": 0,
+    "dur": 380,
+    "via": [
+     "ATH"
+    ],
+    "lay": [
+     135
+    ],
+    "src": [
+     "Skiplagged"
+    ],
+    "url": ""
+   },
+   {
+    "price": 1114,
+    "stops": 1,
+    "airline": "Iberia",
+    "fn": "IB 792 + IB 1873",
+    "dep": "12:20",
+    "arr": "23:20",
+    "plus": 0,
+    "dur": 600,
+    "via": [
+     "MAD"
+    ],
+    "lay": [
+     120
+    ],
+    "src": [
+     "Skiplagged"
+    ],
+    "url": ""
+   },
+   {
+    "price": 1129,
+    "stops": 1,
+    "airline": "KLM",
+    "fn": "KL 1904 + KL 461",
+    "dep": "14:20",
+    "arr": "02:35",
+    "plus": 1,
+    "dur": 675,
+    "via": [
+     "AMS"
+    ],
+    "lay": [
+     300
+    ],
+    "src": [
+     "Kiwi.com",
+     "Skiplagged"
+    ],
+    "url": ""
+   },
+   {
+    "price": 1177,
+    "stops": 0,
+    "airline": "El Al",
+    "fn": "LY 364",
+    "dep": "21:35",
+    "arr": "01:55",
+    "plus": 1,
+    "dur": 200,
+    "via": [],
+    "lay": [],
+    "src": [
+     "Kiwi.com",
+     "Skiplagged"
+    ],
+    "url": ""
+   },
+   {
+    "price": 1196,
+    "stops": 1,
+    "airline": "Brussels Airlines",
+    "fn": "SN 2902 + SN 3293",
+    "dep": "09:20",
+    "arr": "02:40",
+    "plus": 1,
+    "dur": 980,
+    "via": [
+     "BRU"
+    ],
+    "lay": [
+     610
+    ],
+    "src": [
+     "Skiplagged"
+    ],
+    "url": ""
+   },
+   {
+    "price": 1242,
+    "stops": 1,
+    "airline": "Austrian and ITA",
+    "fn": "OS 557 + AZ 810",
+    "dep": "19:05",
+    "arr": "03:10",
+    "plus": 1,
+    "dur": 425,
+    "via": [
+     "FCO"
+    ],
+    "lay": [
+     130
+    ],
+    "src": [
+     "Skiplagged"
+    ],
+    "url": ""
+   },
+   {
+    "price": 1296,
+    "stops": 1,
+    "airline": "Lufthansa",
+    "fn": "LH 5479 + LH 690",
+    "dep": "14:55",
+    "arr": "23:15",
+    "plus": 0,
+    "dur": 440,
+    "via": [
+     "FRA"
+    ],
+    "lay": [
+     95
+    ],
+    "src": [
+     "Kiwi.com",
+     "Skiplagged"
+    ],
+    "url": ""
+   },
+   {
+    "price": 1296,
+    "stops": 1,
+    "airline": "Lufthansa",
+    "fn": "LH 5471 + LH 686",
+    "dep": "07:00",
+    "arr": "15:25",
+    "plus": 0,
+    "dur": 445,
+    "via": [
+     "FRA"
+    ],
+    "lay": [
+     100
+    ],
+    "src": [
+     "Kiwi.com",
+     "Skiplagged"
+    ],
+    "url": ""
+   },
+   {
+    "price": 1296,
+    "stops": 1,
+    "airline": "Lufthansa",
+    "fn": "LH 1233 + LH 690",
+    "dep": "13:20",
+    "arr": "23:15",
+    "plus": 0,
+    "dur": 535,
+    "via": [
+     "FRA"
+    ],
+    "lay": [
+     200
+    ],
+    "src": [
+     "Kiwi.com",
+     "Skiplagged"
+    ],
+    "url": ""
+   },
+   {
+    "price": 1296,
+    "stops": 1,
+    "airline": "Lufthansa",
+    "fn": "LH 5473 + LH 694",
+    "dep": "08:00",
+    "arr": "19:10",
+    "plus": 0,
+    "dur": 610,
+    "via": [
+     "FRA"
+    ],
+    "lay": [
+     265
+    ],
+    "src": [
+     "Kiwi.com",
+     "Skiplagged"
+    ],
+    "url": ""
+   },
+   {
+    "price": 1299,
+    "stops": 1,
+    "airline": "Austrian and Lufthansa",
+    "fn": "OS 213 + LH 690",
+    "dep": "14:55",
+    "arr": "23:15",
+    "plus": 0,
+    "dur": 440,
+    "via": [
+     "FRA"
+    ],
+    "lay": [
+     95
+    ],
+    "src": [
+     "Skiplagged"
+    ],
+    "url": ""
+   },
+   {
+    "price": 1395,
+    "stops": 1,
+    "airline": "Austrian and Lufthansa",
+    "fn": "OS 201 + LH 686",
+    "dep": "07:00",
+    "arr": "15:25",
+    "plus": 0,
+    "dur": 445,
+    "via": [
+     "FRA"
+    ],
+    "lay": [
+     100
+    ],
+    "src": [
+     "Skiplagged"
+    ],
+    "url": ""
+   },
+   {
+    "price": 1395,
+    "stops": 1,
+    "airline": "Lufthansa",
+    "fn": "LH 1225 + LH 694",
+    "dep": "09:00",
+    "arr": "19:10",
+    "plus": 0,
+    "dur": 550,
+    "via": [
+     "FRA"
+    ],
+    "lay": [
+     215
+    ],
+    "src": [
+     "Skiplagged"
+    ],
+    "url": ""
+   },
+   {
+    "price": 1417,
+    "stops": 1,
+    "airline": "ITA",
+    "fn": "AZ 7553 + AZ 810",
+    "dep": "19:05",
+    "arr": "03:10",
+    "plus": 1,
+    "dur": 425,
+    "via": [
+     "FCO"
+    ],
+    "lay": [
+     130
+    ],
+    "src": [
+     "Skiplagged"
+    ],
+    "url": ""
+   },
+   {
+    "price": 1420,
+    "stops": 1,
+    "airline": "Lufthansa",
+    "fn": "LH 5465 + LH 682",
+    "dep": "17:40",
+    "arr": "00:35",
+    "plus": 1,
+    "dur": 355,
+    "via": [
+     "MUC"
+    ],
+    "lay": [
+     65
+    ],
+    "src": [
+     "Kiwi.com",
+     "Skiplagged"
+    ],
+    "url": ""
+   }
+  ]
+ }
+}
